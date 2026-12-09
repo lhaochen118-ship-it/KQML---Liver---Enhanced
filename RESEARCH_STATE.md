@@ -29,6 +29,7 @@
 7. CV 5×5: PQC thay/bỏ được không mất AUROC; KQML kém LR −0.06…−0.17 AUROC (F-010).
 8. Novelty: RQ\* đã biết một phần; khoảng trống còn lại hẹp hơn (tương tác trong hybrid KAN vs surrogate cổ điển khớp cấu trúc; topology từ đồ thị tương tác của target) (F-008).
 9. E040/E041/E043 (thăm dò): topology khớp giúp PQC, nhưng mô hình cổ điển cùng cấu trúc (EBM cùng cặp; Fourier twin cùng (hyper)cạnh) ≥ PQC ở mọi family bậc 2 và 3 — ngoại lệ parity3 là confound bậc (F-011, D-031).
+11. E045 (X-4, topology học trên train, n-sweep): 0/21 ô có lợi thế PQC theo quy tắc khai báo trước; PQC < bar cổ điển tốt nhất ở 21/21 ô (F-012).
 10. Review lý thuyết: không lỗi toán; cần nêu giả định độ đo đều + W₀; F9.4 proved (computer-assisted); Conj T\* cần người đọc thứ hai (D-031).
 
 ## Đang chờ / blockers

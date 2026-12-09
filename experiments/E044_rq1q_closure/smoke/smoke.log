@@ -53,3 +53,21 @@
 [E044] done in 229.4s
 [time] fourier_full wall=230.130274846 s
 [E044] DS-08_fourier_parity_n50_r0: 15 (fold,sub) to run, 0 done, K=6, cpu=4
+[E044] DS-08_fourier_parity_n50_r0 fold=0 sub=0 auroc=0.7976 chosen=5 ep=36 fit_s=74.7
+[E044] DS-08_fourier_parity_n50_r0 fold=0 sub=1 auroc=0.8907 chosen=0 ep=44 fit_s=58.1
+[E044] DS-08_fourier_parity_n50_r0 fold=0 sub=2 auroc=0.7229 chosen=5 ep=60 fit_s=104.0
+[E044] DS-08_fourier_parity_n50_r0 fold=1 sub=1 auroc=0.8398 chosen=0 ep=44 fit_s=69.1
+[E044] DS-08_fourier_parity_n50_r0 fold=1 sub=2 auroc=0.8528 chosen=0 ep=38 fit_s=51.6
+[E044] DS-08_fourier_parity_n50_r0 fold=2 sub=2 auroc=0.6407 chosen=4 ep=10 fit_s=65.2
+[E044] DS-08_fourier_parity_n50_r0 fold=2 sub=0 auroc=0.7403 chosen=3 ep=43 fit_s=71.8
+[E044] DS-08_fourier_parity_n50_r0 fold=2 sub=1 auroc=0.6558 chosen=5 ep=49 fit_s=63.4
+[E044] DS-08_fourier_parity_n50_r0 fold=3 sub=0 auroc=0.6150 chosen=0 ep=38 fit_s=76.8
+[E044] DS-08_fourier_parity_n50_r0 fold=4 sub=0 auroc=0.7969 chosen=4 ep=2 fit_s=49.9
+[E044] DS-08_fourier_parity_n50_r0 fold=3 sub=2 auroc=0.7250 chosen=5 ep=28 fit_s=57.2
+[E044] DS-08_fourier_parity_n50_r0 fold=4 sub=1 auroc=0.7891 chosen=4 ep=20 fit_s=97.1
+[E044] DS-08_fourier_parity_n50_r0 fold=1 sub=0 auroc=0.8874 chosen=1 ep=223 fit_s=78.3
+[E044] DS-08_fourier_parity_n50_r0 fold=3 sub=1 auroc=0.7306 chosen=0 ep=101 fit_s=103.0
+[E044] DS-08_fourier_parity_n50_r0 fold=4 sub=2 auroc=0.6998 chosen=3 ep=34 fit_s=74.1
+[E044] done in 277.3s
+[time] fourier_parity wall=278.023653542 s
+[E044] DS-08_fourier_map_n50_r0: 15 (fold,sub) to run, 0 done, K=6, cpu=4

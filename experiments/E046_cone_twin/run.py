@@ -59,7 +59,18 @@ def cone_groups(edges, d, L, max_order=3):
     return sorted(groups)
 
 
-def main():
+def one(args):
+    (fam, n, seed), r = args
+    S = e040.setup(fam, n, seed)
+    edges = [tuple(e) for e in r["graph"]["edges"]]
+    L = r["cfg"]["n_layers"]
+    groups = cone_groups(edges, S["d"], L)
+    res = e043.fit(S, groups)
+    return dict(family=fam, n=n, seed=seed, model="twin_cone_learned", L=L, n_groups=len(groups), **res)
+
+
+def main(workers=3):
+    from concurrent.futures import ProcessPoolExecutor
     out = HERE / "results.jsonl"
     done = {(r["family"], r["n"], r["seed"]) for r in map(json.loads, out.read_text().splitlines())} if out.exists() else set()
     units = {}
@@ -68,18 +79,11 @@ def main():
             r = json.loads(l)
             if r["model"] == "pqc_learned":
                 units[(r["family"], r["n"], r["seed"])] = r
-    with open(out, "a") as fo:
-        for (fam, n, seed), r in sorted(units.items()):
-            if (fam, n, seed) in done:
-                continue
-            S = e040.setup(fam, n, seed)
-            edges = [tuple(e) for e in r["graph"]["edges"]]
-            L = r["cfg"]["n_layers"]
-            groups = cone_groups(edges, S["d"], L)
-            res = e043.fit(S, groups)
-            row = dict(family=fam, n=n, seed=seed, model="twin_cone_learned", L=L, n_groups=len(groups), **res)
+    todo = [(k, r) for k, r in sorted(units.items(), key=lambda t: t[0][1]) if k not in done]
+    with ProcessPoolExecutor(max_workers=workers) as ex, open(out, "a") as fo:
+        for row in ex.map(one, todo):
             fo.write(json.dumps(row) + "\n"); fo.flush()
-            print(fam, n, seed, L, len(groups), round(res["test_auroc"], 3), flush=True)
+            print(row["family"], row["n"], row["seed"], row["L"], row["n_groups"], round(row["test_auroc"], 3), flush=True)
 
 
 if __name__ == "__main__":

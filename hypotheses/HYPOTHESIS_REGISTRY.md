@@ -32,7 +32,7 @@ Seed hypotheses (`H-Snn`) từ audit sơ bộ — **tất cả: chưa kiểm ch�
 - Thí nghiệm: T-INT I2, synthetic, n ∈ {50,…,800}.
 - Cập nhật 2026-12-09 (F-008): literature (L-008, L-051, L-058, L-059) làm prior nghiêng về **âm**; baseline bắt buộc: surrogate cổ điển (Fourier/GA2M) dùng cùng tập tương tác; kết quả âm được báo cáo như đóng góp (γ).
 
-- Cập nhật 2026-12-09 (E040, F-011, thăm dò): dạng yếu (khớp > không khớp **trong họ PQC**) được hỗ trợ; dạng mạnh (PQC khớp > surrogate cổ điển cùng cấu trúc) **không được hỗ trợ** trên tương tác bậc 2 (EBM cùng cặp ≥ PQC). Bậc 3 (parity3): E041/E043 — Fourier twin cùng cấu trúc ≥ PQC (0.914 vs 0.887 ở n=200) ⇒ dạng mạnh cũng không được hỗ trợ ở bậc 3 (oracle structure).
+- Cập nhật 2026-12-09 (E040, F-011, thăm dò): dạng yếu (khớp > không khớp **trong họ PQC**) được hỗ trợ; dạng mạnh (PQC khớp > surrogate cổ điển cùng cấu trúc) **không được hỗ trợ** trên tương tác bậc 2 (EBM cùng cặp ≥ PQC). Bậc 3 (parity3): E041/E043 — Fourier twin cùng cấu trúc ≥ PQC (0.914 vs 0.887 ở n=200) ⇒ dạng mạnh cũng không được hỗ trợ ở bậc 3 (oracle structure). E045 (đồ thị học trên train, n-sweep, quy tắc khai báo trước): 0/21 ô có lợi thế PQC (F-012).
 
 ### H-S06 — Interaction tín hiệu trong dữ liệu liver công khai là yếu; phần lớn tín hiệu là additive
 - RQ: RQ-07. Thí nghiệm: P4.2 (EBM pairwise gain, H-statistic, permutation). Implication nếu đúng: T-INT dùng synthetic + dataset tabular giàu interaction; liver là case study (trigger T2).

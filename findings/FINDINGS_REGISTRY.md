@@ -61,5 +61,11 @@ Mỗi finding: ID, nội dung, bối cảnh, Phase/Iteration, bằng chứng, th
 - Bằng chứng: E040 (70 unit), E041 (70), E043 (420 fit; seed 0–9). Tin cậy: **trung bình–cao** cho synthetic với oracle structure (5 seed ghép cặp, p không hiệu chỉnh). Robustness E042 (seed 5–9, tune L × lr trên val): tuning giúp PQC ở n nhỏ nhưng không đóng khoảng cách với EBM cùng cặp (chain/star/xor; cả cận trên test-oracle vẫn dưới EBM); PQC tuned ≈ hoặc < Fourier twin.
 - Ý nghĩa: H-S05 dạng mạnh không được hỗ trợ ở bậc 2 và 3; kịch bản G2 nghiêng **β** (twin certification CD-1 là đóng góp thực nghiệm) hoặc γ; cửa sổ α còn lại: CD-2 (không oracle) và CD-3 (Fourier wall).
 
+### F-012 — (thăm dò, synthetic) Không có lợi thế sample-efficiency của PQC khi topology học từ dữ liệu (X-4, quy tắc khai báo trước)
+- Phát biểu: với đồ thị tương tác ước lượng chỉ trên train và đưa chung cho mọi mô hình, PQC_learned không vượt max(twin, EBM) cùng đồ thị ở ô nào (0/21, Holm) và thấp hơn bar cổ điển tốt nhất ở 21/21 ô (n ∈ {100, 400, 1600}, 7 family, 10 seed). Lỗi học đồ thị ở n nhỏ làm giảm mọi mô hình như nhau.
+- Ngoại lệ đang kiểm: parity3 n=400 (PQC > twin/EBM cùng đồ thị nhờ light-cone rộng hơn; không qua Holm; ≤ HGB) → E046 (twin trên reachable support).
+- Bằng chứng: E045. Tin cậy: trung bình–cao (synthetic; một bộ học đồ thị).
+- Ý nghĩa: H-P13 (không lợi thế mẫu) được hỗ trợ; RQ\*-mq cho G2 nghiêng β/γ; còn X-7 (Fourier wall) là phép thử α cuối.
+
 ### Quan sát (chưa thành finding) — O-001
 Ở tham số ngẫu nhiên, biên độ hệ số Fourier của mạch 1 qubit giảm nhanh theo tần số (E001) → H-S03.
