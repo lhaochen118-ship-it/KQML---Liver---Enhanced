@@ -31,7 +31,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import rlib  # noqa: E402
 
 OUT = Path(__file__).resolve().parent
-MAXGRID = 400_000
+MAXGRID = 120_000
 
 
 def grid_ok(m, L):

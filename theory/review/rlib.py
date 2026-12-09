@@ -69,32 +69,79 @@ def random_params(m, L, rng, w0=True, readout=True):
             "R": [rot(*rng.uniform(0, 2 * np.pi, 3)) for _ in range(m)] if readout else None}
 
 
-def evaluate(m, layers, params, obs, X):
-    """X: (G, m) inputs. layers: list (len L) of gate lists. Returns f on X (real)."""
+def _signed_perm(m, ops):
+    """ops: list of ('cz'|'cnot', a, b) in time order, or ('pauli', {q: P}).  Returns (src, phase) with
+    (U psi)[j] = phase[j] * psi[src[j]] over the 2^m basis (qubit 0 = most significant bit)."""
+    dim = 1 << m
+    idx = np.arange(dim)
+    bit = lambda q, v: (v >> (m - 1 - q)) & 1
+    src = idx.copy(); phase = np.ones(dim, complex)
+    for op in ops:  # compose: new_psi[j] = ph(j) * psi_old[s(j)]
+        if op[0] == "pauli":
+            s_op = idx.copy(); ph = np.ones(dim, complex)
+            for q, P in op[1].items():
+                b = bit(q, s_op)
+                if P in ("X", "Y"):
+                    s_op = s_op ^ (1 << (m - 1 - q))
+                # value of bit q of the *output* index j
+                bj = bit(q, idx)
+                if P == "Z":
+                    ph = ph * np.where(bj == 1, -1, 1)
+                elif P == "Y":  # Y|0> = i|1>, Y|1> = -i|0>  => output bit 1 gets +i, output bit 0 gets -i
+                    ph = ph * np.where(bj == 1, 1j, -1j)
+        else:
+            kind, a, b = op
+            if kind == "cz":
+                s_op = idx.copy(); ph = np.where((bit(a, idx) & bit(b, idx)) == 1, -1.0, 1.0).astype(complex)
+            else:
+                s_op = idx ^ (bit(a, idx) << (m - 1 - b)); ph = np.ones(dim, complex)
+        # total: new[j] = ph[j] * old_total[s_op[j]] = ph[j] * phase[s_op[j]] * psi0[src[s_op[j]]]
+        phase = ph * phase[s_op]; src = src[s_op]
+    return src, phase
+
+
+def evaluate(m, layers, params, obs, X, _cache={}):
+    """X: (G, m) inputs. layers: list (len L) of gate lists. Returns f on X (real) and max |imag|."""
     G = X.shape[0]
-    psi = np.zeros((G,) + (2,) * m, complex)
-    psi[(slice(None),) + (0,) * m] = 1
+    key = (m, repr(layers), repr(sorted(obs.items())))
+    if key not in _cache:
+        _cache.clear()
+        _cache[key] = ([_signed_perm(m, g) for g in layers], _signed_perm(m, [("pauli", obs)]))
+    perms, operm = _cache[key]
+    psi = np.zeros((G, 1 << m), complex)
+    psi[:, 0] = 1
+    def apply1(psi, U, q):  # U: (2,2) or (G,2,2)
+        A, B = 1 << q, 1 << (m - 1 - q)
+        v = psi.reshape(G, A, 2, B)
+        a0, a1 = v[:, :, 0, :], v[:, :, 1, :]
+        if U.ndim == 2:
+            n0 = U[0, 0] * a0 + U[0, 1] * a1; n1 = U[1, 0] * a0 + U[1, 1] * a1
+        else:
+            u = U[:, :, :, None, None]
+            n0 = u[:, 0, 0] * a0 + u[:, 0, 1] * a1; n1 = u[:, 1, 0] * a0 + u[:, 1, 1] * a1
+        return np.stack([n0, n1], axis=2).reshape(G, -1)
     if params["w0"] is not None:
         for q in range(m):
-            psi = _apply_fixed(psi, params["w0"][q], q)
+            psi = apply1(psi, params["w0"][q], q)
     for l, gates in enumerate(layers):
         for q in range(m):
-            psi = _apply_rx_batch(psi, np.cos(X[:, q] / 2), np.sin(X[:, q] / 2), q)
-        for q in range(m):
-            psi = _apply_fixed(psi, params["W"][l][q], q)
-        for kind, a, b in gates:
-            psi = _apply_2q(psi, kind, a, b)
+            c, s = np.cos(X[:, q] / 2), np.sin(X[:, q] / 2)
+            RX = np.empty((G, 2, 2), complex)
+            RX[:, 0, 0] = c; RX[:, 1, 1] = c; RX[:, 0, 1] = -1j * s; RX[:, 1, 0] = -1j * s
+            psi = apply1(psi, params["W"][l][q] @ RX, q)  # Rot after RX
+        if gates:
+            src, ph = perms[l]
+            psi = psi[:, src] * ph
     if params["R"] is not None:
         for q in range(m):
-            psi = _apply_fixed(psi, params["R"][q], q)
-    phi = psi
-    for q, P in obs.items():
-        phi = _apply_fixed(phi, _P[P], q)
-    val = np.sum((np.conj(psi) * phi).reshape(G, -1), axis=1)
+            psi = apply1(psi, params["R"][q], q)
+    src, ph = operm
+    phi = psi[:, src] * ph
+    val = np.sum(np.conj(psi) * phi, axis=1)
     return val.real, np.abs(val.imag).max()
 
 
-def fourier(m, layers, params, obs, chunk=1 << 22):
+def fourier(m, layers, params, obs, chunk=1 << 18):
     L = len(layers)
     N = 2 * L + 1
     grid = 2 * np.pi * np.arange(N) / N
