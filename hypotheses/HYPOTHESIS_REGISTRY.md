@@ -32,6 +32,8 @@ Seed hypotheses (`H-Snn`) từ audit sơ bộ — **tất cả: chưa kiểm ch�
 - Thí nghiệm: T-INT I2, synthetic, n ∈ {50,…,800}.
 - Cập nhật 2026-12-09 (F-008): literature (L-008, L-051, L-058, L-059) làm prior nghiêng về **âm**; baseline bắt buộc: surrogate cổ điển (Fourier/GA2M) dùng cùng tập tương tác; kết quả âm được báo cáo như đóng góp (γ).
 
+- Cập nhật 2026-12-09 (E040, F-011, thăm dò): dạng yếu (khớp > không khớp **trong họ PQC**) được hỗ trợ; dạng mạnh (PQC khớp > surrogate cổ điển cùng cấu trúc) **không được hỗ trợ** trên tương tác bậc 2 (EBM cùng cặp ≥ PQC). Bậc 3 (parity3) chờ E041.
+
 ### H-S06 — Interaction tín hiệu trong dữ liệu liver công khai là yếu; phần lớn tín hiệu là additive
 - RQ: RQ-07. Thí nghiệm: P4.2 (EBM pairwise gain, H-statistic, permutation). Implication nếu đúng: T-INT dùng synthetic + dataset tabular giàu interaction; liver là case study (trigger T2).
 - **Trạng thái 2026-12-09: được hỗ trợ (sơ bộ)** — E020: không dataset liver nào có lợi từ pair terms (ILPD drop18 ΔAUROC −0.002 [−0.011, +0.007]; Hepatitis/Cirrhosis CI rộng; HCV ở trần). Trên 15 biến thể dataset chỉ DS-15 có tín hiệu (+0.033) và có thể là artifact (LR ≈ EBM-pair). Không mô hình có tương tác nào vượt LR (post-hoc). ⇒ trigger T2: T-INT dựa chủ yếu trên synthetic.

@@ -54,5 +54,11 @@ Mỗi finding: ID, nội dung, bối cảnh, Phase/Iteration, bằng chứng, th
 - Bằng chứng: E011–E013, `reports/BASELINE_VERIFICATION_REPORT.md`. Tin cậy: **cao** cho hướng hiệu ứng trên ILPD; một dataset.
 - Ý nghĩa: hỗ trợ H-S01, H-S02; RQ\*-1q gần như đóng ở mức thực nghiệm trên ILPD (còn n-sweep + FourierLink ràng buộc, D-020); đóng góp tiềm năng chuyển sang RQ\*-mq hoặc kịch bản γ (audit/negative result).
 
+### F-011 — (thăm dò, synthetic) Lợi ích của topology khớp đồ thị tương tác là lợi ích cấu trúc, không đặc thù lượng tử
+- Phát biểu: với encoding feature-separable, PQC có CZ trên đồ thị tương tác thật hơn PQC không khớp/không entangle/all-to-all +0.08…+0.44 AUROC trên family có tương tác mạnh; nhưng EBM (GA2M) giới hạn trên **cùng tập cặp** ≥ PQC khớp trên mọi family pairwise (+0.02…+0.07; ngang ở pairwise_sparse_low n=1000). PQC không entangle ≈ EBM additive. Recovery AP ≈ 1 của mô hình "khớp" là theo cấu trúc (oracle); không oracle, `ebm_auto` phục hồi đồ thị tốt hơn `pqc_all2all`.
+- Ngoại lệ chưa giải quyết: parity3 (term bậc 3 thuần) PQC khớp ≫ EBM — confound vì EBM không có term bậc 3; E041 kiểm tra.
+- Bằng chứng: E040 (70 unit, 5 seed, p không hiệu chỉnh). Tin cậy: **trung bình** (thăm dò; một kiến trúc PQC, không tune).
+- Ý nghĩa: hỗ trợ prior âm của H-S05 dạng mạnh; nghiêng về kịch bản β/γ; buộc đối chứng cổ điển cùng **bậc** tương tác trong protocol (PREREGISTRATION §3.3).
+
 ### Quan sát (chưa thành finding) — O-001
 Ở tham số ngẫu nhiên, biên độ hệ số Fourier của mạch 1 qubit giảm nhanh theo tần số (E001) → H-S03.

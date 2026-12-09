@@ -277,7 +277,8 @@ Chạy đúng protocol đã khoá trên confirmatory datasets + development: str
 | P3 | ◐ agent | xác minh literature + novelty Prop-1/Conj-2 |
 | P4.1–4.2 | ◐ agent | dataset audit + E020 interaction screening (exploratory) |
 | P4.5 | ◐ agent | synthetic suite + E021 oracle check |
-| P4.3/P4.4/P4.6 | ☐ | sau P2.5 + P3 + P4.1 (input G1) |
+| P4.3/P4.4/P4.6 | ✅ | phân vùng D-026; `docs/PREREGISTRATION.md` v1.0 (D-027) |
+| G1 | ✅ | `reports/G1_GATE_REVIEW.md`; T2 kích hoạt → Continue Stage II |
 | Hạ tầng V3.2 | ✅ | orchestrator smoke local (E900) + Kaggle; E901 tương đương backend |
 
 Tiếp theo (theo `PARALLEL_EXPERIMENT_PLAN.md` Wave 2–3): (1) P2.5 report; (2) tích hợp P3/P4 agent; (3) P4.3 partition + P4.6 pre-registration ⇒ G1; (4) thăm dò T-MECH M1 (dequantization C01 đã chạy trong E011) & T-INT I1 trên synthetic.

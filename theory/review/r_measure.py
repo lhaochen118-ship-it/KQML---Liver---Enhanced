@@ -17,6 +17,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import rlib  # noqa: E402
 
 rng = np.random.default_rng(77)
+CUR = {}
 
 
 def char_uniform(lo, hi):
@@ -49,9 +50,9 @@ def anova_measure(C, mchar, sets=None, sampler=None):
                 K *= mchar(a - b) - mchar(a) * np.conj(mchar(b))
             var[S] = float(np.real(np.conj(A) @ K.T @ A)) if False else float(np.real(A @ K @ np.conj(A)))
     if sets is not None:  # total variance by Monte Carlo (normalisation only)
-        X = sampler((400_000, mdim))
-        f = np.real(sum(C[tuple(np.array(w) % N)] * np.exp(1j * (X @ np.array(w))) for w in itertools.product(fr, repeat=mdim)
-                        if abs(C[tuple(np.array(w) % N)]) > 1e-15))
+        X = sampler((200_000, mdim))
+        f = np.concatenate([rlib.evaluate(mdim, CUR["layers"], CUR["p"], {0: "Z"}, X[i:i + 20_000])[0]
+                            for i in range(0, len(X), 20_000)])
         return var, float(f.var())
     Wall = np.array(list(itertools.product(fr, repeat=mdim)))
     c = np.array([C[tuple(w % N)] for w in Wall])
@@ -72,6 +73,7 @@ for name, (m, edges, zeros) in cases.items():
     layers = [[("cz", a, b) for a, b in edges]] * 2
     p = rlib.random_params(m, 2, rng)
     C = rlib.fourier(m, layers, p, {0: "Z"})
+    CUR.update(layers=layers, p=p)
     for mn, (mc, (lo, hi)) in measures.items():
         if m <= 4:
             var, tot = anova_measure(C, mc)
