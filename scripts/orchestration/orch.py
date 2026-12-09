@@ -312,7 +312,7 @@ class KaggleBackend:
                 out = (p.stdout + p.stderr).strip()
             except subprocess.TimeoutExpired:
                 p, out = None, "timeout calling kaggle CLI"
-            if p is not None and not re.search(r"429|Too Many Requests|503|502|temporarily", out):
+            if p is not None and not re.search(r"(?i)\b(429|502|503)\b|too many requests|temporarily unavailable", out):
                 return p.returncode, out
             delay = min(300, 15 * 2 ** attempt)  # bounded exponential backoff on rate limits / transient errors
         return 1, out
