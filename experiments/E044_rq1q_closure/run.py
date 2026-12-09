@@ -26,6 +26,7 @@ import os
 import sys
 import time
 import warnings
+from collections import deque
 from concurrent.futures import FIRST_COMPLETED, Future, ProcessPoolExecutor, wait
 from pathlib import Path
 
@@ -157,7 +158,7 @@ def fit_task(task: dict) -> dict:
     from heads import E044Model, load_prior
     from src.kqml.train import BinaryFocalLoss, _batch_loss, ens_weights, seed_everything
     torch.set_num_threads(1)
-    t0 = time.time()
+    t0, c0 = time.time(), time.process_time()
     X, y, meta = get_data(task["ds"])
     tr, va, te = task["tr"], task.get("va"), task.get("te")
     prep = Prep().fit(X.iloc[tr], y[tr], meta)
@@ -205,7 +206,8 @@ def fit_task(task: dict) -> dict:
     if best_state is not None:
         model.load_state_dict(best_state)
     model.eval()
-    out = {"key": task["key"], "epochs_run": ep_done, "seconds": time.time() - t0, "n_features": int(Xtr.shape[1])}
+    out = {"key": task["key"], "epochs_run": ep_done, "seconds": time.time() - t0,
+           "cpu_seconds": time.process_time() - c0, "n_features": int(Xtr.shape[1])}
     with torch.no_grad():
         if va is not None:
             pva = model(Xva).numpy().ravel().astype(float)
@@ -317,6 +319,9 @@ def run_unit(ds: str, arm: str, n: str, rep: int, cpu: int = 1, out_dir: Path | 
     def submit(task):
         pending[ex.submit(fit_task, task)] = task
 
+    # inner tasks are submitted lazily (<= 2 * cpu in flight) so that a (fold, sub) refit starts as soon as its inner
+    # fits are done and rows are written progressively (a job killed by timeout keeps its finished rows)
+    todo = deque()
     for (fold, sub), p in plan.items():
         for ci, cfg in enumerate(configs):
             for j, (a, b) in enumerate(p["inner"]):
@@ -324,7 +329,11 @@ def run_unit(ds: str, arm: str, n: str, rep: int, cpu: int = 1, out_dir: Path | 
                 if key in cache:
                     p["res"][key] = cache[key]
                     continue
-                submit(dict(key=key, ds=ds, arm=arm, cfg=cfg, seed=p["seed"], tr=a, va=b, te=None, epochs=None))
+                todo.append(dict(key=key, ds=ds, arm=arm, cfg=cfg, seed=p["seed"], tr=a, va=b, te=None, epochs=None))
+
+    def fill():
+        while todo and len(pending) < 2 * cpu:
+            submit(todo.popleft())
 
     def maybe_refit(fold, sub):
         p = plan[(fold, sub)]
@@ -339,7 +348,8 @@ def run_unit(ds: str, arm: str, n: str, rep: int, cpu: int = 1, out_dir: Path | 
                          "oof_auroc": float(_metrics(y[vi], vp, 0.5)["auroc"]),
                          "mean_val_loss": float(np.mean([r["val_loss"] for r in rs])),
                          "best_epochs": [r["best_epoch"] for r in rs], "_vi": vi, "_vp": vp,
-                         "seconds": float(sum(r["seconds"] for r in rs))})
+                         "seconds": float(sum(r["seconds"] for r in rs)),
+                         "cpu_seconds": float(sum(r.get("cpu_seconds", float("nan")) for r in rs))})
         ci = int(np.nanargmax([s["mean_val_auroc"] for s in summ]))  # ties -> first (grid order)
         ch = summ[ci]
         thr = youden_thr(y[ch["_vi"]], ch["_vp"])
@@ -350,6 +360,7 @@ def run_unit(ds: str, arm: str, n: str, rep: int, cpu: int = 1, out_dir: Path | 
 
     for (fold, sub) in plan:
         maybe_refit(fold, sub)
+    fill()
     with open(out_path, "a") as fo, open(cache_path, "a") as fc:
         while pending:
             fin, _ = wait(list(pending), return_when=FIRST_COMPLETED)
@@ -364,6 +375,7 @@ def run_unit(ds: str, arm: str, n: str, rep: int, cpu: int = 1, out_dir: Path | 
                     fc.flush()
                     p["res"][task["key"]] = r
                     maybe_refit(fold, sub)
+                    fill()
                     continue
                 row = {"dataset": ds, "arm": arm, "n": n, "rep": rep, "fold": fold, "sub": sub,
                        "outer_fold_id": p["ofid"], "seed": p["seed"], "n_train": int(len(p["idx"])),
@@ -375,11 +387,13 @@ def run_unit(ds: str, arm: str, n: str, rep: int, cpu: int = 1, out_dir: Path | 
                        "n_params": r["n_params"], "n_features": r["n_features"],
                        "refit_seconds": r["seconds"],
                        "fit_seconds": r["seconds"] + sum(s["seconds"] for s in p["summ"]),
+                       "cpu_seconds": r.get("cpu_seconds", float("nan")) + sum(s["cpu_seconds"] for s in p["summ"]),
                        "wall_seconds": time.time() - p["t0"], "cfg_hash": CFG_HASH, "version": CFG["version"]}
                 fo.write(json.dumps(row) + "\n")
                 fo.flush()
                 print(f"[E044] {unit} fold={fold} sub={sub} auroc={row['auroc']:.4f} chosen={p['chosen']} "
-                      f"ep={p['refit_epochs']} fit_s={row['fit_seconds']:.1f}", flush=True)
+                      f"ep={p['refit_epochs']} cpu_s={row['cpu_seconds']:.1f}", flush=True)
+                fill()
     ex.shutdown(wait=True)
     return out_path
 

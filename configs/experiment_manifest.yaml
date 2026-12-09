@@ -180,6 +180,26 @@ experiments:
     est_min_per_unit: 25
     timeout_min: 300
 
+  E047_fourier_wall:   # X-7: Fourier-wall regime + low-rank CP twin (H-P15, H-P16, H-P17 descriptive, H-P10); 5 seeds first (cut rule)
+    phase: P7.3 (Stage II exploratory)
+    hypotheses: [H-P15, H-P16, H-P17, H-P10]
+    decision_rule: "PQC − twin_full ≥ delta_S=0.01 (p_Holm<0.05) at k≥4 but PQC ≈ best CP R≤4 (TOST) => window closes (beta); PQC − best CP R≤4 ≥ delta_S (p_Holm<0.05) on highrank_k* => narrow alpha candidate (H-P10; needs H-P17 false + beat every classical bar)"
+    priority: 47
+    command: python experiments/E047_fourier_wall/run.py {family} {n} {seed} {cpu}
+    matrix:
+      family: [product_k2, product_k3, product_k4, product_k5, highrank_k2, highrank_k3, highrank_k4, highrank_k5,
+               additive_k2, additive_k3, additive_k4, additive_k5]
+      n: [200, 800]
+      seed: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]   # main session: 10 seeds at once (G2 needs >= 10; ~9 CPU-h on Kaggle)
+    bundle_extra: [benchmarks, experiments/E040_tint_topology/run.py, experiments/E040_tint_topology/qmodel.py,
+                   experiments/E043_fourier_twin/run.py, experiments/E047_fourier_wall/run.py,
+                   experiments/E047_fourier_wall/tasks.py]
+    collect: ["experiments/E047_fourier_wall/runs/*.jsonl"]
+    pip: [torch==2.9.1+cpu, --extra-index-url, "https://download.pytorch.org/whl/cpu", scikit-learn==1.7.1,
+          interpret-core==0.7.8]
+    est_min_per_unit: 6      # 1 slot; smoke: n=200 ~1.3, n=800 ~3.3 CPU-min
+    timeout_min: 300
+
   E901_cross_backend:   # reproducibility check: C00 drop18 shard 0/5 (5 folds already done locally) on Kaggle
     phase: P2 infra
     hypotheses: []

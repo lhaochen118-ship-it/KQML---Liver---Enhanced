@@ -62,7 +62,7 @@ def fold_table(rows):
             d = {m: float(np.mean([x[m] for x in rs])) for m in METRICS}
             d.update(n_train=float(np.mean([x["n_train"] for x in rs])), n_test=float(np.mean([x["n_test"] for x in rs])),
                      n_subs=len(rs), chosen=[x["chosen"] for x in rs], refit_epochs=[x["refit_epochs"] for x in rs],
-                     fit_seconds=float(np.sum([x["fit_seconds"] for x in rs])))
+                     fit_seconds=float(np.sum([x.get("cpu_seconds", x["fit_seconds"]) for x in rs])))
             out[k][ofid] = d
     return out
 
@@ -173,8 +173,10 @@ def decisions(res, datasets):
             v = "BÁC BỎ (|Δ| > δ_R, p_Holm < 0.05 ở " + ", ".join(f"{c['A']}−{c['B']} n={c['n']}" for c in rej) + ")"
         elif eq_all_narrow:
             v = "tương đương ở mọi n có CI đủ hẹp" + (f"; không kết luận ở n ∈ {{{', '.join(wide)}}}" if wide else "")
+        elif not narrow:
+            v = "không kết luận (không n nào có nửa độ rộng CI 90% < δ_R)"
         else:
-            v = "chưa đạt (có n với CI hẹp nhưng không tương đương, hoặc không n nào có CI đủ hẹp)"
+            v = "chưa đạt (có n với CI đủ hẹp nhưng 90% CI vượt ±δ_R)"
         h01_ok[ds] = (not rej) and eq_all_narrow
         lines.append(f"- H-P01 [{ds}]: {v}{'' if complete else ' — CHƯA ĐỦ 25 fold'}")
     dev_ok = any(h01_ok.get(d) for d in datasets if ZONE.get(d) == "development")
