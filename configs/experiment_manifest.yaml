@@ -162,6 +162,24 @@ experiments:
     est_min_per_unit: 15
     timeout_min: 240
 
+  E045_learned_topology_nsweep:   # X-4 first half: graph learned on train only (FAST + k by twin val AUROC), n-sweep
+    phase: P7.2 (Stage II exploratory)
+    hypotheses: [H-P12, H-P13, H-P14, H-S05]
+    decision_rule: "no family with PQC_learned > max(twin_learned, ebm_learned) by >= delta_S=0.01 (p_Holm<0.05 over 10 seeds) => G2 beta/gamma evidence for RQ*-mq; else check alpha(ii) and move family to X-7"
+    priority: 45
+    command: python experiments/E045_learned_topology_nsweep/run.py {family} {n} {seed} {cpu}
+    matrix:
+      family: [chain, star, pairwise_sparse_low, xor_pairwise, parity3, small_n_pairwise, mixed_messy]
+      n: [100, 400, 1600]
+      seed: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+    bundle_extra: [benchmarks, experiments/E040_tint_topology/run.py, experiments/E040_tint_topology/qmodel.py,
+                   experiments/E043_fourier_twin/run.py, experiments/E045_learned_topology_nsweep/run.py]
+    collect: ["experiments/E045_learned_topology_nsweep/runs/*.jsonl"]
+    pip: [torch==2.9.1+cpu, --extra-index-url, "https://download.pytorch.org/whl/cpu", scikit-learn==1.7.1,
+          interpret-core==0.7.8]
+    est_min_per_unit: 25
+    timeout_min: 300
+
   E901_cross_backend:   # reproducibility check: C00 drop18 shard 0/5 (5 folds already done locally) on Kaggle
     phase: P2 infra
     hypotheses: []
