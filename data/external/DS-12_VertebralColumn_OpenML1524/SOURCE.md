@@ -23,3 +23,6 @@ Mô tả đầy đủ (gồm nguồn gốc và trích dẫn yêu cầu bởi ng�
 |---|---|---|---|
 | `openml_description.json` | https://www.openml.org/api/v1/json/data/1524 | 3611 | `1a115c7c90c40454ffccdc41cb38eb697cec13009f95b61a71831cf26a13cf3b` |
 | `vertebra-column.arff` | https://openml.org/data/v1/download/1593720/vertebra-column.arff | 18793 | `53c237fab381bd34bf4a86f3eb5a345556a3f019baf331018af802a8987c2cad` |
+
+## Ghi chú audit P4.1 (viết tay)
+- Dataset này cũng có trên UCI (id 212, https://archive.ics.uci.edu/dataset/212/vertebral+column, DOI 10.24432/C5K89B); trang UCI ghi license **Creative Commons Attribution 4.0 International (CC BY 4.0)** (kiểm tra 2026-12-09). File dùng ở đây là bản ARFF của OpenML.

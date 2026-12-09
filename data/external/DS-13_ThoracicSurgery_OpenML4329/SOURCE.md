@@ -23,3 +23,6 @@ Mô tả đầy đủ (gồm nguồn gốc và trích dẫn yêu cầu bởi ng�
 |---|---|---|---|
 | `openml_description.json` | https://www.openml.org/api/v1/json/data/4329 | 1306 | `f786c04fb845f58ac28af972453f9a8493505cac42c6245c0d9da91078967f8e` |
 | `thoracic_surgery.arff` | https://openml.org/data/v1/download/1761654/thoracic_surgery.arff | 24225 | `a92b446b681138619ac3e210d5641744fe77b039c2b7219456a21533e36f3015` |
+
+## Ghi chú audit P4.1 (viết tay)
+- Dataset này cũng có trên UCI (id 277, https://archive.ics.uci.edu/dataset/277/thoracic+surgery+data, DOI 10.24432/C5Z60N); trang UCI ghi license **Creative Commons Attribution 4.0 International (CC BY 4.0)** (kiểm tra 2026-12-09). File dùng ở đây là bản ARFF của OpenML.

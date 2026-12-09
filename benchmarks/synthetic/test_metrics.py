@@ -20,6 +20,7 @@ def test_edge_recovery_perfect_reversed_zero():
     r = M.edge_recovery(perfect, true, d=5, true_strength=strength)
     assert r["precision"] == r["recall"] == r["f1"] == 1.0
     assert r["auroc"] == 1.0 and r["ap"] == pytest.approx(1.0)
+    assert r["chance_recall"] == pytest.approx(2 / 10)
     rev = {p: 1.0 for p in [(0, 2), (0, 3), (1, 2), (1, 3), (0, 4), (1, 4), (2, 4), (3, 4)]}
     r = M.edge_recovery(rev, true, d=5)
     assert r["recall"] == 0.0 and r["auroc"] == 0.0
@@ -72,6 +73,9 @@ def test_h_statistic_and_fd():
     assert h["H2"][(0, 1)] == pytest.approx(1.0, abs=0.05)   # pure product: ~all PD variance is pairwise
     assert h["H2_unnorm"][(0, 1)] == pytest.approx(1 / 9, abs=0.04)
     assert h["H2"][(0, 2)] < 1e-12 and h["H2"][(2, 3)] < 1e-12
+    assert h["H2"][(0, 3)] < 1e-12 and h["H2"][(1, 3)] < 1e-12
+    h = M.h_statistic(lambda Z: Z[:, 0] * Z[:, 1], X, n=100, seed=0)
+    assert h["H2"][(2, 3)] == 0.0                              # both irrelevant: PD constant
     fd = M.mixed_partial_fd(lambda Z: 3 * Z[:, 0] * Z[:, 1] + np.sin(Z[:, 2]), X, n=200)
     assert fd[(0, 1)] == pytest.approx(9.0, rel=1e-6)
     assert fd[(0, 2)] < 1e-12

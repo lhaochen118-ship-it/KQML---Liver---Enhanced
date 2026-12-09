@@ -23,3 +23,7 @@
 | `uci_api_metadata.json` | https://archive.ics.uci.edu/api/dataset?id=60 | 3653 | `035bd0a019a070ab4138d82a01cd4db2cb6f7039fbf9010bd97263ed45f7b8d7` |
 | `liver_disorders.zip` | https://archive.ics.uci.edu/static/public/60/liver+disorders.zip | 5985 | `839c8b8c3cd0383e2106afa9b97be01305a905c854813de054e87e9efaa52a1c` |
 | `uci_data.csv` | https://archive.ics.uci.edu/static/public/60/data.csv | 7343 | `ab7c9f801a6fc0568605bda3796a3962d0b940a19ced4060fb1e2ff98438b5cc` |
+
+## Ghi chú audit P4.1 (viết tay)
+- Metadata UCI (trường `additional_info.summary` trong `uci_api_metadata.json`): cột 7 `selector` là biến chia train/test, **không** phải nhãn bệnh; khuyến nghị dùng `drinks` sau khi dichotomise. Dự án dùng y = 1{drinks ≥ 3} (median) — xem `datasets/DATASET_AUDIT_REPORT.md`.
+- `noteDuplicates.txt` trong zip: 4 cặp dòng trùng (UCI librarian).

@@ -23,3 +23,6 @@ Mô tả đầy đủ (gồm nguồn gốc và trích dẫn yêu cầu bởi ng�
 |---|---|---|---|
 | `openml_description.json` | https://www.openml.org/api/v1/json/data/43 | 2635 | `4179e5f97408b95bd309b36ee64312f1e29ba42920d61995699bf8c813942fe7` |
 | `haberman.arff` | https://openml.org/data/v1/download/43/haberman.arff | 4881 | `ace4afc95cd85865c060d2abebd9cd807da6bdfdeebf94fd44373d71ca9ee390` |
+
+## Ghi chú audit P4.1 (viết tay)
+- Dataset này cũng có trên UCI (id 43, https://archive.ics.uci.edu/dataset/43/haberman+s+survival, DOI 10.24432/C5XK51); trang UCI ghi license **Creative Commons Attribution 4.0 International (CC BY 4.0)** (kiểm tra 2026-12-09). File dùng ở đây là bản ARFF của OpenML.

@@ -4,16 +4,42 @@
  "hypothesis": "H-S06",
  "seed": 2026,
  "n_splits": 5,
- "n_repeats": 5,
+ "n_repeats": 3,
  "fold_seed_rule": "model random_state = 1000*rep + fold",
  "n_workers": 2,
- "datasets": ["DS-01", "DS-01-keep18", "DS-02", "DS-03", "DS-04", "DS-05", "DS-07", "DS-08", "DS-09", "DS-10",
-              "DS-11", "DS-12", "DS-13", "DS-14", "DS-15"],
+ "datasets": [
+  "DS-11",
+  "DS-05",
+  "DS-12",
+  "DS-14",
+  "DS-03",
+  "DS-08",
+  "DS-01",
+  "DS-01-keep18",
+  "DS-04",
+  "DS-13",
+  "DS-09",
+  "DS-15",
+  "DS-02",
+  "DS-10",
+  "DS-07"
+ ],
  "imputation": "train-fold median (continuous/ordinal) / mode (binary/nominal); no missing indicators",
- "ebm": {"interactions": 10, "outer_bags": 8, "note": "outer_bags giảm từ mặc định 14 → 8 để vừa ngân sách CPU; các tham số khác mặc định interpret 0.7.8"},
+ "ebm": {
+  "interactions": 10,
+  "outer_bags": 8,
+  "note": "outer_bags giảm từ mặc định 14 → 8 để vừa ngân sách CPU; các tham số khác mặc định interpret 0.7.8"
+ },
  "lr_C": 1.0,
- "hgb": {"learning_rate": 0.05, "max_iter": 500, "max_leaf_nodes": 8, "min_samples_leaf": 10, "l2_regularization": 1.0,
-         "validation_fraction": 0.2, "n_iter_no_change": 20},
+ "hgb": {
+  "learning_rate": 0.05,
+  "max_iter": 500,
+  "max_leaf_nodes": 8,
+  "min_samples_leaf": 10,
+  "l2_regularization": 1.0,
+  "validation_fraction": 0.2,
+  "n_iter_no_change": 20
+ },
  "h_stat_max_rows": 300,
  "sesoi_auroc": 0.01,
  "ceiling_auroc": 0.97,
@@ -23,5 +49,12 @@
   "weak/partial evidence": "chỉ một trong hai cặp (EBM hoặc HGB) có CI95 dưới > 0 (AUROC hoặc log-loss)",
   "additive-consistent": "không có bằng chứng dương và CI95 trên của ΔAUROC < sesoi_auroc cho CẢ EBM và HGB",
   "inconclusive": "còn lại (CI rộng chứa cả 0 và sesoi)"
- }
+ },
+ "dataset_order_note": "thứ tự chạy theo chi phí ước tính tăng dần (nặng nhất cuối) — không ảnh hưởng kết quả",
+ "n_repeats_override": {
+  "DS-10": 1,
+  "DS-07": 1
+ },
+ "n_repeats_override_reason": "WDBC/CKD: có feature đơn biến AUROC > 0.95 (audit P4.1) → ứng viên 'ceiling'; EBM pair-stage trên dữ liệu gần tách được rất chậm (đo: 300 s/fit với 14 bags trên WDBC). Chỉ chạy repeat đầu tiên (5 fold, cùng phân hoạch với repeat 0 của 5×5) → CI rộng hơn; khai báo trước khi chạy",
+ "n_repeats_change": "Giảm 5→3 repeats (15 fold/dataset) SAU khi đo tốc độ thực tế (50 fold đầu mất 185 s; DS-12 ~24 s/fold do máy dùng chung) — dự phóng 5×5 > 100 phút. Quyết định dựa trên thời gian chạy, không xem kết quả. Với hiệu chỉnh Nadeau–Bengio, var ∝ (1/J + 0.25): J=15 so với 25 chỉ làm CI rộng hơn ≈ 4.5%. 3 repeats đầu trùng phân hoạch với 3 repeats đầu của 5×5. DS-11, DS-05 đã chạy đủ 25 fold: summary chính chỉ dùng rep 0–2 cho đồng nhất; bản 25 fold ghi ở 'sensitivity_all_folds'."
 }

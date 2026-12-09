@@ -6,7 +6,8 @@ Mỗi thư mục nhận:
   - SHA256SUMS (sha256 của mọi file tải về),
   - SOURCE.md (URL chính xác, ngày tải, license theo lời nguồn, trích dẫn) — sinh tự động từ metadata.
 
-Chạy lại an toàn: file đã có thì không tải lại (idempotent); dùng --force để tải lại vào thư mục mới.
+Chạy lại an toàn: file đã có thì không ghi đè (idempotent; SOURCE.md đã có cũng giữ nguyên ngày tải gốc).
+Lưu ý: metadata API (uci_api_metadata.json) có thể thay đổi phía nguồn theo thời gian; bản lưu là bản ngày tải.
 Usage:  .venv/bin/python datasets/download_external.py [DS-ID ...]
 """
 from __future__ import annotations
@@ -114,7 +115,8 @@ def uci(ds: str, folder_name: str, uci_id: int, today: str):
 | File | URL | bytes | sha256 |
 |---|---|---|---|
 """ + "\n".join(f"| `{f['file']}` | {f['url']} | {f['bytes']} | `{f['sha256']}` |" for f in files) + "\n"
-    (folder / "SOURCE.md").write_text(src)
+    if not (folder / "SOURCE.md").exists():  # giữ nguyên ngày tải gốc khi chạy lại
+        (folder / "SOURCE.md").write_text(src)
     print(ds, folder_name, "OK", [f["file"] for f in files], license_short)
 
 
@@ -154,7 +156,8 @@ Mô tả đầy đủ (gồm nguồn gốc và trích dẫn yêu cầu bởi ng�
 | File | URL | bytes | sha256 |
 |---|---|---|---|
 """ + "\n".join(f"| `{f['file']}` | {f['url']} | {f['bytes']} | `{f['sha256']}` |" for f in files) + "\n"
-    (folder / "SOURCE.md").write_text(src)
+    if not (folder / "SOURCE.md").exists():  # giữ nguyên ngày tải gốc khi chạy lại
+        (folder / "SOURCE.md").write_text(src)
     print(ds, folder_name, "OK", [f["file"] for f in files], d.get("licence"), "md5_ok", md5_ok)
 
 

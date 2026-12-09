@@ -128,7 +128,7 @@ def _ilpd(drop_18: bool):
     ds = "DS-01" if drop_18 else "DS-01-keep18"
     meta = _base(ds, f"ILPD ({'drop18' if drop_18 else 'keep18'})", "liver", None,
                  "data/raw/IndianLiverPatientDataset(ILPD).csv", "CC BY 4.0 (UCI id 225; xem data/external/DS-01_ILPD_UCI)",
-                 "Ramana, Babu, Venkateswarlu (2012); UCI doi:10.24432/C5D314 [doi theo UCI API]",
+                 "Ramana, Babu, Venkateswarlu (2012) (theo UCI); UCI ILPD doi:10.24432/C5D02C",
                  "Sickness: 1 = liver patient (UCI 'Selector'=1), 0 = non-patient (Selector=2); nhãn 'labeled by the experts' (UCI), tiêu chí không công bố")
     raw_n = len(pd.read_csv(ILPD_PATH))
     df = load_ilpd(drop_18=drop_18, dedup=True)
@@ -198,8 +198,8 @@ def _cirrhosis():
     df = pd.read_csv(io.BytesIO(raw))
     meta = _base("DS-04", "Cirrhosis patient survival (Mayo PBC, trial subset)", "liver", folder,
                  "cirrhosis_patient_survival_prediction_dataset-1.zip:cirrhosis.csv", UCI_CC,
-                 "Cirrhosis Patient Survival Prediction. UCI doi:10.24432/C5R02G; dữ liệu Mayo Clinic PBC trial 1974–1984 "
-                 "(Fleming & Harrington 1991, Counting Processes and Survival Analysis [UNVERIFIED trang/edition])",
+                 "Cirrhosis Patient Survival Prediction. UCI doi:10.24432/C5R02G; Dickson, Grambsch, Fleming, Fisher, Langworthy, "
+                 "Prognosis in primary biliary cirrhosis: model for decision making, Hepatology 1989 (theo UCI)",
                  "y=1: tử vong (Status=D) với N_Days ≤ 4 năm (1461 ngày); y=0: theo dõi > 4 năm (bất kể Status); "
                  "loại: kiểm duyệt (C) hoặc ghép gan (CL) trước 4 năm (không biết outcome tại mốc). Chỉ 312 bệnh nhân trong RCT")
     meta["sha256"] = h
@@ -292,7 +292,7 @@ def _cleveland():
     df = pd.read_csv(io.BytesIO(raw), header=None, names=CLEV_COLS, na_values="?")
     meta = _base("DS-08", "Heart Disease (Cleveland, processed 14 attr.)", "heart", folder,
                  "heart_disease.zip:processed.cleveland.data", UCI_CC,
-                 "Heart Disease. UCI doi:10.24432/C52P4X (Janosi, Steinbrunn, Pfisterer, Detrano 1988)",
+                 "Heart Disease. UCI doi:10.24432/C52P4X; Detrano et al. 1989, Am. J. Cardiology (theo UCI)",
                  "y = 1{num > 0} (hẹp > 50% ít nhất một mạch vành trên angiography); 0 = num 0")
     meta["sha256"] = h
     df["y"] = (df.pop("num") > 0).astype(int)
@@ -358,7 +358,7 @@ def _haberman():
     df = _read_arff(raw)
     df.columns = ["age", "year_of_operation", "positive_axillary_nodes", "status"]
     meta = _base("DS-11", "Haberman's Survival (OpenML 43)", "breast (survival)", folder, "haberman.arff", OML_PUB,
-                 "Haberman 1976; UCI 'Haberman's Survival' doi:10.24432/C5XK51 [DOI UNVERIFIED]; OpenML d/43",
+                 "Haberman 1976 (theo mô tả OpenML); UCI 'Haberman's Survival' doi:10.24432/C5XK51; OpenML d/43",
                  "y=1: Survival_status=2 (chết trong 5 năm sau mổ), 0: sống ≥ 5 năm")
     meta["sha256"] = h
     df["y"] = (df.pop("status") == "2").astype(int)
@@ -378,7 +378,7 @@ def _vertebral():
     df.columns = ["pelvic_incidence", "pelvic_tilt", "lumbar_lordosis_angle", "sacral_slope", "pelvic_radius",
                   "grade_of_spondylolisthesis", "Class"]
     meta = _base("DS-12", "Vertebral Column 2C (OpenML 1524)", "spine", folder, "vertebra-column.arff", OML_PUB,
-                 "Barreto, Rocha Neto, da Mota Filho; UCI 'Vertebral Column' [DOI UNVERIFIED]; OpenML d/1524",
+                 "Barreto, Rocha Neto, da Mota Filho; UCI 'Vertebral Column' (id 212) doi:10.24432/C5K89B; OpenML d/1524",
                  "y=1: Abnormal (Disk Hernia ∪ Spondylolisthesis), 0: Normal. Mã ARFF '1'=Abnormal suy ra từ số lượng (210 vs 100, khớp mô tả)")
     meta["sha256"] = h
     df = _num(df, [c for c in df.columns if c != "Class"])
@@ -399,7 +399,7 @@ def _thoracic():
     df = _read_arff(raw)
     meta = _base("DS-13", "Thoracic Surgery 1-year survival (OpenML 4329)", "lung (surgery)", folder,
                  "thoracic_surgery.arff", OML_PUB,
-                 "Zięba et al. 2014, Applied Soft Computing [UNVERIFIED chi tiết]; UCI 'Thoracic Surgery Data'; OpenML d/4329",
+                 "Zięba, Tomczak, Lubicz, Świątek 2014, Applied Soft Computing (theo UCI); UCI 'Thoracic Surgery Data' (id 277) doi:10.24432/C5Z60N; OpenML d/4329",
                  "y=1: Risk1Yr=T (tử vong trong 1 năm sau mổ), 0: F")
     meta["sha256"] = h
     df["y"] = (df.pop("Risk1Yr") == "T").astype(int)
@@ -428,7 +428,7 @@ def _heart_failure():
     df = pd.read_csv(io.BytesIO(raw))
     meta = _base("DS-14", "Heart Failure Clinical Records (60-day mortality)", "heart", folder,
                  "heart_failure_clinical_records.zip:heart_failure_clinical_records_dataset.csv", UCI_CC,
-                 "Heart Failure Clinical Records. UCI doi:10.24432/C5Z89R [DOI UNVERIFIED]; Chicco & Jurman 2020 BMC MIDM 20:16; Ahmad et al. 2017 PLoS ONE",
+                 "Heart Failure Clinical Records. UCI doi:10.24432/C5Z89R; Chicco & Jurman 2020, BMC Med. Inform. Decis. Mak. (theo UCI); Ahmad et al. 2017 PLoS ONE [UNVERIFIED]",
                  "y=1: DEATH_EVENT=1 với time ≤ 60 ngày; y=0: time > 60 ngày; loại: kiểm duyệt (DEATH_EVENT=0) trước 60 ngày")
     meta["sha256"] = h
     T = HF_HORIZON_DAYS
@@ -458,7 +458,7 @@ def _diabetic_retinopathy():
     df.columns = DR_NAMES
     meta = _base("DS-15", "Diabetic Retinopathy Debrecen (Messidor features)", "eye", folder,
                  "diabetic_retinopathy_debrecen.zip:messidor_features.arff", UCI_CC,
-                 "Antal & Hajdu 2014, Knowledge-Based Systems (theo UCI); UCI doi:10.24432/C5XP4P [DOI UNVERIFIED]",
+                 "Antal & Hajdu 2014, Knowledge-Based Systems doi:10.1016/j.knosys.2013.12.023 (theo UCI); UCI doi:10.24432/C5XP4P",
                  "y=1: Class=1 (có dấu hiệu DR; Messidor grade 1–3), 0: không")
     meta["sha256"] = h
     df = _num(df, DR_NAMES)

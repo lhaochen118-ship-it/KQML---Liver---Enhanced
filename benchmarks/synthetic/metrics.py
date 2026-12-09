@@ -231,11 +231,14 @@ def h_statistic(f, X, pairs="all", n: int = 150, seed: int = 0, features=None,
         p = v.reshape(nn, nn).mean(axis=1)
         pd[k] = p - p.mean()
     H2, H2u = {}, {}
+    # guard 0/0: for pairs whose joint PD is (numerically) constant, e.g. two irrelevant features, both
+    # numerator and denominator are round-off (~1e-30) and their ratio is meaningless -> H^2 := 0
+    scale = max([float(np.sum(v ** 2)) for v in pd.values()] + [0.0])
     for (i, j) in pairs:
         r = pd[(i, j)] - pd[(i,)] - pd[(j,)]
         num = float(np.sum(r ** 2))
         den = float(np.sum(pd[(i, j)] ** 2))
-        H2[(i, j)] = num / den if den > 0 else 0.0
+        H2[(i, j)] = num / den if den > 1e-10 * scale else 0.0
         H2u[(i, j)] = num / nn
     return {"H2": H2, "H2_unnorm": H2u, "n": nn}
 
@@ -313,7 +316,8 @@ def _set_recovery(scores: dict, true_sets, order: int, d: int, true_strength: di
     order_idx = np.argsort(-s, kind="stable")
     sel = [i for i in order_idx[:kk] if s[i] > tol]
     tp = int(yv[sel].sum()) if sel else 0
-    res = {"k": kk, "n_true": len(true), "n_candidates": len(cands), "n_selected": len(sel), "tp": tp}
+    res = {"k": kk, "n_true": len(true), "n_candidates": len(cands), "n_selected": len(sel), "tp": tp,
+           "chance_recall": kk / len(cands) if cands else None}  # E[recall@k] of a random ranking
     res["precision"] = tp / len(sel) if sel else (None if not true else 0.0)
     res["recall"] = tp / len(true) if true else None
     p, r = res["precision"], res["recall"]

@@ -17,7 +17,7 @@
    "missing_cells": 4,
    "rows_with_missing": 4,
    "license": "CC BY 4.0 (UCI id 225; xem data/external/DS-01_ILPD_UCI)",
-   "citation": "Ramana, Babu, Venkateswarlu (2012); UCI doi:10.24432/C5D314 [doi theo UCI API]",
+   "citation": "Ramana, Babu, Venkateswarlu (2012) (theo UCI); UCI ILPD doi:10.24432/C5D02C",
    "sha256": "087742ae192b7391e194eba5b332cadbc230a7f847289a6a1684539a7905bac3",
    "feature_types": {
     "continuous": 9,
@@ -96,7 +96,7 @@
    "missing_cells": 4,
    "rows_with_missing": 4,
    "license": "CC BY 4.0 (UCI id 225; xem data/external/DS-01_ILPD_UCI)",
-   "citation": "Ramana, Babu, Venkateswarlu (2012); UCI doi:10.24432/C5D314 [doi theo UCI API]",
+   "citation": "Ramana, Babu, Venkateswarlu (2012) (theo UCI); UCI ILPD doi:10.24432/C5D02C",
    "sha256": "087742ae192b7391e194eba5b332cadbc230a7f847289a6a1684539a7905bac3",
    "feature_types": {
     "continuous": 9,
@@ -461,7 +461,7 @@
    "rows_with_missing": 35,
    "exact_duplicates_found": 0,
    "license": "CC BY 4.0 (theo trang UCI, xem SOURCE.md)",
-   "citation": "Cirrhosis Patient Survival Prediction. UCI doi:10.24432/C5R02G; dữ liệu Mayo Clinic PBC trial 1974–1984 (Fleming & Harrington 1991, Counting Processes and Survival Analysis [UNVERIFIED trang/edition])",
+   "citation": "Cirrhosis Patient Survival Prediction. UCI doi:10.24432/C5R02G; Dickson, Grambsch, Fleming, Fisher, Langworthy, Prognosis in primary biliary cirrhosis: model for decision making, Hepatology 1989 (theo UCI)",
    "sha256": "f60d6eb4591cd5aa4a65ca6d3f1b054a9b09203ab219730288743cc2103655b8",
    "feature_types": {
     "continuous": 10,
@@ -871,7 +871,7 @@
    "rows_with_missing": 6,
    "exact_duplicates_found": 0,
    "license": "CC BY 4.0 (theo trang UCI, xem SOURCE.md)",
-   "citation": "Heart Disease. UCI doi:10.24432/C52P4X (Janosi, Steinbrunn, Pfisterer, Detrano 1988)",
+   "citation": "Heart Disease. UCI doi:10.24432/C52P4X; Detrano et al. 1989, Am. J. Cardiology (theo UCI)",
    "sha256": "b17cd273da9ce1caa4710fce80227ea454d4dbf9fcbc8e6a9121672751563adc",
    "feature_types": {
     "continuous": 5,
@@ -1225,7 +1225,7 @@
    "rows_with_missing": 0,
    "exact_duplicates_found": 17,
    "license": "OpenML licence = 'Public' (xem SOURCE.md); nguồn gốc UCI",
-   "citation": "Haberman 1976; UCI 'Haberman's Survival' doi:10.24432/C5XK51 [DOI UNVERIFIED]; OpenML d/43",
+   "citation": "Haberman 1976 (theo mô tả OpenML); UCI 'Haberman's Survival' doi:10.24432/C5XK51; OpenML d/43",
    "sha256": "ace4afc95cd85865c060d2abebd9cd807da6bdfdeebf94fd44373d71ca9ee390",
    "feature_types": {
     "continuous": 3,
@@ -1277,7 +1277,7 @@
    "rows_with_missing": 0,
    "exact_duplicates_found": 0,
    "license": "OpenML licence = 'Public' (xem SOURCE.md); nguồn gốc UCI",
-   "citation": "Barreto, Rocha Neto, da Mota Filho; UCI 'Vertebral Column' [DOI UNVERIFIED]; OpenML d/1524",
+   "citation": "Barreto, Rocha Neto, da Mota Filho; UCI 'Vertebral Column' (id 212) doi:10.24432/C5K89B; OpenML d/1524",
    "sha256": "53c237fab381bd34bf4a86f3eb5a345556a3f019baf331018af802a8987c2cad",
    "feature_types": {
     "continuous": 6,
@@ -1333,7 +1333,7 @@
    "rows_with_missing": 0,
    "exact_duplicates_found": 0,
    "license": "OpenML licence = 'Public' (xem SOURCE.md); nguồn gốc UCI",
-   "citation": "Zięba et al. 2014, Applied Soft Computing [UNVERIFIED chi tiết]; UCI 'Thoracic Surgery Data'; OpenML d/4329",
+   "citation": "Zięba, Tomczak, Lubicz, Świątek 2014, Applied Soft Computing (theo UCI); UCI 'Thoracic Surgery Data' (id 277) doi:10.24432/C5Z60N; OpenML d/4329",
    "sha256": "a92b446b681138619ac3e210d5641744fe77b039c2b7219456a21533e36f3015",
    "feature_types": {
     "continuous": 3,
@@ -1413,7 +1413,7 @@
    "rows_with_missing": 0,
    "exact_duplicates_found": 0,
    "license": "CC BY 4.0 (theo trang UCI, xem SOURCE.md)",
-   "citation": "Heart Failure Clinical Records. UCI doi:10.24432/C5Z89R [DOI UNVERIFIED]; Chicco & Jurman 2020 BMC MIDM 20:16; Ahmad et al. 2017 PLoS ONE",
+   "citation": "Heart Failure Clinical Records. UCI doi:10.24432/C5Z89R; Chicco & Jurman 2020, BMC Med. Inform. Decis. Mak. (theo UCI); Ahmad et al. 2017 PLoS ONE [UNVERIFIED]",
    "sha256": "f0739603e2f9573ffc7d509573cbf9bcb4cc889e4eea0f35a75bec68fc9163d7",
    "feature_types": {
     "continuous": 6,
@@ -1476,7 +1476,7 @@
    "rows_with_missing": 0,
    "exact_duplicates_found": 5,
    "license": "CC BY 4.0 (theo trang UCI, xem SOURCE.md)",
-   "citation": "Antal & Hajdu 2014, Knowledge-Based Systems (theo UCI); UCI doi:10.24432/C5XP4P [DOI UNVERIFIED]",
+   "citation": "Antal & Hajdu 2014, Knowledge-Based Systems doi:10.1016/j.knosys.2013.12.023 (theo UCI); UCI doi:10.24432/C5XP4P",
    "sha256": "64ee2dbaffc69dab77cc0fb7458fa93cb21a20f15938cafacdc195a5e2226b2c",
    "feature_types": {
     "continuous": 16,

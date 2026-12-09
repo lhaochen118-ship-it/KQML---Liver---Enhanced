@@ -1,0 +1,5 @@
+# P4.1–P4.2 (datasets/, experiments/E020_interaction_screening/) — gói bổ sung ngoài env/requirements-pinned-py311.txt
+# Không cài thêm gói nào: tải dữ liệu bằng urllib (stdlib) qua API UCI/OpenML; ARFF đọc bằng parser tối thiểu trong
+# datasets/loaders.py. ucimlrepo / openml KHÔNG được cài.
+# Phiên bản đã dùng (đã có sẵn trong .venv): interpret==0.7.8, scikit-learn==1.7.1, numpy==2.2.6, scipy==1.17.1,
+# pandas==3.1.2 (lưu ý: pandas 3 dùng StringDtype cho cột chuỗi), lightgbm==4.7.0 (không dùng trong E020).

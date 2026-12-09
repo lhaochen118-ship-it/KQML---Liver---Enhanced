@@ -1,7 +1,8 @@
 """E020 — P4.2 interaction screening per dataset (H-S06).
 
 Protocol (xem README.md và config.json; cố định TRƯỚC khi chạy):
-  * Outer CV: RepeatedStratifiedKFold(5 folds × 5 repeats, random_state=2026) trên y của từng dataset.
+  * Outer CV: RepeatedStratifiedKFold(5 folds × n_repeats, random_state=2026) trên y của từng dataset
+    (n_repeats = 3 sau khi đo tốc độ; ngoại lệ DS-07/DS-10 = 1 — xem config.json).
   * Preprocessing fit CHỈ trong train fold: impute median (continuous/ordinal) / most_frequent (binary/nominal),
     KHÔNG thêm missing-indicator (tránh khai thác missingness mang thông tin nhãn, vd. HCV-ALP, CKD).
   * Mô hình (siêu tham số cố định, không tuning, không chọn gì trên test fold):
@@ -41,9 +42,10 @@ warnings.filterwarnings("ignore")
 CFG = json.loads((HERE / "config.json").read_text())
 
 
-def fold_indices(y):
+def fold_indices(y, n_repeats=None):
     from sklearn.model_selection import RepeatedStratifiedKFold
-    rskf = RepeatedStratifiedKFold(n_splits=CFG["n_splits"], n_repeats=CFG["n_repeats"], random_state=CFG["seed"])
+    rskf = RepeatedStratifiedKFold(n_splits=CFG["n_splits"], n_repeats=n_repeats or CFG["n_repeats"],
+                                   random_state=CFG["seed"])
     return [(i // CFG["n_splits"], i % CFG["n_splits"], tr, te) for i, (tr, te) in enumerate(rskf.split(np.zeros(len(y)), y))]
 
 
@@ -180,11 +182,17 @@ def full_data_descriptive(ds):
             "friedman_H2_top_ebm_pairs_on_hgb_full": hs}
 
 
-def summarize(rows):
+def n_rep(ds):
+    return CFG.get("n_repeats_override", {}).get(ds) or CFG["n_repeats"]
+
+
+def summarize(rows, restrict=True):
+    """restrict=True: chỉ dùng rep < n_rep(ds) (protocol chính, đồng nhất giữa dataset)."""
     from collections import Counter, defaultdict
     by = defaultdict(list)
     for r in rows:
-        by[r["ds"]].append(r)
+        if not restrict or r["rep"] < n_rep(r["ds"]):
+            by[r["ds"]].append(r)
     contrasts = {"EBM_pair-EBM_main": ("EBM_pair", "EBM_main"), "HGB_full-HGB_add": ("HGB_full", "HGB_add"),
                  "HGB_full-LR": ("HGB_full", "LR"), "EBM_main-LR": ("EBM_main", "LR"),
                  "EBM_pair-HGB_full": ("EBM_pair", "HGB_full")}
@@ -249,7 +257,7 @@ if __name__ == "__main__":
         jobs = []
         for ds in CFG["datasets"]:
             _, y, _ = load(ds)
-            for rep, fold, tr, te in fold_indices(y.values):
+            for rep, fold, tr, te in fold_indices(y.values, n_rep(ds)):
                 if (ds, rep, fold) not in done:
                     jobs.append((ds, rep, fold, tr, te))
         print(f"[{time.strftime('%H:%M:%S')}] {len(jobs)} fold-jobs, {n_workers} workers", flush=True)
@@ -263,6 +271,11 @@ if __name__ == "__main__":
                     print(f"[{time.strftime('%H:%M:%S')}] {i + 1}/{len(jobs)} done ({r['ds']}); "
                           f"elapsed {time.time() - t0:.0f}s; last EBM_pair {r['seconds']['EBM_pair']}s", flush=True)
     summary = summarize(rows)
+    extra = summarize(rows, restrict=False)
+    for ds in summary:  # dataset có nhiều fold hơn protocol chính (chạy trước khi giảm repeats)
+        if extra[ds]["n_folds"] > summary[ds]["n_folds"]:
+            summary[ds]["sensitivity_all_folds"] = {k: extra[ds][k] for k in ("n_folds", "mean", "contrasts_auroc",
+                                                                                "contrasts_logloss_gain")}
     print(f"[{time.strftime('%H:%M:%S')}] full-data descriptive fits", flush=True)
     for ds in summary:
         summary[ds]["full_data_descriptive"] = full_data_descriptive(ds)
