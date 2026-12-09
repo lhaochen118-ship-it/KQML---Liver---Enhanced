@@ -65,9 +65,12 @@ def run_one(cfg: dict, branch: str, rep: int, fold: int, tr_idx, te_idx, seed: i
     return out
 
 
-def run_config(name: str, cfg: dict, branches=("drop18",), n_repeats=5, out_dir: Path = Path("."), n_jobs=4):
+def run_config(name: str, cfg: dict, branches=("drop18",), n_repeats=5, out_dir: Path = Path("."), n_jobs=4,
+               shard: tuple[int, int] = (0, 1)):
+    """shard=(i, N): run only jobs j with j % N == i (deterministic job order), so N machines can split a config;
+    outputs are per-shard files `<name>.shard{i}of{N}.jsonl` (merge = concatenate)."""
     from concurrent.futures import ProcessPoolExecutor, as_completed
-    out_path = out_dir / f"{name}.jsonl"
+    out_path = out_dir / (f"{name}.jsonl" if shard[1] == 1 else f"{name}.shard{shard[0]}of{shard[1]}.jsonl")
     done = set()
     if out_path.exists():
         for line in out_path.read_text().splitlines():
@@ -77,8 +80,8 @@ def run_config(name: str, cfg: dict, branches=("drop18",), n_repeats=5, out_dir:
     for br in branches:
         y = load_ilpd(drop_18=(br == "drop18"))["Sickness"].values
         for rep, fold, tr, te in fold_indices(y, n_repeats):
-            if (br, rep, fold) not in done:
-                jobs.append((br, rep, fold, tr, te, 1000 * rep + fold))
+            jobs.append((br, rep, fold, tr, te, 1000 * rep + fold))
+    jobs = [j for k, j in enumerate(jobs) if k % shard[1] == shard[0] and (j[0], j[1], j[2]) not in done]
     with ProcessPoolExecutor(max_workers=n_jobs) as ex, open(out_path, "a") as f:
         futs = [ex.submit(run_one, cfg, br, rep, fold, tr, te, s) for br, rep, fold, tr, te, s in jobs]
         for fu in as_completed(futs):

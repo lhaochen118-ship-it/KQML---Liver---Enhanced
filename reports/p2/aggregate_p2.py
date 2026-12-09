@@ -33,7 +33,7 @@ def load() -> pd.DataFrame:
             r = json.loads(line)
             for state in ("last", "best_val"):
                 for thr in ("thr0.5", "thr_val_youden"):
-                    rows.append({"family": "kqml", "model": f.stem, "branch": r["branch"], "rep": r["rep"],
+                    rows.append({"family": "kqml", "model": f.name.split(".")[0], "branch": r["branch"], "rep": r["rep"],
                                  "fold": r["fold"], "state": state, "thr": thr, "seconds": r.get("train_seconds"),
                                  "best_epoch": r.get("best_epoch"), "n_params": r.get("n_params"),
                                  **{m: r[state][thr][m] for m in METRICS}})
