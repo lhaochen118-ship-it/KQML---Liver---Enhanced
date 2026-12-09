@@ -197,6 +197,7 @@ experiments:
     collect: ["experiments/E047_fourier_wall/runs/*.jsonl"]
     pip: [torch==2.9.1+cpu, --extra-index-url, "https://download.pytorch.org/whl/cpu", scikit-learn==1.7.1,
           interpret-core==0.7.8]
+    units_per_job: 3         # 240 units -> 80 jobs (fills the 16x5 Kaggle slots; push overhead ~30 s/job)
     est_min_per_unit: 6      # 1 slot; smoke: n=200 ~1.3, n=800 ~3.3 CPU-min
     timeout_min: 300
 
