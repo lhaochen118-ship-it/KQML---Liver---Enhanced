@@ -144,6 +144,24 @@ experiments:
     est_min_per_unit: 10
     timeout_min: 120
 
+  E042_pqc_tuning_gap:   # F-011 robustness: can PQC tuning (L x lr, chosen on val) close the ebm_matched gap? fresh seeds
+    phase: P6 (Stage II exploratory)
+    hypotheses: [H-S05]
+    decision_rule: "pqc_matched_tuned (best val AUROC over grid) vs ebm_matched, paired over seeds; report, do not select on test"
+    priority: 42
+    command: python experiments/E042_pqc_tuning_gap/run.py {family} {n} {seed} {cpu}
+    matrix:
+      family: [chain, star, pairwise_sparse_low, xor_pairwise]
+      n: [200, 1000]
+      seed: [5, 6, 7, 8, 9]
+    bundle_extra: [benchmarks, experiments/E040_tint_topology/run.py, experiments/E040_tint_topology/qmodel.py,
+                   experiments/E042_pqc_tuning_gap/run.py]
+    collect: ["experiments/E042_pqc_tuning_gap/runs/*.jsonl"]
+    pip: [torch==2.9.1+cpu, --extra-index-url, "https://download.pytorch.org/whl/cpu", scikit-learn==1.7.1,
+          interpret-core==0.7.8]
+    est_min_per_unit: 15
+    timeout_min: 240
+
   E901_cross_backend:   # reproducibility check: C00 drop18 shard 0/5 (5 folds already done locally) on Kaggle
     phase: P2 infra
     hypotheses: []

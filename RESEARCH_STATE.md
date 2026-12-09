@@ -41,7 +41,7 @@ H-S01, H-S02 hỗ trợ (F-010); H-S06 hỗ trợ sơ bộ (E020); H-S05 dạng 
 ## Phương pháp tốt nhất hiện tại
 Chưa có phương pháp mới. Baseline tham chiếu: logistic regression (class-balanced) CV AUROC 0.750 (dedup-only); SVM-RBF 0.775 (drop18, partial).
 
-Đã trả lời: Q-01 (→ D-010), Q-03..Q-06, Q-07 (→ F-007), Q-08 (→ D-024: drop18 chính, giảm tái lập), Q-09 (→ D-023: 16 tài khoản Kaggle).
+Đã trả lời: Q-10 (→ D-028: chỉ dataset uy tín; 8 dataset bị loại, đang thẩm định thay thế), Q-01 (→ D-010), Q-03..Q-06, Q-07 (→ F-007), Q-08 (→ D-024: drop18 chính, giảm tái lập), Q-09 (→ D-023: 16 tài khoản Kaggle).
 
 ## Next actions (chi tiết `docs/PARALLEL_EXPERIMENT_PLAN.md` §3, Master Plan §5)
 1. E041 (đối chứng cổ điển bậc ≥ 3) → giải quyết ngoại lệ parity3 của E040; cập nhật F-011/H-S05.

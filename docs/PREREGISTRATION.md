@@ -92,4 +92,8 @@ Thiếu một baseline bắt buộc ⇒ claim tương ứng không được nêu
 Mọi lưới qua orchestrator (`configs/experiment_manifest.yaml`, `experiments/job_registry.jsonl`), bundle ghim commit; seed khai báo trong manifest; môi trường `env/requirements-pinned-py311.txt` (+ Kaggle py3.13 tương đương, E901). Không token/credential trong repo.
 
 ## 8. Addendum
-(trống — addendum đầu tiên dự kiến tại G3: kiến trúc phương pháp khoá + danh sách so sánh confirmatory.)
+### A1 — 2026-12-09: chỉ dùng dataset uy tín (D-028, người dùng quyết định; trước mọi phân tích confirmatory)
+- Loại khỏi mọi vùng: DS-03, DS-05, DS-07, DS-09, DS-11, DS-12, DS-13, DS-15 (lý do từng dataset: D-028).
+- Phân vùng tạm thời: exploratory = synthetic seed 0–9 + DS-01 ILPD drop18; development = DS-08 Cleveland (+ dataset mới); confirmatory locked = DS-04 Mayo PBC, DS-14 Heart Failure (+ dataset mới chưa từng chạm); synthetic seed 1000–1019; sanity = DS-02, DS-10.
+- Dataset thay thế: chọn theo tiêu chí R1–R5 (D-028); ứng viên confirmatory chỉ được thống kê mô tả trước khi gán vùng. Phân vùng cuối ghi ở addendum A2. Không thay đổi nào khác của v1.0 (metric, margin, thống kê).
+- Addendum tiếp theo dự kiến tại G3: kiến trúc phương pháp khoá + danh sách so sánh confirmatory.
