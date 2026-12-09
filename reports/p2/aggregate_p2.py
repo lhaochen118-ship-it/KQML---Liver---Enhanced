@@ -44,7 +44,13 @@ def load() -> pd.DataFrame:
                 rows.append({"family": "baseline", "model": r["model"], "branch": r["branch"], "rep": r["rep"],
                              "fold": r["fold"], "state": "-", "thr": thr, "seconds": r.get("seconds"),
                              **{m: r[thr][m] for m in METRICS}})
-    return pd.DataFrame(rows)
+    df = pd.DataFrame(rows)
+    key = ["family", "model", "branch", "rep", "fold", "state", "thr"]
+    n0 = len(df)
+    df = df.drop_duplicates(key, keep="first")  # shard files / re-runs must never double count a fold
+    if len(df) != n0:
+        print(f"[aggregate] dropped {n0 - len(df)} duplicate rows", file=sys.stderr)
+    return df
 
 
 def ci(x: np.ndarray) -> tuple[float, float]:
@@ -153,14 +159,16 @@ def main():
         kq = sorted(df[(df.family == "kqml") & (df.branch == branch)].model.unique())
         bl = sorted(df[(df.family == "baseline") & (df.branch == branch)].model.unique())
         cand = [(m, st) for m in kq for st in ("last", "best_val")] + [(m, "-") for m in bl]
-        for ref in [("logreg", "-"), ("C00_original", "last")]:
+        for ref in [("logreg", "-"), ("C00_original", "last"), ("C00_original", "best_val")]:
             if ref[0] not in kq + bl:
                 continue
-            fam = cand if ref[0] == "logreg" else [(m, st) for m in kq for st in ("last", "best_val")]
+            # ablations are compared with the original at the SAME checkpoint state (last vs last, best vs best)
+            fam = cand if ref[0] == "logreg" else [(m, ref[1]) for m in kq]
             t = paired_table(df, fam, ref, branch)
             if t.empty:
                 continue
-            t.to_csv(OUT / f"paired_{branch}_vs_{ref[0]}.csv", index=False)
+            t.to_csv(OUT / f"paired_{branch}_vs_{ref[0]}{'' if ref[1] in ('-', 'last') else '_' + ref[1]}.csv",
+                     index=False)
             md.append(f"\n### Nhánh `{branch}` — so sánh cặp AUROC vs `{ref[0]}[{ref[1]}]` "
                       "(corrected resampled t, Holm trong họ)\n")
             md.append("| Model | State | ΔAUROC | p | p_Holm | n |")

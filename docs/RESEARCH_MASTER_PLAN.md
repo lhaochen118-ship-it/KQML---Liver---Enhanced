@@ -2,8 +2,8 @@
 
 | | |
 |---|---|
-| Phiên bản | **v0.1 — ĐỀ XUẤT, chờ duyệt** (2026-12-09) |
-| Master Prompt | V3.1 (`handoff/ORIGINAL_MASTER_PROMPT.pdf`) |
+| Phiên bản | v0.1 **ĐÃ DUYỆT** (D-009) · **v0.2 = v0.1 + §6 Orchestration (V3.2) — ĐỀ XUẤT, chờ duyệt (D-016)** (2026-12-09) |
+| Master Prompt | V3.2 (`handoff/MASTER_PROMPT_V3.2.pdf`); bản gốc V3.1: `handoff/ORIGINAL_MASTER_PROMPT.pdf` |
 | Chiến lược | **S — Evidence-gated Discovery-to-Method** (`strategies/STRATEGY_S_STAGED_SYNTHESIS.md`) |
 | Câu hỏi trung tâm | RQ\* — xem §1 |
 | Tài liệu đi kèm | ROADMAP, WORKFLOW, QUALITY_CRITERIA, DECISION_GATES, RESOURCE_PLAN, RISK_REGISTER, KNOWLEDGE_MANAGEMENT, HANDOFF_PROTOCOL, DECISION_LOG |
@@ -267,3 +267,44 @@ Chạy đúng protocol đã khoá trên confirmatory datasets + development: str
 2. Song song: P3.1–P3.2 xác minh literature seed + tìm kiếm có hệ thống; P3.4 novelty check cho Prop-1/Conj-2 (sớm vì ảnh hưởng chiến lược).
 3. P2.3(b) dequantization 1-qubit (H-S01) — thí nghiệm rẻ, thông tin cao.
 4. P2.2 sensitivity grid sau khi Q-01 được trả lời (hoặc chạy cả hai nhánh).
+
+---
+
+## 6. Orchestration & thực thi song song (bổ sung v0.2 theo Master Prompt V3.2 §18) — ĐỀ XUẤT, chờ duyệt (D-016)
+Phạm vi bổ sung: *cách* thực thi các Phase đã duyệt; **không** đổi mục tiêu, RQ\*, gate hay ngân sách CPU của v0.1.
+
+### 6.1 Kiến trúc
+`tools/experiment_orchestrator/` (đã xây và test offline, commit `3416cc0`): job manifest (config hash, commit) → durable state + event log (`experiments/registry/state/`) → scheduler (DAG, priority, backfill, concurrency theo executor) → executors (`local`; `kaggle` qua CLI chính thức) → monitor (backoff) → collector + validator (schema, số dòng, trùng khoá, job-id/commit/sha256) → `results/manifest/` → aggregator của từng Phase → registries. Chi tiết: `docs/PARALLEL_EXPERIMENT_PROTOCOL.md`; tài nguyên/tài khoản/blockers Kaggle: `docs/KAGGLE_EXECUTION_PLAN.md`; cấu hình: `configs/execution.yaml`.
+
+### 6.2 Tài nguyên hợp lệ & concurrency
+| Executor | Trạng thái | Concurrency | Ghi chú |
+|---|---|---|---|
+| local (container agent, 4 vCPU/15 GB) | **đang dùng** | 3 job × 1 thread | chỉ tồn tại trong phiên; state + output commit thường xuyên |
+| kaggle (1 tài khoản của người yêu cầu) | tắt — blockers B-K1, B-K2 | min(5, quota đã xác minh); 1 khi chưa xác minh | không gộp nhiều tài khoản (D-017) |
+
+### 6.3 Experiment DAG (Phase đã duyệt → G1)
+```mermaid
+flowchart LR
+E011[E011/E012 CV sensitivity + ablation C00–C10] --> AGG[P2 aggregate + BVR]
+E013[E013 strong baselines] --> AGG
+AGG --> H1[update H-S01/H-S02/PF-09]
+LIT[P3 literature + novelty] --> G1
+H1 --> P4a[P4.1 dataset audit] --> P4b[P4.2 interaction screening<br/>dataset × EBM/H-stat × seeds]
+P4c[P4.5 synthetic generator + oracle tests] --> P6
+P4b --> G1{{G1}}
+P4c --> G1
+G1 --> P6[P6 probes: M1–M4, I1–I4<br/>synthetic regime × qubits m × seeds]
+```
+Batch: P2 = (config × branch) jobs; P4.2 = (dataset × method × seed-block); P6 = (probe × regime × m × seed-block). Mỗi job 20–120 phút CPU khi chạy Kaggle.
+
+### 6.4 Throughput & ngân sách
+Đo trên local (1 lõi/job): KQML 27 s/fold, KAN+Fourier/KAN-only 8 s/fold, 9 baseline nested-CV 132 s/fold. Local 3 slot ≈ 400 fold-KQML/giờ; Kaggle 1 tài khoản × 5 phiên (giả định 4 vCPU, [UNVERIFIED]) ≈ 6–7× local. Ngân sách CPU v0.1 không đổi (P2 15–40, P6 30–80 CPU-giờ): local đủ cho P2–P4; Kaggle rút ngắn P6–P11 từ ngày xuống giờ.
+
+### 6.5 Failure recovery & handoff
+Retry giới hạn theo loại lỗi; quota → requeue + cooldown; auth → blocker; resume đối chiếu trạng thái thật trước khi gửi lại. Handoff mang theo jobsets, state, events, manifests, logs, lệnh resume; chỉ tham chiếu tới secret, không chứa credential.
+
+### 6.6 Ảnh hưởng tới lựa chọn chiến lược (yêu cầu V3.2 cho nhiệm vụ đầu tiên)
+Đánh giá lại `RESEARCH_STRATEGY_COMPARISON.md` với giả định agent tự điều phối thêm tối đa ~20 worker: ràng buộc chặn của Strategy S là **tính mới và chất lượng bằng chứng**, không phải compute (tổng Stage I–II ≈ 50–120 CPU-giờ). Compute song song làm tăng giá trị các bước *rộng* (P4.2 screening đa dataset, P6 quét m qubit × regime × seed, P11 benchmark) và giảm rủi ro tiến độ, nhưng không đảo thứ hạng: S vẫn được chọn. Thay đổi vận hành duy nhất: P6 có thể chạy cả ba track đồng thời thay vì tuần tự hoá theo ngân sách thời gian.
+
+### 6.7 Điều kiện mở rộng
+Bật Kaggle khi: D-016 được duyệt; credential 1 tài khoản qua kênh bí mật; preflight (CLI auth → smoke job → job thật nhỏ khớp local) đạt; ramp concurrency 1→5, dừng ở lần từ chối đầu tiên.

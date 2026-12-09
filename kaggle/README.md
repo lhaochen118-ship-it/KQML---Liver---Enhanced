@@ -1,3 +1,5 @@
+> **Đã thay thế** bởi `tools/experiment_orchestrator` (KaggleExecutor, một tài khoản; xem `docs/KAGGLE_EXECUTION_PLAN.md`). Giữ lại để truy xuất lịch sử.
+
 # Chạy sweep CV trên Kaggle (CPU) — mỗi chủ tài khoản tự chạy
 
 1. Build bundle (code + ILPD + manifest commit/sha256):

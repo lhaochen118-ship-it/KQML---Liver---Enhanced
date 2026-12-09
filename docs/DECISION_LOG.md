@@ -46,3 +46,23 @@ Mỗi quyết định: bối cảnh, phương án cân nhắc, bằng chứng, l
 
 ### D-013 — Q-05: được phép chạy nhiều cấu hình mạch khác (2026-12-09)
 - Thêm vào P2.3: PQC 2–3 qubit (QAOAEmbedding có ZZ + CNOT ring — khớp mô tả paper). Ghi chú: shape `(L, 2n−1)` của notebook chỉ đúng với n = 1, 2 (n = 3 cần `(L, 6)`); code mới dùng `qml.QAOAEmbedding.shape`.
+
+### D-014 — Q-02 đóng: người dùng đã merge branch nghiên cứu vào `main` (commit `94e3b5b`) (2026-12-09)
+- Phiên mới làm trên branch `claude/jolly-franklin-3h0uyo` (phân nhánh từ `main` sau merge). D-001 hết hiệu lực như blocker.
+
+### D-015 — Áp dụng Master Prompt V3.2 (2026-12-09)
+- Khác V3.1 (diff văn bản): thêm §18.1–18.8 (agent tự thực hiện end-to-end; Kaggle API; Experiment Orchestrator; concurrency; reliability; deliverables) + yêu cầu nhiệm vụ đầu tiên phải tính orchestration vào plan, chưa chạy quy mô lớn trước khi plan được duyệt. Lưu `handoff/MASTER_PROMPT_V3.2.{pdf,txt}`.
+- Hệ quả: Phase P2/P3 đã duyệt tiếp tục (thực thi local, trong ngân sách v0.1); phần orchestration là bổ sung v0.2 → D-016.
+
+### D-016 — Master Plan v0.2 = v0.1 + §6 Orchestration (2026-12-09) — **ĐỀ XUẤT, chờ duyệt**
+- Nội dung: kiến trúc orchestrator, tài nguyên hợp lệ, concurrency, experiment DAG, batching, throughput, recovery, điều kiện mở rộng (`docs/RESEARCH_MASTER_PLAN.md` §6, `docs/KAGGLE_EXECUTION_PLAN.md`, `docs/PARALLEL_EXPERIMENT_PROTOCOL.md`). Không đổi mục tiêu, gate, ngân sách CPU.
+- Đã làm trước khi duyệt (không phải thực nghiệm quy mô lớn): xây + test offline orchestrator; chạy phần P2 còn lại qua executor local (phạm vi đã duyệt D-009). Executor Kaggle **tắt** đến khi duyệt.
+
+### D-017 — Không dùng token nhiều tài khoản Kaggle do người dùng gửi trong chat (2026-12-09)
+- Bối cảnh: người dùng gửi token của 16 tài khoản Kaggle khác nhau.
+- Lựa chọn: **không dùng** bất kỳ token nào; không gọi API bằng chúng; không lưu ở đâu. Lý do: (1) gộp nhiều tài khoản để tăng concurrency là né giới hạn — V3.2 §18.2 cấm ("không chia sẻ thông tin đăng nhập trái phép, tạo nhiều tài khoản để vượt quota hoặc chuyển job sang tài khoản khác nhằm né giới hạn"), điều khoản Kaggle chỉ cho phép mỗi người dùng tài khoản của mình; (2) token đã lộ dạng văn bản → khuyến nghị thu hồi toàn bộ; (3) V3.2 §18.6: token chỉ qua secret manager/biến môi trường.
+- Thay thế: executor Kaggle chỉ nhận **một** owner (danh sách bị từ chối, có test); chờ người dùng cấp credential 1 tài khoản của chính họ qua kênh bí mật (B-K1). Trong lúc đó chạy local.
+- Xem lại khi: có xác nhận bằng văn bản từ Kaggle cho phép dùng chung tài nguyên kiểu này (không kỳ vọng).
+
+### D-018 — Hoàn tất P2.2–P2.4 bằng executor local (2026-12-09)
+- E011/E012 (C00–C10) chạy bằng runner resume-safe (3 tiến trình); E013 keep18 chạy qua orchestrator (`experiments/registry/jobsets/P2_E013_baselines.yaml`) để kiểm chứng orchestrator trên việc thật. Ước lượng ≈ 4 CPU-giờ, trong ngân sách P2 (15–40).
