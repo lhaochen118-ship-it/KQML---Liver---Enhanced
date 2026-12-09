@@ -82,6 +82,20 @@ experiments:
     seed_collected: true
     est_min_per_unit: 3
 
+  E012_keep18:          # D-019: same ablations on the keep-all branch (570 rows), so either primary-branch choice is covered
+    phase: P2.3
+    hypotheses: [H-S01, PF-09, Q-05, D-019]
+    priority: 45
+    command: KQML_BRANCHES=keep18 python experiments/E011_E012_cv_sensitivity_ablation/run.py {config} {cpu} {shard}
+    matrix:
+      config: [C03_no_class_weights, C04_per_sample_weights, C05_raw_features, C06_no_xcosx,
+               C07_mlp_backbone_pqc, C08_pqc2q_zz_cnot, C09_pqc3q_zz_cnot, C10_val_frac_0.2]
+      shard: [0/5, 1/5, 2/5, 3/5, 4/5]
+    bundle_extra: [experiments/E011_E012_cv_sensitivity_ablation/run.py]
+    collect: ["experiments/E011_E012_cv_sensitivity_ablation/runs/*.shard*.jsonl"]
+    seed_collected: true
+    est_min_per_unit: 3
+
   E901_cross_backend:   # reproducibility check: C00 drop18 shard 0/5 (5 folds already done locally) on Kaggle
     phase: P2 infra
     hypotheses: []

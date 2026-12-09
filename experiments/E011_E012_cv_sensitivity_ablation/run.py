@@ -35,5 +35,7 @@ if __name__ == "__main__":
     out_dir.mkdir(parents=True, exist_ok=True)
     for n in (CONFIGS if name == "all" else name.split(",")):
         cfg, branches = CONFIGS[n]
+        if os.environ.get("KQML_BRANCHES"):  # override, e.g. KQML_BRANCHES=keep18 (D-019: keep-all branch for C03-C10)
+            branches = tuple(os.environ["KQML_BRANCHES"].split(","))
         print("running", n, flush=True)
         run_config(n, cfg, branches, n_repeats=5, out_dir=out_dir, n_jobs=n_jobs, shard=shard)

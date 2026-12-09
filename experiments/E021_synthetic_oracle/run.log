@@ -29,3 +29,4 @@
 [12:24:05] (c) xor_pairwise         seed=0 bayes=0.865 add=0.506 pair=0.858 d=+0.352 [fit 0.7+14.8s]
 [12:24:27] (c) xor_pairwise         seed=1 bayes=0.864 add=0.495 pair=0.866 d=+0.371 [fit 0.8+21.4s]
 [12:24:45] (c) xor_pairwise         seed=2 bayes=0.864 add=0.490 pair=0.854 d=+0.363 [fit 1.0+16.5s]
+[12:25:10] (c) xor_pairwise         seed=3 bayes=0.865 add=0.509 pair=0.854 d=+0.345 [fit 1.0+24.3s]
