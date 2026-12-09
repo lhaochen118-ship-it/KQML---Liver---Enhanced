@@ -16,13 +16,27 @@
      "from": "dispatching",
      "t": "2026-12-09T10:43:21Z",
      "to": "running"
+    },
+    {
+     "error": "process vanished without exit code (container restart?)",
+     "from": "running",
+     "t": "2026-12-09T11:10:19Z",
+     "to": "failed"
+    },
+    {
+     "error": "process vanished without exit code (container restart?)",
+     "from": "failed",
+     "reason": "retry in 120s",
+     "t": "2026-12-09T11:10:19Z",
+     "to": "retry_wait"
     }
    ],
+   "last_error": "process vanished without exit code (container restart?)",
    "manifest": {
     "args": [
      "1"
     ],
-    "commit": "872f3f09e55dabdf79233be11de0d1f1576f0ba6",
+    "commit": "38459d7f06c38b6a12f3477bb6528fe5064b72b7",
     "config_hash": "a12e69b6c47beb41053c79e437be9e7c673da3e31eba18f4e625cd13bb6d41a4",
     "dataset": "ILPD@sha256:087742ae (drop18 = D-010; keep18 = sensitivity)",
     "depends_on": [],
@@ -89,6 +103,7 @@
     "timeout_s": 21600
    },
    "planned_at": "2026-12-09T10:43:07Z",
+   "retry_at": 1796814739.509152,
    "run": {
     "boot_id": "c14561ad-63eb-4f6a-9c39-47012fac351a",
     "cmd": [
@@ -96,18 +111,20 @@
      "experiments/E013_strong_baselines/run.py",
      "1"
     ],
+    "ended_at": 1796814619.5041504,
     "executor": "local",
     "exit_file": "results/raw_logs/E013-baselines-all-a12e69b6/attempt1.exit",
     "log": "results/raw_logs/E013-baselines-all-a12e69b6/attempt1.log",
     "next_poll": 1796814594.5145879,
     "pid": 1408,
     "poll_interval": 512.578125,
+    "retryable": true,
     "started": 1796813001.9110613,
     "submitted_at": "2026-12-09T10:43:21Z"
    },
-   "state": "running"
+   "state": "retry_wait"
   }
  },
  "jobset": "P2_E013_baselines",
- "updated": "2026-12-09T11:06:49Z"
+ "updated": "2026-12-09T11:10:32Z"
 }
