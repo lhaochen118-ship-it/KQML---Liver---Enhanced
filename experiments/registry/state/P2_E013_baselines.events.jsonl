@@ -3,3 +3,4 @@
 {"t": "2026-12-09T10:43:21Z", "job_id": "E013-baselines-all-a12e69b6", "event": "state", "frm": "dispatching", "to": "running", "executor": "local"}
 {"t": "2026-12-09T11:10:19Z", "job_id": "E013-baselines-all-a12e69b6", "event": "state", "frm": "running", "to": "failed", "ended_at": 1796814619.5041504, "error": "process vanished without exit code (container restart?)", "retryable": true}
 {"t": "2026-12-09T11:10:19Z", "job_id": "E013-baselines-all-a12e69b6", "event": "state", "frm": "failed", "to": "retry_wait", "reason": "retry in 120s", "error": "process vanished without exit code (container restart?)"}
+{"t": "2026-12-09T11:12:19Z", "job_id": "E013-baselines-all-a12e69b6", "event": "state", "frm": "retry_wait", "to": "planned", "reason": "retry backoff elapsed"}

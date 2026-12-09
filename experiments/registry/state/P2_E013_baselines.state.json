@@ -29,6 +29,12 @@
      "reason": "retry in 120s",
      "t": "2026-12-09T11:10:19Z",
      "to": "retry_wait"
+    },
+    {
+     "from": "retry_wait",
+     "reason": "retry backoff elapsed",
+     "t": "2026-12-09T11:12:19Z",
+     "to": "planned"
     }
    ],
    "last_error": "process vanished without exit code (container restart?)",
@@ -36,7 +42,7 @@
     "args": [
      "1"
     ],
-    "commit": "38459d7f06c38b6a12f3477bb6528fe5064b72b7",
+    "commit": "872f3f09e55dabdf79233be11de0d1f1576f0ba6",
     "config_hash": "a12e69b6c47beb41053c79e437be9e7c673da3e31eba18f4e625cd13bb6d41a4",
     "dataset": "ILPD@sha256:087742ae (drop18 = D-010; keep18 = sensitivity)",
     "depends_on": [],
@@ -122,9 +128,9 @@
     "started": 1796813001.9110613,
     "submitted_at": "2026-12-09T10:43:21Z"
    },
-   "state": "retry_wait"
+   "state": "planned"
   }
  },
  "jobset": "P2_E013_baselines",
- "updated": "2026-12-09T11:10:32Z"
+ "updated": "2026-12-09T11:12:19Z"
 }
