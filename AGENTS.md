@@ -18,7 +18,6 @@
 - Master Plan v0.1 đã được duyệt (D-009); chỉ triển khai Phase theo plan và gate. Thay đổi lớn về mục tiêu/ngân sách → đề xuất cho người dùng.
 - Khi người dùng yêu cầu chuyển giao → `docs/RESEARCH_HANDOFF_PROTOCOL.md`.
 - Thí nghiệm mới chạy qua orchestrator: khai báo jobset `experiments/registry/jobsets/*.yaml` → `python -m tools.experiment_orchestrator run <jobset>`; script phải resume-safe; kết quả chỉ được dùng khi job `validated`. Resume sau khi phiên bị ngắt = chạy lại cùng lệnh.
-- **Credential**: không bao giờ ghi token/API key vào repo, log, notebook, dataset, handoff, memory. Kaggle: đúng **một** tài khoản của người yêu cầu, qua biến môi trường/secret; không gộp nhiều tài khoản để né quota (D-017).
 
 ## Môi trường
 ```bash
