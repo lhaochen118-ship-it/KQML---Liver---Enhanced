@@ -103,3 +103,89 @@
 {"t": "2026-12-09T11:34:49Z", "planned_total": 1, "submitted_ever": 1, "running": 1}
 {"t": "2026-12-09T11:35:19Z", "planned_total": 1, "submitted_ever": 1, "running": 1}
 {"t": "2026-12-09T11:35:49Z", "planned_total": 1, "submitted_ever": 1, "running": 1}
+{"t": "2026-12-09T11:36:19Z", "planned_total": 1, "submitted_ever": 1, "running": 1}
+{"t": "2026-12-09T11:36:55Z", "planned_total": 1, "submitted_ever": 1, "running": 1}
+{
+ "jobset": "P2_E013_baselines",
+ "counts": {
+  "planned_total": 1,
+  "submitted_ever": 1,
+  "running": 1
+ },
+ "cpu_hours_validated": 0.0,
+ "executors": {
+  "local": {}
+ },
+ "failures": {}
+}
+{"t": "2026-12-09T11:36:55Z", "planned_total": 1, "submitted_ever": 1, "running": 1}
+{
+ "jobset": "P2_E013_baselines",
+ "counts": {
+  "planned_total": 1,
+  "submitted_ever": 1,
+  "running": 1
+ },
+ "cpu_hours_validated": 0.0,
+ "executors": {
+  "local": {}
+ },
+ "failures": {}
+}
+{"t": "2026-12-09T11:36:55Z", "planned_total": 1, "submitted_ever": 1, "running": 1}
+{
+ "jobset": "P2_E013_baselines",
+ "counts": {
+  "planned_total": 1,
+  "submitted_ever": 1,
+  "running": 1
+ },
+ "cpu_hours_validated": 0.0,
+ "executors": {
+  "local": {}
+ },
+ "failures": {}
+}
+{"t": "2026-12-09T11:36:55Z", "planned_total": 1, "submitted_ever": 1, "running": 1}
+{
+ "jobset": "P2_E013_baselines",
+ "counts": {
+  "planned_total": 1,
+  "submitted_ever": 1,
+  "running": 1
+ },
+ "cpu_hours_validated": 0.0,
+ "executors": {
+  "local": {}
+ },
+ "failures": {}
+}
+{"t": "2026-12-09T11:36:55Z", "planned_total": 1, "submitted_ever": 1, "running": 1}
+{
+ "jobset": "P2_E013_baselines",
+ "counts": {
+  "planned_total": 1,
+  "submitted_ever": 1,
+  "running": 1
+ },
+ "cpu_hours_validated": 0.0,
+ "executors": {
+  "local": {}
+ },
+ "failures": {}
+}
+{"t": "2026-12-09T11:36:55Z", "planned_total": 1, "submitted_ever": 1, "running": 1}
+{
+ "jobset": "P2_E013_baselines",
+ "counts": {
+  "planned_total": 1,
+  "submitted_ever": 1,
+  "running": 1
+ },
+ "cpu_hours_validated": 0.0,
+ "executors": {
+  "local": {}
+ },
+ "failures": {}
+}
+{"t": "2026-12-09T11:37:03Z", "planned_total": 1, "submitted_ever": 1, "running": 1}

@@ -76,4 +76,4 @@ CI: corrected resampled t (Nadeau–Bengio, hệ số 1/25 + 1/4) trên 25 outer
 | KAN-only (bỏ PQC), cùng protocol sửa [keep18] | 5×5 CV seed 2026, n=25 folds | ~114 | 0.687 [0.632, 0.741] | 0.577 | 0.502 | 0.765 | 0.633 [0.586, 0.680] |
 | Logistic regression (nested CV) [keep18] | 5×5 CV seed 2026, n=25 folds | ~114 | 0.751 [0.706, 0.796] | 0.617 | 0.512 | 0.877 | 0.695 [0.656, 0.733] |
 | SVM-RBF (nested CV) [keep18] | 5×5 CV seed 2026, n=25 folds | ~114 | 0.754 [0.699, 0.810] | 0.636 | 0.554 | 0.840 | 0.697 [0.644, 0.750] |
-| EBM (nested CV) [keep18] | 5×5 CV seed 2026, n=24 folds | ~114 | 0.748 [0.695, 0.800] | 0.635 | 0.545 | 0.858 | 0.701 [0.665, 0.737] |
+| EBM (nested CV) [keep18] | 5×5 CV seed 2026, n=25 folds | ~114 | 0.748 [0.697, 0.799] | 0.635 | 0.544 | 0.860 | 0.702 [0.667, 0.737] |

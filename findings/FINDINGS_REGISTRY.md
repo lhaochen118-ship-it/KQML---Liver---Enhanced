@@ -48,7 +48,7 @@ Mỗi finding: ID, nội dung, bối cảnh, Phase/Iteration, bằng chứng, th
 - Bằng chứng: ref [7] (PDF trong `original/` và arXiv:2611.15241 v1) ghi DOI 10.1016/j.engappai.2025.109327, vol 135 — doi.org responseCode 100, Crossref 404. Tin cậy: **cao**. Ý nghĩa: P13 phải trích đúng L-030; bổ sung vào danh sách sai lệch giữa paper và thực thi (cùng F-001, F-006).
 
 ### F-010 — Dưới 5×5 CV, KQML-Liver (protocol gốc) kém logistic regression rõ rệt; protocol (checkpoint) quan trọng hơn kiến trúc
-- Bằng chứng: E011/E013, `reports/BASELINE_VERIFICATION_REPORT.md` §2.1–2.2. ΔAUROC vs LR −0.141 (p_Holm 0.010, drop18), −0.164 (keep18); best_val − last +0.085/+0.095. Tin cậy: **cao** (trong ILPD). Xác nhận H-S02, F-003.
+- Bằng chứng: E011/E013, `reports/BASELINE_VERIFICATION_REPORT.md` §2.1–2.2. ΔAUROC vs LR −0.141 (p_Holm 0.010, drop18), −0.169 (keep18, p_Holm 0.0006); best_val − last +0.085/+0.095. Tin cậy: **cao** (trong ILPD). Xác nhận H-S02, F-003.
 
 ### F-011 — Phần lượng tử không đóng góp hiệu năng: Fourier14 cổ điển ≈ PQC; bỏ PQC ≈ hoặc tốt hơn; mạch 2–3 qubit ZZ+CNOT ≈ 1 qubit
 - Bằng chứng: E011/E012 C01, C02, C08, C09. Mọi |Δ| ≤ 0.014 ở best_val, CI ⊂ ±0.05; C02 epoch cuối +0.062 [+0.005, +0.120]. Tin cậy: **cao** cho "không phát hiện lợi ích"; equivalence ±0.01 (H-S01) không khả thi trên ILPD.

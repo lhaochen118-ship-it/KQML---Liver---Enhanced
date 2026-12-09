@@ -15,10 +15,10 @@ Trạng thái: **đã kiểm chứng** trong phạm vi ILPD, 25 outer folds. Mar
 | Logistic regression (nested) | 0.764 [0.726, 0.803] | 0.722 | 0.886 |
 | SVM-RBF (nested) | 0.775 [0.728, 0.822] | 0.731 | 0.893 |
 | EBM (nested) | 0.768 [0.726, 0.809] | 0.712 | 0.849 |
-keep18: KQML gốc 0.582, KQML checkpoint-val 0.677, LR ≈ 0.75 (xem `bvr_tables.md` §C).
+keep18: KQML gốc 0.582, KQML checkpoint-val 0.677, LR 0.751, SVM 0.754, EBM 0.748 (xem `bvr_tables.md` §C).
 
 ## 2. Kết luận chính
-1. **H-S02 xác nhận**: dưới protocol gốc, KQML kém LR ΔAUROC = −0.141 (p_Holm = 0.010, drop18); keep18 −0.164 (p_Holm = 0.004). Với checkpoint theo val, khoảng cách −0.056 (p = 0.031, không còn ý nghĩa sau Holm). Không cấu hình KQML nào (C00–C17) vượt baseline cổ điển mạnh.
+1. **H-S02 xác nhận**: dưới protocol gốc, KQML kém LR ΔAUROC = −0.141 (p_Holm = 0.010, drop18); keep18 −0.169 (p_Holm = 0.0006). Với checkpoint theo val, khoảng cách −0.056 (p = 0.031, không còn ý nghĩa sau Holm). Không cấu hình KQML nào (C00–C17) vượt baseline cổ điển mạnh.
 2. **Protocol quyết định nhiều hơn kiến trúc**: chọn checkpoint theo val +0.085 AUROC (drop18, p = 0.023), +0.095 (keep18, p = 0.005). Recall 100% của paper là artifact ngưỡng 0.5 + epoch cuối.
 3. **Dequantization (H-S01)**: Fourier link cổ điển bậc 14 vs PQC: −0.014 [−0.046, +0.018] (best_val). Không phát hiện khác biệt; margin ±0.01 đặt trước **không khả thi** với ILPD (nửa độ rộng CI ≈ 0.03) → *inconclusive at pre-specified margin*; tương đương ở ±0.05 (post hoc).
 4. **PQC không đóng góp**: bỏ hẳn PQC (C02) ≈ C00 ở best_val (−0.002 [−0.038, +0.035]); ở epoch cuối C02 **tốt hơn** +0.062 [+0.005, +0.120].
