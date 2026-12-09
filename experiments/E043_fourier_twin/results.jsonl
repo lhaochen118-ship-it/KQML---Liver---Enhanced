@@ -91,3 +91,4 @@
 {"family": "star", "n": 1000, "seed": 0, "model": "fourier_matched", "groups": [[0, 4], [2, 4], [4, 6], [4, 7], [4, 8], [4, 9]], "K": 2, "C": 0.1, "val_auroc": 0.8252560447682399, "test_auroc": 0.7887919079180415, "n_feat": 136}
 {"family": "star", "n": 1000, "seed": 0, "model": "fourier_mismatched", "groups": [[0, 7], [1, 8], [1, 9], [2, 6], [3, 4], [8, 9]], "K": 2, "C": 0.01, "val_auroc": 0.6692007179812058, "test_auroc": 0.6430349214768012, "n_feat": 136}
 {"family": "star", "n": 1000, "seed": 0, "model": "fourier_additive", "groups": [], "K": 2, "C": 0.03, "val_auroc": 0.6962305986696231, "test_auroc": 0.6597228227483792, "n_feat": 40}
+{"family": "star", "n": 1000, "seed": 1, "model": "fourier_matched", "groups": [[2, 3], [3, 5], [3, 6], [3, 7], [3, 8], [3, 9]], "K": 2, "C": 1, "val_auroc": 0.809423558897243, "test_auroc": 0.7870310931963873, "n_feat": 136}

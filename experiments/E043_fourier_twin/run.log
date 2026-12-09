@@ -91,3 +91,4 @@ star 200 9 fourier_additive 0.618
 star 1000 0 fourier_matched 0.789
 star 1000 0 fourier_mismatched 0.643
 star 1000 0 fourier_additive 0.66
+star 1000 1 fourier_matched 0.787
