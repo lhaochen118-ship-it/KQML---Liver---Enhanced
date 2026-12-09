@@ -7,6 +7,7 @@ No credential is ever written here.
 """
 from __future__ import annotations
 
+import fcntl
 import json
 import os
 import time
@@ -40,6 +41,15 @@ class Store:
         self.events = state_dir / f"{jobset}.events.jsonl"
         self.data = json.loads(self.path.read_text()) if self.path.exists() else {
             "jobset": jobset, "created": iso(), "jobs": {}, "executors": {}}
+
+    # ---------------- single-writer lock ----------------
+    def acquire_lock(self):
+        """Exclusive, non-blocking: two orchestrator processes must never write the same jobset state."""
+        self._lockf = open(self.path.with_suffix(".lock"), "w")
+        try:
+            fcntl.flock(self._lockf, fcntl.LOCK_EX | fcntl.LOCK_NB)
+        except BlockingIOError as e:
+            raise RuntimeError(f"another orchestrator process holds {self.jobset}; stop it first") from e
 
     # ---------------- persistence ----------------
     def save(self):

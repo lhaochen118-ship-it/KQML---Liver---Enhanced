@@ -8,3 +8,4 @@ kaggle/dist/
 kaggle_work/
 .venv-tools/
 results/kaggle_outputs/**/repo/
+experiments/registry/state/*.lock

@@ -47,7 +47,7 @@ def main():
              "print('python', sys.version.split()[0])"], capture_output=True, text=True).stdout
         env = {**os.environ, **{k: str(v) for k, v in JOB.get("env", {}).items()}, "OMP_NUM_THREADS": "1",
                "MKL_NUM_THREADS": "1", "ORCH_JOB_ID": JOB["job_id"], "ORCH_CONFIG_HASH": JOB["config_hash"]}
-        p = subprocess.run([sys.executable, JOB["entry"], *JOB["args"]], cwd=repo, env=env)
+        p = subprocess.run([sys.executable, JOB["entry"], *JOB["args"], *JOB.get("run_args", [])], cwd=repo, env=env)
         result["exit_code"] = p.returncode
         outs = {}
         for o in JOB["outputs"]:

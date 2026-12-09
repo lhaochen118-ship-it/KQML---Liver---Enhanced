@@ -74,7 +74,7 @@ class LocalExecutor:
         env = {**os.environ, **{k: str(v) for k, v in job.env.items()},
                "OMP_NUM_THREADS": self.threads, "MKL_NUM_THREADS": self.threads, "OPENBLAS_NUM_THREADS": self.threads,
                "ORCH_JOB_ID": job.job_id, "ORCH_CONFIG_HASH": job.config_hash}
-        cmd = [self.python, job.entry, *job.args]
+        cmd = [self.python, job.entry, *job.args, *job.run_args]
         wrapper = ["bash", "-c", '"$@"; echo $? > "$EXITF"', "_", *cmd]
         with open(log, "ab") as f:
             f.write(f"# {iso()} job={job.job_id} attempt={attempt} cmd={' '.join(cmd)}\n".encode())

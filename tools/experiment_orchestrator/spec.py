@@ -43,6 +43,7 @@ class JobSpec:
     seed: str
     entry: str                        # script path relative to repo root
     args: list[str] = field(default_factory=list)
+    run_args: list[str] = field(default_factory=list)  # execution-only args (e.g. n_jobs): appended, NOT hashed
     env: dict = field(default_factory=dict)          # non-secret env vars only
     outputs: list[OutputSpec] = field(default_factory=list)
     depends_on: list[str] = field(default_factory=list)   # job names in the same jobset

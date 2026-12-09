@@ -209,6 +209,7 @@ class Orchestrator:
             self._retry_or_fail(jid, s, errs)
 
     def run(self, max_ticks: int | None = None, sleep_s: float = 15, verbose: bool = True) -> dict:
+        self.store.acquire_lock()
         n = 0
         while True:
             rep = self.tick()
@@ -220,6 +221,19 @@ class Orchestrator:
             if not live or (max_ticks and n >= max_ticks) or (blocked and not self.store.by_state(*ACTIVE)):
                 return rep
             time.sleep(sleep_s)
+
+    def cancel(self, job_id: str, reason: str = "cancelled by operator") -> str:
+        """Stop a job (local: kill its process group; Kaggle: the public CLI cannot cancel -> record only)."""
+        self.store.acquire_lock()
+        j = self.store.get(job_id)
+        if j is None:
+            raise KeyError(job_id)
+        run = j.get("run", {})
+        ex = self.executors.get(run.get("executor"))
+        if ex is not None and j["state"] in ACTIVE:
+            ex.cancel(run)
+        self.store.transition(job_id, "cancelled", reason=reason)
+        return j["state"]
 
     # ------------------------------------------------------------------ reporting (§18.7)
     def report(self) -> dict:
