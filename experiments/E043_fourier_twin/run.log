@@ -1,0 +1,4 @@
+chain 200 0 fourier_matched 0.719
+chain 200 0 fourier_mismatched 0.579
+chain 200 0 fourier_additive 0.602
+chain 200 1 fourier_matched 0.724

@@ -1,0 +1,566 @@
+{
+ "DS-16": {
+  "n": 555,
+  "d": 8,
+  "n_pos": 224,
+  "prevalence": 0.4036036036036036,
+  "missing_cells": 0,
+  "rows_with_missing": 0,
+  "rows_removed": {
+   "censored_before_horizon": 131
+  },
+  "excluded_columns": {
+   "pid": "id",
+   "rfstime": "thời gian theo dõi (leakage)",
+   "status": "nguồn nhãn"
+  },
+  "target_definition": "y=1: tái phát hoặc tử vong (status=1) với rfstime ≤ 3 năm; y=0: rfstime > 3 năm; loại kiểm duyệt trước 3 năm. Mốc 3 năm theo quy tắc kiểm duyệt (5 năm loại 40.8% > 20%)",
+  "nominal": [],
+  "ordinal": [
+   "grade"
+  ],
+  "binary": [
+   "meno",
+   "hormon"
+  ],
+  "continuous": [
+   "age",
+   "size",
+   "nodes",
+   "pgr",
+   "er"
+  ],
+  "exact_duplicates_rows_X_y": 0,
+  "duplicate_rows_X_only": 0,
+  "columns": {
+   "age": {
+    "missing": 0,
+    "n_unique": 54,
+    "min": 21.0,
+    "median": 53.0,
+    "max": 80.0
+   },
+   "meno": {
+    "missing": 0,
+    "n_unique": 2,
+    "min": 0.0,
+    "median": 1.0,
+    "max": 1.0
+   },
+   "size": {
+    "missing": 0,
+    "n_unique": 57,
+    "min": 3.0,
+    "median": 25.0,
+    "max": 120.0
+   },
+   "grade": {
+    "missing": 0,
+    "n_unique": 3,
+    "min": 1.0,
+    "median": 2.0,
+    "max": 3.0
+   },
+   "nodes": {
+    "missing": 0,
+    "n_unique": 28,
+    "min": 1.0,
+    "median": 3.0,
+    "max": 36.0
+   },
+   "pgr": {
+    "missing": 0,
+    "n_unique": 217,
+    "min": 0.0,
+    "median": 33.0,
+    "max": 1490.0
+   },
+   "er": {
+    "missing": 0,
+    "n_unique": 216,
+    "min": 0.0,
+    "median": 35.0,
+    "max": 1144.0
+   },
+   "hormon": {
+    "missing": 0,
+    "n_unique": 2,
+    "min": 0.0,
+    "median": 0.0,
+    "max": 1.0
+   }
+  },
+  "descriptive_only": true
+ },
+ "DS-17": {
+  "n": 915,
+  "d": 11,
+  "n_pos": 478,
+  "prevalence": 0.5224043715846994,
+  "missing_cells": 41,
+  "rows_with_missing": 41,
+  "rows_removed": {
+   "censored_before_horizon": 14
+  },
+  "excluded_columns": {
+   "id": "id",
+   "study": "hằng số (=1)",
+   "status": "nguồn nhãn",
+   "time": "thời gian theo dõi (leakage)",
+   "etype": "loại bản ghi (nguồn nhãn)"
+  },
+  "target_definition": "y=1: tái phát hoặc tử vong (RFS) ≤ 5 năm; y=0: không biến cố và theo dõi > 5 năm; loại kiểm duyệt trước 5 năm. Mỗi bệnh nhân 2 bản ghi (etype 1 = tái phát, 2 = tử vong) → gộp 1 dòng/bệnh nhân",
+  "nominal": [
+   "rx"
+  ],
+  "ordinal": [
+   "differ",
+   "extent"
+  ],
+  "binary": [
+   "sex",
+   "obstruct",
+   "perfor",
+   "adhere",
+   "surg",
+   "node4"
+  ],
+  "continuous": [
+   "age",
+   "nodes"
+  ],
+  "exact_duplicates_rows_X_y": 13,
+  "duplicate_rows_X_only": 22,
+  "columns": {
+   "rx": {
+    "missing": 0,
+    "n_unique": 3,
+    "min": 0.0,
+    "median": 1.0,
+    "max": 2.0
+   },
+   "sex": {
+    "missing": 0,
+    "n_unique": 2,
+    "min": 0.0,
+    "median": 1.0,
+    "max": 1.0
+   },
+   "age": {
+    "missing": 0,
+    "n_unique": 62,
+    "min": 18.0,
+    "median": 61.0,
+    "max": 85.0
+   },
+   "obstruct": {
+    "missing": 0,
+    "n_unique": 2,
+    "min": 0.0,
+    "median": 0.0,
+    "max": 1.0
+   },
+   "perfor": {
+    "missing": 0,
+    "n_unique": 2,
+    "min": 0.0,
+    "median": 0.0,
+    "max": 1.0
+   },
+   "adhere": {
+    "missing": 0,
+    "n_unique": 2,
+    "min": 0.0,
+    "median": 0.0,
+    "max": 1.0
+   },
+   "nodes": {
+    "missing": 18,
+    "n_unique": 24,
+    "min": 0.0,
+    "median": 2.0,
+    "max": 33.0
+   },
+   "differ": {
+    "missing": 23,
+    "n_unique": 3,
+    "min": 1.0,
+    "median": 2.0,
+    "max": 3.0
+   },
+   "extent": {
+    "missing": 0,
+    "n_unique": 4,
+    "min": 1.0,
+    "median": 3.0,
+    "max": 4.0
+   },
+   "surg": {
+    "missing": 0,
+    "n_unique": 2,
+    "min": 0.0,
+    "median": 0.0,
+    "max": 1.0
+   },
+   "node4": {
+    "missing": 0,
+    "n_unique": 2,
+    "min": 0.0,
+    "median": 0.0,
+    "max": 1.0
+   }
+  },
+  "descriptive_only": false,
+  "univariate_auroc_oriented": {
+   "rx": 0.5749,
+   "sex": 0.5125,
+   "age": 0.5049,
+   "obstruct": 0.511,
+   "perfor": 0.5063,
+   "adhere": 0.5273,
+   "nodes": 0.6501,
+   "differ": 0.5341,
+   "extent": 0.5639,
+   "surg": 0.5361,
+   "node4": 0.6169
+  },
+  "max_univariate_auroc": 0.6501,
+  "n_missing_per_row_auroc": 0.5035
+ },
+ "DS-18": {
+  "n": 7679,
+  "d": 7,
+  "n_pos": 935,
+  "prevalence": 0.12176064591743717,
+  "missing_cells": 1306,
+  "rows_with_missing": 1306,
+  "rows_removed": {
+   "censored_before_horizon": 195
+  },
+  "excluded_columns": {
+   "futime": "thời gian theo dõi (leakage)",
+   "death": "nguồn nhãn",
+   "chapter": "nguyên nhân tử vong (chỉ có khi chết → leakage)",
+   "flc.grp": "nhóm FLC dẫn xuất từ kappa+lambda (dư thừa)"
+  },
+  "target_definition": "y=1: tử vong (death=1) với futime ≤ 5 năm; y=0: futime > 5 năm; loại kiểm duyệt trước 5 năm",
+  "nominal": [],
+  "ordinal": [],
+  "binary": [
+   "sex",
+   "mgus"
+  ],
+  "continuous": [
+   "age",
+   "sample.yr",
+   "kappa",
+   "lambda",
+   "creatinine"
+  ],
+  "exact_duplicates_rows_X_y": 0,
+  "duplicate_rows_X_only": 1,
+  "columns": {
+   "age": {
+    "missing": 0,
+    "n_unique": 51,
+    "min": 50.0,
+    "median": 63.0,
+    "max": 101.0
+   },
+   "sex": {
+    "missing": 0,
+    "n_unique": 2,
+    "min": 0.0,
+    "median": 1.0,
+    "max": 1.0
+   },
+   "sample.yr": {
+    "missing": 0,
+    "n_unique": 9,
+    "min": 1995.0,
+    "median": 1996.0,
+    "max": 2003.0
+   },
+   "kappa": {
+    "missing": 0,
+    "n_unique": 914,
+    "min": 0.01,
+    "median": 1.26,
+    "max": 20.5
+   },
+   "lambda": {
+    "missing": 0,
+    "n_unique": 783,
+    "min": 0.04,
+    "median": 1.51,
+    "max": 26.6
+   },
+   "creatinine": {
+    "missing": 1306,
+    "n_unique": 50,
+    "min": 0.4,
+    "median": 1.0,
+    "max": 10.8
+   },
+   "mgus": {
+    "missing": 0,
+    "n_unique": 2,
+    "min": 0.0,
+    "median": 0.0,
+    "max": 1.0
+   }
+  },
+  "descriptive_only": false,
+  "univariate_auroc_oriented": {
+   "age": 0.7949,
+   "sex": 0.5131,
+   "sample.yr": 0.5123,
+   "kappa": 0.7071,
+   "lambda": 0.7058,
+   "creatinine": 0.6061,
+   "mgus": 0.5054
+  },
+  "max_univariate_auroc": 0.7949,
+  "n_missing_per_row_auroc": 0.5548
+ },
+ "DS-19": {
+  "n": 293,
+  "d": 10,
+  "n_pos": 106,
+  "prevalence": 0.36177474402730375,
+  "missing_cells": 34,
+  "rows_with_missing": 32,
+  "rows_removed": {
+   "exact_duplicate": 1
+  },
+  "excluded_columns": {
+   "slope": "missing 65% > 50% (quy tắc a priori)",
+   "ca": "missing 99% > 50% (quy tắc a priori)",
+   "thal": "missing 90% > 50% (quy tắc a priori)"
+  },
+  "target_definition": "y = 1{num > 0} (hẹp > 50% ít nhất một mạch vành trên angiography; cùng định nghĩa DS-08)",
+  "nominal": [
+   "cp",
+   "restecg"
+  ],
+  "ordinal": [],
+  "binary": [
+   "sex",
+   "fbs",
+   "exang"
+  ],
+  "continuous": [
+   "age",
+   "trestbps",
+   "chol",
+   "thalach",
+   "oldpeak"
+  ],
+  "exact_duplicates_rows_X_y": 0,
+  "duplicate_rows_X_only": 0,
+  "columns": {
+   "age": {
+    "missing": 0,
+    "n_unique": 38,
+    "min": 28.0,
+    "median": 49.0,
+    "max": 66.0
+   },
+   "sex": {
+    "missing": 0,
+    "n_unique": 2,
+    "min": 0.0,
+    "median": 1.0,
+    "max": 1.0
+   },
+   "cp": {
+    "missing": 0,
+    "n_unique": 4,
+    "min": 0.0,
+    "median": 2.0,
+    "max": 3.0
+   },
+   "trestbps": {
+    "missing": 1,
+    "n_unique": 31,
+    "min": 92.0,
+    "median": 130.0,
+    "max": 200.0
+   },
+   "chol": {
+    "missing": 22,
+    "n_unique": 153,
+    "min": 85.0,
+    "median": 243.0,
+    "max": 603.0
+   },
+   "fbs": {
+    "missing": 8,
+    "n_unique": 2,
+    "min": 0.0,
+    "median": 0.0,
+    "max": 1.0
+   },
+   "restecg": {
+    "missing": 1,
+    "n_unique": 3,
+    "min": 0.0,
+    "median": 0.0,
+    "max": 2.0
+   },
+   "thalach": {
+    "missing": 1,
+    "n_unique": 71,
+    "min": 82.0,
+    "median": 140.0,
+    "max": 190.0
+   },
+   "exang": {
+    "missing": 1,
+    "n_unique": 2,
+    "min": 0.0,
+    "median": 0.0,
+    "max": 1.0
+   },
+   "oldpeak": {
+    "missing": 0,
+    "n_unique": 10,
+    "min": 0.0,
+    "median": 0.0,
+    "max": 5.0
+   }
+  },
+  "descriptive_only": false,
+  "univariate_auroc_oriented": {
+   "age": 0.587,
+   "sex": 0.6252,
+   "cp": 0.792,
+   "trestbps": 0.5839,
+   "chol": 0.6053,
+   "fbs": 0.5432,
+   "restecg": 0.5079,
+   "thalach": 0.6912,
+   "exang": 0.7791,
+   "oldpeak": 0.7884
+  },
+  "max_univariate_auroc": 0.792,
+  "n_missing_per_row_auroc": 0.5266
+ },
+ "DS-20": {
+  "n": 2837,
+  "d": 10,
+  "n_pos": 1266,
+  "prevalence": 0.4462460345435319,
+  "missing_cells": 0,
+  "rows_with_missing": 0,
+  "rows_removed": {
+   "censored_before_horizon": 145
+  },
+  "excluded_columns": {
+   "pid": "id",
+   "rtime": "thời gian (leakage)",
+   "recur": "nguồn nhãn",
+   "dtime": "thời gian (leakage)",
+   "death": "nguồn nhãn"
+  },
+  "target_definition": "y=1: tái phát hoặc tử vong ≤ 5 năm (định nghĩa RFS 'bảo thủ' của tài liệu survival: 43 ca chết sau khi đã kiểm duyệt tái phát được coi là kiểm duyệt tại rtime); y=0: theo dõi > 5 năm; loại kiểm duyệt trước 5 năm",
+  "nominal": [],
+  "ordinal": [
+   "size",
+   "grade"
+  ],
+  "binary": [
+   "meno",
+   "hormon",
+   "chemo"
+  ],
+  "continuous": [
+   "year",
+   "age",
+   "nodes",
+   "pgr",
+   "er"
+  ],
+  "exact_duplicates_rows_X_y": 6,
+  "duplicate_rows_X_only": 6,
+  "columns": {
+   "year": {
+    "missing": 0,
+    "n_unique": 16,
+    "min": 1978.0,
+    "median": 1988.0,
+    "max": 1993.0
+   },
+   "age": {
+    "missing": 0,
+    "n_unique": 66,
+    "min": 24.0,
+    "median": 54.0,
+    "max": 90.0
+   },
+   "meno": {
+    "missing": 0,
+    "n_unique": 2,
+    "min": 0.0,
+    "median": 1.0,
+    "max": 1.0
+   },
+   "size": {
+    "missing": 0,
+    "n_unique": 3,
+    "min": 0.0,
+    "median": 1.0,
+    "max": 2.0
+   },
+   "grade": {
+    "missing": 0,
+    "n_unique": 2,
+    "min": 2.0,
+    "median": 3.0,
+    "max": 3.0
+   },
+   "nodes": {
+    "missing": 0,
+    "n_unique": 28,
+    "min": 0.0,
+    "median": 1.0,
+    "max": 34.0
+   },
+   "pgr": {
+    "missing": 0,
+    "n_unique": 600,
+    "min": 0.0,
+    "median": 42.0,
+    "max": 5004.0
+   },
+   "er": {
+    "missing": 0,
+    "n_unique": 630,
+    "min": 0.0,
+    "median": 60.0,
+    "max": 3275.0
+   },
+   "hormon": {
+    "missing": 0,
+    "n_unique": 2,
+    "min": 0.0,
+    "median": 0.0,
+    "max": 1.0
+   },
+   "chemo": {
+    "missing": 0,
+    "n_unique": 2,
+    "min": 0.0,
+    "median": 0.0,
+    "max": 1.0
+   }
+  },
+  "descriptive_only": true
+ },
+ "DS-16_crosscheck_THdata": {
+  "n_survival_gbsg": 686,
+  "n_THdata_GBSG2": 686,
+  "numeric_columns_identical_after_sort": true,
+  "meno_marginal_identical": true
+ }
+}

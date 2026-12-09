@@ -8,6 +8,10 @@ Mỗi thư mục nhận:
 
 Chạy lại an toàn: file đã có thì không ghi đè (idempotent; SOURCE.md đã có cũng giữ nguyên ngày tải gốc).
 Lưu ý: metadata API (uci_api_metadata.json) có thể thay đổi phía nguồn theo thời gian; bản lưu là bản ngày tải.
+Bổ sung (REPUTABLE_DATASET_REVIEW, 2026-12-09): DS-16..DS-20 lấy từ gói CRAN có phiên bản cố định
+(`survival` 3.8-13, `TH.data` 1.1-5). Tarball CRAN được kiểm md5 (theo CRAN PACKAGES ngày tải) nhưng KHÔNG lưu
+vào repo (8 MB); chỉ lưu các thành viên cần thiết (data/*.rda, man/*.Rd, DESCRIPTION) nguyên byte + một CSV
+chuyển định dạng xác định (rda → csv, cần gói `rdata`, chỉ dùng ở bước tải) mà loader đọc (loader không cần `rdata`).
 Usage:  .venv/bin/python datasets/download_external.py [DS-ID ...]
 """
 from __future__ import annotations
@@ -36,12 +40,53 @@ UCI = {  # DS-ID: (folder, uci_id)
     "DS-10": ("DS-10_WDBC", 17),
     "DS-14": ("DS-14_HeartFailure", 519),
     "DS-15": ("DS-15_DiabeticRetinopathy", 329),
+    "DS-19": ("DS-19_HeartDisease_Hungarian", 45),  # cùng zip UCI 45 với DS-08; loader dùng processed.hungarian.data
 }
 OPENML = {  # DS-ID: (folder, openml_id)
     "DS-09": ("DS-09_Pima_OpenML37", 37),
     "DS-11": ("DS-11_Haberman_OpenML43", 43),
     "DS-12": ("DS-12_VertebralColumn_OpenML1524", 1524),
     "DS-13": ("DS-13_ThoracicSurgery_OpenML4329", 4329),
+}
+
+
+# DS-ID: (folder, [(pkg, version, md5_tarball, [members trong tarball])], {csv_out: (rda member, R object)}, meta)
+CRAN_PKGS = {
+    "survival": ("3.8-13", "f6593695c00b6ee6f23190fff95691f2"),
+    "TH.data": ("1.1-5", "399d57a67a697c40c74a86db3678ae8a"),
+}
+CRAN = {
+    "DS-16": ("DS-16_GBSG2",
+              {"survival": ["data/cancer.rda", "man/gbsg.Rd", "DESCRIPTION"],
+               "TH.data": ["data/GBSG2.rda", "man/GBSG2.Rd", "DESCRIPTION"]},
+              {"gbsg.csv": ("survival_cancer.rda", "gbsg"), "GBSG2_THdata.csv": ("TH.data_GBSG2.rda", "GBSG2")},
+              {"title": "German Breast Cancer Study Group 2 (GBSG2) — 686 bệnh nhân hoàn chỉnh",
+               "citation": "Schumacher M, Bastert G, Bojar H, et al. Randomized 2x2 trial evaluating hormonal treatment and the "
+                           "duration of chemotherapy in node-positive breast cancer patients. J Clin Oncol 1994;12(10):2086-2093. "
+                           "doi:10.1200/JCO.1994.12.10.2086; Sauerbrei W, Royston P. JRSS A 1999;162(1):71-94. "
+                           "doi:10.1111/1467-985X.00122; Royston P, Altman DG. BMC Med Res Methodol 2013;13:33. doi:10.1186/1471-2288-13-33"}),
+    "DS-17": ("DS-17_Colon_NCCTG",
+              {"survival": ["data/cancer.rda", "man/colon.Rd", "DESCRIPTION"]},
+              {"colon.csv": ("survival_cancer.rda", "colon")},
+              {"title": "Colon cancer adjuvant chemotherapy trial (NCCTG/Intergroup 0035; levamisole ± 5-FU), stage B/C",
+               "citation": "Moertel CG, Fleming TR, Macdonald JS, et al. Levamisole and fluorouracil for adjuvant therapy of resected "
+                           "colon carcinoma. N Engl J Med 1990;322(6):352-358. doi:10.1056/NEJM199002083220602; Laurie JA et al. "
+                           "J Clin Oncol 1989;7(10):1447-1456. doi:10.1200/JCO.1989.7.10.1447; Moertel CG et al. Ann Intern Med "
+                           "1995;122(5):321-326. doi:10.7326/0003-4819-122-5-199503010-00001"}),
+    "DS-18": ("DS-18_FLChain_Olmsted",
+              {"survival": ["data/flchain.rda", "man/flchain.Rd", "DESCRIPTION"]},
+              {"flchain.csv": ("survival_flchain.rda", "flchain")},
+              {"title": "Serum free light chain & mortality, Olmsted County (50% stratified sample, n=7874)",
+               "citation": "Dispenzieri A, Katzmann JA, Kyle RA, et al. Use of nonclonal serum immunoglobulin free light chains to "
+                           "predict overall survival in the general population. Mayo Clin Proc 2012;87(6):517-523. "
+                           "doi:10.1016/j.mayocp.2012.03.009; Kyle RA et al. N Engl J Med 2006;354:1362-1369. doi:10.1056/NEJMoa054494"}),
+    "DS-20": ("DS-20_Rotterdam",
+              {"survival": ["data/cancer.rda", "man/rotterdam.Rd", "DESCRIPTION"]},
+              {"rotterdam.csv": ("survival_cancer.rda", "rotterdam")},
+              {"title": "Rotterdam tumour bank primary breast cancer (n=2982) — RESERVE, không dùng để tuning",
+               "citation": "Foekens JA, Peters HA, Look MP, et al. The urokinase system of plasminogen activation and prognosis in "
+                           "2780 breast cancer patients. Cancer Res 2000;60(3):636-643. PMID 10676647; Royston P, Altman DG. "
+                           "BMC Med Res Methodol 2013;13:33. doi:10.1186/1471-2288-13-33"}),
 }
 
 
@@ -161,8 +206,87 @@ Mô tả đầy đủ (gồm nguồn gốc và trích dẫn yêu cầu bởi ng�
     print(ds, folder_name, "OK", [f["file"] for f in files], d.get("licence"), "md5_ok", md5_ok)
 
 
+def _rda_to_csv(raw: bytes, obj: str) -> bytes:
+    """Chuyển một data.frame R trong .rda → CSV (xác định). Factor → nhãn chuỗi; NA → ô trống."""
+    import io as _io
+
+    import rdata  # chỉ cần ở bước tải (VIRTUAL_ENV=.venv uv pip install rdata==1.1.0)
+    import pandas as pd
+    import tempfile
+    with tempfile.NamedTemporaryFile(suffix=".rda") as tf:
+        tf.write(raw)
+        tf.flush()
+        df = rdata.read_rda(tf.name)[obj]
+    out = pd.DataFrame({c: (df[c].astype(object) if isinstance(df[c].dtype, pd.CategoricalDtype) else df[c]) for c in df.columns})
+    buf = _io.StringIO()
+    out.to_csv(buf, index=False, na_rep="", lineterminator="\n")
+    return buf.getvalue().encode()
+
+
+def cran(ds: str, folder_name: str, members: dict, csvs: dict, info: dict, today: str):
+    import tarfile
+    import io as _io
+    folder = EXT / folder_name
+    folder.mkdir(parents=True, exist_ok=True)
+    files: list = []
+    tar_rows = []
+    for pkg, mems in members.items():
+        ver, md5_expected = CRAN_PKGS[pkg]
+        urls = [f"https://cran.r-project.org/src/contrib/{pkg}_{ver}.tar.gz",
+                f"https://cran.r-project.org/src/contrib/Archive/{pkg}/{pkg}_{ver}.tar.gz"]
+        blob, used = None, None
+        for u in urls:  # bản hiện hành chuyển vào Archive/ khi CRAN có phiên bản mới
+            try:
+                blob, used = get(u), u
+                break
+            except Exception:
+                continue
+        if blob is None:
+            raise RuntimeError(f"cannot fetch {pkg} {ver}")
+        md5 = hashlib.md5(blob).hexdigest()
+        if md5 != md5_expected:
+            raise RuntimeError(f"{pkg}_{ver}.tar.gz md5 {md5} != CRAN {md5_expected}")
+        tar_rows.append(f"| `{pkg}_{ver}.tar.gz` | {used} | {len(blob)} | md5 `{md5}` (= CRAN PACKAGES) ; sha256 `{hashlib.sha256(blob).hexdigest()}` |")
+        with tarfile.open(fileobj=_io.BytesIO(blob), mode="r:gz") as tf:  # đọc thành viên vào bộ nhớ, không giải nén ra đĩa
+            for m in mems:
+                data = tf.extractfile(f"{pkg}/{m}").read()
+                save(folder, f"{pkg}_{m.rsplit('/', 1)[-1]}", data, files, f"{used}#{pkg}/{m}")
+    for out, (rda_file, obj) in csvs.items():
+        save(folder, out, _rda_to_csv((folder / rda_file).read_bytes(), obj), files,
+             f"chuyển định dạng xác định từ `{rda_file}` (object `{obj}`) bằng rdata==1.1.0")
+    write_sums(folder, files)
+    lic = {pkg: next((l.split(":", 1)[1].strip() for l in (folder / f"{pkg}_DESCRIPTION").read_text().splitlines()
+                      if l.startswith("License:")), "?") for pkg in members}
+    src = f"""# SOURCE — {ds} {info['title']}
+
+> Sinh tự động bởi `datasets/download_external.py` (hàm `cran`). Không sửa file dữ liệu trong thư mục này.
+> Đánh giá độ tin cậy + định nghĩa nhãn: `datasets/REPUTABLE_DATASET_REVIEW.md`.
+
+| Trường | Giá trị |
+|---|---|
+| Nguồn | CRAN: {', '.join(f'`{p}` {CRAN_PKGS[p][0]}' for p in members)} (phân phối có phiên bản, md5 tarball khớp CRAN PACKAGES) |
+| Ngày tải | {today} |
+| License (trường `License` trong DESCRIPTION) | {'; '.join(f'{p}: {l}' for p, l in lic.items())} |
+| Trích dẫn nghiên cứu gốc (đã xác minh Crossref/PubMed 2026-12-09) | {info['citation']} |
+| Mô tả / biến | file `*.Rd` trong thư mục này (tài liệu gói, nguyên văn) |
+| File loader đọc | CSV chuyển định dạng (xem bảng); `.rda` là bản gốc byte-đúng từ tarball |
+
+## Tarball CRAN (không lưu trong repo)
+| Tarball | URL | bytes | checksum |
+|---|---|---|---|
+""" + "\n".join(tar_rows) + """
+
+## File đã lưu
+| File | Nguồn | bytes | sha256 |
+|---|---|---|---|
+""" + "\n".join(f"| `{f['file']}` | {f['url']} | {f['bytes']} | `{f['sha256']}` |" for f in files) + "\n"
+    if not (folder / "SOURCE.md").exists():
+        (folder / "SOURCE.md").write_text(src)
+    print(ds, folder_name, "OK", [f["file"] for f in files], lic)
+
+
 if __name__ == "__main__":
-    want = set(sys.argv[1:]) or set(UCI) | set(OPENML)
+    want = set(sys.argv[1:]) or set(UCI) | set(OPENML) | set(CRAN)
     today = dt.date.today().isoformat()
     for ds in sorted(want):
         try:
@@ -170,5 +294,7 @@ if __name__ == "__main__":
                 uci(ds, *UCI[ds], today)
             elif ds in OPENML:
                 openml(ds, *OPENML[ds], today)
+            elif ds in CRAN:
+                cran(ds, *CRAN[ds], today)
         except Exception as e:  # report and continue; a failed dataset is recorded as not acquired
             print(ds, "FAILED", repr(e))

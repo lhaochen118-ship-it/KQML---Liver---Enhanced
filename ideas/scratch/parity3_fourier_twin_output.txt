@@ -1,0 +1,24 @@
+{"family": "parity3", "n": 200, "seed": 0, "K": 1, "cols": [4, 5, 7], "n_feat": 26, "C": 10, "test_auroc": 0.9223119490714992}
+{"family": "parity3", "n": 200, "seed": 1, "K": 1, "cols": [0, 6, 7], "n_feat": 26, "C": 30, "test_auroc": 0.9310516914309704}
+{"family": "parity3", "n": 200, "seed": 2, "K": 1, "cols": [0, 4, 7], "n_feat": 26, "C": 1, "test_auroc": 0.9123513924264655}
+{"family": "parity3", "n": 200, "seed": 3, "K": 1, "cols": [2, 3, 7], "n_feat": 26, "C": 1, "test_auroc": 0.9160853191628597}
+{"family": "parity3", "n": 200, "seed": 4, "K": 1, "cols": [0, 5, 7], "n_feat": 26, "C": 1, "test_auroc": 0.889529689792944}
+{"family": "parity3", "n": 200, "seed": 0, "K": 2, "cols": [4, 5, 7], "n_feat": 124, "C": 0.1, "test_auroc": 0.9150369519724391}
+{"family": "parity3", "n": 200, "seed": 1, "K": 2, "cols": [0, 6, 7], "n_feat": 124, "C": 3, "test_auroc": 0.9173185750199684}
+{"family": "parity3", "n": 200, "seed": 2, "K": 2, "cols": [0, 4, 7], "n_feat": 124, "C": 0.03, "test_auroc": 0.9147013502530724}
+{"family": "parity3", "n": 200, "seed": 3, "K": 2, "cols": [2, 3, 7], "n_feat": 124, "C": 0.1, "test_auroc": 0.9235590899250896}
+{"family": "parity3", "n": 200, "seed": 4, "K": 2, "cols": [0, 5, 7], "n_feat": 124, "C": 0.01, "test_auroc": 0.8982016237854371}
+{"family": "parity3", "n": 1000, "seed": 0, "K": 1, "cols": [4, 5, 7], "n_feat": 26, "C": 30, "test_auroc": 0.9435100172455877}
+{"family": "parity3", "n": 1000, "seed": 1, "K": 1, "cols": [0, 6, 7], "n_feat": 26, "C": 3, "test_auroc": 0.9470995811743503}
+{"family": "parity3", "n": 1000, "seed": 2, "K": 1, "cols": [0, 4, 7], "n_feat": 26, "C": 0.3, "test_auroc": 0.942099965992298}
+{"family": "parity3", "n": 1000, "seed": 3, "K": 1, "cols": [2, 3, 7], "n_feat": 26, "C": 30, "test_auroc": 0.9479728850809546}
+{"family": "parity3", "n": 1000, "seed": 4, "K": 1, "cols": [0, 5, 7], "n_feat": 26, "C": 1, "test_auroc": 0.9423283986756639}
+{"family": "parity3", "n": 1000, "seed": 0, "K": 2, "cols": [4, 5, 7], "n_feat": 124, "C": 0.01, "test_auroc": 0.9442638614911231}
+{"family": "parity3", "n": 1000, "seed": 1, "K": 2, "cols": [0, 6, 7], "n_feat": 124, "C": 0.1, "test_auroc": 0.9478069574723003}
+{"family": "parity3", "n": 1000, "seed": 2, "K": 2, "cols": [0, 4, 7], "n_feat": 124, "C": 0.03, "test_auroc": 0.945795501632818}
+{"family": "parity3", "n": 1000, "seed": 3, "K": 2, "cols": [2, 3, 7], "n_feat": 124, "C": 1, "test_auroc": 0.9462922426608295}
+{"family": "parity3", "n": 1000, "seed": 4, "K": 2, "cols": [0, 5, 7], "n_feat": 124, "C": 0.03, "test_auroc": 0.9463420183884362}
+parity3 n=200 K=1: mean AUROC 0.914 (min 0.890, max 0.931)
+parity3 n=200 K=2: mean AUROC 0.914 (min 0.898, max 0.924)
+parity3 n=1000 K=1: mean AUROC 0.945 (min 0.942, max 0.948)
+parity3 n=1000 K=2: mean AUROC 0.946 (min 0.944, max 0.948)

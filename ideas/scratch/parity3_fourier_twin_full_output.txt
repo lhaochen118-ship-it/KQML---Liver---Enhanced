@@ -1,0 +1,2 @@
+{"n": 200, "K": 1, "variant": "mains_all+tensor_hyperedge", "test_auroc": [0.9041, 0.9113, 0.8862, 0.8876, 0.8629], "mean": 0.8904}
+{"n": 1000, "K": 1, "variant": "mains_all+tensor_hyperedge", "test_auroc": [0.9398, 0.9437, 0.9385, 0.9367, 0.9355], "mean": 0.9388}

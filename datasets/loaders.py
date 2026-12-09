@@ -1,4 +1,4 @@
-"""P4.1 — loader thống nhất cho các dataset đã audit (DS-01..DS-15).
+"""P4.1 — loader thống nhất cho các dataset đã audit (DS-01..DS-15; bổ sung DS-16..DS-20, REPUTABLE_DATASET_REVIEW).
 
     from datasets.loaders import load, DATASETS
     X, y, meta = load("DS-02")
@@ -469,6 +469,179 @@ def _diabetic_retinopathy():
     return _finish(df, "y", meta)
 
 
+# ----------------------------------------------------------------------------- DS-16..DS-20 (REPUTABLE_DATASET_REVIEW)
+# Nguồn: gói CRAN có phiên bản (survival 3.8-13, TH.data 1.1-5) → CSV chuyển định dạng xác định (download_external.cran).
+# Quy tắc mốc thời gian (a priori, chỉ dựa trên phân bố kiểm duyệt, KHÔNG dựa trên feature/hiệu năng):
+#   mốc mặc định 5 năm; nếu > 20% bệnh nhân bị kiểm duyệt trước mốc → mốc = số năm nguyên lớn nhất có ≤ 20% bị loại.
+#   y=1: biến cố ≤ mốc; y=0: theo dõi > mốc (không biến cố trước mốc); loại: kiểm duyệt trước mốc (như DS-04/DS-14).
+# Vùng: DS-16 (ứng viên confirmatory) và DS-20 (reserve) — CHỈ thống kê mô tả cho tới khi vùng được pre-register.
+YEAR = 365.25
+CRAN_LIC = "theo trường License của gói CRAN (xem SOURCE.md)"
+
+
+def _horizon_label(time: pd.Series, event: pd.Series, horizon_days: float):
+    pos = (event == 1) & (time <= horizon_days)
+    neg = time > horizon_days
+    return pos, neg
+
+
+def _gbsg2():
+    folder = "DS-16_GBSG2"
+    raw, h = _file_bytes(folder, "gbsg.csv")
+    df = pd.read_csv(io.BytesIO(raw))
+    meta = _base("DS-16", "GBSG2 (German Breast Cancer Study Group 2; RFS 3 năm)", "breast (prognosis)", folder,
+                 "gbsg.csv (từ survival_cancer.rda, object gbsg; survival 3.8-13)", "survival: LGPL (>= 2); TH.data: GPL-3 " + CRAN_LIC,
+                 "Schumacher et al. 1994 J Clin Oncol 12:2086-2093 doi:10.1200/JCO.1994.12.10.2086; Sauerbrei & Royston 1999 "
+                 "JRSS A 162:71-94; Royston & Altman 2013 BMC Med Res Methodol 13:33",
+                 "y=1: tái phát hoặc tử vong (status=1) với rfstime ≤ 3 năm; y=0: rfstime > 3 năm; loại kiểm duyệt trước 3 năm. "
+                 "Mốc 3 năm theo quy tắc kiểm duyệt (5 năm loại 40.8% > 20%)")
+    meta["sha256"] = h
+    meta["zone_note"] = "ứng viên CONFIRMATORY — chỉ thống kê mô tả; không fit mô hình / AUROC / liên hệ feature–nhãn"
+    T = 3 * YEAR
+    pos, neg = _horizon_label(df["rfstime"], df["status"], T)
+    meta["rows_removed"]["censored_before_horizon"] = int((~(pos | neg)).sum())
+    df = df[pos | neg].copy()
+    df["y"] = ((df["status"] == 1) & (df["rfstime"] <= T)).astype(int)
+    meta["excluded_columns"] = {"pid": "id", "rfstime": "thời gian theo dõi (leakage)", "status": "nguồn nhãn"}
+    df = df.drop(columns=["pid", "rfstime", "status"])
+    df = _num(df, [c for c in df.columns if c != "y"])
+    meta["ordinal"] = ["grade"]
+    meta["notes"] = ["chỉ bệnh nhân hạch dương (nodes ≥ 1); 686/720 bệnh nhân có dữ liệu đủ (theo tài liệu gói)",
+                     "giống hệt TH.data::GBSG2 (kiểm tra giá trị, xem REPUTABLE_DATASET_REVIEW)",
+                     "hormon là nhánh ngẫu nhiên hoá (RCT 2x2; nhánh thời lượng hoá trị không có trong dữ liệu)"]
+    meta["exact_duplicates_found"] = int(df.duplicated().sum())  # pid duy nhất → không dedup
+    return _finish(df, "y", meta)
+
+
+def _colon():
+    folder = "DS-17_Colon_NCCTG"
+    raw, h = _file_bytes(folder, "colon.csv")
+    long = pd.read_csv(io.BytesIO(raw))
+    meta = _base("DS-17", "Colon cancer adjuvant trial (NCCTG/Intergroup; RFS 5 năm)", "colon (prognosis)", folder,
+                 "colon.csv (từ survival_cancer.rda, object colon; survival 3.8-13)", "survival: LGPL (>= 2) " + CRAN_LIC,
+                 "Moertel et al. 1990 N Engl J Med 322:352-358 doi:10.1056/NEJM199002083220602; Laurie et al. 1989 J Clin Oncol "
+                 "7:1447-1456; Moertel et al. 1995 Ann Intern Med 122:321-326",
+                 "y=1: tái phát hoặc tử vong (RFS) ≤ 5 năm; y=0: không biến cố và theo dõi > 5 năm; loại kiểm duyệt trước 5 năm. "
+                 "Mỗi bệnh nhân 2 bản ghi (etype 1 = tái phát, 2 = tử vong) → gộp 1 dòng/bệnh nhân")
+    meta["sha256"] = h
+    rec = long[long["etype"] == 1].set_index("id").sort_index()
+    dth = long[long["etype"] == 2].set_index("id").sort_index()
+    assert rec.index.equals(dth.index) and (rec["time"] <= dth["time"]).all()
+    event = ((rec["status"] == 1) | (dth["status"] == 1)).astype(int)
+    time = pd.Series(np.where(rec["status"] == 1, rec["time"], dth["time"]), index=rec.index)
+    T = 5 * YEAR
+    pos, neg = _horizon_label(time, event, T)
+    meta["rows_removed"]["censored_before_horizon"] = int((~(pos | neg)).sum())
+    df = rec[pos | neg].copy()
+    df["y"] = pos[pos | neg].astype(int)
+    meta["excluded_columns"] = {"id": "id", "study": "hằng số (=1)", "status": "nguồn nhãn", "time": "thời gian theo dõi (leakage)",
+                                "etype": "loại bản ghi (nguồn nhãn)"}
+    df = df.drop(columns=["study", "status", "time", "etype"]).reset_index(drop=True)
+    levels = ["Obs", "Lev", "Lev+5FU"]
+    df["rx"] = df["rx"].map({v: float(i) for i, v in enumerate(levels)})
+    df = _num(df, [c for c in df.columns if c != "y"])
+    meta["nominal"] = ["rx"]
+    meta["nominal_levels"] = {"rx": dict(enumerate(levels))}
+    meta["ordinal"] = ["differ", "extent"]
+    meta["cleaning"] = ["gộp 2 bản ghi/bệnh nhân: RFS = tái phát nếu có, ngược lại thời điểm tử vong/kiểm duyệt",
+                        "rx → mã nominal 0..2 (Obs, Lev, Lev+5FU)"]
+    meta["notes"] = ["node4 không khớp nodes>4 ở 12 bệnh nhân (đã biết, tài liệu gói không sửa) — giữ cả hai, không sửa",
+                     "rx là nhánh ngẫu nhiên hoá; id duy nhất → dòng trùng feature là bệnh nhân khác → không dedup"]
+    meta["exact_duplicates_found"] = int(df.duplicated().sum())
+    return _finish(df, "y", meta)
+
+
+def _flchain():
+    folder = "DS-18_FLChain_Olmsted"
+    raw, h = _file_bytes(folder, "flchain.csv")
+    df = pd.read_csv(io.BytesIO(raw))
+    meta = _base("DS-18", "Serum free light chain cohort, Olmsted County (tử vong 5 năm)", "population (mortality)", folder,
+                 "flchain.csv (từ survival_flchain.rda; survival 3.8-13)", "survival: LGPL (>= 2) " + CRAN_LIC,
+                 "Dispenzieri et al. 2012 Mayo Clin Proc 87:517-523 doi:10.1016/j.mayocp.2012.03.009; Kyle et al. 2006 N Engl J Med 354:1362-1369",
+                 "y=1: tử vong (death=1) với futime ≤ 5 năm; y=0: futime > 5 năm; loại kiểm duyệt trước 5 năm")
+    meta["sha256"] = h
+    T = 5 * YEAR
+    pos, neg = _horizon_label(df["futime"], df["death"], T)
+    meta["rows_removed"]["censored_before_horizon"] = int((~(pos | neg)).sum())
+    df = df[pos | neg].copy()
+    df["y"] = ((df["death"] == 1) & (df["futime"] <= T)).astype(int)
+    meta["excluded_columns"] = {"futime": "thời gian theo dõi (leakage)", "death": "nguồn nhãn",
+                                "chapter": "nguyên nhân tử vong (chỉ có khi chết → leakage)",
+                                "flc.grp": "nhóm FLC dẫn xuất từ kappa+lambda (dư thừa)"}
+    df = df.drop(columns=["futime", "death", "chapter", "flc.grp"])
+    df["sex"] = _yn(df["sex"], "F", "M")
+    df = _num(df, [c for c in df.columns if c != "y"])
+    meta["cleaning"] = ["sex F→1 M→0"]
+    meta["missing_informative"] = ["creatinine (~17% missing; cơ chế chưa rõ)"]
+    meta["notes"] = ["mẫu ngẫu nhiên phân tầng tuổi/giới 1/2 của nghiên cứu gốc (tài liệu gói)",
+                     "3 người có futime=0 (lấy mẫu ngày tử vong) → y=1, giữ nguyên",
+                     "n lớn (~7.7k): thí nghiệm lượng tử có thể cần subsample phân tầng khai báo trước"]
+    df = _dedup(df, meta, apply=True)
+    return _finish(df, "y", meta)
+
+
+HUNG_COLS = ["age", "sex", "cp", "trestbps", "chol", "fbs", "restecg", "thalach", "exang", "oldpeak", "slope", "ca", "thal", "num"]
+
+
+def _hungarian():
+    folder = "DS-19_HeartDisease_Hungarian"
+    raw, h = _zip_bytes(folder, "heart_disease.zip", "processed.hungarian.data")
+    df = pd.read_csv(io.BytesIO(raw), header=None, names=HUNG_COLS, na_values="?")
+    meta = _base("DS-19", "Heart Disease (Hungarian Institute of Cardiology, processed 14 attr.)", "heart", folder,
+                 "heart_disease.zip:processed.hungarian.data", UCI_CC,
+                 "Heart Disease. UCI doi:10.24432/C52P4X; Detrano et al. 1989 Am J Cardiol 64:304-310 doi:10.1016/0002-9149(89)90524-9",
+                 "y = 1{num > 0} (hẹp > 50% ít nhất một mạch vành trên angiography; cùng định nghĩa DS-08)")
+    meta["sha256"] = h
+    df["y"] = (df.pop("num") > 0).astype(int)
+    drop = {c: f"missing {df[c].isna().mean():.0%} > 50% (quy tắc a priori)" for c in ["slope", "ca", "thal"]}
+    assert all(df[c].isna().mean() > 0.5 for c in drop)
+    meta["excluded_columns"] = drop
+    df = df.drop(columns=list(drop))
+    levels = {"cp": [1, 2, 3, 4], "restecg": [0, 1, 2]}
+    for c, lv in levels.items():
+        df[c] = df[c].map({v: float(i) for i, v in enumerate(lv)})
+    df = _num(df, [c for c in df.columns if c != "y"])
+    meta["nominal"] = list(levels)
+    meta["nominal_levels"] = {c: {i: v for i, v in enumerate(lv)} for c, lv in levels.items()}
+    meta["cleaning"] = ["'?' → NaN", "loại slope/ca/thal (missing 65%/99%/90%)", "cp/restecg → mã 0..k-1 (nominal)"]
+    meta["notes"] = ["cùng nghiên cứu Detrano 1989 với DS-08 nhưng bệnh viện/quần thể khác (Budapest)"]
+    df = _dedup(df, meta, apply=True)
+    return _finish(df, "y", meta)
+
+
+def _rotterdam():
+    folder = "DS-20_Rotterdam"
+    raw, h = _file_bytes(folder, "rotterdam.csv")
+    df = pd.read_csv(io.BytesIO(raw))
+    meta = _base("DS-20", "Rotterdam tumour bank breast cancer (RFS 5 năm) — RESERVE", "breast (prognosis)", folder,
+                 "rotterdam.csv (từ survival_cancer.rda, object rotterdam; survival 3.8-13)", "survival: LGPL (>= 2) " + CRAN_LIC,
+                 "Foekens et al. 2000 Cancer Res 60:636-643 (PMID 10676647); Royston & Altman 2013 BMC Med Res Methodol 13:33",
+                 "y=1: tái phát hoặc tử vong ≤ 5 năm (định nghĩa RFS 'bảo thủ' của tài liệu survival: 43 ca chết sau khi đã "
+                 "kiểm duyệt tái phát được coi là kiểm duyệt tại rtime); y=0: theo dõi > 5 năm; loại kiểm duyệt trước 5 năm")
+    meta["sha256"] = h
+    meta["zone_note"] = "RESERVE (cặp phát triển của GBSG2) — chỉ thống kê mô tả; không dùng cho tuning/claim khi chưa quyết định"
+    ignore = (df["recur"] == 0) & (df["death"] == 1) & (df["rtime"] < df["dtime"])
+    event = pd.Series(np.where((df["recur"] == 1) | ignore, df["recur"], df["death"]), index=df.index).astype(int)
+    time = pd.Series(np.where((df["recur"] == 1) | ignore, df["rtime"], df["dtime"]), index=df.index)
+    T = 5 * YEAR
+    pos, neg = _horizon_label(time, event, T)
+    meta["rows_removed"]["censored_before_horizon"] = int((~(pos | neg)).sum())
+    df = df[pos | neg].copy()
+    df["y"] = pos[pos | neg].astype(int)
+    meta["excluded_columns"] = {"pid": "id", "rtime": "thời gian (leakage)", "recur": "nguồn nhãn", "dtime": "thời gian (leakage)",
+                                "death": "nguồn nhãn"}
+    df = df.drop(columns=["pid", "rtime", "recur", "dtime", "death"])
+    df["size"] = df["size"].map({"<=20": 0.0, "20-50": 1.0, ">50": 2.0})
+    df = _num(df, [c for c in df.columns if c != "y"])
+    meta["ordinal"] = ["size", "grade"]
+    meta["cleaning"] = ["size <=20→0, 20-50→1, >50→2 (ordinal)"]
+    meta["notes"] = ["43 bệnh nhân chết sau thời điểm kiểm duyệt tái phát (tài liệu survival) → định nghĩa bảo thủ",
+                     "hormon/chemo là điều trị bổ trợ (không ngẫu nhiên hoá) — có thể phản ánh tiên lượng do bác sĩ đánh giá",
+                     "khác GBSG2: gồm cả hạch âm (nodes=0), grade chỉ 2/3; pid duy nhất → không dedup"]
+    meta["exact_duplicates_found"] = int(df.duplicated().sum())
+    return _finish(df, "y", meta)
+
+
 DATASETS = {
     "DS-01": lambda: _ilpd(True),
     "DS-01-keep18": lambda: _ilpd(False),
@@ -485,7 +658,14 @@ DATASETS = {
     "DS-13": _thoracic,
     "DS-14": _heart_failure,
     "DS-15": _diabetic_retinopathy,
+    "DS-16": _gbsg2,
+    "DS-17": _colon,
+    "DS-18": _flchain,
+    "DS-19": _hungarian,
+    "DS-20": _rotterdam,
 }
+# Vùng được bảo vệ (chỉ thống kê mô tả cho tới khi pre-register): xem REPUTABLE_DATASET_REVIEW.md
+DESCRIPTIVE_ONLY = {"DS-16", "DS-20"}
 
 
 def load(ds_id: str):
