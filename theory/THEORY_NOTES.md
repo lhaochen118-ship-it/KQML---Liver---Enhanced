@@ -29,7 +29,7 @@ Trạng thái dưới đây là "chứng minh đã viết, **chưa review độc
 - Prop S (CNOT: cone tuần tự của E030 là cận trên không chặt; cần cone symplectic x/z): proved* (phản ví dụ); tính chặt cone symplectic: conjecture.
 - Lem P (parity Pauli-path) + Thm T (tiêu chuẩn cần ở mức term): proved*. Conj T* (chiều ngược, generic): conjecture — khớp 2280/2280 (E030) + 150/150 ngoài lưới + 21 chọn tay.
 - Prop P2 / Cor P2' (L=2, CZ: tiêu chuẩn GF(2) cho main effect ≡ 0; giải thích ngoại lệ ring-4): proved* (chiều triệt tiêu).
-- Đã biết (L-037, L-031, L-030): support một vòng, readout-entangler vô hiệu, kỹ thuật genericity, cơ chế parity. Có thể mới: đặc trưng CZ nhiều lớp mức feature, tiêu chuẩn parity mức term + cản trở GF(2), cone CNOT không chặt — novelty chờ đọc L-035 và arXiv:2604.04292 [UNVERIFIED].
+- Novelty (`literature/NOVELTY_CHECK_THEORY_2026-12-09.md`): cận trên ball = **known** (L-037, L-035, L-098); **Thm C** (support đúng bằng ball, generic, L>1) = novel-as-far-as-searched; Lem P = **known** (L-035 Eq.12, L-036); Thm T = partially known (diễn đạt lại cận của L-036 theo ANOVA); Conj T* khớp kết quả thực nghiệm L-036 (203/204 — ngoại lệ của họ là rủi ro cho T*); **Prop P2/Cor P2′** = novel-as-far-as-searched (GF(2) của L-036 là cơ chế đối xứng khác); cone CNOT không chặt = partially known (ngầm trong Pauli propagation). (d) F-009 cơ chế đã biết (L-030, L-035) → audit.
 
 ### Prop-1 câu hỏi mở — đã trả lời (F-009, `PROOF_F009_parity.md`)
 g = cos φ·E + sin φ·O (proved*); ≤ 14 tham số tự do vs 29 hệ số ⇒ tập link đạt được có độ đo 0 trong trig poly bậc 14 (proved*); chiều đúng 14 (13 cho (E,O)): kiểm bằng mpmath 60 chữ số (không phải interval arithmetic). Phiên chính chạy lại `scripts/f009_parity_check.py`: sai số ≤ 4.8e-15.

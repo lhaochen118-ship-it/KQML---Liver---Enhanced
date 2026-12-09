@@ -103,3 +103,8 @@ Mỗi quyết định: bối cảnh, phương án cân nhắc, bằng chứng, l
 - Người dùng: "Ko cần reproduce quá nhiều. Bỏ 18 dòng đó đi." ⇒ diễn giải: dữ liệu chính tiếp tục **loại 18 dòng** (như D-010); dừng các lượt tái lập bổ sung (E012_keep18 dừng ở 7/40 job, phần còn lại huỷ; `enabled: false`).
 - Ràng buộc integrity giữ từ D-010 (người dùng đã chấp nhận trước đó): paper mô tả trung thực nguồn và tiêu chí của 18 dòng (F-007: loại theo lỗi phân loại trên test set của Donaire et al., áp dụng trước split), và kết quả **chính cuối cùng** (P11) kèm một phân tích độ nhạy keep-all. Không chạy thêm keep-all cho các thí nghiệm thăm dò/ablation.
 - D-019 (đề xuất keep-all) không được áp dụng.
+
+### D-025 — Novelty lý thuyết sau khi đọc L-035, L-097 (2026-12-09)
+- Ứng viên đóng góp lý thuyết còn lại (novel-as-far-as-searched): Thm C (ANOVA support của re-uploading nhiều lớp với CZ đúng bằng graph ball, generic) và Prop P2/Cor P2′ (cản trở GF(2) làm main effect triệt tiêu cấu trúc). Lem P, Thm T, F-009 dùng như công cụ/audit, trích dẫn L-035/L-036/L-030.
+- Đây là đóng góp nhỏ/kỹ thuật; vai trò trong paper: "reachable-term audit" cho thiết kế topology (E040) — không đủ làm đóng góp chính một mình. Chờ review độc lập (agent đang chạy) trước khi claim.
+- E040 (T-INT I2 pilot, 70 unit synthetic) chạy trên pool 16 tài khoản (D-023).

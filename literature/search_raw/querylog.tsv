@@ -136,3 +136,67 @@
 2026-12-09	arXiv PDF	P3.3 full-text fetch (scratch only, not committed): 2607.15815 2609.35489 2403.07059 2509.14026 2610.00841 2205.07848 2008.08605 2302.03389 2503.21336 2606.21570	10
 2026-12-09	Frontiers HTML	P3.3 full-text fetch: doi:10.3389/frqst.2026.1991584 (L-051)	1
 2026-12-09	Research Square PDF	P3.3 full-text fetch: doi:10.21203/rs.3.rs-10200068/v2 (L-059)	1
+2026-12-09	arXiv API	[NOVELTY-THEORY] abs:"Pauli path" AND abs:frequency AND abs:parity	total=0
+2026-12-09	arXiv API	[NOVELTY-THEORY] abs:"Pauli path" AND abs:Fourier AND abs:"data re-uploading"	total=0
+2026-12-09	arXiv API	[NOVELTY-THEORY] abs:"light cone" AND abs:Fourier AND abs:"re-uploading"	total=0
+2026-12-09	arXiv API	[NOVELTY-THEORY] abs:"light cone" AND abs:"Fourier" AND abs:"quantum machine learning"	total=0
+2026-12-09	arXiv API	[NOVELTY-THEORY] abs:ANOVA AND abs:"quantum circuit"	total=1
+2026-12-09	arXiv API	[NOVELTY-THEORY] abs:"interaction order" AND abs:quantum AND abs:Fourier	total=1
+2026-12-09	arXiv API	[NOVELTY-THEORY] abs:"graph state" AND abs:"re-uploading"	total=0
+2026-12-09	arXiv API	[NOVELTY-THEORY] abs:CZ AND abs:"frequency spectrum" AND abs:"variational"	total=1
+2026-12-09	arXiv API	[NOVELTY-THEORY] abs:"Heisenberg picture" AND abs:Fourier AND abs:"parametrized quantum circuit"	total=0
+2026-12-09	arXiv API	[NOVELTY-THEORY] abs:"Fourier coefficients" AND abs:"vanish" AND abs:"entangl" AND abs:"encoding"	total=0
+2026-12-09	arXiv API	[NOVELTY-THEORY] abs:"Fourier" AND abs:"quantum" AND abs:"feature interactions" AND abs:"entangl"	total=0
+2026-12-09	arXiv API	[NOVELTY-THEORY] abs:"Clifford" AND abs:"Pauli rotations" AND abs:"Fourier expansion"	total=0
+2026-12-09	arXiv API	[NOVELTY-THEORY] abs:"Sobol" AND abs:"quantum neural network"	total=0
+2026-12-09	arXiv API	[NOVELTY-THEORY] abs:"symplectic" AND abs:"light cone" AND abs:"Pauli"	total=3
+2026-12-09	arXiv API	[NOVELTY-THEORY] abs:"entanglement" AND abs:"Fourier spectrum" AND abs:"multivariate"	total=0
+2026-12-09	arXiv API	[NOVELTY-THEORY] abs:Pauli AND abs:path AND abs:Fourier AND abs:quantum AND abs:frequency	total=0
+2026-12-09	arXiv API	[NOVELTY-THEORY] abs:light AND abs:cone AND abs:Fourier AND abs:quantum AND abs:encoding	total=1
+2026-12-09	arXiv API	[NOVELTY-THEORY] abs:reuploading AND abs:Fourier AND abs:entanglement	total=1
+2026-12-09	arXiv API	[NOVELTY-THEORY] abs:uploading AND abs:Fourier AND abs:entangling AND abs:spectrum	total=1
+2026-12-09	arXiv API	[NOVELTY-THEORY] abs:ANOVA AND abs:quantum	total=5
+2026-12-09	arXiv API	[NOVELTY-THEORY] abs:Fourier AND abs:quantum AND abs:interaction AND abs:features AND abs:circuit AND abs:learning	total=0
+2026-12-09	arXiv API	[NOVELTY-THEORY] abs:Fourier AND abs:coefficients AND abs:vanish AND abs:quantum AND abs:circuit AND abs:encoding	total=2
+2026-12-09	arXiv API	[NOVELTY-THEORY] abs:Clifford AND abs:Pauli AND abs:rotations AND abs:Fourier AND abs:variational	total=1
+2026-12-09	arXiv API	[NOVELTY-THEORY] abs:Fourier AND abs:selection AND abs:rules AND abs:quantum AND abs:models	total=8
+2026-12-09	arXiv API	[NOVELTY-THEORY] abs:Fourier AND abs:spectrum AND abs:topology AND abs:entangling AND abs:quantum	total=4
+2026-12-09	arXiv API	[NOVELTY-THEORY] abs:Heisenberg AND abs:picture AND abs:Fourier AND abs:quantum AND abs:learning	total=1
+2026-12-09	arXiv API	[NOVELTY-THEORY] abs:Fourier AND abs:quantum AND abs:circuit AND abs:parity AND abs:frequencies	total=1
+2026-12-09	arXiv API	[NOVELTY-THEORY] all:"Fourier expansion in variational quantum algorithms"	total=1
+2026-12-09	arXiv API	[NOVELTY-THEORY] abs:"Pauli propagation" AND abs:Fourier	total=1
+2026-12-09	arXiv API	[NOVELTY-THEORY] abs:"Pauli paths" AND abs:"quantum machine learning"	total=0
+2026-12-09	arXiv API	[NOVELTY-THEORY] abs:"data re-uploading" AND abs:"light cone"	total=0
+2026-12-09	arXiv API	[NOVELTY-THEORY] abs:"re-uploading" AND abs:"entangling" AND abs:"Fourier" AND abs:"qubits"	total=2
+2026-12-09	arXiv API	[NOVELTY-THEORY] abs:"Fourier spectrum" AND abs:"entanglement" AND abs:"variational quantum circuit"	total=2
+2026-12-09	arXiv API	[NOVELTY-THEORY] abs:"Fourier coefficients" AND abs:"entangling gates" AND abs:"spectrum"	total=0
+2026-12-09	arXiv API	[NOVELTY-THEORY] abs:"functional ANOVA" AND abs:quantum	total=1
+2026-12-09	arXiv API	[NOVELTY-THEORY] abs:"Fourier" AND abs:"quantum" AND abs:"higher-order interactions" AND abs:"features"	total=0
+2026-12-09	OpenAlex	[NOVELTY-THEORY] Pauli path parity Fourier frequency quantum circuit	total=1827
+2026-12-09	OpenAlex	[NOVELTY-THEORY] light cone Fourier spectrum data re-uploading quantum circuit	total=378
+2026-12-09	OpenAlex	[NOVELTY-THEORY] functional ANOVA quantum circuit feature interaction order	total=2150
+2026-12-09	OpenAlex	[NOVELTY-THEORY] graph state CZ data re-uploading frequency spectrum	total=275
+2026-12-09	OpenAlex	[NOVELTY-THEORY] Heisenberg picture support parametrized quantum circuit Fourier	total=1168
+2026-12-09	OpenAlex	[NOVELTY-THEORY] entanglement topology Fourier coefficients variational quantum circuit multivariate	total=217
+2026-12-09	Crossref	[NOVELTY-THEORY] Pauli path frequency parity parametrized quantum circuit Fourier	total=2022564
+2026-12-09	Crossref	[NOVELTY-THEORY] light cone Fourier support data re-uploading multi-layer	total=6969724
+2026-12-09	Crossref	[NOVELTY-THEORY] ANOVA decomposition quantum circuit interaction order	total=2450929
+2026-12-09	Crossref	[NOVELTY-THEORY] CZ graph state data re-uploading frequency spectrum	total=7301185
+2026-12-09	Crossref	[NOVELTY-THEORY] Heisenberg picture support parametrized quantum circuit Fourier series	total=4105572
+2026-12-09	arXiv API	[NOVELTY-THEORY] abs:"receptive field" AND abs:quantum AND abs:"light cone"	total=0
+2026-12-09	arXiv API	[NOVELTY-THEORY] abs:"causal cone" AND abs:"quantum neural network"	total=0
+2026-12-09	arXiv API	[NOVELTY-THEORY] abs:"light cone" AND abs:"quantum neural network" AND abs:"input"	total=0
+2026-12-09	arXiv API	[NOVELTY-THEORY] abs:"light-cone" AND abs:"data re-uploading"	total=0
+2026-12-09	arXiv API	[NOVELTY-THEORY] abs:"light-cone" AND abs:"Fourier"  AND abs:"quantum" AND abs:"model"	total=6
+2026-12-09	arXiv API	[NOVELTY-THEORY] abs:"Pauli-path" AND abs:"Fourier"	total=0
+2026-12-09	arXiv API	[NOVELTY-THEORY] abs:"selection rule" AND abs:"Fourier" AND abs:"quantum circuit"	total=1
+2026-12-09	arXiv API	[NOVELTY-THEORY] abs:"frequency" AND abs:"parity" AND abs:"variational quantum"	total=1
+2026-12-09	OpenAlex	[NOVELTY-THEORY] quantum circuit feature dependence graph distance light cone generic parameters exact support	total=646
+2026-12-09	OpenAlex	[NOVELTY-THEORY] Pauli path per-variable parity selection rule quantum Fourier model	total=1437
+2026-12-09	arXiv API	[NOVELTY-THEORY] abs:"light cone" AND abs:"generic parameters"	total=2
+2026-12-09	arXiv API	[NOVELTY-THEORY] abs:"light cone" AND abs:"tight" AND abs:"Pauli" AND abs:"Clifford" AND abs:"support"	total=0
+2026-12-09	OpenAlex	[NOVELTY-THEORY] reverse light cone tight generic parameters parametrized circuit observable dependence qubits	total=74
+2026-12-09	arXiv API	[NOVELTY-THEORY] id_list=2604.04292,2411.03450 (metadata verify: Circuit Harmonic Matrices; L-035)	2
+2026-12-09	arXiv API	[NOVELTY-THEORY] id_list=2611.01314,2611.05079,2304.03787,2403.09417 (metadata + abstracts)	4
+2026-12-09	Crossref	[NOVELTY-THEORY] works/10.1103/PhysRevA.108.032406 (Nemkov et al. 2023 verify)	1
+2026-12-09	arXiv PDF	[NOVELTY-THEORY] full-text fetch (scratch only, not committed): 2411.03450 2604.04292 2611.01314 2304.03787 2403.09417 2611.05079 2609.35489	7
