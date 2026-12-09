@@ -1,1 +1,31 @@
 [12:16:32] E021 start; python 3.11.18 numpy 2.2.6 scipy 1.17.1 sklearn 1.7.1 interpret 0.7.8; threads=1
+[12:17:15] (a) unit tests: rc=0 80 passed in 41.64s
+[12:17:20] (b) additive_linear        (additive) TII max share=8.18e-33, prob-scale nonadditive=0.0500 [0.9s]
+[12:17:25] (b) additive_smooth        (additive) TII max share=8.74e-33, prob-scale nonadditive=0.0914 [4.5s]
+[12:17:31] (b) chain                  TII recall mean=1.000 min=1.000 pass=True | pure R=1.000 | h_unnorm R=1.000 | tii_evalnoise R=1.000 | tii_probability_scale R=1.000 [6.1s]
+[12:17:35] (b) correlated_pairwise    TII recall mean=1.000 min=1.000 pass=True | pure R=1.000 | h_unnorm R=1.000 | tii_evalnoise R=1.000 | tii_probability_scale R=1.000 [4.2s]
+[12:17:52] (b) dense_weak             TII recall mean=1.000 min=1.000 pass=True | pure R=0.950 | h_unnorm R=1.000 | tii_evalnoise R=1.000 | tii_probability_scale R=1.000 [17.4s]
+[12:19:18] (b) irrelevant_heavy       TII recall mean=1.000 min=1.000 pass=True | pure R=1.000 | h_unnorm R=1.000 | tii_evalnoise R=1.000 | tii_probability_scale R=1.000 [85.9s]
+[12:19:22] (b) mixed_messy            TII recall mean=1.000 min=1.000 pass=True | pure R=1.000 | h_unnorm R=1.000 | tii_evalnoise R=1.000 | tii_probability_scale R=1.000 | tii_triple R=1.000 [3.5s]
+[12:19:26] (b) pairwise_sparse_high   TII recall mean=1.000 min=1.000 pass=True | pure R=1.000 | h_unnorm R=1.000 | tii_evalnoise R=1.000 | tii_probability_scale R=1.000 [4.5s]
+[12:19:31] (b) pairwise_sparse_low    TII recall mean=1.000 min=1.000 pass=True | pure R=1.000 | h_unnorm R=1.000 | tii_evalnoise R=1.000 | tii_probability_scale R=1.000 [5.0s]
+[12:19:32] (b) parity3                TII recall mean=1.000 min=1.000 pass=True | tii_evalnoise R=1.000 | tii_probability_scale R=1.000 | tii_triple R=1.000 [0.8s]
+[12:19:34] (b) small_n_pairwise       TII recall mean=1.000 min=1.000 pass=True | pure R=1.000 | h_unnorm R=1.000 | tii_evalnoise R=1.000 | tii_probability_scale R=1.000 [2.1s]
+[12:19:39] (b) star                   TII recall mean=1.000 min=1.000 pass=True | pure R=1.000 | h_unnorm R=1.000 | tii_evalnoise R=1.000 | tii_probability_scale R=1.000 [5.1s]
+[12:19:40] (b) xor_pairwise           TII recall mean=1.000 min=1.000 pass=True | pure R=1.000 | h_unnorm R=1.000 | tii_evalnoise R=1.000 | tii_probability_scale R=1.000 [0.8s]
+[12:19:40] (b) F4 oracle verdict: {'families_checked': ['chain', 'correlated_pairwise', 'dense_weak', 'irrelevant_heavy', 'mixed_messy', 'pairwise_sparse_high', 'pairwise_sparse_low', 'parity3', 'small_n_pairwise', 'star', 'xor_pairwise'], 'families_failed': [], 'all_pass': True}
+[12:19:56] (c) additive_smooth      seed=0 bayes=0.863 add=0.836 pair=0.836 d=+0.000 [fit 3.3+12.6s]
+[12:20:12] (c) additive_smooth      seed=1 bayes=0.861 add=0.815 pair=0.814 d=-0.000 [fit 3.3+11.7s]
+[12:20:39] (c) additive_smooth      seed=2 bayes=0.863 add=0.830 pair=0.824 d=-0.005 [fit 5.4+21.6s]
+[12:21:03] (c) additive_smooth      seed=3 bayes=0.862 add=0.816 pair=0.806 d=-0.010 [fit 3.6+20.1s]
+[12:21:24] (c) additive_smooth      seed=4 bayes=0.862 add=0.831 pair=0.824 d=-0.007 [fit 3.8+17.0s]
+[12:21:24] (c) additive_smooth: add=0.825 pair=0.821 delta=-0.0045±0.0044 pair>add in 1/5 seeds
+[12:21:50] (c) pairwise_sparse_low  seed=0 bayes=0.862 add=0.682 pair=0.797 d=+0.116 [fit 1.8+23.2s]
+[12:22:27] (c) pairwise_sparse_low  seed=1 bayes=0.860 add=0.672 pair=0.806 d=+0.134 [fit 3.5+33.2s]
+[12:22:54] (c) pairwise_sparse_low  seed=2 bayes=0.861 add=0.696 pair=0.817 d=+0.121 [fit 1.5+25.7s]
+[12:23:19] (c) pairwise_sparse_low  seed=3 bayes=0.857 add=0.677 pair=0.787 d=+0.110 [fit 1.9+22.5s]
+[12:23:49] (c) pairwise_sparse_low  seed=4 bayes=0.862 add=0.677 pair=0.798 d=+0.121 [fit 2.3+27.3s]
+[12:23:49] (c) pairwise_sparse_low: add=0.681 pair=0.801 delta=+0.1204±0.0091 pair>add in 5/5 seeds
+[12:24:05] (c) xor_pairwise         seed=0 bayes=0.865 add=0.506 pair=0.858 d=+0.352 [fit 0.7+14.8s]
+[12:24:27] (c) xor_pairwise         seed=1 bayes=0.864 add=0.495 pair=0.866 d=+0.371 [fit 0.8+21.4s]
+[12:24:45] (c) xor_pairwise         seed=2 bayes=0.864 add=0.490 pair=0.854 d=+0.363 [fit 1.0+16.5s]

@@ -1,0 +1,11 @@
+gate_order: RX RY RX RY ... RX RY RX RX RX  (total 29 gates)
+(1) max|RX^dag Z RX - (cos Z + sin Y)|: 1.110e-16
+(2) max|V(z)^* - V(-z)|: 0.000e+00
+(3) max|g - (cos E + sin O)|: 3.331e-16
+(3) max|E(z)-E(-z)|, |X(z)-X(-z)|: 0.000e+00
+(3) max|O(z)+O(-z)|: 0.000e+00
+(3) max|Fourier coef| at |k|>14: 2.223e-16
+(4) max|X^2+O^2+E^2-1|: 4.774e-15
+(5) max|(E,O)(w) - (E,O)(-w)|: 0.000e+00
+(3') max |sin-coef of E|, |cos-coef of O|: 4.290e-16
+(7) max|PennyLane - closed form|: 1.221e-15

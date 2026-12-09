@@ -7,7 +7,7 @@
 | Research Master Plan | **v0.2** (v0.1 duyệt D-009; v0.2 = overlay V3.2 thực thi tự chủ + song song) |
 | Chiến lược | **S′ = S + parallel portfolio execution** (`docs/strategies/STRATEGY_S_PRIME_PARALLEL.md`) |
 | Phase hiện tại | **Stage I: P2 ∥ P3 ∥ P4 — đang chạy song song** |
-| Phase status | P0 ✅ · P1 ◐ · P2 ◐ (P2.1 ✅; E011 C00 ✅; E012 qua orchestrator; E013 gần xong) · P3 ✅ phần lõi (P3.1–P3.4, Q-07; 12 deep reads) · T-THEORY ◐ agent (F-009, Conj-2 nhiều lớp) · P4 ◐ (P4.1–4.2, P4.5 bởi agent) · P5–P13 ⏸ |
+| Phase status | P0 ✅ · P1 ◐ · P2 ✅ (E010–E013; `reports/BASELINE_VERIFICATION_REPORT.md`; keep18 cho C03–C10 chờ D-019) · P3 ✅ phần lõi (P3.1–P3.4, Q-07; 12 deep reads) · T-THEORY ◐ agent (F-009, Conj-2 nhiều lớp) · P4 ◐ (P4.1–4.2, P4.5 bởi agent) · P5–P13 ⏸ |
 | Branch | `claude/happy-thompson-819fjn` |
 | Repo gốc | `nhatlong113/KQML-Liver` @ `c49b57f15581905b861d783fbd653cd25b57d366` |
 | Compute | local 4 lõi + Kaggle CPU (1 tài khoản bật, D-017); trạng thái job: `orch.py status`; `reports/compute_utilization.md` |
@@ -26,7 +26,8 @@
 4. Class weighting ENS gần như không hoạt động (F-006).
 5. Link 1 qubit = cos φ·E + sin φ·O (E chẵn, O lẻ), ~14 bậc tự do (F-009, E031).
 6. Conj-2: 0 vi phạm chiều cần; algebraic light-cone giải thích 2270/2280 mạch (E030). RQ\* tách RQ\*-1q / RQ\*-mq (D-020).
-7. Novelty: RQ\* đã biết một phần; khoảng trống còn lại hẹp hơn (tương tác trong hybrid KAN vs surrogate cổ điển khớp cấu trúc; topology từ đồ thị tương tác của target) (F-008).
+7. CV 5×5: PQC thay/bỏ được không mất AUROC; KQML kém LR −0.06…−0.17 AUROC (F-010).
+8. Novelty: RQ\* đã biết một phần; khoảng trống còn lại hẹp hơn (tương tác trong hybrid KAN vs surrogate cổ điển khớp cấu trúc; topology từ đồ thị tương tác của target) (F-008).
 
 ## Đang chờ / blockers
 | ID | Câu hỏi cho người dùng | Ảnh hưởng |
@@ -44,7 +45,7 @@ Chưa có phương pháp mới. Baseline tham chiếu: logistic regression (clas
 Đã trả lời: Q-01 (→ D-010, đang xem lại ở D-019), Q-03..Q-06, Q-07 (→ F-007).
 
 ## Next actions (chi tiết `docs/PARALLEL_EXPERIMENT_PLAN.md` §3, Master Plan §5)
-1. Khi E012 sweep + E013 xong: `reports/p2/aggregate_p2.py` → `reports/BASELINE_VERIFICATION_REPORT.md` (corrected Table 1); cập nhật H-S01 (C01), H-S02, PF-09 (C03/C04).
+1. ✅ P2.5: Baseline Verification Report; H-S01, H-S02 được hỗ trợ (F-010).
 2. Sau sweep: thêm keep18 cho C03–C10 (D-019) qua manifest.
 3. Tích hợp agent P4 (dataset audit, E020), P4.5 (synthetic, E021), P3.3 (deep reads) → P4.3 partition, P4.4 protocol, P4.6 pre-registration → G1.
 4. Thăm dò Stage II (exploratory): T-MECH M1, T-INT I1 trên synthetic.

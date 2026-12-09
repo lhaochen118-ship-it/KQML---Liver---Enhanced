@@ -49,5 +49,10 @@ Mỗi finding: ID, nội dung, bối cảnh, Phase/Iteration, bằng chứng, th
 - Bằng chứng: P3.3 agent phát hiện (5 lần rút); phiên chính tái kiểm trên mạch PennyLane thật, 20 lần rút: phần lẻ của E = 0, phần chẵn của O ≤ 3e-16, sai số phân tích ≤ 1.1e-15 (E031). Tin cậy: **cao** (numerically verified; chứng minh giải tích chưa viết).
 - Ý nghĩa: link lượng tử là họ con bị ràng buộc của FourierLink bậc 14 (29 hệ số) ⇒ C01 là dequantization *bao trùm*; cần thêm baseline FourierLink có ràng buộc parity/regularization (B1 trong `literature/DEEP_READ_SYNTHESIS.md`) để tách "biểu diễn" khỏi "regularization ngầm" (L-058).
 
+### F-010 — Dưới CV 5×5, mọi thành phần "lượng tử" của KQML-Liver có thể bỏ/thay cổ điển mà không mất AUROC; mô hình kém LR/SVM/EBM
+- Phát biểu: PQC → Fourier link bậc 14 (C01), bỏ PQC (C02), PQC 2–3 qubit (C08/C09) đều tương đương C00 trong ±0.05 AUROC (TOST); C00 thấp hơn LR 0.06–0.17 AUROC tuỳ state/nhánh; loại 18 dòng làm tăng AUROC mọi mô hình, mạnh nhất cho KQML (+0.03/+0.04).
+- Bằng chứng: E011–E013, `reports/BASELINE_VERIFICATION_REPORT.md`. Tin cậy: **cao** cho hướng hiệu ứng trên ILPD; một dataset.
+- Ý nghĩa: hỗ trợ H-S01, H-S02; RQ\*-1q gần như đóng ở mức thực nghiệm trên ILPD (còn n-sweep + FourierLink ràng buộc, D-020); đóng góp tiềm năng chuyển sang RQ\*-mq hoặc kịch bản γ (audit/negative result).
+
 ### Quan sát (chưa thành finding) — O-001
 Ở tham số ngẫu nhiên, biên độ hệ số Fourier của mạch 1 qubit giảm nhanh theo tần số (E001) → H-S03.

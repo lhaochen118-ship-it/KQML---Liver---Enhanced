@@ -2,3 +2,6 @@
 [12:11:45] 25/335 done (DS-11); elapsed 33s; last EBM_pair 2.16s
 [12:14:17] 50/335 done (DS-05); elapsed 185s; last EBM_pair 11.72s
 [12:15:30] 169 fold-jobs, 2 workers
+[12:18:25] 25/169 done (DS-03); elapsed 175s; last EBM_pair 8.32s
+[12:20:29] 50/169 done (DS-08); elapsed 299s; last EBM_pair 8.84s
+[12:23:25] 75/169 done (DS-01-keep18); elapsed 475s; last EBM_pair 8.05s

@@ -1,0 +1,9728 @@
+{
+ "hand_picked": [
+  {
+   "name": "cnot_mixed_orient_L1",
+   "m": 3,
+   "L": 1,
+   "edges": [
+    [
+     2,
+     1
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "kind": "cnot",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1,
+    2
+   ],
+   "emp_features": [
+    0,
+    1
+   ],
+   "pred_features": [
+    0,
+    1
+   ],
+   "alg_cone_eq_emp_features": false,
+   "n_pred_terms": 3,
+   "n_terms_in_alg_cone": 7,
+   "missing_vs_alg_cone": [
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2
+    ]
+   ]
+  },
+  {
+   "name": "cnot_mixed_orient_L2",
+   "m": 3,
+   "L": 2,
+   "edges": [
+    [
+     2,
+     1
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "kind": "cnot",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1,
+    2
+   ],
+   "emp_features": [
+    0,
+    1,
+    2
+   ],
+   "pred_features": [
+    0,
+    1,
+    2
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 7,
+   "n_terms_in_alg_cone": 7,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "cnot_chain_alternating_L1",
+   "m": 4,
+   "L": 1,
+   "edges": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     2
+    ]
+   ],
+   "kind": "cnot",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1
+   ],
+   "emp_features": [
+    0,
+    1
+   ],
+   "pred_features": [
+    0,
+    1
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 3,
+   "n_terms_in_alg_cone": 3,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "cnot_chain_alternating_L2",
+   "m": 4,
+   "L": 2,
+   "edges": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     2
+    ]
+   ],
+   "kind": "cnot",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1,
+    2
+   ],
+   "emp_features": [
+    0,
+    1,
+    2
+   ],
+   "pred_features": [
+    0,
+    1,
+    2
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 7,
+   "n_terms_in_alg_cone": 7,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "ring4_cz_L2",
+   "m": 4,
+   "L": 2,
+   "edges": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     0
+    ]
+   ],
+   "kind": "cz",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "emp_features": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "pred_features": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 14,
+   "n_terms_in_alg_cone": 15,
+   "missing_vs_alg_cone": [
+    [
+     2
+    ]
+   ]
+  },
+  {
+   "name": "ring4_cz_L3_noreadout",
+   "m": 4,
+   "L": 3,
+   "edges": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     0
+    ]
+   ],
+   "kind": "cz",
+   "final_rot": false,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "emp_features": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "pred_features": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 15,
+   "n_terms_in_alg_cone": 15,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "ring6_cz_L2",
+   "m": 6,
+   "L": 2,
+   "edges": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     5,
+     0
+    ]
+   ],
+   "kind": "cz",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1,
+    2,
+    4,
+    5
+   ],
+   "emp_features": [
+    0,
+    1,
+    2,
+    4,
+    5
+   ],
+   "pred_features": [
+    0,
+    1,
+    2,
+    4,
+    5
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 31,
+   "n_terms_in_alg_cone": 31,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "ring6_cz_L3_noreadout",
+   "m": 6,
+   "L": 3,
+   "edges": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     5,
+     0
+    ]
+   ],
+   "kind": "cz",
+   "final_rot": false,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1,
+    2,
+    4,
+    5
+   ],
+   "emp_features": [
+    0,
+    1,
+    2,
+    4,
+    5
+   ],
+   "pred_features": [
+    0,
+    1,
+    2,
+    4,
+    5
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 31,
+   "n_terms_in_alg_cone": 31,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "ladder6_cz_L1",
+   "m": 6,
+   "L": 1,
+   "edges": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     2,
+     5
+    ]
+   ],
+   "kind": "cz",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1,
+    3
+   ],
+   "emp_features": [
+    0,
+    1,
+    3
+   ],
+   "pred_features": [
+    0,
+    1,
+    3
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 7,
+   "n_terms_in_alg_cone": 7,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "ladder6_cz_L2",
+   "m": 6,
+   "L": 2,
+   "edges": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     2,
+     5
+    ]
+   ],
+   "kind": "cz",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "emp_features": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "pred_features": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 28,
+   "n_terms_in_alg_cone": 31,
+   "missing_vs_alg_cone": [
+    [
+     1,
+     2,
+     4
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     4
+    ]
+   ]
+  },
+  {
+   "name": "k23_cz_L2",
+   "m": 5,
+   "L": 2,
+   "edges": [
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "kind": "cz",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "emp_features": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "pred_features": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 31,
+   "n_terms_in_alg_cone": 31,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "k23_cz_L3_noreadout",
+   "m": 5,
+   "L": 3,
+   "edges": [
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "kind": "cz",
+   "final_rot": false,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "emp_features": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "pred_features": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 31,
+   "n_terms_in_alg_cone": 31,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "ring5_cz_L2",
+   "m": 5,
+   "L": 2,
+   "edges": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     0
+    ]
+   ],
+   "kind": "cz",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "emp_features": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "pred_features": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 31,
+   "n_terms_in_alg_cone": 31,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "ring4_cnot_L2",
+   "m": 4,
+   "L": 2,
+   "edges": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     0
+    ]
+   ],
+   "kind": "cnot",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "emp_features": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "pred_features": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 15,
+   "n_terms_in_alg_cone": 15,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "ring6_cnot_L2",
+   "m": 6,
+   "L": 2,
+   "edges": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     5,
+     0
+    ]
+   ],
+   "kind": "cnot",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "emp_features": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "pred_features": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 63,
+   "n_terms_in_alg_cone": 63,
+   "missing_vs_alg_cone": []
+  }
+ ],
+ "random": [
+  {
+   "name": "rand0",
+   "m": 3,
+   "L": 1,
+   "edges": [
+    [
+     1,
+     2
+    ],
+    [
+     0,
+     2
+    ]
+   ],
+   "kind": "cz",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    2
+   ],
+   "emp_features": [
+    0,
+    2
+   ],
+   "pred_features": [
+    0,
+    2
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 3,
+   "n_terms_in_alg_cone": 3,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand1",
+   "m": 5,
+   "L": 3,
+   "edges": [
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "kind": "cz",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    2,
+    3,
+    4
+   ],
+   "emp_features": [
+    0,
+    2,
+    3,
+    4
+   ],
+   "pred_features": [
+    0,
+    2,
+    3,
+    4
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 15,
+   "n_terms_in_alg_cone": 15,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand2",
+   "m": 5,
+   "L": 3,
+   "edges": [
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     3,
+     1
+    ]
+   ],
+   "kind": "cnot",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "emp_features": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "pred_features": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "alg_cone_eq_emp_features": false,
+   "n_pred_terms": 15,
+   "n_terms_in_alg_cone": 31,
+   "missing_vs_alg_cone": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    [
+     0,
+     1,
+     2,
+     4
+    ],
+    [
+     0,
+     1,
+     3,
+     4
+    ],
+    [
+     0,
+     1,
+     4
+    ],
+    [
+     0,
+     2,
+     3,
+     4
+    ],
+    [
+     0,
+     2,
+     4
+    ],
+    [
+     0,
+     3,
+     4
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     2,
+     3,
+     4
+    ],
+    [
+     1,
+     2,
+     4
+    ],
+    [
+     1,
+     3,
+     4
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     2,
+     3,
+     4
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4
+    ]
+   ]
+  },
+  {
+   "name": "rand3",
+   "m": 5,
+   "L": 2,
+   "edges": [
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     0,
+     3
+    ]
+   ],
+   "kind": "cz",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "emp_features": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "pred_features": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 31,
+   "n_terms_in_alg_cone": 31,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand4",
+   "m": 3,
+   "L": 1,
+   "edges": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "kind": "cz",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1
+   ],
+   "emp_features": [
+    0,
+    1
+   ],
+   "pred_features": [
+    0,
+    1
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 3,
+   "n_terms_in_alg_cone": 3,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand5",
+   "m": 5,
+   "L": 1,
+   "edges": [
+    [
+     4,
+     0
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     0,
+     2
+    ]
+   ],
+   "kind": "cnot",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "emp_features": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "pred_features": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 31,
+   "n_terms_in_alg_cone": 31,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand6",
+   "m": 5,
+   "L": 3,
+   "edges": [
+    [
+     2,
+     4
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "kind": "cz",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "emp_features": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "pred_features": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 31,
+   "n_terms_in_alg_cone": 31,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand7",
+   "m": 5,
+   "L": 3,
+   "edges": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "kind": "cz",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "emp_features": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "pred_features": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 31,
+   "n_terms_in_alg_cone": 31,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand8",
+   "m": 3,
+   "L": 3,
+   "edges": [
+    [
+     0,
+     1
+    ]
+   ],
+   "kind": "cnot",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1
+   ],
+   "emp_features": [
+    0,
+    1
+   ],
+   "pred_features": [
+    0,
+    1
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 3,
+   "n_terms_in_alg_cone": 3,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand9",
+   "m": 6,
+   "L": 1,
+   "edges": [
+    [
+     0,
+     4
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     1,
+     5
+    ]
+   ],
+   "kind": "cz",
+   "final_rot": false,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0
+   ],
+   "emp_features": [
+    0
+   ],
+   "pred_features": [
+    0
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 1,
+   "n_terms_in_alg_cone": 1,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand10",
+   "m": 5,
+   "L": 2,
+   "edges": [
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     3,
+     1
+    ]
+   ],
+   "kind": "cnot",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "emp_features": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "pred_features": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 31,
+   "n_terms_in_alg_cone": 31,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand11",
+   "m": 3,
+   "L": 1,
+   "edges": [
+    [
+     2,
+     1
+    ]
+   ],
+   "kind": "cnot",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0
+   ],
+   "emp_features": [
+    0
+   ],
+   "pred_features": [
+    0
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 1,
+   "n_terms_in_alg_cone": 1,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand12",
+   "m": 6,
+   "L": 2,
+   "edges": [
+    [
+     4,
+     5
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "kind": "cz",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0
+   ],
+   "emp_features": [
+    0
+   ],
+   "pred_features": [
+    0
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 1,
+   "n_terms_in_alg_cone": 1,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand13",
+   "m": 3,
+   "L": 2,
+   "edges": [
+    [
+     1,
+     2
+    ]
+   ],
+   "kind": "cz",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0
+   ],
+   "emp_features": [
+    0
+   ],
+   "pred_features": [
+    0
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 1,
+   "n_terms_in_alg_cone": 1,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand14",
+   "m": 6,
+   "L": 2,
+   "edges": [
+    [
+     3,
+     5
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "kind": "cz",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "emp_features": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "pred_features": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 63,
+   "n_terms_in_alg_cone": 63,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand15",
+   "m": 3,
+   "L": 3,
+   "edges": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     0,
+     2
+    ]
+   ],
+   "kind": "cnot",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1,
+    2
+   ],
+   "emp_features": [
+    0,
+    1,
+    2
+   ],
+   "pred_features": [
+    0,
+    1,
+    2
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 7,
+   "n_terms_in_alg_cone": 7,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand16",
+   "m": 6,
+   "L": 1,
+   "edges": [
+    [
+     1,
+     0
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     4,
+     0
+    ]
+   ],
+   "kind": "cnot",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "emp_features": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "pred_features": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "alg_cone_eq_emp_features": false,
+   "n_pred_terms": 31,
+   "n_terms_in_alg_cone": 63,
+   "missing_vs_alg_cone": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    [
+     0,
+     1,
+     2,
+     3,
+     5
+    ],
+    [
+     0,
+     1,
+     2,
+     4,
+     5
+    ],
+    [
+     0,
+     1,
+     2,
+     5
+    ],
+    [
+     0,
+     1,
+     3,
+     4,
+     5
+    ],
+    [
+     0,
+     1,
+     3,
+     5
+    ],
+    [
+     0,
+     1,
+     4,
+     5
+    ],
+    [
+     0,
+     1,
+     5
+    ],
+    [
+     0,
+     2,
+     3,
+     4,
+     5
+    ],
+    [
+     0,
+     2,
+     3,
+     5
+    ],
+    [
+     0,
+     2,
+     4,
+     5
+    ],
+    [
+     0,
+     2,
+     5
+    ],
+    [
+     0,
+     3,
+     4,
+     5
+    ],
+    [
+     0,
+     3,
+     5
+    ],
+    [
+     0,
+     4,
+     5
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    [
+     1,
+     2,
+     3,
+     5
+    ],
+    [
+     1,
+     2,
+     4,
+     5
+    ],
+    [
+     1,
+     2,
+     5
+    ],
+    [
+     1,
+     3,
+     4,
+     5
+    ],
+    [
+     1,
+     3,
+     5
+    ],
+    [
+     1,
+     4,
+     5
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     2,
+     3,
+     4,
+     5
+    ],
+    [
+     2,
+     3,
+     5
+    ],
+    [
+     2,
+     4,
+     5
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     3,
+     4,
+     5
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     5
+    ]
+   ]
+  },
+  {
+   "name": "rand17",
+   "m": 5,
+   "L": 2,
+   "edges": [
+    [
+     1,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ]
+   ],
+   "kind": "cz",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "emp_features": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "pred_features": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 31,
+   "n_terms_in_alg_cone": 31,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand18",
+   "m": 5,
+   "L": 1,
+   "edges": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "kind": "cz",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "emp_features": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "pred_features": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 15,
+   "n_terms_in_alg_cone": 15,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand19",
+   "m": 5,
+   "L": 1,
+   "edges": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "kind": "cz",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1
+   ],
+   "emp_features": [
+    0,
+    1
+   ],
+   "pred_features": [
+    0,
+    1
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 3,
+   "n_terms_in_alg_cone": 3,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand20",
+   "m": 4,
+   "L": 3,
+   "edges": [
+    [
+     2,
+     3
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     0,
+     3
+    ]
+   ],
+   "kind": "cnot",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "emp_features": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "pred_features": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 15,
+   "n_terms_in_alg_cone": 15,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand21",
+   "m": 3,
+   "L": 3,
+   "edges": [
+    [
+     1,
+     2
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "kind": "cz",
+   "final_rot": false,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1,
+    2
+   ],
+   "emp_features": [
+    0,
+    1,
+    2
+   ],
+   "pred_features": [
+    0,
+    1,
+    2
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 7,
+   "n_terms_in_alg_cone": 7,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand22",
+   "m": 3,
+   "L": 3,
+   "edges": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "kind": "cz",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1,
+    2
+   ],
+   "emp_features": [
+    0,
+    1,
+    2
+   ],
+   "pred_features": [
+    0,
+    1,
+    2
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 7,
+   "n_terms_in_alg_cone": 7,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand23",
+   "m": 3,
+   "L": 1,
+   "edges": [
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ]
+   ],
+   "kind": "cnot",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    2
+   ],
+   "emp_features": [
+    0,
+    2
+   ],
+   "pred_features": [
+    0,
+    2
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 3,
+   "n_terms_in_alg_cone": 3,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand24",
+   "m": 5,
+   "L": 1,
+   "edges": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     2
+    ]
+   ],
+   "kind": "cz",
+   "final_rot": false,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0
+   ],
+   "emp_features": [
+    0
+   ],
+   "pred_features": [
+    0
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 1,
+   "n_terms_in_alg_cone": 1,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand25",
+   "m": 3,
+   "L": 3,
+   "edges": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "kind": "cnot",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1,
+    2
+   ],
+   "emp_features": [
+    0,
+    1,
+    2
+   ],
+   "pred_features": [
+    0,
+    1,
+    2
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 7,
+   "n_terms_in_alg_cone": 7,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand26",
+   "m": 6,
+   "L": 1,
+   "edges": [
+    [
+     3,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "kind": "cnot",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0
+   ],
+   "emp_features": [
+    0
+   ],
+   "pred_features": [
+    0
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 1,
+   "n_terms_in_alg_cone": 1,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand27",
+   "m": 6,
+   "L": 1,
+   "edges": [
+    [
+     0,
+     1
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     5,
+     3
+    ]
+   ],
+   "kind": "cnot",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1,
+    2,
+    4,
+    5
+   ],
+   "emp_features": [
+    0,
+    5
+   ],
+   "pred_features": [
+    0,
+    5
+   ],
+   "alg_cone_eq_emp_features": false,
+   "n_pred_terms": 3,
+   "n_terms_in_alg_cone": 31,
+   "missing_vs_alg_cone": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     0,
+     1,
+     2,
+     4
+    ],
+    [
+     0,
+     1,
+     2,
+     4,
+     5
+    ],
+    [
+     0,
+     1,
+     2,
+     5
+    ],
+    [
+     0,
+     1,
+     4
+    ],
+    [
+     0,
+     1,
+     4,
+     5
+    ],
+    [
+     0,
+     1,
+     5
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     2,
+     4
+    ],
+    [
+     0,
+     2,
+     4,
+     5
+    ],
+    [
+     0,
+     2,
+     5
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     4,
+     5
+    ],
+    [
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     2,
+     4
+    ],
+    [
+     1,
+     2,
+     4,
+     5
+    ],
+    [
+     1,
+     2,
+     5
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     4,
+     5
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     2
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     4,
+     5
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     4
+    ],
+    [
+     4,
+     5
+    ]
+   ]
+  },
+  {
+   "name": "rand28",
+   "m": 4,
+   "L": 3,
+   "edges": [
+    [
+     2,
+     3
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "kind": "cz",
+   "final_rot": false,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "emp_features": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "pred_features": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 15,
+   "n_terms_in_alg_cone": 15,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand29",
+   "m": 3,
+   "L": 2,
+   "edges": [
+    [
+     0,
+     1
+    ]
+   ],
+   "kind": "cz",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1
+   ],
+   "emp_features": [
+    0,
+    1
+   ],
+   "pred_features": [
+    0,
+    1
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 3,
+   "n_terms_in_alg_cone": 3,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand30",
+   "m": 4,
+   "L": 2,
+   "edges": [
+    [
+     2,
+     3
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "kind": "cz",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "emp_features": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "pred_features": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 15,
+   "n_terms_in_alg_cone": 15,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand31",
+   "m": 3,
+   "L": 1,
+   "edges": [
+    [
+     2,
+     1
+    ]
+   ],
+   "kind": "cnot",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0
+   ],
+   "emp_features": [
+    0
+   ],
+   "pred_features": [
+    0
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 1,
+   "n_terms_in_alg_cone": 1,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand32",
+   "m": 5,
+   "L": 3,
+   "edges": [
+    [
+     3,
+     4
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     3
+    ]
+   ],
+   "kind": "cz",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "emp_features": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "pred_features": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 31,
+   "n_terms_in_alg_cone": 31,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand33",
+   "m": 3,
+   "L": 2,
+   "edges": [
+    [
+     0,
+     2
+    ]
+   ],
+   "kind": "cnot",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    2
+   ],
+   "emp_features": [
+    0,
+    2
+   ],
+   "pred_features": [
+    0,
+    2
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 3,
+   "n_terms_in_alg_cone": 3,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand34",
+   "m": 5,
+   "L": 3,
+   "edges": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     0,
+     4
+    ]
+   ],
+   "kind": "cz",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    2,
+    4
+   ],
+   "emp_features": [
+    0,
+    2,
+    4
+   ],
+   "pred_features": [
+    0,
+    2,
+    4
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 7,
+   "n_terms_in_alg_cone": 7,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand35",
+   "m": 5,
+   "L": 2,
+   "edges": [
+    [
+     4,
+     1
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     4
+    ]
+   ],
+   "kind": "cnot",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "emp_features": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "pred_features": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 31,
+   "n_terms_in_alg_cone": 31,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand36",
+   "m": 4,
+   "L": 3,
+   "edges": [
+    [
+     3,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     2
+    ]
+   ],
+   "kind": "cnot",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "emp_features": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "pred_features": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 15,
+   "n_terms_in_alg_cone": 15,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand37",
+   "m": 4,
+   "L": 1,
+   "edges": [
+    [
+     2,
+     3
+    ]
+   ],
+   "kind": "cz",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0
+   ],
+   "emp_features": [
+    0
+   ],
+   "pred_features": [
+    0
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 1,
+   "n_terms_in_alg_cone": 1,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand38",
+   "m": 5,
+   "L": 2,
+   "edges": [
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     3,
+     0
+    ]
+   ],
+   "kind": "cnot",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "emp_features": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "pred_features": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "alg_cone_eq_emp_features": false,
+   "n_pred_terms": 15,
+   "n_terms_in_alg_cone": 31,
+   "missing_vs_alg_cone": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    [
+     0,
+     1,
+     2,
+     4
+    ],
+    [
+     0,
+     1,
+     3,
+     4
+    ],
+    [
+     0,
+     1,
+     4
+    ],
+    [
+     0,
+     2,
+     3,
+     4
+    ],
+    [
+     0,
+     2,
+     4
+    ],
+    [
+     0,
+     3,
+     4
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     2,
+     3,
+     4
+    ],
+    [
+     1,
+     2,
+     4
+    ],
+    [
+     1,
+     3,
+     4
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     2,
+     3,
+     4
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4
+    ]
+   ]
+  },
+  {
+   "name": "rand39",
+   "m": 5,
+   "L": 3,
+   "edges": [
+    [
+     1,
+     4
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "kind": "cz",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "emp_features": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "pred_features": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 31,
+   "n_terms_in_alg_cone": 31,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand40",
+   "m": 3,
+   "L": 3,
+   "edges": [
+    [
+     0,
+     1
+    ]
+   ],
+   "kind": "cnot",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1
+   ],
+   "emp_features": [
+    0,
+    1
+   ],
+   "pred_features": [
+    0,
+    1
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 3,
+   "n_terms_in_alg_cone": 3,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand41",
+   "m": 5,
+   "L": 2,
+   "edges": [
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "kind": "cz",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0
+   ],
+   "emp_features": [
+    0
+   ],
+   "pred_features": [
+    0
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 1,
+   "n_terms_in_alg_cone": 1,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand42",
+   "m": 3,
+   "L": 1,
+   "edges": [
+    [
+     1,
+     2
+    ]
+   ],
+   "kind": "cz",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0
+   ],
+   "emp_features": [
+    0
+   ],
+   "pred_features": [
+    0
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 1,
+   "n_terms_in_alg_cone": 1,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand43",
+   "m": 4,
+   "L": 2,
+   "edges": [
+    [
+     1,
+     3
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     2
+    ]
+   ],
+   "kind": "cnot",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "emp_features": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "pred_features": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 15,
+   "n_terms_in_alg_cone": 15,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand44",
+   "m": 4,
+   "L": 3,
+   "edges": [
+    [
+     0,
+     3
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ]
+   ],
+   "kind": "cz",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "emp_features": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "pred_features": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 15,
+   "n_terms_in_alg_cone": 15,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand45",
+   "m": 5,
+   "L": 1,
+   "edges": [
+    [
+     2,
+     4
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "kind": "cz",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1,
+    4
+   ],
+   "emp_features": [
+    0,
+    1,
+    4
+   ],
+   "pred_features": [
+    0,
+    1,
+    4
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 7,
+   "n_terms_in_alg_cone": 7,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand46",
+   "m": 3,
+   "L": 1,
+   "edges": [
+    [
+     1,
+     0
+    ],
+    [
+     0,
+     2
+    ]
+   ],
+   "kind": "cnot",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1,
+    2
+   ],
+   "emp_features": [
+    0,
+    1,
+    2
+   ],
+   "pred_features": [
+    0,
+    1,
+    2
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 7,
+   "n_terms_in_alg_cone": 7,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand47",
+   "m": 5,
+   "L": 1,
+   "edges": [
+    [
+     0,
+     4
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     0
+    ]
+   ],
+   "kind": "cnot",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    2,
+    3,
+    4
+   ],
+   "emp_features": [
+    0,
+    3,
+    4
+   ],
+   "pred_features": [
+    0,
+    3,
+    4
+   ],
+   "alg_cone_eq_emp_features": false,
+   "n_pred_terms": 7,
+   "n_terms_in_alg_cone": 15,
+   "missing_vs_alg_cone": [
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     2,
+     3
+    ],
+    [
+     0,
+     2,
+     3,
+     4
+    ],
+    [
+     0,
+     2,
+     4
+    ],
+    [
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     3,
+     4
+    ],
+    [
+     2,
+     4
+    ]
+   ]
+  },
+  {
+   "name": "rand48",
+   "m": 3,
+   "L": 3,
+   "edges": [
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "kind": "cnot",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1,
+    2
+   ],
+   "emp_features": [
+    0,
+    1,
+    2
+   ],
+   "pred_features": [
+    0,
+    1,
+    2
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 7,
+   "n_terms_in_alg_cone": 7,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand49",
+   "m": 3,
+   "L": 1,
+   "edges": [
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ]
+   ],
+   "kind": "cnot",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    2
+   ],
+   "emp_features": [
+    0,
+    2
+   ],
+   "pred_features": [
+    0,
+    2
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 3,
+   "n_terms_in_alg_cone": 3,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand50",
+   "m": 3,
+   "L": 1,
+   "edges": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     0
+    ]
+   ],
+   "kind": "cnot",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1,
+    2
+   ],
+   "emp_features": [
+    0,
+    1,
+    2
+   ],
+   "pred_features": [
+    0,
+    1,
+    2
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 7,
+   "n_terms_in_alg_cone": 7,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand51",
+   "m": 5,
+   "L": 1,
+   "edges": [
+    [
+     1,
+     4
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     4,
+     3
+    ]
+   ],
+   "kind": "cnot",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "emp_features": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "pred_features": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 31,
+   "n_terms_in_alg_cone": 31,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand52",
+   "m": 4,
+   "L": 2,
+   "edges": [
+    [
+     2,
+     3
+    ]
+   ],
+   "kind": "cnot",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0
+   ],
+   "emp_features": [
+    0
+   ],
+   "pred_features": [
+    0
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 1,
+   "n_terms_in_alg_cone": 1,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand53",
+   "m": 6,
+   "L": 2,
+   "edges": [
+    [
+     4,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     3,
+     5
+    ]
+   ],
+   "kind": "cnot",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "emp_features": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "pred_features": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 63,
+   "n_terms_in_alg_cone": 63,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand54",
+   "m": 5,
+   "L": 2,
+   "edges": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "kind": "cz",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "emp_features": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "pred_features": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 28,
+   "n_terms_in_alg_cone": 31,
+   "missing_vs_alg_cone": [
+    [
+     2,
+     3,
+     4
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     4
+    ]
+   ]
+  },
+  {
+   "name": "rand55",
+   "m": 5,
+   "L": 3,
+   "edges": [
+    [
+     3,
+     2
+    ],
+    [
+     4,
+     1
+    ]
+   ],
+   "kind": "cnot",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0
+   ],
+   "emp_features": [
+    0
+   ],
+   "pred_features": [
+    0
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 1,
+   "n_terms_in_alg_cone": 1,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand56",
+   "m": 5,
+   "L": 2,
+   "edges": [
+    [
+     0,
+     3
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     4,
+     0
+    ]
+   ],
+   "kind": "cnot",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "emp_features": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "pred_features": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 31,
+   "n_terms_in_alg_cone": 31,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand57",
+   "m": 5,
+   "L": 1,
+   "edges": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "kind": "cz",
+   "final_rot": false,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0
+   ],
+   "emp_features": [
+    0
+   ],
+   "pred_features": [
+    0
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 1,
+   "n_terms_in_alg_cone": 1,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand58",
+   "m": 3,
+   "L": 3,
+   "edges": [
+    [
+     2,
+     1
+    ]
+   ],
+   "kind": "cnot",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0
+   ],
+   "emp_features": [
+    0
+   ],
+   "pred_features": [
+    0
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 1,
+   "n_terms_in_alg_cone": 1,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand59",
+   "m": 6,
+   "L": 1,
+   "edges": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     3,
+     0
+    ]
+   ],
+   "kind": "cnot",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1,
+    3,
+    4,
+    5
+   ],
+   "emp_features": [
+    0,
+    3,
+    5
+   ],
+   "pred_features": [
+    0,
+    3,
+    5
+   ],
+   "alg_cone_eq_emp_features": false,
+   "n_pred_terms": 7,
+   "n_terms_in_alg_cone": 31,
+   "missing_vs_alg_cone": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     1,
+     3
+    ],
+    [
+     0,
+     1,
+     3,
+     4
+    ],
+    [
+     0,
+     1,
+     3,
+     4,
+     5
+    ],
+    [
+     0,
+     1,
+     3,
+     5
+    ],
+    [
+     0,
+     1,
+     4
+    ],
+    [
+     0,
+     1,
+     4,
+     5
+    ],
+    [
+     0,
+     1,
+     5
+    ],
+    [
+     0,
+     3,
+     4
+    ],
+    [
+     0,
+     3,
+     4,
+     5
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     4,
+     5
+    ],
+    [
+     1
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     3,
+     4
+    ],
+    [
+     1,
+     3,
+     4,
+     5
+    ],
+    [
+     1,
+     3,
+     5
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     4,
+     5
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     3,
+     4,
+     5
+    ],
+    [
+     4
+    ],
+    [
+     4,
+     5
+    ]
+   ]
+  },
+  {
+   "name": "rand60",
+   "m": 6,
+   "L": 2,
+   "edges": [
+    [
+     2,
+     4
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     1,
+     5
+    ]
+   ],
+   "kind": "cz",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "emp_features": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "pred_features": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 63,
+   "n_terms_in_alg_cone": 63,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand61",
+   "m": 6,
+   "L": 2,
+   "edges": [
+    [
+     1,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     4,
+     5
+    ]
+   ],
+   "kind": "cz",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1,
+    3,
+    4,
+    5
+   ],
+   "emp_features": [
+    0,
+    1,
+    3,
+    4,
+    5
+   ],
+   "pred_features": [
+    0,
+    1,
+    3,
+    4,
+    5
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 31,
+   "n_terms_in_alg_cone": 31,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand62",
+   "m": 5,
+   "L": 1,
+   "edges": [
+    [
+     4,
+     1
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "kind": "cnot",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "emp_features": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "pred_features": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "alg_cone_eq_emp_features": false,
+   "n_pred_terms": 15,
+   "n_terms_in_alg_cone": 31,
+   "missing_vs_alg_cone": [
+    [
+     0,
+     1,
+     2,
+     3
+    ],
+    [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    [
+     0,
+     1,
+     3
+    ],
+    [
+     0,
+     1,
+     3,
+     4
+    ],
+    [
+     0,
+     2,
+     3
+    ],
+    [
+     0,
+     2,
+     3,
+     4
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     3,
+     4
+    ],
+    [
+     1,
+     2,
+     3
+    ],
+    [
+     1,
+     2,
+     3,
+     4
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     3,
+     4
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     3,
+     4
+    ],
+    [
+     3
+    ],
+    [
+     3,
+     4
+    ]
+   ]
+  },
+  {
+   "name": "rand63",
+   "m": 4,
+   "L": 3,
+   "edges": [
+    [
+     0,
+     1
+    ]
+   ],
+   "kind": "cz",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1
+   ],
+   "emp_features": [
+    0,
+    1
+   ],
+   "pred_features": [
+    0,
+    1
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 3,
+   "n_terms_in_alg_cone": 3,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand64",
+   "m": 6,
+   "L": 2,
+   "edges": [
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "kind": "cz",
+   "final_rot": false,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    2,
+    3,
+    5
+   ],
+   "emp_features": [
+    0,
+    2,
+    3,
+    5
+   ],
+   "pred_features": [
+    0,
+    2,
+    3,
+    5
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 15,
+   "n_terms_in_alg_cone": 15,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand65",
+   "m": 4,
+   "L": 1,
+   "edges": [
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ]
+   ],
+   "kind": "cz",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    2,
+    3
+   ],
+   "emp_features": [
+    0,
+    2,
+    3
+   ],
+   "pred_features": [
+    0,
+    2,
+    3
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 7,
+   "n_terms_in_alg_cone": 7,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand66",
+   "m": 6,
+   "L": 1,
+   "edges": [
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     2,
+     0
+    ]
+   ],
+   "kind": "cnot",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "emp_features": [
+    0,
+    1,
+    5
+   ],
+   "pred_features": [
+    0,
+    1,
+    5
+   ],
+   "alg_cone_eq_emp_features": false,
+   "n_pred_terms": 7,
+   "n_terms_in_alg_cone": 63,
+   "missing_vs_alg_cone": [
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     0,
+     1,
+     2,
+     3
+    ],
+    [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    [
+     0,
+     1,
+     2,
+     3,
+     5
+    ],
+    [
+     0,
+     1,
+     2,
+     4
+    ],
+    [
+     0,
+     1,
+     2,
+     4,
+     5
+    ],
+    [
+     0,
+     1,
+     2,
+     5
+    ],
+    [
+     0,
+     1,
+     3
+    ],
+    [
+     0,
+     1,
+     3,
+     4
+    ],
+    [
+     0,
+     1,
+     3,
+     4,
+     5
+    ],
+    [
+     0,
+     1,
+     3,
+     5
+    ],
+    [
+     0,
+     1,
+     4
+    ],
+    [
+     0,
+     1,
+     4,
+     5
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     2,
+     3
+    ],
+    [
+     0,
+     2,
+     3,
+     4
+    ],
+    [
+     0,
+     2,
+     3,
+     4,
+     5
+    ],
+    [
+     0,
+     2,
+     3,
+     5
+    ],
+    [
+     0,
+     2,
+     4
+    ],
+    [
+     0,
+     2,
+     4,
+     5
+    ],
+    [
+     0,
+     2,
+     5
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     3,
+     4
+    ],
+    [
+     0,
+     3,
+     4,
+     5
+    ],
+    [
+     0,
+     3,
+     5
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     4,
+     5
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     2,
+     3
+    ],
+    [
+     1,
+     2,
+     3,
+     4
+    ],
+    [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    [
+     1,
+     2,
+     3,
+     5
+    ],
+    [
+     1,
+     2,
+     4
+    ],
+    [
+     1,
+     2,
+     4,
+     5
+    ],
+    [
+     1,
+     2,
+     5
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     3,
+     4
+    ],
+    [
+     1,
+     3,
+     4,
+     5
+    ],
+    [
+     1,
+     3,
+     5
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     4,
+     5
+    ],
+    [
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     3,
+     4
+    ],
+    [
+     2,
+     3,
+     4,
+     5
+    ],
+    [
+     2,
+     3,
+     5
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     4,
+     5
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     3
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     3,
+     4,
+     5
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     4
+    ],
+    [
+     4,
+     5
+    ]
+   ]
+  },
+  {
+   "name": "rand67",
+   "m": 4,
+   "L": 1,
+   "edges": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "kind": "cnot",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "emp_features": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "pred_features": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 15,
+   "n_terms_in_alg_cone": 15,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand68",
+   "m": 3,
+   "L": 2,
+   "edges": [
+    [
+     0,
+     2
+    ]
+   ],
+   "kind": "cz",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    2
+   ],
+   "emp_features": [
+    0,
+    2
+   ],
+   "pred_features": [
+    0,
+    2
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 3,
+   "n_terms_in_alg_cone": 3,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand69",
+   "m": 3,
+   "L": 3,
+   "edges": [
+    [
+     1,
+     2
+    ]
+   ],
+   "kind": "cz",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0
+   ],
+   "emp_features": [
+    0
+   ],
+   "pred_features": [
+    0
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 1,
+   "n_terms_in_alg_cone": 1,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand70",
+   "m": 6,
+   "L": 2,
+   "edges": [
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     4,
+     5
+    ]
+   ],
+   "kind": "cz",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "emp_features": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "pred_features": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 58,
+   "n_terms_in_alg_cone": 63,
+   "missing_vs_alg_cone": [
+    [
+     0,
+     2,
+     5
+    ],
+    [
+     1,
+     2,
+     3,
+     5
+    ],
+    [
+     1,
+     2,
+     5
+    ],
+    [
+     2,
+     3,
+     5
+    ],
+    [
+     2,
+     5
+    ]
+   ]
+  },
+  {
+   "name": "rand71",
+   "m": 6,
+   "L": 2,
+   "edges": [
+    [
+     2,
+     5
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     2,
+     1
+    ]
+   ],
+   "kind": "cnot",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "emp_features": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "pred_features": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 63,
+   "n_terms_in_alg_cone": 63,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand72",
+   "m": 4,
+   "L": 3,
+   "edges": [
+    [
+     2,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "kind": "cnot",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "emp_features": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "pred_features": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 15,
+   "n_terms_in_alg_cone": 15,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand73",
+   "m": 4,
+   "L": 3,
+   "edges": [
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "kind": "cz",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "emp_features": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "pred_features": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 15,
+   "n_terms_in_alg_cone": 15,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand74",
+   "m": 3,
+   "L": 3,
+   "edges": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     0
+    ]
+   ],
+   "kind": "cnot",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1,
+    2
+   ],
+   "emp_features": [
+    0,
+    1,
+    2
+   ],
+   "pred_features": [
+    0,
+    1,
+    2
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 7,
+   "n_terms_in_alg_cone": 7,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand75",
+   "m": 5,
+   "L": 3,
+   "edges": [
+    [
+     4,
+     1
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "kind": "cnot",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "emp_features": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "pred_features": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 31,
+   "n_terms_in_alg_cone": 31,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand76",
+   "m": 4,
+   "L": 2,
+   "edges": [
+    [
+     3,
+     2
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "kind": "cnot",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "emp_features": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "pred_features": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 15,
+   "n_terms_in_alg_cone": 15,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand77",
+   "m": 5,
+   "L": 3,
+   "edges": [
+    [
+     4,
+     3
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "kind": "cnot",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1,
+    2
+   ],
+   "emp_features": [
+    0,
+    1,
+    2
+   ],
+   "pred_features": [
+    0,
+    1,
+    2
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 7,
+   "n_terms_in_alg_cone": 7,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand78",
+   "m": 5,
+   "L": 3,
+   "edges": [
+    [
+     2,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "kind": "cz",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0
+   ],
+   "emp_features": [
+    0
+   ],
+   "pred_features": [
+    0
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 1,
+   "n_terms_in_alg_cone": 1,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand79",
+   "m": 3,
+   "L": 2,
+   "edges": [
+    [
+     2,
+     0
+    ]
+   ],
+   "kind": "cnot",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    2
+   ],
+   "emp_features": [
+    0,
+    2
+   ],
+   "pred_features": [
+    0,
+    2
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 3,
+   "n_terms_in_alg_cone": 3,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand80",
+   "m": 4,
+   "L": 2,
+   "edges": [
+    [
+     2,
+     3
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "kind": "cz",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1,
+    2
+   ],
+   "emp_features": [
+    0,
+    1,
+    2
+   ],
+   "pred_features": [
+    0,
+    1,
+    2
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 7,
+   "n_terms_in_alg_cone": 7,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand81",
+   "m": 4,
+   "L": 3,
+   "edges": [
+    [
+     0,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "kind": "cnot",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "emp_features": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "pred_features": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 15,
+   "n_terms_in_alg_cone": 15,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand82",
+   "m": 3,
+   "L": 1,
+   "edges": [
+    [
+     0,
+     1
+    ]
+   ],
+   "kind": "cz",
+   "final_rot": false,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0
+   ],
+   "emp_features": [
+    0
+   ],
+   "pred_features": [
+    0
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 1,
+   "n_terms_in_alg_cone": 1,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand83",
+   "m": 3,
+   "L": 3,
+   "edges": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     0,
+     2
+    ]
+   ],
+   "kind": "cz",
+   "final_rot": false,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1,
+    2
+   ],
+   "emp_features": [
+    0,
+    1,
+    2
+   ],
+   "pred_features": [
+    0,
+    1,
+    2
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 7,
+   "n_terms_in_alg_cone": 7,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand84",
+   "m": 4,
+   "L": 3,
+   "edges": [
+    [
+     2,
+     3
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "kind": "cz",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1
+   ],
+   "emp_features": [
+    0,
+    1
+   ],
+   "pred_features": [
+    0,
+    1
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 3,
+   "n_terms_in_alg_cone": 3,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand85",
+   "m": 6,
+   "L": 1,
+   "edges": [
+    [
+     2,
+     3
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     5
+    ]
+   ],
+   "kind": "cz",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "emp_features": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "pred_features": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 63,
+   "n_terms_in_alg_cone": 63,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand86",
+   "m": 6,
+   "L": 2,
+   "edges": [
+    [
+     4,
+     5
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "kind": "cz",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "emp_features": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "pred_features": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 63,
+   "n_terms_in_alg_cone": 63,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand87",
+   "m": 3,
+   "L": 2,
+   "edges": [
+    [
+     1,
+     2
+    ]
+   ],
+   "kind": "cz",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0
+   ],
+   "emp_features": [
+    0
+   ],
+   "pred_features": [
+    0
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 1,
+   "n_terms_in_alg_cone": 1,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand88",
+   "m": 3,
+   "L": 3,
+   "edges": [
+    [
+     2,
+     0
+    ]
+   ],
+   "kind": "cnot",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    2
+   ],
+   "emp_features": [
+    0,
+    2
+   ],
+   "pred_features": [
+    0,
+    2
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 3,
+   "n_terms_in_alg_cone": 3,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand89",
+   "m": 5,
+   "L": 3,
+   "edges": [
+    [
+     1,
+     3
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "kind": "cz",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "emp_features": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "pred_features": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 15,
+   "n_terms_in_alg_cone": 15,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand90",
+   "m": 3,
+   "L": 1,
+   "edges": [
+    [
+     1,
+     2
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "kind": "cz",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1
+   ],
+   "emp_features": [
+    0,
+    1
+   ],
+   "pred_features": [
+    0,
+    1
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 3,
+   "n_terms_in_alg_cone": 3,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand91",
+   "m": 6,
+   "L": 2,
+   "edges": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     0,
+     5
+    ]
+   ],
+   "kind": "cz",
+   "final_rot": false,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1,
+    4,
+    5
+   ],
+   "emp_features": [
+    0,
+    1,
+    4,
+    5
+   ],
+   "pred_features": [
+    0,
+    1,
+    4,
+    5
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 15,
+   "n_terms_in_alg_cone": 15,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand92",
+   "m": 4,
+   "L": 3,
+   "edges": [
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "kind": "cz",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "emp_features": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "pred_features": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 15,
+   "n_terms_in_alg_cone": 15,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand93",
+   "m": 6,
+   "L": 1,
+   "edges": [
+    [
+     2,
+     5
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ]
+   ],
+   "kind": "cz",
+   "final_rot": false,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0
+   ],
+   "emp_features": [
+    0
+   ],
+   "pred_features": [
+    0
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 1,
+   "n_terms_in_alg_cone": 1,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand94",
+   "m": 6,
+   "L": 2,
+   "edges": [
+    [
+     0,
+     4
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "kind": "cnot",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1,
+    3,
+    4,
+    5
+   ],
+   "emp_features": [
+    0,
+    1,
+    3,
+    4,
+    5
+   ],
+   "pred_features": [
+    0,
+    1,
+    3,
+    4,
+    5
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 31,
+   "n_terms_in_alg_cone": 31,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand95",
+   "m": 5,
+   "L": 1,
+   "edges": [
+    [
+     0,
+     2
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "kind": "cz",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1,
+    2
+   ],
+   "emp_features": [
+    0,
+    1,
+    2
+   ],
+   "pred_features": [
+    0,
+    1,
+    2
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 7,
+   "n_terms_in_alg_cone": 7,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand96",
+   "m": 4,
+   "L": 2,
+   "edges": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "kind": "cz",
+   "final_rot": false,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1
+   ],
+   "emp_features": [
+    0,
+    1
+   ],
+   "pred_features": [
+    0,
+    1
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 3,
+   "n_terms_in_alg_cone": 3,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand97",
+   "m": 6,
+   "L": 2,
+   "edges": [
+    [
+     0,
+     2
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "kind": "cz",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "emp_features": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "pred_features": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 63,
+   "n_terms_in_alg_cone": 63,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand98",
+   "m": 3,
+   "L": 3,
+   "edges": [
+    [
+     0,
+     2
+    ]
+   ],
+   "kind": "cz",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    2
+   ],
+   "emp_features": [
+    0,
+    2
+   ],
+   "pred_features": [
+    0,
+    2
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 3,
+   "n_terms_in_alg_cone": 3,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand99",
+   "m": 3,
+   "L": 2,
+   "edges": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ]
+   ],
+   "kind": "cz",
+   "final_rot": false,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1,
+    2
+   ],
+   "emp_features": [
+    0,
+    1,
+    2
+   ],
+   "pred_features": [
+    0,
+    1,
+    2
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 7,
+   "n_terms_in_alg_cone": 7,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand100",
+   "m": 3,
+   "L": 2,
+   "edges": [
+    [
+     2,
+     0
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "kind": "cnot",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1,
+    2
+   ],
+   "emp_features": [
+    0,
+    1,
+    2
+   ],
+   "pred_features": [
+    0,
+    1,
+    2
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 7,
+   "n_terms_in_alg_cone": 7,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand101",
+   "m": 5,
+   "L": 1,
+   "edges": [
+    [
+     1,
+     2
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "kind": "cz",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    2
+   ],
+   "emp_features": [
+    0,
+    2
+   ],
+   "pred_features": [
+    0,
+    2
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 3,
+   "n_terms_in_alg_cone": 3,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand102",
+   "m": 4,
+   "L": 3,
+   "edges": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     0,
+     3
+    ]
+   ],
+   "kind": "cz",
+   "final_rot": false,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "emp_features": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "pred_features": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 15,
+   "n_terms_in_alg_cone": 15,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand103",
+   "m": 6,
+   "L": 2,
+   "edges": [
+    [
+     2,
+     3
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     3,
+     5
+    ]
+   ],
+   "kind": "cz",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1,
+    2,
+    3,
+    5
+   ],
+   "emp_features": [
+    0,
+    1,
+    2,
+    3,
+    5
+   ],
+   "pred_features": [
+    0,
+    1,
+    2,
+    3,
+    5
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 31,
+   "n_terms_in_alg_cone": 31,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand104",
+   "m": 5,
+   "L": 3,
+   "edges": [
+    [
+     4,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "kind": "cnot",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "emp_features": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "pred_features": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 31,
+   "n_terms_in_alg_cone": 31,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand105",
+   "m": 6,
+   "L": 2,
+   "edges": [
+    [
+     1,
+     4
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     2,
+     5
+    ]
+   ],
+   "kind": "cz",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "emp_features": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "pred_features": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 55,
+   "n_terms_in_alg_cone": 63,
+   "missing_vs_alg_cone": [
+    [
+     0,
+     1,
+     2,
+     3
+    ],
+    [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    [
+     0,
+     1,
+     2,
+     3,
+     5
+    ],
+    [
+     1,
+     2,
+     3
+    ],
+    [
+     1,
+     2,
+     3,
+     4
+    ],
+    [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    [
+     1,
+     2,
+     3,
+     5
+    ]
+   ]
+  },
+  {
+   "name": "rand106",
+   "m": 4,
+   "L": 1,
+   "edges": [
+    [
+     3,
+     0
+    ],
+    [
+     2,
+     0
+    ]
+   ],
+   "kind": "cnot",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    2,
+    3
+   ],
+   "emp_features": [
+    0,
+    2,
+    3
+   ],
+   "pred_features": [
+    0,
+    2,
+    3
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 7,
+   "n_terms_in_alg_cone": 7,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand107",
+   "m": 3,
+   "L": 2,
+   "edges": [
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     0
+    ]
+   ],
+   "kind": "cnot",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1,
+    2
+   ],
+   "emp_features": [
+    0,
+    1,
+    2
+   ],
+   "pred_features": [
+    0,
+    1,
+    2
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 7,
+   "n_terms_in_alg_cone": 7,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand108",
+   "m": 5,
+   "L": 3,
+   "edges": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     1
+    ]
+   ],
+   "kind": "cnot",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "emp_features": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "pred_features": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 15,
+   "n_terms_in_alg_cone": 15,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand109",
+   "m": 5,
+   "L": 3,
+   "edges": [
+    [
+     2,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ]
+   ],
+   "kind": "cnot",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "emp_features": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "pred_features": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 31,
+   "n_terms_in_alg_cone": 31,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand110",
+   "m": 3,
+   "L": 1,
+   "edges": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "kind": "cnot",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1,
+    2
+   ],
+   "emp_features": [
+    0,
+    1,
+    2
+   ],
+   "pred_features": [
+    0,
+    1,
+    2
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 7,
+   "n_terms_in_alg_cone": 7,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand111",
+   "m": 3,
+   "L": 3,
+   "edges": [
+    [
+     2,
+     0
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "kind": "cnot",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1,
+    2
+   ],
+   "emp_features": [
+    0,
+    1,
+    2
+   ],
+   "pred_features": [
+    0,
+    1,
+    2
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 7,
+   "n_terms_in_alg_cone": 7,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand112",
+   "m": 5,
+   "L": 2,
+   "edges": [
+    [
+     2,
+     0
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "kind": "cnot",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "emp_features": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "pred_features": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 31,
+   "n_terms_in_alg_cone": 31,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand113",
+   "m": 5,
+   "L": 1,
+   "edges": [
+    [
+     2,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     1
+    ]
+   ],
+   "kind": "cnot",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "emp_features": [
+    0,
+    2,
+    3,
+    4
+   ],
+   "pred_features": [
+    0,
+    2,
+    3,
+    4
+   ],
+   "alg_cone_eq_emp_features": false,
+   "n_pred_terms": 15,
+   "n_terms_in_alg_cone": 31,
+   "missing_vs_alg_cone": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     0,
+     1,
+     2,
+     3
+    ],
+    [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    [
+     0,
+     1,
+     2,
+     4
+    ],
+    [
+     0,
+     1,
+     3
+    ],
+    [
+     0,
+     1,
+     3,
+     4
+    ],
+    [
+     0,
+     1,
+     4
+    ],
+    [
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     2,
+     3
+    ],
+    [
+     1,
+     2,
+     3,
+     4
+    ],
+    [
+     1,
+     2,
+     4
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     3,
+     4
+    ],
+    [
+     1,
+     4
+    ]
+   ]
+  },
+  {
+   "name": "rand114",
+   "m": 5,
+   "L": 1,
+   "edges": [
+    [
+     2,
+     0
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "kind": "cnot",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "emp_features": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "pred_features": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "alg_cone_eq_emp_features": false,
+   "n_pred_terms": 15,
+   "n_terms_in_alg_cone": 31,
+   "missing_vs_alg_cone": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    [
+     0,
+     1,
+     2,
+     4
+    ],
+    [
+     0,
+     1,
+     3,
+     4
+    ],
+    [
+     0,
+     1,
+     4
+    ],
+    [
+     0,
+     2,
+     3,
+     4
+    ],
+    [
+     0,
+     2,
+     4
+    ],
+    [
+     0,
+     3,
+     4
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     2,
+     3,
+     4
+    ],
+    [
+     1,
+     2,
+     4
+    ],
+    [
+     1,
+     3,
+     4
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     2,
+     3,
+     4
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4
+    ]
+   ]
+  },
+  {
+   "name": "rand115",
+   "m": 6,
+   "L": 1,
+   "edges": [
+    [
+     0,
+     1
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     0,
+     4
+    ]
+   ],
+   "kind": "cnot",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1,
+    3,
+    4,
+    5
+   ],
+   "emp_features": [
+    0,
+    1,
+    3,
+    4,
+    5
+   ],
+   "pred_features": [
+    0,
+    1,
+    3,
+    4,
+    5
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 31,
+   "n_terms_in_alg_cone": 31,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand116",
+   "m": 3,
+   "L": 3,
+   "edges": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "kind": "cz",
+   "final_rot": false,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1,
+    2
+   ],
+   "emp_features": [
+    0,
+    1,
+    2
+   ],
+   "pred_features": [
+    0,
+    1,
+    2
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 7,
+   "n_terms_in_alg_cone": 7,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand117",
+   "m": 5,
+   "L": 2,
+   "edges": [
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     4
+    ]
+   ],
+   "kind": "cnot",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "emp_features": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "pred_features": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 31,
+   "n_terms_in_alg_cone": 31,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand118",
+   "m": 3,
+   "L": 3,
+   "edges": [
+    [
+     1,
+     2
+    ]
+   ],
+   "kind": "cz",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0
+   ],
+   "emp_features": [
+    0
+   ],
+   "pred_features": [
+    0
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 1,
+   "n_terms_in_alg_cone": 1,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand119",
+   "m": 5,
+   "L": 3,
+   "edges": [
+    [
+     0,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     0,
+     3
+    ]
+   ],
+   "kind": "cz",
+   "final_rot": false,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    2,
+    3
+   ],
+   "emp_features": [
+    0,
+    2,
+    3
+   ],
+   "pred_features": [
+    0,
+    2,
+    3
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 7,
+   "n_terms_in_alg_cone": 7,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand120",
+   "m": 6,
+   "L": 1,
+   "edges": [
+    [
+     2,
+     1
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     3,
+     1
+    ]
+   ],
+   "kind": "cnot",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "emp_features": [
+    0,
+    1,
+    4
+   ],
+   "pred_features": [
+    0,
+    1,
+    4
+   ],
+   "alg_cone_eq_emp_features": false,
+   "n_pred_terms": 7,
+   "n_terms_in_alg_cone": 15,
+   "missing_vs_alg_cone": [
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     0,
+     1,
+     2,
+     4
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     2,
+     4
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     2,
+     4
+    ],
+    [
+     2
+    ],
+    [
+     2,
+     4
+    ]
+   ]
+  },
+  {
+   "name": "rand121",
+   "m": 3,
+   "L": 2,
+   "edges": [
+    [
+     0,
+     1
+    ]
+   ],
+   "kind": "cz",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1
+   ],
+   "emp_features": [
+    0,
+    1
+   ],
+   "pred_features": [
+    0,
+    1
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 3,
+   "n_terms_in_alg_cone": 3,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand122",
+   "m": 3,
+   "L": 2,
+   "edges": [
+    [
+     0,
+     1
+    ]
+   ],
+   "kind": "cnot",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1
+   ],
+   "emp_features": [
+    0,
+    1
+   ],
+   "pred_features": [
+    0,
+    1
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 3,
+   "n_terms_in_alg_cone": 3,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand123",
+   "m": 4,
+   "L": 3,
+   "edges": [
+    [
+     0,
+     3
+    ],
+    [
+     3,
+     1
+    ]
+   ],
+   "kind": "cnot",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1,
+    3
+   ],
+   "emp_features": [
+    0,
+    1,
+    3
+   ],
+   "pred_features": [
+    0,
+    1,
+    3
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 7,
+   "n_terms_in_alg_cone": 7,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand124",
+   "m": 4,
+   "L": 1,
+   "edges": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     2
+    ]
+   ],
+   "kind": "cnot",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    3
+   ],
+   "emp_features": [
+    0,
+    3
+   ],
+   "pred_features": [
+    0,
+    3
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 3,
+   "n_terms_in_alg_cone": 3,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand125",
+   "m": 3,
+   "L": 2,
+   "edges": [
+    [
+     1,
+     2
+    ]
+   ],
+   "kind": "cz",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0
+   ],
+   "emp_features": [
+    0
+   ],
+   "pred_features": [
+    0
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 1,
+   "n_terms_in_alg_cone": 1,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand126",
+   "m": 4,
+   "L": 3,
+   "edges": [
+    [
+     0,
+     3
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     0,
+     2
+    ]
+   ],
+   "kind": "cz",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    2,
+    3
+   ],
+   "emp_features": [
+    0,
+    2,
+    3
+   ],
+   "pred_features": [
+    0,
+    2,
+    3
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 7,
+   "n_terms_in_alg_cone": 7,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand127",
+   "m": 4,
+   "L": 3,
+   "edges": [
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "kind": "cz",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0
+   ],
+   "emp_features": [
+    0
+   ],
+   "pred_features": [
+    0
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 1,
+   "n_terms_in_alg_cone": 1,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand128",
+   "m": 3,
+   "L": 1,
+   "edges": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     1
+    ]
+   ],
+   "kind": "cnot",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1
+   ],
+   "emp_features": [
+    0,
+    1
+   ],
+   "pred_features": [
+    0,
+    1
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 3,
+   "n_terms_in_alg_cone": 3,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand129",
+   "m": 4,
+   "L": 2,
+   "edges": [
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     3
+    ]
+   ],
+   "kind": "cz",
+   "final_rot": false,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1,
+    3
+   ],
+   "emp_features": [
+    0,
+    1,
+    3
+   ],
+   "pred_features": [
+    0,
+    1,
+    3
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 7,
+   "n_terms_in_alg_cone": 7,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand130",
+   "m": 3,
+   "L": 2,
+   "edges": [
+    [
+     2,
+     0
+    ]
+   ],
+   "kind": "cnot",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    2
+   ],
+   "emp_features": [
+    0,
+    2
+   ],
+   "pred_features": [
+    0,
+    2
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 3,
+   "n_terms_in_alg_cone": 3,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand131",
+   "m": 5,
+   "L": 1,
+   "edges": [
+    [
+     3,
+     2
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     4,
+     2
+    ]
+   ],
+   "kind": "cnot",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    4
+   ],
+   "emp_features": [
+    0,
+    4
+   ],
+   "pred_features": [
+    0,
+    4
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 3,
+   "n_terms_in_alg_cone": 3,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand132",
+   "m": 4,
+   "L": 2,
+   "edges": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "kind": "cz",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "emp_features": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "pred_features": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 15,
+   "n_terms_in_alg_cone": 15,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand133",
+   "m": 6,
+   "L": 2,
+   "edges": [
+    [
+     5,
+     4
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     4,
+     3
+    ]
+   ],
+   "kind": "cnot",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1,
+    3,
+    4,
+    5
+   ],
+   "emp_features": [
+    0,
+    1,
+    3,
+    4,
+    5
+   ],
+   "pred_features": [
+    0,
+    1,
+    3,
+    4,
+    5
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 31,
+   "n_terms_in_alg_cone": 31,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand134",
+   "m": 4,
+   "L": 3,
+   "edges": [
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "kind": "cnot",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "emp_features": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "pred_features": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 15,
+   "n_terms_in_alg_cone": 15,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand135",
+   "m": 4,
+   "L": 2,
+   "edges": [
+    [
+     1,
+     3
+    ],
+    [
+     0,
+     2
+    ]
+   ],
+   "kind": "cz",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    2
+   ],
+   "emp_features": [
+    0,
+    2
+   ],
+   "pred_features": [
+    0,
+    2
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 3,
+   "n_terms_in_alg_cone": 3,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand136",
+   "m": 4,
+   "L": 1,
+   "edges": [
+    [
+     3,
+     1
+    ]
+   ],
+   "kind": "cnot",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0
+   ],
+   "emp_features": [
+    0
+   ],
+   "pred_features": [
+    0
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 1,
+   "n_terms_in_alg_cone": 1,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand137",
+   "m": 6,
+   "L": 2,
+   "edges": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     1,
+     5
+    ]
+   ],
+   "kind": "cz",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1,
+    2,
+    3,
+    5
+   ],
+   "emp_features": [
+    0,
+    1,
+    2,
+    3,
+    5
+   ],
+   "pred_features": [
+    0,
+    1,
+    2,
+    3,
+    5
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 28,
+   "n_terms_in_alg_cone": 31,
+   "missing_vs_alg_cone": [
+    [
+     2
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     5
+    ]
+   ]
+  },
+  {
+   "name": "rand138",
+   "m": 6,
+   "L": 1,
+   "edges": [
+    [
+     2,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     4,
+     2
+    ]
+   ],
+   "kind": "cnot",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "emp_features": [
+    0,
+    2,
+    3,
+    4
+   ],
+   "pred_features": [
+    0,
+    2,
+    3,
+    4
+   ],
+   "alg_cone_eq_emp_features": false,
+   "n_pred_terms": 15,
+   "n_terms_in_alg_cone": 31,
+   "missing_vs_alg_cone": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     0,
+     1,
+     2,
+     3
+    ],
+    [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    [
+     0,
+     1,
+     2,
+     4
+    ],
+    [
+     0,
+     1,
+     3
+    ],
+    [
+     0,
+     1,
+     3,
+     4
+    ],
+    [
+     0,
+     1,
+     4
+    ],
+    [
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     2,
+     3
+    ],
+    [
+     1,
+     2,
+     3,
+     4
+    ],
+    [
+     1,
+     2,
+     4
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     3,
+     4
+    ],
+    [
+     1,
+     4
+    ]
+   ]
+  },
+  {
+   "name": "rand139",
+   "m": 5,
+   "L": 1,
+   "edges": [
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "kind": "cnot",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    3
+   ],
+   "emp_features": [
+    0,
+    3
+   ],
+   "pred_features": [
+    0,
+    3
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 3,
+   "n_terms_in_alg_cone": 3,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand140",
+   "m": 3,
+   "L": 3,
+   "edges": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "kind": "cz",
+   "final_rot": false,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1,
+    2
+   ],
+   "emp_features": [
+    0,
+    1,
+    2
+   ],
+   "pred_features": [
+    0,
+    1,
+    2
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 7,
+   "n_terms_in_alg_cone": 7,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand141",
+   "m": 5,
+   "L": 3,
+   "edges": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "kind": "cz",
+   "final_rot": false,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "emp_features": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "pred_features": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 31,
+   "n_terms_in_alg_cone": 31,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand142",
+   "m": 6,
+   "L": 2,
+   "edges": [
+    [
+     0,
+     3
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     0,
+     5
+    ]
+   ],
+   "kind": "cz",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    2,
+    3,
+    4,
+    5
+   ],
+   "emp_features": [
+    0,
+    2,
+    3,
+    4,
+    5
+   ],
+   "pred_features": [
+    0,
+    2,
+    3,
+    4,
+    5
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 31,
+   "n_terms_in_alg_cone": 31,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand143",
+   "m": 4,
+   "L": 3,
+   "edges": [
+    [
+     2,
+     1
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "kind": "cnot",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "emp_features": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "pred_features": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 15,
+   "n_terms_in_alg_cone": 15,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand144",
+   "m": 6,
+   "L": 1,
+   "edges": [
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     4,
+     1
+    ]
+   ],
+   "kind": "cnot",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "emp_features": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "pred_features": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 63,
+   "n_terms_in_alg_cone": 63,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand145",
+   "m": 3,
+   "L": 3,
+   "edges": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     1
+    ]
+   ],
+   "kind": "cnot",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1,
+    2
+   ],
+   "emp_features": [
+    0,
+    1,
+    2
+   ],
+   "pred_features": [
+    0,
+    1,
+    2
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 7,
+   "n_terms_in_alg_cone": 7,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand146",
+   "m": 6,
+   "L": 2,
+   "edges": [
+    [
+     1,
+     3
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     0,
+     5
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     5
+    ]
+   ],
+   "kind": "cz",
+   "final_rot": false,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1,
+    5
+   ],
+   "emp_features": [
+    0,
+    1,
+    5
+   ],
+   "pred_features": [
+    0,
+    1,
+    5
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 7,
+   "n_terms_in_alg_cone": 7,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand147",
+   "m": 5,
+   "L": 2,
+   "edges": [
+    [
+     3,
+     2
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     4,
+     0
+    ]
+   ],
+   "kind": "cnot",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "emp_features": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "pred_features": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 31,
+   "n_terms_in_alg_cone": 31,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand148",
+   "m": 3,
+   "L": 3,
+   "edges": [
+    [
+     0,
+     1
+    ]
+   ],
+   "kind": "cz",
+   "final_rot": false,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1
+   ],
+   "emp_features": [
+    0,
+    1
+   ],
+   "pred_features": [
+    0,
+    1
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 3,
+   "n_terms_in_alg_cone": 3,
+   "missing_vs_alg_cone": []
+  },
+  {
+   "name": "rand149",
+   "m": 6,
+   "L": 2,
+   "edges": [
+    [
+     4,
+     3
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     3,
+     2
+    ]
+   ],
+   "kind": "cnot",
+   "final_rot": true,
+   "pred_eq_emp_all_seeds": true,
+   "seed_dependent": false,
+   "pred_minus_emp": [],
+   "emp_minus_pred": [],
+   "alg_cone": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "emp_features": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "pred_features": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "alg_cone_eq_emp_features": true,
+   "n_pred_terms": 63,
+   "n_terms_in_alg_cone": 63,
+   "missing_vs_alg_cone": []
+  }
+ ]
+}

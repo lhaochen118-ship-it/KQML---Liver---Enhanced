@@ -6,6 +6,7 @@ Seed hypotheses (`H-Snn`) từ audit sơ bộ — **tất cả: chưa kiểm ch�
 - RQ: RQ-01. Cơ sở: Prop-1 (E001: output là trig poly bậc ≤ 14).
 - Cơ chế dự kiến: lớp hàm trùng nhau; khác biệt chỉ đến từ tham số hoá/optimization.
 - Alternatives: (a) tham số hoá PQC tạo regularization ngầm (hệ số Fourier bị ràng buộc) → PQC tốt hơn ở n nhỏ; (b) PQC khó tối ưu hơn → kém hơn.
+- **Trạng thái 2026-12-09: được hỗ trợ (equivalence, ILPD)** — E012 C01 vs C00 best_val: ΔAUROC −0.014 [90% CI −0.041, +0.012] (drop18), −0.002 [−0.042, +0.038] (keep18); TOST ±0.05 đạt. Alternative (a) chưa loại trừ ở n rất nhỏ (L-058) → kiểm bằng n-sweep + FourierLink ràng buộc parity (F-009). `reports/BASELINE_VERIFICATION_REPORT.md` §3.
 - Null: AUROC(PQC) = AUROC(Fourier deg-14) (TOST margin 0.01).
 - Thí nghiệm: P2.3(b), 20 seeds × 5×5 CV, ILPD (cả hai nhánh dữ liệu). Metrics: AUROC, Brier, train curves.
 - Xác nhận: equivalence; Bác bỏ: chênh lệch có ý nghĩa (p<0.05, |Δ|>0.01).
@@ -15,6 +16,7 @@ Seed hypotheses (`H-Snn`) từ audit sơ bộ — **tất cả: chưa kiểm ch�
 - RQ: RQ-06. Bằng chứng sơ bộ: PF-04 (AUC 0.70 < LR 0.815 cùng split; spec 0.33).
 - Null: KQML-Liver không kém LR về AUROC dưới repeated CV.
 - Thí nghiệm: P2.2, P2.4. Xác nhận: LR ≥ KQML-Liver với CI không chồng/ kiểm định có ý nghĩa.
+- **Trạng thái 2026-12-09: được hỗ trợ** — CV 5×5: C00 (`last`, như paper) kém LR −0.141 AUROC (drop18, p_Holm 0.011), −0.169 (keep18, p_Holm < 0.001); `best_val` kém −0.056/−0.074 (p 0.03/0.006, p_Holm 0.39/0.06). Accuracy/recall@0.5 của C00 không hơn majority classifier. Báo cáo: `reports/BASELINE_VERIFICATION_REPORT.md` §2.
 
 ### H-S03 — PQC re-uploading có spectral bias về tần số thấp mạnh hơn Fourier layer cổ điển cùng số tham số
 - RQ: RQ-01, RQ-11. Quan sát gợi ý: biên độ hệ số Fourier ở init giảm nhanh theo k (E001).
