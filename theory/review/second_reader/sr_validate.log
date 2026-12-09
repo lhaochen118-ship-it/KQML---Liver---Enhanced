@@ -1,0 +1,7 @@
+V1 float engine vs rlib.evaluate (40 CZ/CNOT circuits x 16 points): max |diff| = 2.34e-15
+V2 float engine vs dense kron unitaries (40 circuits, all 14 gates, families full/ry/rzry/H, tied/untied): max |diff| = 1.79e-15
+V3 Heisenberg tables cz/cnot == rlib symplectic rule on 16 Pauli pairs: True
+V4 mod-p (p1) support == float support (rel>1e-22) 40/40; p1 == p2 (same rational point) 40/40; max float rel among mod-p zeros 1.2e-30, min among nonzeros 2.3e-06
+V5a ring-4 CZ L=2 readout: (2,) in exact terms? False; exact == path True; #terms 14
+V5b no-W_0 m=2 CZ readout Z_0: exact [(0,), (0, 1)], naive path [(0,), (0, 1), (1,)], end-condition path [(0,), (0, 1)]
+V5c Prop S CNOT(2,1);CNOT(0,1) L=1: exact features [0, 1] (seq cone [0, 1, 2])

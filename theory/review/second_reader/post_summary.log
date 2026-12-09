@@ -1,0 +1,10 @@
+no-W_0 IN-scope configs: 4; naive criterion term set exact 1; naive (end-condition-free) symplectic cone == exact feature set 4
+P2 (CZ, L=2, readout, Z_0, d(0,q)=2) W_0=present: 7 (config,q) pairs; GF(2)-solvable <=> exact main effect nonzero: 7/7; solvable but generic zero: 0; unsolvable but nonzero (would refute P2 vanishing direction): 0
+   Cor P2' (N(0) independent subset): 7/7
+P2 (CZ, L=2, readout, Z_0, d(0,q)=2) W_0=absent : 10 (config,q) pairs; GF(2)-solvable <=> exact main effect nonzero: 7/10; solvable but generic zero: 3; unsolvable but nonzero (would refute P2 vanishing direction): 0
+   Cor P2' (N(0) independent subset): 6/6
+   disagreement cid=20 w0=False q=3 solvable=True exact_nonzero=False
+   disagreement cid=20 w0=False q=4 solvable=True exact_nonzero=False
+   disagreement cid=20 w0=False q=5 solvable=True exact_nonzero=False
+s7.3 boundary claim, W_0 present (CZ single-graph Z_0 IN-scope configs: 3): generic zeros S ⊆ ball 16, of which with all features strictly inside (d < r): 0
+s7.3 boundary claim, W_0 absent (CZ single-graph Z_0 IN-scope configs: 4): generic zeros S ⊆ ball 116, of which with all features strictly inside (d < r): 0
