@@ -5,7 +5,7 @@
 | Ngày | 2026-12-09 |
 | Experiments | E010 (exact reproduction), E011 (sensitivity C00), E012 (ablation C01–C10), E013 (9 strong baselines), E901 (cross-backend) |
 | Protocol | RepeatedStratifiedKFold 5×5, `random_state=2026`, cùng outer folds cho mọi mô hình; preprocessing fit trong train fold; KQML: inner train/val 50/50 như bản gốc, báo cáo `last` (epoch cố định như paper) và `best_val` (checkpoint tốt nhất trên val); baseline: nested CV (inner tuning). Thống kê: mean ± 95% CI corrected resampled t (Nadeau–Bengio, hệ số 1/25 + 1/4); so sánh cặp cùng fold, Holm trong họ; equivalence TOST ±0.05 AUROC |
-| Nhánh dữ liệu | `drop18` (554 dòng, như bản gốc) và `keep18` (570 dòng, chỉ loại trùng). Nhánh chính đang chờ người dùng xác nhận (D-019, Q-08) |
+| Nhánh dữ liệu | `drop18` (554 dòng, như bản gốc) — **nhánh chính** (D-024); `keep18` (570 dòng, chỉ loại trùng) — sensitivity |
 | Bảng đầy đủ | `reports/p2/tables.md`, `reports/p2/paired_same_state_vs_C00.md`, `reports/p2/summary_long.csv` (sinh bởi `aggregate_p2.py`, `contrasts_same_state.py`) |
 | Compute | local + Kaggle (1 tài khoản) qua orchestrator; `reports/compute_utilization.md` |
 
@@ -55,5 +55,5 @@ So sánh cặp AUROC với LR (Holm trong họ so sánh với LR): C00 `last` k�
 ## 5. Giới hạn (Skeptic)
 - Một dataset (ILPD), n ≈ 550; CI rộng (±0.05); nhiều so sánh không đủ power để kết luận tương đương (chỉ C01, C02, C03, C08, C09, C10 đạt TOST ±0.05).
 - KQML dùng nguyên siêu tham số gốc (không tuning) trong khi baseline có nested tuning — là so sánh "như được công bố"; một KQML được tuning có thể tốt hơn (dự kiến xử lý ở RQ\*-1q với FourierLink có regularization, B1 trong `literature/DEEP_READ_SYNTHESIS.md`).
-- keep18 cho C03–C10 chưa chạy (D-019, cần sau khi người dùng chọn nhánh chính — hoặc chạy cả hai).
+- keep18 cho C03–C10 không chạy (D-024: drop18 là nhánh chính, giảm tái lập; keep-all chỉ dùng làm sensitivity cho kết quả chính cuối cùng).
 - Equivalence margin ±0.05 AUROC được chọn trước khi xem kết quả ở bản này? **Không** — margin đặt trong lúc phân tích P2; sẽ khoá trong pre-registration P4.6 cho các phân tích sau.

@@ -7,10 +7,10 @@
 | Research Master Plan | **v0.2** (v0.1 duyệt D-009; v0.2 = overlay V3.2 thực thi tự chủ + song song) |
 | Chiến lược | **S′ = S + parallel portfolio execution** (`docs/strategies/STRATEGY_S_PRIME_PARALLEL.md`) |
 | Phase hiện tại | **Stage I: P2 ∥ P3 ∥ P4 — đang chạy song song** |
-| Phase status | P0 ✅ · P1 ◐ · P2 ✅ (E010–E013; `reports/BASELINE_VERIFICATION_REPORT.md`; keep18 cho C03–C10 chờ D-019) · P3 ✅ phần lõi (P3.1–P3.4, Q-07; 12 deep reads) · T-THEORY ◐ (chứng minh F-009 + Conj-2 nhiều lớp đã viết; review độc lập + novelty L-035/2604.04292 đang chạy, D-022) · P4 ◐ (P4.5 ✅: synthetic suite 13 họ, 80 test, F4 oracle recall 1.00 — E021; P4.1–4.2 agent đang chạy) · P5–P13 ⏸ |
+| Phase status | P0 ✅ · P1 ◐ · P2 ✅ (E010–E013; `reports/BASELINE_VERIFICATION_REPORT.md`; drop18 chính theo D-024) · P3 ✅ phần lõi (P3.1–P3.4, Q-07; 12 deep reads) · T-THEORY ◐ (chứng minh F-009 + Conj-2 nhiều lớp đã viết; review độc lập + novelty L-035/2604.04292 đang chạy, D-022) · P4 ◐ (P4.5 ✅: synthetic suite 13 họ, 80 test, F4 oracle recall 1.00 — E021; P4.1–4.2 agent đang chạy) · P5–P13 ⏸ |
 | Branch | `claude/happy-thompson-819fjn` |
 | Repo gốc | `nhatlong113/KQML-Liver` @ `c49b57f15581905b861d783fbd653cd25b57d366` |
-| Compute | local 4 lõi + Kaggle CPU (1 tài khoản bật, D-017); trạng thái job: `orch.py status`; `reports/compute_utilization.md` |
+| Compute | local 4 lõi + Kaggle CPU (16 tài khoản, D-023; smoke pool đang chạy); trạng thái job: `orch.py status`; `reports/compute_utilization.md` |
 
 ## Đã hoàn thành
 - P0, audit sơ bộ (E000, E001), 5 chiến lược + S, Master Plan v0.1 (D-009), quyết định D-010..D-013.
@@ -32,8 +32,6 @@
 ## Đang chờ / blockers
 | ID | Câu hỏi cho người dùng | Ảnh hưởng |
 |---|---|---|
-| Q-08 | D-019: đổi cấu hình dữ liệu chính sang **keep-all (570 dòng, chỉ loại trùng)**, drop18 thành nhánh tái lập/sensitivity? (vì F-007) | báo cáo chính, P4.4 protocol; trong lúc chờ chạy cả hai nhánh |
-| Q-09 | Xác nhận 15 tài khoản Kaggle còn lại thuộc những người khác nhau đã đồng ý đóng góp compute (điều khoản Kaggle) trước khi bật; khuyến nghị tạo lại token | tốc độ Stage III–IV (D-017) |
 | Q-02 | Merge branch vào `main`? | Prompt §1 |
 
 ## Hypotheses đang mở
@@ -42,11 +40,11 @@ H-S01..H-S08 — chưa kiểm chứng (`hypotheses/HYPOTHESIS_REGISTRY.md`); H-S
 ## Phương pháp tốt nhất hiện tại
 Chưa có phương pháp mới. Baseline tham chiếu: logistic regression (class-balanced) CV AUROC 0.750 (dedup-only); SVM-RBF 0.775 (drop18, partial).
 
-Đã trả lời: Q-01 (→ D-010, đang xem lại ở D-019), Q-03..Q-06, Q-07 (→ F-007).
+Đã trả lời: Q-01 (→ D-010), Q-03..Q-06, Q-07 (→ F-007), Q-08 (→ D-024: drop18 chính, giảm tái lập), Q-09 (→ D-023: 16 tài khoản Kaggle).
 
 ## Next actions (chi tiết `docs/PARALLEL_EXPERIMENT_PLAN.md` §3, Master Plan §5)
 1. ✅ P2.5: Baseline Verification Report; H-S01, H-S02 được hỗ trợ (F-010).
-2. Sau sweep: thêm keep18 cho C03–C10 (D-019) qua manifest.
+2. (Huỷ theo D-024: không chạy thêm keep18.)
 3. Tích hợp agent P4 (dataset audit, E020), P4.5 (synthetic, E021), P3.3 (deep reads) → P4.3 partition, P4.4 protocol, P4.6 pre-registration → G1.
 4. Thăm dò Stage II (exploratory): T-MECH M1, T-INT I1 trên synthetic.
 Không làm lại: E000, E001, E010, E901, E030, E031.

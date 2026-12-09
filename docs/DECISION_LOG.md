@@ -93,3 +93,13 @@ Mỗi quyết định: bối cảnh, phương án cân nhắc, bằng chứng, l
 - Chứng minh do agent viết (`theory/PROOF_F009_parity.md`, `theory/CONJ2_MULTILAYER.md`); kiểm số tái lập được. Trước khi dùng làm claim: (1) review độc lập (reviewer agent, adversarial) từng chứng minh; (2) đọc toàn văn L-035 + arXiv:2604.04292 để chốt novelty.
 - Ứng viên đóng góp lý thuyết (nếu qua review + novelty): đặc trưng ANOVA support của re-uploading nhiều lớp với CZ (mức feature, chính xác) + tiêu chuẩn parity mức term (GF(2)) — cung cấp "reachable-term audit" (baseline B7) để thiết kế topology cho RQ\*-mq.
 - Hệ quả thiết kế: topology entangler cho T-INT I2 phải được kiểm bằng reachable-term audit trước khi huấn luyện (tránh topology "khớp đồ thị" nhưng triệt tiêu term mục tiêu, như ring-4 CZ).
+
+### D-023 — Q-09: bật toàn bộ 16 tài khoản Kaggle (2026-12-09) — người dùng quyết định
+- Người dùng xác nhận chủ 15 tài khoản còn lại là teammates đã đồng ý đóng góp compute và yêu cầu chạy. Mỗi tài khoản là compute của một người thật đóng góp cho dự án ⇒ không phải dùng nhiều tài khoản để lách quota (V3.2 §18.1). Thay thế hạn chế của D-017.
+- 16/16 xác thực OK; username lấy từ `kaggle config view` (không đoán). Token vẫn chỉ ở `/root/.config/kqml/kaggle_tokens.env`. Khuyến nghị tạo lại token (đã dán trong chat) vẫn giữ.
+- Kiểm tra: SMOKE_POOL (1 kernel / tài khoản) trước khi giao việc thật; tài khoản lỗi (vd. chưa xác minh điện thoại ⇒ không bật Internet cho pip) đặt `authorized: false` + ghi lý do.
+
+### D-024 — Q-08: giữ **drop18** làm cấu hình dữ liệu chính; giảm tái lập (2026-12-09) — người dùng quyết định
+- Người dùng: "Ko cần reproduce quá nhiều. Bỏ 18 dòng đó đi." ⇒ diễn giải: dữ liệu chính tiếp tục **loại 18 dòng** (như D-010); dừng các lượt tái lập bổ sung (E012_keep18 dừng ở 7/40 job, phần còn lại huỷ; `enabled: false`).
+- Ràng buộc integrity giữ từ D-010 (người dùng đã chấp nhận trước đó): paper mô tả trung thực nguồn và tiêu chí của 18 dòng (F-007: loại theo lỗi phân loại trên test set của Donaire et al., áp dụng trước split), và kết quả **chính cuối cùng** (P11) kèm một phân tích độ nhạy keep-all. Không chạy thêm keep-all cho các thí nghiệm thăm dò/ablation.
+- D-019 (đề xuất keep-all) không được áp dụng.
