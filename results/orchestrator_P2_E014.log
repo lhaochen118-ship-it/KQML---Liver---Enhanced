@@ -41,3 +41,30 @@
 {"t": "2026-12-09T11:26:53Z", "planned_total": 7, "submitted_ever": 7, "running": 1, "validated": 6}
 {"t": "2026-12-09T11:27:23Z", "planned_total": 7, "submitted_ever": 7, "running": 1, "validated": 6}
 {"t": "2026-12-09T11:27:53Z", "planned_total": 7, "submitted_ever": 7, "running": 1, "validated": 6}
+{"t": "2026-12-09T11:28:23Z", "planned_total": 7, "submitted_ever": 7, "running": 1, "validated": 6}
+{"t": "2026-12-09T11:28:53Z", "planned_total": 7, "submitted_ever": 7, "running": 1, "validated": 6}
+{"t": "2026-12-09T11:29:23Z", "planned_total": 7, "submitted_ever": 7, "running": 1, "validated": 6}
+{"t": "2026-12-09T11:29:53Z", "planned_total": 7, "submitted_ever": 7, "running": 1, "validated": 6}
+{"t": "2026-12-09T11:30:23Z", "planned_total": 7, "submitted_ever": 7, "running": 1, "validated": 6}
+{"t": "2026-12-09T11:30:53Z", "planned_total": 7, "submitted_ever": 7, "running": 1, "validated": 6}
+{"t": "2026-12-09T11:31:23Z", "planned_total": 7, "submitted_ever": 7, "running": 1, "validated": 6}
+{"t": "2026-12-09T11:31:53Z", "planned_total": 7, "submitted_ever": 7, "running": 1, "validated": 6}
+{"t": "2026-12-09T11:32:23Z", "planned_total": 7, "submitted_ever": 7, "running": 1, "validated": 6}
+{"t": "2026-12-09T11:32:53Z", "planned_total": 7, "submitted_ever": 7, "running": 1, "validated": 6}
+{"t": "2026-12-09T11:33:23Z", "planned_total": 7, "submitted_ever": 7, "running": 1, "validated": 6}
+{"t": "2026-12-09T11:33:53Z", "planned_total": 7, "submitted_ever": 7, "running": 1, "validated": 6}
+{"t": "2026-12-09T11:34:23Z", "planned_total": 7, "submitted_ever": 7, "running": 1, "validated": 6}
+{"t": "2026-12-09T11:34:53Z", "planned_total": 7, "submitted_ever": 7, "validated": 7}
+{
+ "jobset": "P2_E014_link_degree",
+ "counts": {
+  "planned_total": 7,
+  "submitted_ever": 7,
+  "validated": 7
+ },
+ "cpu_hours_validated": 1.067,
+ "executors": {
+  "local": {}
+ },
+ "failures": {}
+}

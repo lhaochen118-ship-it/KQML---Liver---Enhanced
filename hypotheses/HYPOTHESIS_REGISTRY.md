@@ -38,5 +38,12 @@ Seed hypotheses (`H-Snn`) từ audit sơ bộ — **tất cả: chưa kiểm ch�
 ### H-S08 — Kết hợp class weights 13:1 + focal α=0.3 + không early stopping tạo xác suất lệch (miscalibrated) và ngưỡng 0.5 thiên lệch
 - RQ: RQ-09. Thí nghiệm: P1.3/P2.2 (reliability diagrams, ECE theo epoch).
 
+## Cập nhật trạng thái 2026-12-09 (P2.5)
+- H-S01: **inconclusive at pre-specified margin (0.01)**; không phát hiện khác biệt (−0.014 [−0.046, +0.018]); tương đương ±0.05 post hoc (F-011).
+- H-S02: **xác nhận** (F-010).
+- PF-09/F-006: hiệu ứng đo được ≈ 0 (C03 ≡ C00 trong ±0.02).
+- H-N01 (mới, E014): "overfit epoch cuối tăng theo bậc tần số r của link" — **bác bỏ** dạng dose-response; thay bằng H-N02 (chưa kiểm chứng): tính tuần hoàn/không đơn điệu của link gây overfit (F-012).
+- H-S06: chưa kiểm chứng (E021 chưa chạy).
+
 ## Dependency (sơ bộ)
 H-S02 → (độc lập) ; H-S01 → H-S03 → H-S05 ; H-S04 → H-S05 ; H-S06 → phạm vi H-S05 trên dữ liệu thực ; H-S07, H-S08 độc lập.

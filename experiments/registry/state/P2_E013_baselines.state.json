@@ -130,9 +130,9 @@
     "executor": "local",
     "exit_file": "results/raw_logs/E013-baselines-all-a12e69b6/attempt2.exit",
     "log": "results/raw_logs/E013-baselines-all-a12e69b6/attempt2.log",
-    "next_poll": 1796815680.8276794,
+    "next_poll": 1796816461.311138,
     "pid": 1158,
-    "poll_interval": 101.25,
+    "poll_interval": 341.71875,
     "started": 1796815399.5631866,
     "submitted_at": "2026-12-09T11:23:19Z"
    },
@@ -140,5 +140,5 @@
   }
  },
  "jobset": "P2_E013_baselines",
- "updated": "2026-12-09T11:26:19Z"
+ "updated": "2026-12-09T11:35:19Z"
 }

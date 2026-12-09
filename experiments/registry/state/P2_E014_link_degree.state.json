@@ -610,6 +610,16 @@
      "from": "dispatching",
      "t": "2026-12-09T11:22:53Z",
      "to": "running"
+    },
+    {
+     "from": "running",
+     "t": "2026-12-09T11:34:53Z",
+     "to": "finished"
+    },
+    {
+     "from": "finished",
+     "t": "2026-12-09T11:34:53Z",
+     "to": "validated"
     }
    ],
    "manifest": {
@@ -674,17 +684,20 @@
      "1"
     ],
     "executor": "local",
+    "exit_code": 0,
     "exit_file": "results/raw_logs/E014-C17_pqc_L7_r8-2173c2ab/attempt1.exit",
+    "finished_at": 1796816093.8766491,
     "log": "results/raw_logs/E014-C17_pqc_L7_r8-2173c2ab/attempt1.log",
-    "next_poll": 1796815825.7406507,
+    "next_poll": 1796816081.6830494,
     "pid": 1149,
-    "poll_interval": 151.875,
+    "poll_interval": 227.8125,
     "started": 1796815373.8288243,
-    "submitted_at": "2026-12-09T11:22:53Z"
+    "submitted_at": "2026-12-09T11:22:53Z",
+    "validated_at": 1796816093.881278
    },
-   "state": "running"
+   "state": "validated"
   }
  },
  "jobset": "P2_E014_link_degree",
- "updated": "2026-12-09T11:27:53Z"
+ "updated": "2026-12-09T11:34:53Z"
 }

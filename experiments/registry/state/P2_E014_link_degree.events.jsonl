@@ -31,3 +31,5 @@
 {"t": "2026-12-09T11:22:53Z", "job_id": "E014-C17_pqc_L7_r8-2173c2ab", "event": "state", "frm": "dispatching", "to": "running", "executor": "local"}
 {"t": "2026-12-09T11:26:53Z", "job_id": "E014-C16_pqc_L3_r4-5d8507b2", "event": "state", "frm": "running", "to": "finished", "finished_at": 1796815613.8540642, "exit_code": 0}
 {"t": "2026-12-09T11:26:53Z", "job_id": "E014-C16_pqc_L3_r4-5d8507b2", "event": "state", "frm": "finished", "to": "validated", "validated_at": 1796815613.8632002}
+{"t": "2026-12-09T11:34:53Z", "job_id": "E014-C17_pqc_L7_r8-2173c2ab", "event": "state", "frm": "running", "to": "finished", "finished_at": 1796816093.8766491, "exit_code": 0}
+{"t": "2026-12-09T11:34:53Z", "job_id": "E014-C17_pqc_L7_r8-2173c2ab", "event": "state", "frm": "finished", "to": "validated", "validated_at": 1796816093.881278}

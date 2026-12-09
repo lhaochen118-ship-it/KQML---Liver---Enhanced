@@ -14,7 +14,9 @@ CI: corrected resampled t (Nadeau–Bengio, hệ số 1/25 + 1/4) trên 25 outer
 | drop18 | last | C05_raw_features | 25 | -0.014 | [-0.093, +0.065] | [-0.080, +0.051] | 0.71 | no | no |
 | drop18 | last | C06_no_xcosx | 25 | +0.003 | [-0.083, +0.089] | [-0.069, +0.074] | 0.95 | no | no |
 | drop18 | last | C07_mlp_backbone_pqc | 25 | +0.014 | [-0.079, +0.107] | [-0.063, +0.091] | 0.762 | no | no |
-| drop18 | last | C08_pqc2q_zz_cnot | 20 | -0.019 | [-0.086, +0.048] | [-0.075, +0.037] | 0.564 | no | no |
+| drop18 | last | C08_pqc2q_zz_cnot | 25 | -0.017 | [-0.080, +0.047] | [-0.069, +0.036] | 0.592 | no | no |
+| drop18 | last | C09_pqc3q_zz_cnot | 25 | +0.004 | [-0.081, +0.088] | [-0.066, +0.074] | 0.925 | no | no |
+| drop18 | last | C10_val_frac_0 | 25 | -0.015 | [-0.088, +0.059] | [-0.076, +0.046] | 0.682 | no | no |
 | drop18 | best_val | C01_kan_fourier14 | 25 | -0.014 | [-0.046, +0.018] | [-0.041, +0.012] | 0.37 | no | yes |
 | drop18 | best_val | C02_kan_only | 25 | -0.002 | [-0.038, +0.035] | [-0.032, +0.029] | 0.931 | no | yes |
 | drop18 | best_val | C03_no_class_weights | 25 | +0.001 | [-0.006, +0.007] | [-0.004, +0.006] | 0.815 | yes | yes |
@@ -22,7 +24,9 @@ CI: corrected resampled t (Nadeau–Bengio, hệ số 1/25 + 1/4) trên 25 outer
 | drop18 | best_val | C05_raw_features | 25 | +0.014 | [-0.048, +0.076] | [-0.038, +0.065] | 0.649 | no | no |
 | drop18 | best_val | C06_no_xcosx | 25 | +0.004 | [-0.063, +0.072] | [-0.052, +0.060] | 0.898 | no | no |
 | drop18 | best_val | C07_mlp_backbone_pqc | 25 | -0.031 | [-0.072, +0.010] | [-0.065, +0.003] | 0.133 | no | no |
-| drop18 | best_val | C08_pqc2q_zz_cnot | 20 | -0.003 | [-0.031, +0.026] | [-0.026, +0.021] | 0.846 | no | yes |
+| drop18 | best_val | C08_pqc2q_zz_cnot | 25 | -0.007 | [-0.041, +0.027] | [-0.035, +0.022] | 0.68 | no | yes |
+| drop18 | best_val | C09_pqc3q_zz_cnot | 25 | -0.004 | [-0.047, +0.039] | [-0.039, +0.031] | 0.845 | no | yes |
+| drop18 | best_val | C10_val_frac_0 | 25 | -0.000 | [-0.057, +0.056] | [-0.047, +0.046] | 0.988 | no | yes |
 | keep18 | last | C01_kan_fourier14 | 25 | +0.004 | [-0.054, +0.061] | [-0.044, +0.052] | 0.891 | no | no |
 | keep18 | last | C02_kan_only | 25 | +0.066 | [-0.000, +0.132] | [+0.011, +0.121] | 0.0508 | no | no |
 | keep18 | best_val | C01_kan_fourier14 | 25 | -0.002 | [-0.050, +0.046] | [-0.042, +0.038] | 0.931 | no | yes |
@@ -67,9 +71,9 @@ CI: corrected resampled t (Nadeau–Bengio, hệ số 1/25 + 1/4) trên 25 outer
 | Logistic regression (nested CV) [drop18] | 5×5 CV seed 2026, n=25 folds | ~111 | 0.764 [0.726, 0.803] | 0.647 | 0.557 | 0.886 | 0.722 [0.687, 0.757] |
 | SVM-RBF (nested CV) [drop18] | 5×5 CV seed 2026, n=25 folds | ~111 | 0.775 [0.728, 0.822] | 0.657 | 0.569 | 0.893 | 0.731 [0.692, 0.770] |
 | EBM (nested CV) [drop18] | 5×5 CV seed 2026, n=25 folds | ~111 | 0.768 [0.726, 0.809] | 0.649 | 0.574 | 0.849 | 0.712 [0.672, 0.751] |
-| KQML-Liver, protocol gốc (epoch cố định, ngưỡng 0.5) [keep18] | 5×5 CV seed 2026, n=25 folds | ~111 | 0.582 [0.514, 0.651] | 0.661 | 0.792 | 0.335 | 0.564 [0.516, 0.611] |
-| KQML-Liver, checkpoint theo val + ngưỡng Youden(val) [keep18] | 5×5 CV seed 2026, n=25 folds | ~111 | 0.677 [0.628, 0.727] | 0.585 | 0.519 | 0.748 | 0.634 [0.590, 0.677] |
-| KAN-only (bỏ PQC), cùng protocol sửa [keep18] | 5×5 CV seed 2026, n=25 folds | ~111 | 0.687 [0.632, 0.741] | 0.577 | 0.502 | 0.765 | 0.633 [0.586, 0.680] |
-| Logistic regression (nested CV) [keep18] | 5×5 CV seed 2026, n=15 folds | ~111 | 0.752 [0.699, 0.805] | 0.618 | 0.521 | 0.860 | 0.690 [0.646, 0.734] |
-| SVM-RBF (nested CV) [keep18] | 5×5 CV seed 2026, n=15 folds | ~111 | 0.759 [0.703, 0.815] | 0.638 | 0.551 | 0.854 | 0.702 [0.655, 0.749] |
-| EBM (nested CV) [keep18] | 5×5 CV seed 2026, n=14 folds | ~111 | 0.745 [0.690, 0.800] | 0.635 | 0.546 | 0.854 | 0.700 [0.656, 0.744] |
+| KQML-Liver, protocol gốc (epoch cố định, ngưỡng 0.5) [keep18] | 5×5 CV seed 2026, n=25 folds | ~114 | 0.582 [0.514, 0.651] | 0.661 | 0.792 | 0.335 | 0.564 [0.516, 0.611] |
+| KQML-Liver, checkpoint theo val + ngưỡng Youden(val) [keep18] | 5×5 CV seed 2026, n=25 folds | ~114 | 0.677 [0.628, 0.727] | 0.585 | 0.519 | 0.748 | 0.634 [0.590, 0.677] |
+| KAN-only (bỏ PQC), cùng protocol sửa [keep18] | 5×5 CV seed 2026, n=25 folds | ~114 | 0.687 [0.632, 0.741] | 0.577 | 0.502 | 0.765 | 0.633 [0.586, 0.680] |
+| Logistic regression (nested CV) [keep18] | 5×5 CV seed 2026, n=25 folds | ~114 | 0.751 [0.706, 0.796] | 0.617 | 0.512 | 0.877 | 0.695 [0.656, 0.733] |
+| SVM-RBF (nested CV) [keep18] | 5×5 CV seed 2026, n=25 folds | ~114 | 0.754 [0.699, 0.810] | 0.636 | 0.554 | 0.840 | 0.697 [0.644, 0.750] |
+| EBM (nested CV) [keep18] | 5×5 CV seed 2026, n=24 folds | ~114 | 0.748 [0.695, 0.800] | 0.635 | 0.545 | 0.858 | 0.701 [0.665, 0.737] |

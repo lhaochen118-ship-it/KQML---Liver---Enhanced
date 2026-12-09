@@ -6,4 +6,6 @@ C04_per_sample_weights,best_val,C00_original[best_val],auroc,-0.0108909664144431
 C05_raw_features,best_val,C00_original[best_val],auroc,0.013869759723881589,0.64876955275636,25,1.0
 C06_no_xcosx,best_val,C00_original[best_val],auroc,0.004240694278507893,0.8980597162385086,25,1.0
 C07_mlp_backbone_pqc,best_val,C00_original[best_val],auroc,-0.031033625381654065,0.13296945366693788,25,1.0
-C08_pqc2q_zz_cnot,best_val,C00_original[best_val],auroc,-0.0029461204035576716,0.8401439761264032,18,1.0
+C08_pqc2q_zz_cnot,best_val,C00_original[best_val],auroc,-0.00693572945705562,0.6803862068302646,25,1.0
+C09_pqc3q_zz_cnot,best_val,C00_original[best_val],auroc,-0.004091928846409156,0.8449000936280533,25,1.0
+C10_val_frac_0,best_val,C00_original[best_val],auroc,-0.00040161290322579643,0.988333741091446,25,1.0
