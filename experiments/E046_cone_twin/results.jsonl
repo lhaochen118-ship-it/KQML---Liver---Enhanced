@@ -1,0 +1,2 @@
+{"family": "chain", "n": 100, "seed": 0, "model": "twin_cone_learned", "L": 2, "n_groups": 35, "K": 2, "C": 30, "val_auroc": 0.65625, "test_auroc": 0.5576780657355536, "n_feat": 1560}
+{"family": "chain", "n": 100, "seed": 1, "model": "twin_cone_learned", "L": 3, "n_groups": 5, "K": 2, "C": 0.3, "val_auroc": 0.7878787878787878, "test_auroc": 0.5710827082708272, "n_feat": 168}
