@@ -211,6 +211,7 @@ def make_kernel(job: dict, exp: dict, attempt: int, backend: str, cpu: int, allo
     b64 = base64.b64encode(raw).decode()
     code = (TEMPLATE.read_text().replace("__BUNDLE_B64__", b64).replace("__BUNDLE_SHA__", sha)
             .replace("__SPEC_JSON__", json.dumps(spec)).replace("__PIP_JSON__", json.dumps(exp.get("pip", [])))
+            .replace("__PIP_UNINSTALL_JSON__", json.dumps(exp.get("pip_uninstall", [])))
             .replace("__RUN_ID__", run_id).replace("__COMMIT__", info["commit"] + (" (dirty)" if info["dirty"] else "")))
     kdir = WORK / "runs" / run_id / "kernel"
     if kdir.exists():

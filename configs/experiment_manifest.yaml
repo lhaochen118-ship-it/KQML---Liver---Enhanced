@@ -14,7 +14,11 @@ defaults:
   timeout_min: 540      # below Kaggle's 12 h session limit [UNVERIFIED limit; re-check at smoke test]
   units_per_job: 1
   bundle: [src, scripts/orchestration/job_entry.py, data/raw, env]
-  pip: [pykan==0.2.8, pennylane==0.42.3, scikit-learn==1.7.1]
+  # Kaggle image (observed 2026-12-09): Python 3.13, torch 2.11, jax preinstalled (breaks pennylane 0.42.3 import).
+  # Pin torch to the local CPU build for cross-backend consistency; remove jax (absent in the local pinned env).
+  pip_uninstall: [jax, jaxlib]
+  pip: [torch==2.9.1+cpu, --extra-index-url, "https://download.pytorch.org/whl/cpu", pykan==0.2.8,
+        pennylane==0.42.3, scikit-learn==1.7.1]
 
 experiments:
   SMOKE:

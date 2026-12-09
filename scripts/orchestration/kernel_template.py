@@ -18,6 +18,7 @@ BUNDLE_B64 = "__BUNDLE_B64__"
 BUNDLE_SHA = "__BUNDLE_SHA__"
 SPEC = json.loads(r'''__SPEC_JSON__''')
 PIP = json.loads(r'''__PIP_JSON__''')
+PIP_UNINSTALL = json.loads(r'''__PIP_UNINSTALL_JSON__''')
 EMULATE = os.environ.get("KQML_EMULATE") == "1"  # local smoke test of this exact file (skips pip)
 WORK = Path("/kaggle/working") if Path("/kaggle/working").exists() and not EMULATE else \
     Path(os.environ.get("KQML_WORK", "kqml_work"))
@@ -39,6 +40,10 @@ def main():
         with tarfile.open(fileobj=io.BytesIO(raw), mode="r:gz") as tf:
             tf.extractall(repo)
         boot["stage"] = "extracted"
+        if PIP_UNINSTALL and not EMULATE:  # e.g. preinstalled jax that breaks the pinned pennylane
+            with open(out / "logs" / "pip.log", "a") as lf:
+                subprocess.run([sys.executable, "-m", "pip", "uninstall", "-y", *PIP_UNINSTALL], stdout=lf,
+                               stderr=subprocess.STDOUT)
         if PIP and not EMULATE:
             for attempt in range(3):
                 with open(out / "logs" / "pip.log", "a") as lf:
