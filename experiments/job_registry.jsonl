@@ -274,3 +274,17 @@
 {"attempt": 1, "event": "running", "job_id": "E012_keep18-41757a5c", "run_id": "E012_keep18-41757a5c-a1", "ts": "2026-12-09T12:32:45Z"}
 {"attempt": 1, "event": "running", "job_id": "E012_keep18-c6df9c71", "run_id": "E012_keep18-c6df9c71-a1", "ts": "2026-12-09T12:32:47Z"}
 {"attempt": 1, "event": "running", "job_id": "E012_keep18-6cce2f8e", "run_id": "E012_keep18-6cce2f8e-a1", "ts": "2026-12-09T12:32:49Z"}
+{"event": "job_cancelled", "job_id": "E012_keep18-2032d657", "run_id": "-", "ts": "2026-12-09T12:33:41Z"}
+{"event": "job_cancelled", "job_id": "E012_keep18-28ecd293", "run_id": "-", "ts": "2026-12-09T12:33:41Z"}
+{"event": "job_cancelled", "job_id": "E012_keep18-10cb78c0", "run_id": "-", "ts": "2026-12-09T12:33:41Z"}
+{"event": "job_cancelled", "job_id": "E012_keep18-b2cd0216", "run_id": "-", "ts": "2026-12-09T12:33:41Z"}
+{"event": "job_cancelled", "job_id": "E012_keep18-e8fcda4e", "run_id": "-", "ts": "2026-12-09T12:33:41Z"}
+{"event": "job_cancelled", "job_id": "E012_keep18-ce0bbb33", "run_id": "-", "ts": "2026-12-09T12:33:41Z"}
+{"event": "job_cancelled", "job_id": "E012_keep18-afc89ad2", "run_id": "-", "ts": "2026-12-09T12:33:41Z"}
+{"event": "job_cancelled", "job_id": "E012_keep18-ca5da640", "run_id": "-", "ts": "2026-12-09T12:33:41Z"}
+{"event": "job_cancelled", "job_id": "E012_keep18-0b4687b2", "run_id": "-", "ts": "2026-12-09T12:33:42Z"}
+{"event": "job_cancelled", "job_id": "E012_keep18-436c8b6d", "run_id": "-", "ts": "2026-12-09T12:33:42Z"}
+{"event": "job_cancelled", "job_id": "E012_keep18-372ad60d", "run_id": "-", "ts": "2026-12-09T12:33:42Z"}
+{"event": "job_cancelled", "job_id": "E012_keep18-41757a5c", "run_id": "-", "ts": "2026-12-09T12:33:42Z"}
+{"event": "job_cancelled", "job_id": "E012_keep18-c6df9c71", "run_id": "-", "ts": "2026-12-09T12:33:42Z"}
+{"event": "job_cancelled", "job_id": "E012_keep18-6cce2f8e", "run_id": "-", "ts": "2026-12-09T12:33:42Z"}

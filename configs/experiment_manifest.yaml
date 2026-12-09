@@ -45,6 +45,20 @@ experiments:
     timeout_min: 30
     max_attempts: 2
 
+  SMOKE_POOL:           # D-023: one smoke kernel per Kaggle account (run with max_slots=1 so jobs spread over accounts)
+    phase: P0 infra
+    hypotheses: []
+    enabled: false
+    priority: 100
+    command: python experiments/E900_orchestrator_smoke/smoke_task.py {cpu}
+    matrix:
+      probe: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+    bundle_extra: [experiments/E900_orchestrator_smoke/smoke_task.py]
+    collect: ["experiments/E900_orchestrator_smoke/out/*.json"]
+    est_min_per_unit: 5
+    timeout_min: 30
+    max_attempts: 1
+
   E011_C00_resume:      # finish the 2 missing keep18 folds of the original configuration
     phase: P2.2
     hypotheses: [H-S02]
@@ -82,7 +96,8 @@ experiments:
     seed_collected: true
     est_min_per_unit: 3
 
-  E012_keep18:          # D-019: same ablations on the keep-all branch (570 rows), so either primary-branch choice is covered
+  E012_keep18:          # D-019 -> stopped by D-023 (user: drop18 is primary, limit reproduction). 7/40 jobs done, rest cancelled.
+    enabled: false
     phase: P2.3
     hypotheses: [H-S01, PF-09, Q-05, D-019]
     priority: 45
