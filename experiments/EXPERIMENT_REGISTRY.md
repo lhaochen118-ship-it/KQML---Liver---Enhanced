@@ -12,7 +12,7 @@
 | E030 | ANOVA support của PQC re-uploading vs light-cone (không dữ liệu) | Stage II thăm dò (T-INT I1/T-THEORY) | Conj-2, H-S04 | ✅ done | py3.11 numpy | 2026 (10/cấu hình) | 0.05 | 0/2280 vi phạm chiều cần; algebraic cone giải thích 2270/2280; zero cấu trúc chỉ với CZ; ngoại lệ term-level ring-4 CZ L=2 | `E030_anova_lightcone/` |
 | E031 | Cấu trúc parity của link 1 qubit thực thi (mạch PennyLane thật, không dữ liệu) | P2.3 / T-MECH | H-S01, F-009 | ✅ done | py3.11 pennylane 0.42.3 | 2026 (20 lần rút) | < 0.01 | g = cos φ·E + sin φ·O, sai số ≤ 1.1e-15 | `E031_link_parity/` |
 | E020 | Interaction screening datasets (exploratory) | P4.2 | H-S06 | ◐ agent | — | — | — | — | `E020_*` |
-| E021 | Synthetic interaction suite + oracle recovery | P4.5 | F4 (G1) | ◐ agent | — | — | — | — | `E021_*` |
+| E021 | Synthetic benchmark validation: unit tests + oracle interaction recovery (F4) + EBM add vs pairwise sanity | P4.5 | G1-F4; H-S03/H-S04/H-S05 (công cụ) | ✅ done | py3.11 pinned + pytest 9.2.0, interpret 0.7.8 | 0–4 (structure), 2021+s (MC), 100000+s (test) | ≈ 0.17 | 80/80 tests; oracle TII recall 1.00 ở 11/11 họ có tương tác; EBM: pair−add +0.120 (sparse_low), +0.358 (XOR), −0.004 (additive), −0.004 (parity3, cả hai ≈ 0.5) | `E021_synthetic_oracle/` |
 
 Giao thức CV chung (tạm thời, P2): RepeatedStratifiedKFold 5×5, `random_state=2026`; preprocessing fit trong train fold; với mô hình gốc, inner train/val 50/50 như bản gốc; báo cáo 2 trạng thái (`last`, `best_val`) × 2 ngưỡng (0.5, Youden trên val); metric chính AUROC. Hai nhánh dữ liệu: `drop18` (chính, D-010) và `keep18` (sensitivity).
 Ghi chú: E000/E001 chạy trước khi commit đầu tiên của repo này; commit chứa code = commit thêm thư mục này.

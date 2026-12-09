@@ -1,0 +1,2 @@
+# Dev/test tools (not needed by experiments). Installed into .venv for benchmarks/synthetic tests (P4.5).
+pytest==9.2.0

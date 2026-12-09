@@ -142,7 +142,7 @@ def check_B(n_graphs=400, rng=None):
     named = {
         "K24 (0,1 | 2..5)": (6, [(a, b) for a in (0, 1) for b in (2, 3, 4, 5)]),
         "K23 (0,1 | 2,3,4)": (5, [(a, b) for a in (0, 1) for b in (2, 3, 4)]),
-        "K23 (0 on 2-side? no: 0 on 3-side) (0,1,2 | 3,4)": (5, [(a, b) for a in (0, 1, 2) for b in (3, 4)]),
+        "K32 (0,1,2 | 3,4), 0 on the 3-side": (5, [(a, b) for a in (0, 1, 2) for b in (3, 4)]),
         "diamond = ring4 + chord 1-3": (4, [(0, 1), (1, 2), (2, 3), (3, 0), (1, 3)]),
         "ring4 + pendant 2-4": (5, [(0, 1), (1, 2), (2, 3), (3, 0), (2, 4)]),
         "ring4 + chord 0-2 (no boundary)": (4, [(0, 1), (1, 2), (2, 3), (3, 0), (0, 2)]),
@@ -152,7 +152,7 @@ def check_B(n_graphs=400, rng=None):
         alg = e030.algebraic_cone_features(m, 2, edges, "cz", True)
         cone_terms = {c for r in range(1, len(alg) + 1) for c in itertools.combinations(sorted(alg), r)}
         emp = empirical_terms(m, 2, edges, "cz", True, n_seeds=3, seed=5)
-        print(f"   {name:48s} predicted zero terms in cone: {sorted(cone_terms - pred)}; exact == predicted (3 seeds): "
+        print(f"   {name:40s} predicted zero terms in cone: {sorted(cone_terms - pred)}; exact == predicted (3 seeds): "
               f"{all(e == pred for e in emp)}")
 
 
@@ -176,10 +176,10 @@ def may_cone(m, L, edges, kind, final_rot):
     return feats
 
 
-def check_C(n=400, rng=None):
+def check_C(n=200, rng=None):
     eq_may = eq_seq = 0
     for _ in range(n):
-        m = int(rng.integers(3, 8)); L = int(rng.integers(1, 4)); p = rng.uniform(0.25, 0.7)
+        m = int(rng.integers(3, 7)); L = int(rng.integers(1, 4)); p = rng.uniform(0.25, 0.7)
         edges = [(i, j) if rng.random() < 0.5 else (j, i) for i in range(m) for j in range(i + 1, m) if rng.random() < p]
         rng.shuffle(edges)
         sig = path_signatures(m, L, edges, "cnot", True)

@@ -82,3 +82,9 @@ Mỗi quyết định: bối cảnh, phương án cân nhắc, bằng chứng, l
 - Quyết định: **RQ\*-1q** (audit/replication: link 1 qubit có đóng góp gì ngoài regularization? — kiểm bằng C01/C02 + FourierLink ràng buộc parity/L2, F-009) và **RQ\*-mq** (pre-layer tách theo feature + PQC nhiều qubit, nhiều lớp re-uploading: đặc trưng hoá ANOVA terms đạt được theo đồ thị/độ sâu (E030 mở rộng), và topology từ đồ thị tương tác của target so với GA2M/JOINT + surrogate cùng support ở n nhỏ). Prior của RQ\*-mq nghiêng âm ⇒ thiết kế để kết quả âm công bố được (γ).
 - Lý do tự quyết (V3.2 §2.1): tinh chỉnh câu hỏi theo bằng chứng, không đổi mục tiêu cốt lõi (đóng góp của module lượng tử trong hybrid KAN–PQC). Báo người dùng; đảo được.
 - Baseline bắt buộc B1–B12 (`DEEP_READ_SYNTHESIS.md`) đưa vào P4.4 protocol.
+
+### D-021 — P4.5 synthetic suite chấp nhận; G1-F4 đạt ở mức "pipeline đúng" (2026-12-09)
+- `benchmarks/synthetic/` (13 họ, ground truth ANOVA, 80 unit tests — phiên chính chạy lại: 80/80 pass). E021: oracle TII recall 1.00 ở 11/11 họ có tương tác (5 seed, cả khi nhiễu 10%, thang xác suất, 3-way).
+- Skeptic: với f không nhiễu, TII của cặp không tương tác = 0 chính xác ⇒ F4 chứng minh tính đúng của pipeline, **không** chứng minh khả năng học tương tác từ dữ liệu nhiễu; khả năng học được đo ở T-INT I2.
+- Ràng buộc cho T-INT (ghi vào protocol P4.4): topology khớp dựng từ `gt.edges_*` (cột bị hoán vị theo seed), topology không khớp giữ cùng số cạnh; đo tương tác trên thang **logit**; với feature tương quan, ground truth là định nghĩa interventional; H/EBM pair không thấy 3-way thuần; nêu rõ phổ encoding (họ tần số cao); khi KAN nén feature → qubit, đo recovery trên input.
+- pytest 9.2.0 cài vào `.venv` → `env/requirements-dev.txt` (đặt ngoài bundle? `env/` nằm trong bundle Kaggle nhưng file đã commit ⇒ không làm bẩn bundle).

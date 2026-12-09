@@ -147,7 +147,7 @@ Bayes/additive AUROC: seed 0, từ `results.json` của E021 (`task_summaries`).
 | `xor_pairwise` | 8 (4) | 2 cặp XOR sign·sign, không main | main vô dụng; pairwise cần & đủ | mọi mô hình có pairwise | 0.865 / 0.500 |
 | `parity3` | 8 (3) | parity bậc 3 thuần | main & pairwise vô dụng; cần bậc 3 (H-S04/Conj-2) | cây/MLP, mạch có light-cone ≥ 3 | 0.953 / 0.500 |
 | `dense_weak` | 12 (8) | 28 cặp ~1.07% mỗi cặp, main 70% | all-to-all vs sparse; khôi phục khó | cộng tính (AUROC) | 0.857 / 0.795 |
-| `correlated_pairwise` | 10 (6) | như sparse_low, ρ_latent 0.7 trong cặp | định danh / interventional vs conditional | không rõ (stress test) | 0.863 / 0.723 |
+| `correlated_pairwise` | 10 (6) | như sparse_low, ρ_latent 0.7 trong cặp | định danh / interventional vs conditional | không rõ (stress test) | 0.863 / 0.719 |
 | `irrelevant_heavy` | 40 (6) | 3 cặp + 30 irrelevant + 4 redundant | chọn/nén feature trước mạch ít qubit | sparse (L1, cây, EBM) | 0.852 / 0.706 |
 | `small_n_pairwise` | 6 (4) | n = 100, 2 cặp mạnh | sample efficiency (n ∈ {50..800} qua override) | mô hình phương sai thấp | 0.860 / 0.689 |
 | `mixed_messy` | 10 (7) | main + 3 cặp + 1 bộ ba (phân cấp), prevalence 0.3, flip 5%, MAR 10%, equi ρ 0.2 | robustness thực tế | GBDT/EBM | 0.814 / 0.720 |
@@ -157,7 +157,12 @@ Hypotheses liên quan từng họ: `FAMILIES[name].hypotheses`.
 (a) 80 unit tests pass: factor mean 0/var 1 (quadrature độc lập), term là thành phần ANOVA thuần
 (E[term | x_{−v}] = 0 tới 1e-9), trực giao (QMC 2^15), share tổng = 1 (1e-12), MC fANOVA khớp share giải tích,
 tất định theo seed, mẫu lồng nhau, prevalence/missing/tương quan/redundant/regression noise đúng; estimator
-đúng trên hàm có đáp án đóng. (b) Oracle F4 và (c) EBM sanity: xem README của E021.
+đúng trên hàm có đáp án đóng. (b) Oracle F4: TII trên hàm thật đạt recall@|E| = 1.00 (min qua 5 seed 1.00) ở cả 11 họ có
+tương tác, kể cả với nhiễu đánh giá 10% sd và trên thang xác suất; bộ ba (parity3, mixed_messy) recall 1.00; estimator
+pure pick-freeze yếu hơn ở `dense_weak` (0.95, min 0.89). Normalised H² có lỗi 0/0 (cặp hai feature không liên quan) đã
+được phát hiện trong E021 và sửa. (c) EBM sanity (5 seed): additive ≥ pairwise trên `additive_smooth` (Δ −0.004, không có ý
+nghĩa), pairwise vượt additive +0.120 (`pairwise_sparse_low`) và +0.358 (`xor_pairwise`), cả hai ≈ 0.5 trên `parity3`.
+Chi tiết: README của E021.
 
 ## 7. Giới hạn đã biết
 1. **Định danh dưới tương quan**: ground truth là interventional (P⁰). Dưới phân phối dữ liệu, một phần

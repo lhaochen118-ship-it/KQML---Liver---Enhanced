@@ -35,3 +35,7 @@
 [12:25:57] (c) parity3              seed=0 bayes=0.953 add=0.488 pair=0.494 d=+0.006 [fit 1.3+11.4s]
 [12:26:12] (c) parity3              seed=1 bayes=0.953 add=0.502 pair=0.501 d=-0.001 [fit 1.2+13.3s]
 [12:26:26] (c) parity3              seed=2 bayes=0.953 add=0.506 pair=0.504 d=-0.002 [fit 1.2+12.6s]
+[12:26:40] (c) parity3              seed=3 bayes=0.953 add=0.502 pair=0.489 d=-0.013 [fit 0.8+13.5s]
+[12:26:54] (c) parity3              seed=4 bayes=0.953 add=0.520 pair=0.511 d=-0.009 [fit 0.8+13.0s]
+[12:26:54] (c) parity3: add=0.504 pair=0.500 delta=-0.0038±0.0076 pair>add in 1/5 seeds
+[12:26:54] F4 overall: {'unit_tests_pass': True, 'oracle_all_pass': True, 'pass': True}; wall 621.5 s
