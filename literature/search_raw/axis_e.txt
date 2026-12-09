@@ -1,0 +1,16 @@
+######## abs:benchmark AND abs:"quantum machine learning" AND abs:tabular
+TOTAL 5
+[2608.11373v1] 2026-08-11 | Benchmarking Quantum and Classical Machine Learning Models on Oncological Data | Sydney Leither, Thomas Lubinski, Michael Kubal, Sonika Johri | JR=None DOI=None
+[2610.00841v1] 2026-09-30 | Neural Fourier Surrogates for Data Reuploading Quantum Neural Networks | Oliver Knitter, Jonathan Mei, Sang Hyub Kim, Chi Chen et al. | JR=None DOI=None
+[2511.10831v3] 2025-11-13 | A Versatile Variational Quantum Kernel Framework for Non-Trivial Classification | Jiang Yuhan, Matthew Otten | JR=None DOI=None
+[2607.15815v1] 2026-07-17 | The Fourier Wall: Why Public Tabular Datasets Refuse Quantum Advantage, and a Certified Recipe for Where It Lives | Javier Mancilla, Tomás Tagliani | JR=None DOI=None
+[2604.23931v2] 2026-04-27 | Do Quantum Transformers Help? A Systematic VQC Architecture Comparison on Tabular Benchmarks | Chi-Sheng Chen, En-Jui Kuo | JR=None DOI=None
+######## abs:"quantum machine learning" AND abs:"classical baselines" AND abs:outperform AND abs:fail
+TOTAL 2
+[2607.04915v1] 2026-07-06 | How Hard Is Quantum Advantage? A Cloud Microphysics Stress Test for Variational Quantum Models | Felix Herbort, Ellen Sarauer, Daniel Ohl de Mello, Paul Christiansen et al. | JR=None DOI=None
+[2509.16410v2] 2025-09-19 | Does Data Complexity Predict Quantum Advantage? A framework, a pre-specified test, and an attribution of the measured edge | Christophe Pere | JR=None DOI=None
+######## abs:"quantum" AND abs:"clinical" AND abs:"tabular" AND abs:"benchmark"
+TOTAL 0
+######## ti:"quantum advantage" AND abs:"tabular"
+TOTAL 1
+[2607.15815v1] 2026-07-17 | The Fourier Wall: Why Public Tabular Datasets Refuse Quantum Advantage, and a Certified Recipe for Where It Lives | Javier Mancilla, Tomás Tagliani | JR=None DOI=None

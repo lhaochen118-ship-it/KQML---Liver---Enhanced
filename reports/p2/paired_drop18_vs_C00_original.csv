@@ -1,0 +1,2 @@
+model,state,vs,metric,mean_diff,p_corrected_t,n_pairs,p_holm
+C00_original,best_val,C00_original[last],auroc,0.08529279171644767,0.023117385619830275,25,0.023117385619830275

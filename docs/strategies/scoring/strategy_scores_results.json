@@ -1,0 +1,128 @@
+{
+  "criteria": [
+    "Q1 contribution potential",
+    "Scientific breakthrough potential",
+    "Discover new research direction",
+    "Develop new architecture/algorithm",
+    "Mathematical/theoretical depth",
+    "Discover learning mechanisms",
+    "Discover unexpected phenomena",
+    "Generalizability",
+    "Leverage original work",
+    "Hypothesis verification",
+    "Quality of obtainable evidence",
+    "Adaptivity to negative results",
+    "Avoid anchoring bias",
+    "Avoid local optimum",
+    "Compute efficiency",
+    "Research-time efficiency",
+    "Parallelizability",
+    "Reproducibility",
+    "Research risk (5 = lowest risk)",
+    "Convince reviewers",
+    "Practical applicability",
+    "Multi-agent handoff",
+    "Knowledge accumulation/reuse",
+    "Extensibility to future works"
+  ],
+  "strategies": [
+    "A Method-driven",
+    "B Discovery-driven",
+    "C Hybrid-adaptive",
+    "D Evidence-first",
+    "E Theory-first",
+    "S Staged synthesis"
+  ],
+  "profiles": {
+    "A-E": {
+      "uniform": {
+        "B Discovery-driven": 3.5,
+        "D Evidence-first": 3.417,
+        "C Hybrid-adaptive": 3.417,
+        "E Theory-first": 3.208,
+        "A Method-driven": 2.625
+      },
+      "q1_value": {
+        "B Discovery-driven": 3.452,
+        "C Hybrid-adaptive": 3.387,
+        "E Theory-first": 3.29,
+        "D Evidence-first": 3.161,
+        "A Method-driven": 2.645
+      },
+      "risk_averse": {
+        "D Evidence-first": 3.833,
+        "B Discovery-driven": 3.556,
+        "C Hybrid-adaptive": 3.278,
+        "E Theory-first": 3.25,
+        "A Method-driven": 2.361
+      },
+      "ambition": {
+        "B Discovery-driven": 3.5,
+        "C Hybrid-adaptive": 3.444,
+        "E Theory-first": 3.306,
+        "D Evidence-first": 2.833,
+        "A Method-driven": 2.694
+      }
+    },
+    "A-E+S": {
+      "uniform": {
+        "S Staged synthesis": 4.208,
+        "B Discovery-driven": 3.5,
+        "D Evidence-first": 3.417,
+        "C Hybrid-adaptive": 3.417,
+        "E Theory-first": 3.208,
+        "A Method-driven": 2.625
+      },
+      "q1_value": {
+        "S Staged synthesis": 4.194,
+        "B Discovery-driven": 3.452,
+        "C Hybrid-adaptive": 3.387,
+        "E Theory-first": 3.29,
+        "D Evidence-first": 3.161,
+        "A Method-driven": 2.645
+      },
+      "risk_averse": {
+        "S Staged synthesis": 4.25,
+        "D Evidence-first": 3.833,
+        "B Discovery-driven": 3.556,
+        "C Hybrid-adaptive": 3.278,
+        "E Theory-first": 3.25,
+        "A Method-driven": 2.361
+      },
+      "ambition": {
+        "S Staged synthesis": 4.139,
+        "B Discovery-driven": 3.5,
+        "C Hybrid-adaptive": 3.444,
+        "E Theory-first": 3.306,
+        "D Evidence-first": 2.833,
+        "A Method-driven": 2.694
+      }
+    }
+  },
+  "dirichlet": {
+    "A-E": {
+      "A Method-driven": 0.001,
+      "B Discovery-driven": 0.385,
+      "C Hybrid-adaptive": 0.2038,
+      "D Evidence-first": 0.3558,
+      "E Theory-first": 0.0544
+    },
+    "A-E+S": {
+      "A Method-driven": 0.0,
+      "B Discovery-driven": 0.0,
+      "C Hybrid-adaptive": 0.0001,
+      "D Evidence-first": 0.0019,
+      "E Theory-first": 0.0,
+      "S Staged synthesis": 0.998
+    }
+  },
+  "leave_one_out": {
+    "A-E": [
+      "B Discovery-driven",
+      "D Evidence-first"
+    ],
+    "A-E+S": [
+      "S Staged synthesis"
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+######## ti:"random Fourier features" AND abs:quantum
+TOTAL 6
+[2507.22629v1] 2025-07-30 | Quantum-assisted Gaussian process regression using random Fourier features | Cristian A. Galvis-Florez, Ahmad Farooq, Simo Särkkä | JR=None DOI=None
+[2210.13200v1] 2022-10-24 | Classically Approximating Variational Quantum Machine Learning with Random Fourier Features | Jonas Landman, Slimane Thabet, Constantin Dalyac, Hela Mhiri et al. | JR=None DOI=None
+[2505.15902v3] 2025-05-21 | On Dequantization of Supervised Quantum Machine Learning via Random Fourier Features | Mehrad Sahebi, Alice Barthe, Yudai Suzuki, Zoë Holmes et al. | JR=None DOI=None
+[2503.23931v1] 2025-03-31 | Kernel-based dequantization of variational QML without Random Fourier Features | Ryan Sweke, Seongwook Shin, Elies Gil-Fuster | JR=None DOI=None
+[2309.11647v4] 2023-09-20 | Potential and limitations of random Fourier features for dequantizing quantum machine learning | Ryan Sweke, Erik Recio-Armengol, Sofiene Jerbi, Elies Gil-Fuster et al. | JR=Quantum 9, 1640 (2025) DOI=10.22331/q-2025-02-20-1640
+[2208.01206v2] 2022-08-02 | Fast Kernel Density Estimation with Density Matrices and Random Fourier Features | Joseph A. Gallego, Juan F. Osorio, Fabio A. González | JR=None DOI=None
+######## abs:"light cone" AND abs:"quantum neural network"
+TOTAL 2
+[2606.30688v1] 2026-06-28 | A Coherence Law for Trainability in Noisy Equivariant Quantum Neural Networks | Hassan Ugail, Newton Howard | JR=None DOI=None
+[2610.19077v1] 2026-10-13 | Federated Unlearning of Quantum Data via Classical Shadows | Zihao Ding, Jun Huang, Cong-cong Xing | JR=None DOI=None
+######## abs:"light-cone" AND abs:"feature" AND abs:"parameterized quantum circuit"
+TOTAL 1
+[2603.03853v2] 2026-03-04 | Practical Quantum Federated Learning for Privacy-Sensitive Healthcare: Communication Efficiency and Noise Resilience | Suzukaze Kamei, Hideaki Kawaguchi, Takahiko Satoh | JR=None DOI=None
+######## abs:entanglement AND abs:"feature interactions" AND abs:quantum
+TOTAL 7
+[2510.06938v1] 2025-10-08 | Expressive and Scalable Quantum Fusion for Multimodal Learning | Tuyen Nguyen, Trong Nghia Hoang, Phi Le Nguyen, Hai L. Vu et al. | JR=None DOI=None
+[2601.02237v1] 2026-01-05 | Quantum AI for Cybersecurity: A hybrid Quantum-Classical models for attack path analysis | Jessica A. Sciammarelli, Waqas Ahmed | JR=None DOI=None
+[2609.20214v1] 2026-07-28 | Transformer fault diagnosis using an efficient simulation-driven variational quantum classifier with domain-aware feature encoding | Huy Hoang Le, Ba Tu Phung, Dai Huynh, Kim-Anh Nguyen | JR=Alexandria Engineering Journal. Volume 144, May 2026, Pages 58-78 DOI=10.1016/j.aej.2026.04.032
+[2505.06441v2] 2025-05-09 | Performance Analysis and Noise Impact of a Novel Quantum KNN Algorithm for Machine Learning | Asif Akhtab Ronggon, Md. Saifur Rahman | JR=None DOI=None
+[2611.02250v1] 2026-11-01 | Q-BWE: Quantum Chaos-Informed Speech Bandwidth Extension | Tarikul Islam Tamiti, Sajid Fardin Dipto, David Vergano, Luke Baja-Ricketts et al. | JR=None DOI=None
+[2510.10684v2] 2025-10-12 | Integrable Model of a Superconductor with non-Fermi liquid and Mott Phases | Santhosh M, Jorge Dukelsky, Gerardo Ortiz | JR=Phys. Rev. B 113, 014514 (2026) DOI=10.1103/h7fk-2n35
+[2506.13987v2] 2025-06-16 | Quantum-Informed Contrastive Learning with Dynamic Mixup Augmentation for Class-Imbalanced Expert Systems | Md Abrar Jahin, Adiba Abid, M. F. Mridha | JR=None DOI=None
+######## abs:"problem-inspired" AND abs:encoding AND abs:quantum AND abs:"machine learning"
+TOTAL 1
+[2401.04642v2] 2024-01-09 | Neural quantum kernels: training quantum kernels with quantum neural networks | Pablo Rodriguez-Grasa, Yue Ban, Mikel Sanz | JR=Phys. Rev. Research 7, 023269 (2025) DOI=10.1103/xphb-x2g4
+######## abs:"graph" AND abs:"entangling" AND abs:"feature map" AND abs:correlation
+TOTAL 1
+[2610.34346v1] 2026-10-25 | Spatially-Aware Self-Organizing Graph Autoencoders via Localized Hebbian Learning | Robin Koç, Hazal Moğultay Özcan, Fatoş T. Yarman Vural | JR=None DOI=None
+######## abs:"inductive bias" AND abs:"quantum machine learning" AND abs:symmetr
+TOTAL 4
+[2607.22516v1] 2026-07-24 | Quantum Spectral Model: Data Reuploading with Input-Conditioned Frequency Support | Peiyong Wang, Udaya Parampalli, Casey R. Myers | JR=None DOI=None
+[2511.04243v2] 2025-11-06 | Twirlator: A Pipeline for Analyzing Subgroup Symmetry Effects in Quantum Machine Learning Ansatzes | Valter Uotila, Väinö Mehtola, Ilmo Salmenperä, Bo Zhao | JR=Q-SE '26: Proceedings of the 7th IEEE/ACM International Workshop on Quantum Software Engineering (2026) 55 - 62 DOI=10.1145/3786150.3788613
+[2205.06217v1] 2022-05-12 | Exploiting symmetry in variational quantum machine learning | Johannes Jakob Meyer, Marian Mularski, Elies Gil-Fuster, Antonio Anna Mele et al. | JR=PRX Quantum 4, 010328 (2023) DOI=10.1103/PRXQuantum.4.010328
+[2309.07250v2] 2023-09-13 | All you need is spin: SU(2) equivariant variational quantum circuits based on spin networks | Richard D. P. East, Guillermo Alonso-Linaje, Chae-Yeun Park | JR=Quantum Sci. Technol. 11 025025 (2026) DOI=10.1088/2058-9565/ae4cff

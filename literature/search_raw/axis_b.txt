@@ -1,0 +1,46 @@
+######## abs:"spectral bias" AND abs:quantum AND abs:circuit
+TOTAL 6
+[2512.12683v1] 2025-12-14 | Quantum Implicit Neural Representations for 3D Scene Reconstruction and Novel View Synthesis | Yeray Cordero, Paula García-Molina, Fernando Vilariño | JR=None DOI=None
+[2506.22555v2] 2025-06-27 | Spectral Bias in Variational Quantum Machine Learning | Callum Duffy, Marcin Jastrzebski | JR=None DOI=None
+[2604.04292v2] 2026-04-05 | Circuit Harmonic Matrices: A Spectral Framework for Quantum Machine Learning | Kyle James Stuart Campbell, Luigi Del Debbio, Petros Wallden | JR=None DOI=None
+[2608.00850v1] 2026-08-01 | Adaptive Quantum Physics-Informed Neural Networks for Differential Equations with Applications to Fluid Dynamics | Fabio Pereira dos Santos, Renato Portugal, Júlio de Castro Vargas Fernandes, Lucas Timotheo Sanches | JR=None DOI=None
+[2606.04679v1] 2026-06-03 | Hybrid quantum-classical physics-informed neural networks for solving nonlinear PDEs: when and where hybridization is effective? | Kaveh Zabihi, Hamid Montazeri, Akke S. J. Suiker | JR=None DOI=None
+[2601.03169v1] 2026-01-06 | A Unified Frequency Principle for Quantum and Classical Machine Learning | Rundi Lu, Ruiqi Zhang, Weikang Li, Zhaohui Wei et al. | JR=None DOI=None
+######## abs:"frequency spectrum" AND abs:"quantum machine learning"
+TOTAL 6
+[2504.19053v1] 2025-04-26 | QFGN: A Quantum Approach to High-Fidelity Implicit Neural Representations | Hongni Jin, Gurinder Singh, Kenneth M. Merz | JR=None DOI=None
+[2607.04915v1] 2026-07-06 | How Hard Is Quantum Advantage? A Cloud Microphysics Stress Test for Variational Quantum Models | Felix Herbort, Ellen Sarauer, Daniel Ohl de Mello, Paul Christiansen et al. | JR=None DOI=None
+[2606.31351v2] 2026-06-30 | A Quantum-Classical Surrogate Model for the Collision Operator of the Lattice Boltzmann Method | Lukas C. Birk, David M. Wawrzyniak, Josef M. Winter, Steffen J. Schmidt et al. | JR=None DOI=10.1016/j.cpc.2026.110513
+[2603.27671v1] 2026-03-29 | Benchmarking Encoding Families in Quantum Neural Networks Under Fixed Circuit Area for Frequency Spectrum and Trainability | Martyna Czuba, Patrick Holzer, Hein Zay Yar Oo | JR=None DOI=None
+[2602.16094v1] 2026-02-17 | Lie-Algebraic Analysis of Generators: Approximation-Error Bounds and Barren-Plateau Heuristics | Hiroshi Ohno | JR=None DOI=None
+[2610.01874v1] 2026-10-01 | Fourier Symmetrization for Geometric Quantum Machine Learning | Letao Wang, Abdel Lisser, Sreejith Sreekumar, Zeno Toffano | JR=None DOI=None
+######## abs:"data re-uploading" AND abs:Fourier
+TOTAL 9
+[2512.20654v1] 2025-12-18 | Q-RUN: Quantum-Inspired Data Re-uploading Networks | Wenbo Qiao, Shuaixian Wang, Peng Zhang, Yan Ming et al. | JR=None DOI=None
+[2205.07848v2] 2022-05-16 | Power and limitations of single-qubit native quantum neural networks | Zhan Yu, Hongshun Yao, Mujin Li, Xin Wang | JR=Advances in Neural Information Processing Systems (NeurIPS), 2022, 35: 27810-27823 DOI=None
+[2311.06090v1] 2023-11-10 | Regressions on quantum neural networks at maximal expressivity | Iván Panadero, Yue Ban, Hilario Espinós, Ricardo Puebla et al. | JR=None DOI=None
+[2609.21916v1] 2026-09-18 | Asymptotics for Frequency Redundancies in Quantum Machine Learning Models | Felix Paul, Bhilahari Jeevanesan, Peter Jung | JR=None DOI=None
+[2607.11013v1] 2026-07-13 | Overcoming Fourier Locking in Quantum Data Re-uploading Classifiers via Spectral Homotopy | Spencer Topel | JR=None DOI=None
+[2606.31351v2] 2026-06-30 | A Quantum-Classical Surrogate Model for the Collision Operator of the Lattice Boltzmann Method | Lukas C. Birk, David M. Wawrzyniak, Josef M. Winter, Steffen J. Schmidt et al. | JR=None DOI=10.1016/j.cpc.2026.110513
+[2606.05387v2] 2026-06-03 | Feature Encoding in Quantum Machine Learning: A Survey and Practical Guidelines | Vincenzo Sammartino | JR=None DOI=None
+[2509.14026v2] 2025-09-17 | Quantum Variational Activation Functions Empower Kolmogorov-Arnold Networks | Jiun-Cheng Jiang, Morris Yu-Chao Huang, Tianlong Chen, Hsi-Sheng Goan | JR=None DOI=None
+[2606.11673v2] 2026-06-10 | Higher-Order Token Interactions via Quantum Attention | Jian Xu, Chao Li, Delu Zeng, John Paisley et al. | JR=None DOI=None
+######## ti:"quantum Fourier models"
+TOTAL 5
+[2605.04945v1] 2026-05-06 | Beyond Gates: Pulse Level Quantum Fourier Models | Melvin Strobl, Maja Franz, Lukas Scheller, Eileen Kuehn et al. | JR=None DOI=None
+[2403.09417v3] 2024-03-14 | Constrained and Vanishing Expressivity of Quantum Fourier Models | Hela Mhiri, Leo Monbroussou, Mario Herrero-Gonzalez, Slimane Thabet et al. | JR=Quantum 9, 1847 (2025) DOI=10.22331/q-2025-09-03-1847
+[2506.06695v1] 2025-06-07 | QML Essentials -- A framework for working with Quantum Fourier Models | Melvin Strobl, Maja Franz, Eileen Kuehn, Wolfgang Mauerer et al. | JR=Proceedings of the 2025 IEEE International Conference on Quantum Software (QSW) DOI=10.1109/QSW67625.2025.00035
+[2506.09527v2] 2025-06-11 | Out of Tune: Demystifying Noise-Effects on Quantum Fourier Models | Maja Franz, Melvin Strobl, Leonid Chaichenets, Eileen Kuehn et al. | JR=None DOI=None
+[2611.01314v1] 2026-10-31 | Hidden selection rules and amplitude ceilings in quantum Fourier models | Pavel Sulimov, Claude Lehmann | JR=None DOI=None
+######## abs:"Fourier series" AND abs:"variational quantum" AND abs:expressiv
+TOTAL 0
+######## abs:"re-uploading" AND abs:frequenc AND abs:gradient
+TOTAL 2
+[2311.10822v2] 2023-11-17 | Gradients and frequency profiles of quantum re-uploading models | Alice Barthe, Adrián Pérez-Salinas | JR=Quantum 8, 1523 (2024) DOI=10.22331/q-2024-11-14-1523
+[2607.11013v1] 2026-07-13 | Overcoming Fourier Locking in Quantum Data Re-uploading Classifiers via Spectral Homotopy | Spencer Topel | JR=None DOI=None
+######## ti:"choose their own frequencies"
+TOTAL 1
+[2309.03279v2] 2023-09-06 | Let Quantum Neural Networks Choose Their Own Frequencies | Ben Jaderberg, Antonio A. Gentile, Youssef Achari Berrada, Elvira Shishenina et al. | JR=None DOI=10.1103/PhysRevA.109.042421
+######## abs:"exponential data encoding"
+TOTAL 1
+[2206.12105v2] 2022-06-24 | Exponential data encoding for quantum supervised learning | S. Shin, Y. S. Teo, H. Jeong | JR=Phys. Rev. A 107, 012422 (2023) DOI=10.1103/PhysRevA.107.012422

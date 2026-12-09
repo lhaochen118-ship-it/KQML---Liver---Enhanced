@@ -1,0 +1,43 @@
+######## abs:ANOVA AND abs:quantum AND abs:circuit
+TOTAL 2
+[2206.09992v1] 2022-06-20 | Hyperparameter Importance of Quantum Neural Networks Across Small Datasets | Charles Moussa, Jan N. van Rijn, Thomas Bäck, Vedran Dunjko | JR=None DOI=10.1007/978-3-031-18840-4_3
+[2610.41874v1] 2026-10-30 | Hybrid Quantum Algorithms for Trade Surveillance Analytics | Bimal Mehta, Daniel musgrove, Devanshu Shekhar, Shiplu Sarkar et al. | JR=None DOI=None
+######## abs:"interaction order" AND abs:quantum
+TOTAL 25
+[2606.02207v1] 2026-06-01 | Information scrambling in all-to-all interacting models | Abhik Kumar Saha, Tanay Pathak, Masaki Tezuka | JR=None DOI=None
+[1612.04991v2] 2016-12-15 | Enhancing the charging power of quantum batteries | Francesco Campaioli, Felix A. Pollock, Felix C. Binder, Lucas C. Céleri et al. | JR=Phys. Rev. Lett. 118, 150601 (2017) DOI=10.1103/PhysRevLett.118.150601
+[2604.20108v1] 2026-04-22 | Efficient Quantum Algorithms for Higher-Order Coupled Oscillators | Caesnan M. G. Leditto, Angus Southwell, Muhammad Usman, Kavan Modi | JR=None DOI=None
+[2601.03119v4] 2026-01-06 | Collective dynamics versus entanglement in quantum battery performance | Rohit Kumar Shukla, Sunil K. Mishra, Ujjwal Sen | JR=None DOI=None
+[2608.04197v1] 2026-08-04 | Applications of Spin-Dependent Generalized Squeezing in Hybrid Spin-Oscillator Quantum Processors | Kai Shinbrough, Donovan J. Webb, Iver R. Øvergaard, Oana Băzăvan et al. | JR=None DOI=None
+[2512.00788v1] 2025-11-30 | Super-Extensive Charging Power in the Absence of Global Operations |  Anupam, Sheryl Mathew, Sibasish Ghosh | JR=None DOI=None
+[2605.01620v1] 2026-05-02 | Structured Parameterization and Non-Stabilizerness in Hypergraph QAOA | Evan Camilleri, André Xuereb, Tony J. G. Apollaro, Mirko Consiglio | JR=None DOI=None
+[2607.15815v1] 2026-07-17 | The Fourier Wall: Why Public Tabular Datasets Refuse Quantum Advantage, and a Certified Recipe for Where It Lives | Javier Mancilla, Tomás Tagliani | JR=None DOI=None
+[2609.04328v1] 2026-09-03 | Emergent dark sector in group field theory cosmology | Andrea Calcinari, Federico Greco, Daniele Oriti, Pietro Pellecchia | JR=None DOI=None
+[2209.10019v2] 2022-09-20 | Liquid-gas transition and coexistence in ground-state bosons with spin twist | Qi Gu, Xiaoling Cui | JR=Phys. Rev. A 107, L031303 (2023) DOI=10.1103/PhysRevA.107.L031303
+[2403.17273v1] 2024-03-25 | Exact block encoding of imaginary time evolution with universal quantum neural networks | Ermal Rrapaj, Evan Rule | JR=None DOI=10.1103/PhysRevResearch.7.013306
+[2403.05471v1] 2024-03-08 | Squeezing, trisqueezing, and quadsqueezing in a spin-oscillator system | O. Băzăvan, S. Saner, D. J. Webb, E. M. Ainley et al. | JR=None DOI=None
+[2611.00776v2] 2026-10-31 | Lieb-Robinson Light Cones in Long-Range Bosonic Systems | Carla Rubiliani, Cheng Shang, Tomotaka Kuwahara | JR=None DOI=None
+[2510.27035v4] 2025-10-30 | Fast Bosonic Control via Multiphoton Qubit-Oscillator Interactions | Noah Gorgichuk, Mohammad Ayyash, Matteo Mariantoni, Sahel Ashhab | JR=Quantum 10, 2224 (2026) DOI=10.22331/q-2026-10-01-2224
+[1204.3026v1] 2012-04-13 | Strong electron-lattice coupling as the mechanism behind charge density wave transformations in transition-metal dichalcogenides | Lev P. Gor'kov | JR=Phys. Rev. B 85, 165142 (2012) DOI=10.1103/PhysRevB.85.165142
+[2609.20853v1] 2026-08-26 | Set-Packing and Sequence-Pair QUBOs for the 2D Cutting Stock Problem on Quantum Annealing Hardware | Miguel Sánchez-Beato, Raul Martinez, Matilde Osa, Jorge Parra et al. | JR=None DOI=None
+[2606.24540v1] 2026-06-23 | Offline Channel-Independent QAOA Angles for RIS Power Aggregation: Unit-Circle Phase Dictionaries and Infinite-Size Spin-Glass Limits | Burhan Gulbahar | JR=None DOI=None
+[2607.24451v3] 2026-07-27 | Probing quantum Hall edge chirality and the anyonic exchange angle with a three-path interferometer | Eugene V. Sukhorukov | JR=None DOI=None
+[2501.12072v5] 2025-01-21 | Bare-ancilla fault-tolerant syndrome extraction: General extensions of distance-three codes and structural criteria for graph codes | Harsh Gupta, Mainak Bhattacharyya, Ritik Jain, Ankur Raina | JR=None DOI=10.1103/4mrw-3qj1
+[2412.21064v2] 2024-12-30 | Fractional quantum Hall states by Feynman's diagrammatic expansion | Ben Currie, Evgeny Kozik | JR=None DOI=None
+[2610.34015v1] 2026-10-25 | The Information Geometry of Representation Formation | Sanjukta Krishnagopal | JR=None DOI=None
+[2506.19964v1] 2025-06-24 | Higher-Order Neuromorphic Ising Machines -- Autoencoders and Fowler-Nordheim Annealers are all you need for Scalability | Faiek Ahsan, Saptarshi Maiti, Zihao Chen, Jakob Kaiser et al. | JR=None DOI=10.1038/s41467-026-71937-4
+[2611.18698v1] 2026-11-05 | Metric perturbations in Einstein-Hilbert gravity: An alternative perturbative formulation | Sergey Bondarenko, Raghvendra Singh | JR=None DOI=None
+[2611.13371v1] 2026-11-09 | Syndrome extraction for quantum LDPC codes in silicon: Distributed entanglement and mobile ancillas | William Chow, Jonathan Baugh | JR=None DOI=None
+[2610.37352v1] 2026-10-27 | Coulomb Crystallization in Free Electron Beams | Valerio Di Giulio, Rudolf Haindl, Armin Feist, Claus Ropers | JR=None DOI=None
+######## abs:"multivariate" AND abs:"Fourier" AND abs:entangl AND abs:"quantum model"
+TOTAL 0
+######## abs:"entanglement" AND abs:"topology" AND abs:"variational quantum classifier"
+TOTAL 3
+[2509.25245v1] 2025-09-26 | Comprehensive Analysis of VQC for Financial Fraud Detection: A Comparative Study of Quantum Encoding Techniques and Architectural Optimizations | Fouad Mohammed Abbou, Mohamed Bouhadda, Lamiae Bouanane, Mouna Kettani et al. | JR=None DOI=None
+[2609.34617v1] 2026-09-28 | Quantum Entanglement in Variational Quantum Classification for Breast Cancer Diagnosis | Zineb Hazmoun, Zoubida Sakhi, Mohamed Bennai | JR=None DOI=None
+[2403.18622v1] 2024-03-27 | qIoV: A Quantum-Driven Internet-of-Vehicles-Based Approach for Environmental Monitoring and Rapid Response Systems | Ankur Nahar, Koustav Kumar Mondal, Debasis Das, Rajkumar Buyya | JR=None DOI=None
+######## abs:"higher-order" AND abs:"interactions" AND abs:"quantum" AND abs:"tabular"
+TOTAL 0
+######## abs:"locality" AND abs:"Fourier" AND abs:"parametrized quantum circuits"
+TOTAL 1
+[2302.03389v3] 2023-02-07 | Multidimensional Fourier series with quantum circuits | Berta Casas, Alba Cervera-Lierta | JR=Phys. Rev. A 107, 062612 (2023) DOI=10.1103/PhysRevA.107.062612
