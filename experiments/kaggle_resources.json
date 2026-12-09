@@ -1,110 +1,140 @@
 {
-  "checked_at": "2026-12-09T11:52:21Z",
+  "checked_at": "2026-12-09T16:18:51Z",
   "accounts": [
     {
       "alias": "anderson1202",
-      "authorized": false,
+      "authorized": true,
       "max_slots_claimed": 5,
       "credentials_present": true,
-      "username_known": true
+      "username_known": true,
+      "auth_ok": true,
+      "detail": ""
     },
     {
       "alias": "dinhthinh",
-      "authorized": false,
+      "authorized": true,
       "max_slots_claimed": 5,
       "credentials_present": true,
-      "username_known": true
+      "username_known": true,
+      "auth_ok": true,
+      "detail": ""
     },
     {
       "alias": "hieuho669",
-      "authorized": false,
+      "authorized": true,
       "max_slots_claimed": 5,
       "credentials_present": true,
-      "username_known": true
+      "username_known": true,
+      "auth_ok": true,
+      "detail": ""
     },
     {
       "alias": "huuhien95",
-      "authorized": false,
+      "authorized": true,
       "max_slots_claimed": 5,
       "credentials_present": true,
-      "username_known": true
+      "username_known": true,
+      "auth_ok": true,
+      "detail": ""
     },
     {
       "alias": "huyenco",
-      "authorized": false,
+      "authorized": true,
       "max_slots_claimed": 5,
       "credentials_present": true,
-      "username_known": true
+      "username_known": true,
+      "auth_ok": true,
+      "detail": ""
     },
     {
       "alias": "loinguyentran",
-      "authorized": false,
+      "authorized": true,
       "max_slots_claimed": 5,
       "credentials_present": true,
-      "username_known": true
+      "username_known": true,
+      "auth_ok": true,
+      "detail": ""
     },
     {
       "alias": "mucnokieu",
-      "authorized": false,
+      "authorized": true,
       "max_slots_claimed": 5,
       "credentials_present": true,
-      "username_known": true
+      "username_known": true,
+      "auth_ok": true,
+      "detail": ""
     },
     {
       "alias": "mxuanquy",
-      "authorized": false,
+      "authorized": true,
       "max_slots_claimed": 5,
       "credentials_present": true,
-      "username_known": true
+      "username_known": true,
+      "auth_ok": true,
+      "detail": ""
     },
     {
       "alias": "nguyenhoa99",
-      "authorized": false,
+      "authorized": true,
       "max_slots_claimed": 5,
       "credentials_present": true,
-      "username_known": true
+      "username_known": true,
+      "auth_ok": true,
+      "detail": ""
     },
     {
       "alias": "nguynduylm",
-      "authorized": false,
+      "authorized": true,
       "max_slots_claimed": 5,
       "credentials_present": true,
-      "username_known": true
+      "username_known": true,
+      "auth_ok": true,
+      "detail": ""
     },
     {
       "alias": "quynhle07",
-      "authorized": false,
+      "authorized": true,
       "max_slots_claimed": 5,
       "credentials_present": true,
-      "username_known": true
+      "username_known": true,
+      "auth_ok": true,
+      "detail": ""
     },
     {
       "alias": "quynhtran35",
-      "authorized": false,
+      "authorized": true,
       "max_slots_claimed": 5,
       "credentials_present": true,
-      "username_known": true
+      "username_known": true,
+      "auth_ok": true,
+      "detail": ""
     },
     {
       "alias": "synchan5704",
-      "authorized": false,
+      "authorized": true,
       "max_slots_claimed": 5,
       "credentials_present": true,
-      "username_known": true
+      "username_known": true,
+      "auth_ok": true,
+      "detail": ""
     },
     {
       "alias": "yeshenhi",
-      "authorized": false,
+      "authorized": true,
       "max_slots_claimed": 5,
       "credentials_present": true,
-      "username_known": true
+      "username_known": true,
+      "auth_ok": true,
+      "detail": ""
     },
     {
       "alias": "yuan1103",
-      "authorized": false,
+      "authorized": true,
       "max_slots_claimed": 5,
       "credentials_present": true,
-      "username_known": true
+      "username_known": true,
+      "auth_ok": true,
+      "detail": ""
     },
     {
       "alias": "nhatlong",

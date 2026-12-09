@@ -240,7 +240,7 @@ experiments:
                    experiments/E044_rq1q_closure/run.py, experiments/E044_rq1q_closure/heads.py,
                    experiments/E044_rq1q_closure/spectrum_prior.json]
     collect: ["experiments/E044_rq1q_closure/runs/*.jsonl"]
-    seed_collected: true
+    seed_collected: false  # 2026-12-09: seeding 16 MB of collected runs made scripts ~6 MB -> Kaggle SaveKernel 400
     pip: [torch==2.9.1+cpu, --extra-index-url, "https://download.pytorch.org/whl/cpu", pykan==0.2.8,
           pennylane==0.42.3, scikit-learn==1.7.1]
     est_min_per_unit: 8
