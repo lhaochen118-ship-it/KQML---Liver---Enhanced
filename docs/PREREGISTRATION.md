@@ -110,4 +110,9 @@ Mọi lưới qua orchestrator (`configs/experiment_manifest.yaml`, `experiments
 ### A3 — 2026-12-09: làm rõ seed cho G2 và ngân sách tuning Stage II (D-030; trước khi chạy các thí nghiệm liên quan)
 - §1 H-S05 "synthetic confirmatory seeds" chỉ áp dụng cho claim **confirmatory sau G3**. Quyết định G2 (thăm dò, Stage II) dùng seed exploratory 0–9 (≥ 10 seed theo §6); seed 5–9 đóng vai replication held-out của E040. Seed 1000–1019 khoá tới G3.
 - Ngân sách tuning Stage II thăm dò: tối thiểu 3 cấu hình/mô hình, **bằng nhau** giữa các mô hình được so (thay mặc định 20 của §3.1, vốn áp dụng cho đánh giá nested CV development/confirmatory). Đánh giá development/confirmatory giữ 20.
+### A4 — 2026-12-09: E044 (X-3, đóng RQ\*-1q trên dữ liệu thật development) — khai báo trước khi chạy (D-032)
+- Ngân sách tuning: **6 cấu hình/arm** (PQC: 6 giá trị head_lr; Fourier: head_lr {1e−3, 1e−2, 1e−1} × λ {1e−2, 1}), bằng nhau giữa các arm, thay cho 20 của §3.1 — lý do chi phí (20 cấu hình ≈ 330 CPU-h so với ≈ 125). Khoảng siêu tham số được hiệu chỉnh trên **inner validation** của repeat 0, fold 0 (không chạm outer-test) — công bố trong báo cáo.
+- Họ Holm chính: theo **vùng dữ liệu** (§4.4: exploratory = DS-01; development = DS-08, DS-17, DS-18, DS-19); theo từng dataset báo cáo phụ. Nadeau–Bengio với n_train = n subsample (bảo thủ) là chính; bản dùng n_train đầy đủ là sensitivity.
+- `fourier_parity` cùng lớp hàm với `fourier_full` ⇒ contrast này chỉ đo tham số hoá/penalty, không đo biểu diễn.
+- Arm H-P02 (Random14, Deg7, tanh-bound) chỉ triển khai nếu trigger H-P02 kích hoạt.
 - Addendum tiếp theo dự kiến tại G3: kiến trúc phương pháp khoá + danh sách so sánh confirmatory.

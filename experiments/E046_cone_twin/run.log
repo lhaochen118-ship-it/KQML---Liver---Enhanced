@@ -146,3 +146,16 @@ chain 1600 4 3 1 0.706
 chain 1600 5 1 30 0.769
 chain 1600 6 2 77 0.776
 chain 1600 7 1 32 0.772
+chain 1600 8 2 71 0.765
+chain 1600 9 3 84 0.778
+mixed_messy 1600 0 2 1 0.677
+mixed_messy 1600 1 1 26 0.723
+mixed_messy 1600 2 2 4 0.693
+mixed_messy 1600 3 1 4 0.704
+mixed_messy 1600 4 1 7 0.676
+mixed_messy 1600 5 2 56 0.686
+mixed_messy 1600 6 1 1 0.698
+mixed_messy 1600 7 1 16 0.718
+mixed_messy 1600 8 1 1 0.678
+mixed_messy 1600 9 1 16 0.709
+pairwise_sparse_low 1600 0 3 3 0.83

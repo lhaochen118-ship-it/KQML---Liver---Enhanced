@@ -75,7 +75,7 @@ Ghi chú kỹ thuật (quan trọng khi đọc kết quả):
   - `pqc`: head_lr ∈ logspace(−3, −1, 6) = {1e-3, 2.5e-3, 6.3e-3, 1.6e-2, 4.0e-2, 1e-1}.
   - `fourier_*`: head_lr ∈ {1e-3, 1e-2, 1e-1} × λ ∈ {1e-2, 1}. (Hiệu chỉnh trên 1 split DS-01/DS-08: λ ≤ 1e-3 không
     đổi gì; λ = 10 làm sụp link; λ ∈ [1e-2, 1] là vùng có tác dụng.)
-- Lý do không dùng 20: chi phí ước ~4.8× (bảng §5); toàn X-3 được lên ~40 CPU-h. K = 6 là mức nhỏ nhất cho phép lưới
+- Lý do không dùng 20: chi phí ~3.3× K = 6 (≈ 330 CPU-h, §6.2), trong khi X-3 được lên ~40 CPU-h. K = 6 là mức nhỏ nhất cho phép lưới
   (head_lr × λ) có ≥ 2 mức λ mà vẫn bằng ngân sách PQC. **Đây là lệch khỏi PREREG §3.1 (20 cấu hình) cho đánh giá
   development → phiên chính cần ghi addendum (A4) trước khi chạy**, hoặc đổi `CFG["K"] = 20` trong `run.py`
   (lưới Fourier khi đó 4 head_lr × 5 λ; PQC 20 head_lr).
@@ -112,10 +112,120 @@ test hiệu ứng tối thiểu |Δ| > δ_R; Holm trong họ = hypothesis × dat
 - "CI đủ hẹp" được hiện thực hoá là nửa độ rộng CI 90% < δ_R (điều kiện cần để TOST có thể đạt).
 
 ## 6. Smoke test và chi phí
-(điền sau smoke — xem §6 bên dưới)
 
-## 7. Manifest entry đề xuất
-(xem bên dưới)
+### 6.1 Smoke (đúng code của sweep; output ở `smoke/`, **không phải kết quả**, không dùng cho suy luận)
+- `spectrum_prior.py`: 2.9 s; numpy simulator + DFT khớp `PQCSim` ≤ 6.4e-7. `heads.check_pqc_bloch()`: sai khác 0.
+- 1 unit / arm: DS-08, n = 50, repeat 0 (15 (fold, sub), 4 worker) — tất cả chạy xong, `aggregate.py smoke` chạy được
+  (`smoke/summary_smoke.md`, đánh dấu J = 5 < 25). Wall time (máy dùng chung với phiên khác, load 4→24 trên 4 lõi,
+  nên chỉ mang tính tham khảo): kan_only 61 s, pqc 503 s, fourier_full 230 s, fourier_parity 278 s,
+  fourier_map 405 s, fourier_mapshuf 537 s. Config được chọn phân bố trên cả lưới (không dồn về biên).
+- Resume: xoá dòng kết quả → chạy lại chỉ refit từ cache; kết quả AUROC trùng bit giữa chạy 4 process và tuần tự
+  (cũng sau khi đổi lịch submit — xem §8.10).
+
+### 6.2 Chi phí (CPU-time của process, `cost_probe.py` → `smoke/cost_probe.jsonl`)
+Đo 1 inner fit / config + 1 refit trên outer fold 0 / sub 0 cho mỗi (dataset, n, arm); ngoại suy
+CPU/(fold, sub) = 5·Σ inner + refit; parity ≈ full, mapshuf ≈ map. **Đo dưới tải nặng** (load ≈ 24 trên 4 lõi) nên
+có thể cao hơn máy sạch tới ~1.5–2× (so với đo đơn lẻ lúc tải thấp); một mẫu/ô nên nhiễu (số epoch early stopping).
+
+CPU-phút / unit (pqc / fourier_full / fourier_map / kan_only):
+
+| dataset | n = 50 | 100 | 200 | full |
+|---|---|---|---|---|
+| DS-01 | 6/4/3/1 | 15/11/13/3 | 9/12/9/2 | 14/9/9/1 |
+| DS-08 | 9/7/11/2 | 12/6/9/1 | 34/14/19/3 | 12/6/7/1 |
+| DS-17 | 9/6/6/1 | 11/7/11/2 | 16/10/16/2 | 13/10/11/1 |
+| DS-18 | 36/14/15/2 | 26/14/20/2 | 59/22/28/3 | 48/25/37/4 |
+| DS-19 | 21/13/14/2 | 35/14/16/2 | 43/17/19/2 | 9/7/7/1 |
+
+Tổng (500 unit = 5 dataset × 5 arm × 4 n × 5 repeat, K = 6): **≈ 101 CPU-h** đo dưới tải (ước máy sạch ~60–100):
+pqc 36.5, fourier_full 19.0, fourier_parity ~19.0, fourier_map 23.3, kan_only 3.2; + fourier_mapshuf (tuỳ chọn) ~23.
+Theo dataset: DS-01 13.2, DS-08 15.5, DS-17 13.6, DS-18 36.0, DS-19 22.8. Unit lớn nhất: DS-18 n=200 pqc ≈ 59
+CPU-phút (≈ 15–20 phút trên 4 lõi). Với K = 20 (PREREG): ×(101/31) ≈ 3.3 ⇒ **~330 CPU-h** — không vừa ngân sách.
+
+**So với kế hoạch**: X-3 được lên ~40 CPU-h (ước của H-P01: 3 arm × 2 dataset, không tính inner CV). Thiết kế đầy đủ
+vượt ~2.5×. Đề xuất chạy theo **2 giai đoạn**: (A) DS-01 + DS-08, 5 arm ≈ **29 CPU-h** — đủ cho quy tắc H-P01/X-3
+("ILPD **và** ≥ 1 development dataset"); (B) DS-17, DS-19, DS-18 ≈ 72 CPU-h — chạy sau khi đọc (A) hoặc nếu (A) không
+kết luận / cần robustness (phiên chính quyết định). Không chọn gì từ kết quả test của (A) cho (B): thiết kế (B) đã cố định ở đây.
+
+## 7. Manifest entry đề xuất (YAML, chép vào `configs/experiment_manifest.yaml` — agent không sửa `configs/`)
+`datasets/` và `data/external/` không nằm trong bundle mặc định (`src, scripts/orchestration/job_entry.py, data/raw, env`);
+DS-01 đọc `data/raw` + `src.kqml.data` (đã có trong bundle). pennylane không cần cho đường chạy (PQC = `PQCBloch`), nhưng
+giữ pip giống mặc định/E011 cho nhất quán. `units_per_job: 5` gói 5 repeat của cùng (dataset, arm, n) (thứ tự matrix).
+
+```yaml
+  E044_rq1q_closure_A:  # X-3 stage A: close RQ*-1q under control (H-P01, H-P03; H-P02 trigger) on ILPD drop18 + DS-08
+    phase: P7.1 (Stage II, exploratory + development real data)
+    hypotheses: [H-P01, H-P02, H-P03, H-S01]
+    decision_rule: "aggregate.py: paired Nadeau-Bengio over 25 outer folds per (dataset, n); TOST +-0.02 (90% CI) PQC vs each FourierLink; |d|>0.02 with p_Holm<0.05 rejects H-P01; PQC-Full>0.02 at n<=100 (p_Holm<0.05) triggers H-P02; report, do not select"
+    priority: 43
+    command: python experiments/E044_rq1q_closure/run.py {dataset} {arm} {n} {rep} {cpu}
+    matrix:
+      dataset: [DS-01, DS-08]
+      arm: [pqc, fourier_full, fourier_parity, fourier_map, kan_only]
+      n: ["50", "100", "200", full]
+      rep: [0, 1, 2, 3, 4]
+    units_per_job: 5
+    bundle_extra: [datasets/__init__.py, datasets/loaders.py, data/external/DS-08_HeartDisease_Cleveland,
+                   experiments/E044_rq1q_closure/run.py, experiments/E044_rq1q_closure/heads.py,
+                   experiments/E044_rq1q_closure/spectrum_prior.json]
+    collect: ["experiments/E044_rq1q_closure/runs/*.jsonl"]
+    seed_collected: true
+    pip: [torch==2.9.1+cpu, --extra-index-url, "https://download.pytorch.org/whl/cpu", pykan==0.2.8,
+          pennylane==0.42.3, scikit-learn==1.7.1]
+    est_min_per_unit: 5      # wall minutes on a 4-core slot (≈ 12 CPU-min/unit average; DS-18 units up to ~60 CPU-min)
+    timeout_min: 300
+
+  E044_rq1q_closure_B:  # X-3 stage B: remaining development datasets (same design, fixed before stage A results)
+    enabled: false          # main session enables after reviewing stage A (or immediately if budget allows)
+    phase: P7.1 (Stage II, development real data)
+    hypotheses: [H-P01, H-P02, H-P03, H-S01]
+    decision_rule: "as E044_rq1q_closure_A"
+    priority: 39
+    command: python experiments/E044_rq1q_closure/run.py {dataset} {arm} {n} {rep} {cpu}
+    matrix:
+      dataset: [DS-17, DS-19, DS-18]
+      arm: [pqc, fourier_full, fourier_parity, fourier_map, kan_only]
+      n: ["50", "100", "200", full]
+      rep: [0, 1, 2, 3, 4]
+    units_per_job: 5
+    bundle_extra: [datasets/__init__.py, datasets/loaders.py, data/external/DS-17_Colon_NCCTG,
+                   data/external/DS-18_FLChain_Olmsted, data/external/DS-19_HeartDisease_Hungarian,
+                   experiments/E044_rq1q_closure/run.py, experiments/E044_rq1q_closure/heads.py,
+                   experiments/E044_rq1q_closure/spectrum_prior.json]
+    collect: ["experiments/E044_rq1q_closure/runs/*.jsonl"]
+    seed_collected: true
+    pip: [torch==2.9.1+cpu, --extra-index-url, "https://download.pytorch.org/whl/cpu", pykan==0.2.8,
+          pennylane==0.42.3, scikit-learn==1.7.1]
+    est_min_per_unit: 8
+    timeout_min: 420
+```
+Control H-P03 (Σ xáo trộn): thêm `fourier_mapshuf` vào `arm` (A: +~4 CPU-h; A+B: +~23 CPU-h) — cần cho tiêu chí thứ hai
+của H-P03 ("MAP − Shuffled-Σ > 0 khi PQC − L2 > 0"); không có trong đề xuất mặc định vì chi phí.
+Kiểm tra trước khi submit: `orch.py plan` (100 job cho A+B), commit trước (bundle sạch), cache `runs/cache/` không collect.
 
 ## 8. Vấn đề mở / lệch cần phiên chính quyết định
-(xem bên dưới)
+1. **Ngân sách tuning K = 6 ≠ PREREG §3.1 (20) cho development** → cần addendum (A4) trước khi chạy, hoặc đặt
+   `CFG["K"] = 20` (~330 CPU-h). A3 chỉ miễn cho Stage II synthetic.
+2. **Chi phí vượt X-3 (~40 CPU-h)**: đầy đủ ~101 CPU-h (đo dưới tải); đề xuất 2 giai đoạn (§6.2).
+3. **Họ Holm**: yêu cầu X-3 = hypothesis × dataset (cột chính); PREREG §4.4 nói hypothesis × *vùng dữ liệu* — cả hai được
+   báo cáo; cần chọn một cho claim.
+4. **Hiệu chỉnh Nadeau–Bengio khi subsample**: chính = n_train thực (n), rất bảo thủ ở n = 50 (n_test/n ≈ 1.2–2.2);
+   sensitivity = pool đầy đủ. Lựa chọn này quyết định nhiều ô "không kết luận" ở n ≤ 100.
+5. **Missing indicator** (> 5% trong train, PREREG §3.1) được thêm — khác E020 (không thêm để tránh missingness mang tín
+   hiệu nhãn). Ảnh hưởng chủ yếu DS-18 (creatinine 17%), DS-19 (chol 7.5%); giống nhau ở mọi arm nên không lệch contrast.
+6. **Arm parity = lớp FourierLink đầy đủ về tập hợp** (§2.3 ghi chú 3): contrast parity − full chỉ đo hiệu ứng tham số
+   hoá/penalty, không phải ràng buộc lớp hàm. Ràng buộc thật (dim 14) là chính PQC. Nếu muốn họ con ràng buộc cổ điển
+   (ví dụ thêm ràng buộc Bloch E² + O² ≤ 1, hoặc tanh-bound) — thuộc H-P02, chưa cài.
+7. **Prior MAP từ phân phối init** (U[0, 2π]), không phải phân phối sau train (H-P03 §16); thang λ tune trong inner CV.
+8. `kan_only` có 1 config (không có siêu tham số link); tuning lồng nên không gây lạc quan hoá, chỉ bất lợi cho kan_only.
+9. **n = 50**: inner-val ≈ 10 dòng (DS-18: ~1 ca dương/fold) → early stopping và chọn config rất nhiễu; refit dùng median
+   best epoch. Ngưỡng BA lấy từ OOF gộp của 5 inner model rồi áp cho model refit (xấp xỉ chuẩn).
+10. Thay đổi code sau smoke (không đổi số): (i) lịch submit inner fit dần (≤ 2·cpu đang chạy) để refit chạy ngay và
+    dòng kết quả được ghi dần (trước đó refit xếp sau mọi inner fit → job bị timeout không để lại dòng nào);
+    (ii) ghi thêm `cpu_seconds`; (iii) clone state dict thay deepcopy. Đã kiểm: AUROC trùng bit với smoke.
+    Dòng smoke không có `cpu_seconds` (cột thời gian smoke = wall trong worker).
+11. `patience = 20`, `max_epochs = 223`, head_lr và lưới λ được chọn từ hiệu chỉnh trên **fold 0 / sub 0 của outer
+    repeat 0** (DS-01, DS-08, DS-19; chỉ inner-val, không nhìn outer-test). Cùng phạm vi dữ liệu với sweep —
+    nhìn trước ở mức "dải siêu tham số", cần khai báo trong addendum.
+12. Arm H-P02 (Random14 subspace, Deg7, tanh-bound) **chưa cài** — chỉ chạy nếu trigger H-P02 bật.
+13. Timing của Kaggle chưa đo; `est_min_per_unit`/`timeout_min` là ước theo CPU-time local.
