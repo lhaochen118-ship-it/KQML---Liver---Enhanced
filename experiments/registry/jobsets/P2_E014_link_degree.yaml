@@ -1,0 +1,27 @@
+# E014 link-degree ladder (P2.3 follow-up, exploratory). One job per config; runner resume-safe.
+jobset: P2_E014_link_degree
+defaults:
+  experiment: E014
+  hypothesis: "H-S01 / H-S03 (new mechanism candidate: link frequency capacity -> late-epoch overfitting)"
+  dataset: ILPD@sha256:087742ae drop18 (D-010)
+  split: RepeatedStratifiedKFold(5x5, seed=2026) = E011/E012 folds; inner train/val 50/50
+  seed: "1000*rep+fold"
+  executor: local
+  timeout_s: 7200
+  resources: {cpus: 1, ram_gb: 1, est_cpu_hours: 0.1}
+jobs:
+  - matrix:
+      vars: {cfg: [C11_fourier_r1, C12_fourier_r2, C13_fourier_r4, C14_fourier_r8, C15_pqc_L1_r2, C16_pqc_L3_r4, C17_pqc_L7_r8]}
+      template:
+        name: "E014-{cfg}"
+        method: "KAN backbone + link {cfg}"
+        entry: experiments/E014_link_degree_ladder/run.py
+        args: ["{cfg}"]
+        run_args: ["1"]
+        priority: 40
+        outputs:
+          - remote: "experiments/E014_link_degree_ladder/runs/{cfg}.jsonl"
+            type: jsonl
+            required_keys: [branch, rep, fold, last, best_val]
+            unique_keys: [branch, rep, fold]
+            expected_rows: 25

@@ -60,9 +60,14 @@ class LocalExecutor:
         self.log_root = ROOT / cfg.get("log_root", LOG_ROOT)
 
     def free_slots(self, store: Store) -> int:
-        busy = sum(int(store.get(j)["manifest"].get("resources", {}).get("cpus", 1))
-                   for j in store.by_state("dispatching", "submitted", "queued", "running")
-                   if store.get(j).get("run", {}).get("executor") == self.name)
+        """Slots are shared by ALL jobsets on this machine: count active local jobs in every state file."""
+        busy = 0
+        for f in store.path.parent.glob("*.state.json"):
+            data = store.data if f == store.path else json.loads(f.read_text())
+            for j in data["jobs"].values():
+                if j["state"] in ("dispatching", "submitted", "queued", "running") and \
+                        j.get("run", {}).get("executor") == self.name and j.get("run", {}).get("boot_id", _boot_id()) == _boot_id():
+                    busy += int(j["manifest"].get("resources", {}).get("cpus", 1))
         return max(0, self.slots - busy)
 
     def submit(self, job: JobSpec, attempt: int) -> dict:
