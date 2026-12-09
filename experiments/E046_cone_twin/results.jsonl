@@ -197,3 +197,14 @@
 {"family": "star", "n": 1600, "seed": 6, "model": "twin_cone_learned", "L": 3, "n_groups": 56, "K": 1, "C": 0.01, "val_auroc": 0.7650581190560057, "test_auroc": 0.7443690026768288, "n_feat": 384}
 {"family": "star", "n": 1600, "seed": 7, "model": "twin_cone_learned", "L": 1, "n_groups": 56, "K": 1, "C": 0.01, "val_auroc": 0.7631775187409239, "test_auroc": 0.7706697115178451, "n_feat": 384}
 {"family": "star", "n": 1600, "seed": 8, "model": "twin_cone_learned", "L": 1, "n_groups": 35, "K": 1, "C": 0.01, "val_auroc": 0.7222678396871945, "test_auroc": 0.7564733793290602, "n_feat": 240}
+{"family": "star", "n": 1600, "seed": 9, "model": "twin_cone_learned", "L": 3, "n_groups": 56, "K": 1, "C": 0.01, "val_auroc": 0.7661539665766507, "test_auroc": 0.793082192877151, "n_feat": 384}
+{"family": "xor_pairwise", "n": 1600, "seed": 0, "model": "twin_cone_learned", "L": 1, "n_groups": 29, "K": 1, "C": 0.03, "val_auroc": 0.8088160119539145, "test_auroc": 0.7910262411432641, "n_feat": 188}
+{"family": "xor_pairwise", "n": 1600, "seed": 1, "model": "twin_cone_learned", "L": 3, "n_groups": 9, "K": 2, "C": 0.01, "val_auroc": 0.8400562851782365, "test_auroc": 0.8392351284985851, "n_feat": 272}
+{"family": "xor_pairwise", "n": 1600, "seed": 2, "model": "twin_cone_learned", "L": 3, "n_groups": 2, "K": 2, "C": 0.01, "val_auroc": 0.8389051808406647, "test_auroc": 0.8355836696148642, "n_feat": 64}
+{"family": "xor_pairwise", "n": 1600, "seed": 3, "model": "twin_cone_learned", "L": 2, "n_groups": 5, "K": 2, "C": 0.01, "val_auroc": 0.8756594115118596, "test_auroc": 0.8352234425060391, "n_feat": 160}
+{"family": "xor_pairwise", "n": 1600, "seed": 4, "model": "twin_cone_learned", "L": 3, "n_groups": 2, "K": 2, "C": 0.3, "val_auroc": 0.854078431372549, "test_auroc": 0.8297220671857118, "n_feat": 64}
+{"family": "xor_pairwise", "n": 1600, "seed": 5, "model": "twin_cone_learned", "L": 3, "n_groups": 3, "K": 2, "C": 0.01, "val_auroc": 0.8185584740462789, "test_auroc": 0.8461178911908285, "n_feat": 80}
+{"family": "xor_pairwise", "n": 1600, "seed": 6, "model": "twin_cone_learned", "L": 3, "n_groups": 5, "K": 2, "C": 0.01, "val_auroc": 0.8378537043559939, "test_auroc": 0.8370600454824806, "n_feat": 160}
+{"family": "xor_pairwise", "n": 1600, "seed": 7, "model": "twin_cone_learned", "L": 1, "n_groups": 19, "K": 1, "C": 0.03, "val_auroc": 0.8349749843652283, "test_auroc": 0.8099271179976566, "n_feat": 124}
+{"family": "xor_pairwise", "n": 1600, "seed": 8, "model": "twin_cone_learned", "L": 3, "n_groups": 2, "K": 2, "C": 10, "val_auroc": 0.8123436522826767, "test_auroc": 0.8269789582886273, "n_feat": 64}
+{"family": "xor_pairwise", "n": 1600, "seed": 9, "model": "twin_cone_learned", "L": 2, "n_groups": 30, "K": 2, "C": 0.01, "val_auroc": 0.8048532687272869, "test_auroc": 0.8110981544522287, "n_feat": 1280}

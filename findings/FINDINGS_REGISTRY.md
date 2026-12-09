@@ -63,7 +63,7 @@ Mỗi finding: ID, nội dung, bối cảnh, Phase/Iteration, bằng chứng, th
 
 ### F-012 — (thăm dò, synthetic) Không có lợi thế sample-efficiency của PQC khi topology học từ dữ liệu (X-4, quy tắc khai báo trước)
 - Phát biểu: với đồ thị tương tác ước lượng chỉ trên train và đưa chung cho mọi mô hình, PQC_learned không vượt max(twin, EBM) cùng đồ thị ở ô nào (0/21, Holm) và thấp hơn bar cổ điển tốt nhất ở 21/21 ô (n ∈ {100, 400, 1600}, 7 family, 10 seed). Lỗi học đồ thị ở n nhỏ làm giảm mọi mô hình như nhau.
-- Ngoại lệ đang kiểm: parity3 n=400 (PQC > twin/EBM cùng đồ thị nhờ light-cone rộng hơn; không qua Holm; ≤ HGB) → E046 (twin trên reachable support).
+- Ngoại lệ đang kiểm: parity3 n=400 (PQC > twin/EBM cùng đồ thị nhờ light-cone rộng hơn; không qua Holm; ≤ HGB) → E046: twin trên reachable support thu hẹp khoảng cách (n=400: 0.629 vs 0.671; n=1600: 0.545 vs 0.547); HGB không ràng buộc ≥ PQC ⇒ không có lợi thế so với bar cổ điển tốt nhất.
 - Bằng chứng: E045. Tin cậy: trung bình–cao (synthetic; một bộ học đồ thị).
 - Ý nghĩa: H-P13 (không lợi thế mẫu) được hỗ trợ; RQ\*-mq cho G2 nghiêng β/γ; còn X-7 (Fourier wall) là phép thử α cuối.
 
