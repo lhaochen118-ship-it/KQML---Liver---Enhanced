@@ -1,0 +1,30 @@
+# P2.4 strong baselines (E013): finish the keep18 branch (drop18 already complete). Runner is resume-safe
+# (skips (model, branch, rep, fold) already in results.jsonl), so a retry never duplicates rows.
+jobset: P2_E013_baselines
+defaults:
+  experiment: E013
+  hypothesis: F-003/F-004 (baselines re-estimate)
+  dataset: ILPD@sha256:087742ae (drop18 = D-010; keep18 = sensitivity)
+  split: RepeatedStratifiedKFold(5x5, seed=2026), inner 5-fold GridSearchCV
+  seed: "1000*rep+fold"
+  executor: local
+  timeout_s: 21600
+jobs:
+  - name: E013-baselines-all
+    method: majority, logreg, svm_rbf, rf, xgboost, lightgbm, catboost, mlp, ebm (nested CV)
+    entry: experiments/E013_strong_baselines/run.py
+    args: ["1"]
+    resources: {cpus: 1, ram_gb: 2, est_cpu_hours: 1.0}
+    priority: 60
+    outputs:
+      - remote: experiments/E013_strong_baselines/results.jsonl
+        type: jsonl
+        required_keys: [model, branch, rep, fold, thr0.5, thr_val_youden]
+        unique_keys: [model, branch, rep, fold]
+        filter: {branch: keep18}
+        expected_rows: 225
+      - remote: experiments/E013_strong_baselines/results.jsonl
+        type: jsonl
+        unique_keys: [model, branch, rep, fold]
+        filter: {branch: drop18}
+        expected_rows: 225

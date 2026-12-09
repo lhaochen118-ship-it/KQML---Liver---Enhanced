@@ -1,0 +1,112 @@
+{
+ "created": "2026-12-09T10:43:07Z",
+ "executors": {
+  "local": {}
+ },
+ "jobs": {
+  "E013-baselines-all-a12e69b6": {
+   "attempts": 1,
+   "history": [
+    {
+     "from": "planned",
+     "t": "2026-12-09T10:43:21Z",
+     "to": "dispatching"
+    },
+    {
+     "from": "dispatching",
+     "t": "2026-12-09T10:43:21Z",
+     "to": "running"
+    }
+   ],
+   "manifest": {
+    "args": [
+     "1"
+    ],
+    "commit": "94e3b5bbbdeb9afe48826a688ddfc0941b170ff7",
+    "config_hash": "a12e69b6c47beb41053c79e437be9e7c673da3e31eba18f4e625cd13bb6d41a4",
+    "dataset": "ILPD@sha256:087742ae (drop18 = D-010; keep18 = sensitivity)",
+    "depends_on": [],
+    "entry": "experiments/E013_strong_baselines/run.py",
+    "env": {},
+    "executor": "local",
+    "experiment": "E013",
+    "hypothesis": "F-003/F-004 (baselines re-estimate)",
+    "job_id": "E013-baselines-all-a12e69b6",
+    "max_retries": 2,
+    "method": "majority, logreg, svm_rbf, rf, xgboost, lightgbm, catboost, mlp, ebm (nested CV)",
+    "name": "E013-baselines-all",
+    "notes": "",
+    "outputs": [
+     {
+      "dest": null,
+      "expected_rows": 225,
+      "filter": {
+       "branch": "keep18"
+      },
+      "remote": "experiments/E013_strong_baselines/results.jsonl",
+      "required_keys": [
+       "model",
+       "branch",
+       "rep",
+       "fold",
+       "thr0.5",
+       "thr_val_youden"
+      ],
+      "type": "jsonl",
+      "unique_keys": [
+       "model",
+       "branch",
+       "rep",
+       "fold"
+      ]
+     },
+     {
+      "dest": null,
+      "expected_rows": 225,
+      "filter": {
+       "branch": "drop18"
+      },
+      "remote": "experiments/E013_strong_baselines/results.jsonl",
+      "required_keys": [],
+      "type": "jsonl",
+      "unique_keys": [
+       "model",
+       "branch",
+       "rep",
+       "fold"
+      ]
+     }
+    ],
+    "priority": 60,
+    "resources": {
+     "cpus": 1,
+     "est_cpu_hours": 1.0,
+     "ram_gb": 2
+    },
+    "seed": "1000*rep+fold",
+    "split": "RepeatedStratifiedKFold(5x5, seed=2026), inner 5-fold GridSearchCV",
+    "timeout_s": 21600
+   },
+   "planned_at": "2026-12-09T10:43:07Z",
+   "run": {
+    "boot_id": "c14561ad-63eb-4f6a-9c39-47012fac351a",
+    "cmd": [
+     ".venv/bin/python",
+     "experiments/E013_strong_baselines/run.py",
+     "1"
+    ],
+    "executor": "local",
+    "exit_file": "results/raw_logs/E013-baselines-all-a12e69b6/attempt1.exit",
+    "log": "results/raw_logs/E013-baselines-all-a12e69b6/attempt1.log",
+    "next_poll": 1796813159.4153004,
+    "pid": 1408,
+    "poll_interval": 67.5,
+    "started": 1796813001.9110613,
+    "submitted_at": "2026-12-09T10:43:21Z"
+   },
+   "state": "running"
+  }
+ },
+ "jobset": "P2_E013_baselines",
+ "updated": "2026-12-09T10:44:51Z"
+}

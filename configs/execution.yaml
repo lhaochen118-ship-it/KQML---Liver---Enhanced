@@ -1,0 +1,28 @@
+# Execution config for tools/experiment_orchestrator (Master Prompt V3.2 §18.8).
+# NO credentials here. The Kaggle CLI reads its credential from the official sources only
+# (env KAGGLE_API_TOKEN, or KAGGLE_USERNAME + KAGGLE_KEY, or ~/.kaggle/), injected via a secret store.
+executors:
+  local:
+    enabled: true
+    slots: 3                 # this container: 4 vCPU, 15 GB RAM -> keep 1 core for the agent / aggregation
+    threads_per_job: 1       # each job = 1 process with 1 BLAS/torch thread (no oversubscription)
+    python: .venv/bin/python
+  kaggle:
+    enabled: false           # switched on only after: plan v0.2 approved (D-016) + preflight passes on ONE account
+    cli: .venv-tools/bin/kaggle   # official Kaggle CLI 2.2.5 (kagglesdk 0.1.39), separate tools venv
+    owner: null              # exactly ONE account owned by the requester (env KAGGLE_OWNER overrides). Never a list:
+                             # multi-account pooling to raise concurrency is not allowed (V3.2 §18.2, Kaggle terms).
+    max_concurrency: 5       # planning assumption from the user, not a guaranteed quota
+    # verified_quota is written to the state file by preflight/observation; unverified => 1 job at a time
+    bundle_slug: kqml-liver-orch-bundle   # private dataset: code at a clean commit + public ILPD (UCI)
+    enable_internet: true    # needed for pip install of pinned research deps
+    pip_pins: ["pykan==0.2.8", "pennylane==0.42.3", "scikit-learn==1.7.1", "interpret==0.7.8",
+               "xgboost==3.2.0", "lightgbm==4.7.0", "catboost==1.2.10"]
+    min_seconds_between_requests: 2.0
+    workdir: kaggle/dist/orchestrator   # gitignored
+    outputs_dir: results/kaggle_outputs # raw kernel outputs + logs (checked, then copied to output dest)
+policy:
+  poll_initial_s: 30         # local; Kaggle jobs back off x1.5 per poll up to poll_max_s
+  poll_max_s: 600
+  retry_backoff_base_s: 120  # retry k waits base * 2^(k-1); per-job max_retries in the jobset (default 2)
+  quota_cooldown_s: 900      # after a quota / rate-limit refusal: stop dispatching to that executor for 15 min

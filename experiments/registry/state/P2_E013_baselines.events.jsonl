@@ -1,0 +1,3 @@
+{"t": "2026-12-09T10:43:07Z", "job_id": "E013-baselines-all-a12e69b6", "event": "planned", "name": "E013-baselines-all"}
+{"t": "2026-12-09T10:43:21Z", "job_id": "E013-baselines-all-a12e69b6", "event": "state", "frm": "planned", "to": "dispatching", "executor": "local", "attempt": 1}
+{"t": "2026-12-09T10:43:21Z", "job_id": "E013-baselines-all-a12e69b6", "event": "state", "frm": "dispatching", "to": "running", "executor": "local"}
