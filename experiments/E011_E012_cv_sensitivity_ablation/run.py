@@ -32,7 +32,7 @@ if __name__ == "__main__":
     n_jobs = int(sys.argv[2]) if len(sys.argv) > 2 else 4
     shard = tuple(int(v) for v in sys.argv[3].split("/")) if len(sys.argv) > 3 else (0, 1)
     out_dir = Path(os.environ.get("KQML_RUNS_DIR", Path(__file__).parent / "runs"))  # override: E901 checks
-    out_dir.mkdir(exist_ok=True)
+    out_dir.mkdir(parents=True, exist_ok=True)
     for n in (CONFIGS if name == "all" else name.split(",")):
         cfg, branches = CONFIGS[n]
         print("running", n, flush=True)
