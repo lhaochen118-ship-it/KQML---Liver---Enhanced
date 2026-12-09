@@ -387,6 +387,9 @@ def classify(meta: dict, text: str = "") -> str:
         return "dependency"
     if re.search(r"(?i)quota|session count|maximum.*sessions", blob):
         return "quota"
+    # Kaggle SaveKernel 400 on push = account-level refusal (limits/verification), not a code error
+    if re.search(r"push failed: 400 .*SaveKernel", blob):
+        return "quota"
     if re.search(r"ConnectionError|HTTPError|Temporary failure", blob):
         return "infra"
     return "code"
