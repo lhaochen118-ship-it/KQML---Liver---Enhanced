@@ -45,3 +45,7 @@
 {"family": "chain", "n": 1000, "seed": 4, "model": "fourier_additive", "groups": [], "K": 2, "C": 1, "val_auroc": 0.6803105151729005, "test_auroc": 0.6684359036925329, "n_feat": 40}
 {"family": "chain", "n": 1000, "seed": 5, "model": "fourier_matched", "groups": [[1, 4], [1, 8], [2, 5], [2, 6], [3, 4], [3, 9], [6, 8]], "K": 1, "C": 0.1, "val_auroc": 0.7770017208219455, "test_auroc": 0.7970281877205904, "n_feat": 48}
 {"family": "chain", "n": 1000, "seed": 5, "model": "fourier_mismatched", "groups": [[0, 2], [0, 7], [1, 3], [1, 5], [1, 9], [7, 8], [7, 9]], "K": 1, "C": 0.03, "val_auroc": 0.6419678105071364, "test_auroc": 0.6581327877112143, "n_feat": 48}
+{"family": "chain", "n": 1000, "seed": 5, "model": "fourier_additive", "groups": [], "K": 2, "C": 0.3, "val_auroc": 0.660795627087762, "test_auroc": 0.6874637099477423, "n_feat": 40}
+{"family": "chain", "n": 1000, "seed": 6, "model": "fourier_matched", "groups": [[1, 3], [1, 7], [2, 3], [2, 5], [4, 8], [7, 9], [8, 9]], "K": 2, "C": 0.3, "val_auroc": 0.8000800080007999, "test_auroc": 0.8118840333442616, "n_feat": 152}
+{"family": "chain", "n": 1000, "seed": 6, "model": "fourier_mismatched", "groups": [[0, 5], [1, 5], [1, 8], [2, 4], [3, 9], [4, 6], [4, 7]], "K": 2, "C": 0.01, "val_auroc": 0.6984698469846984, "test_auroc": 0.6673514851841593, "n_feat": 152}
+{"family": "chain", "n": 1000, "seed": 6, "model": "fourier_additive", "groups": [], "K": 2, "C": 0.1, "val_auroc": 0.7186718671867187, "test_auroc": 0.688072525481089, "n_feat": 40}
