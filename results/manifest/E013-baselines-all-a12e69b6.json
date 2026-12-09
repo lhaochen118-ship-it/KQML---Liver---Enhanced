@@ -1,0 +1,114 @@
+{
+ "job": {
+  "name": "E013-baselines-all",
+  "experiment": "E013",
+  "hypothesis": "F-003/F-004 (baselines re-estimate)",
+  "method": "majority, logreg, svm_rbf, rf, xgboost, lightgbm, catboost, mlp, ebm (nested CV)",
+  "dataset": "ILPD@sha256:087742ae (drop18 = D-010; keep18 = sensitivity)",
+  "split": "RepeatedStratifiedKFold(5x5, seed=2026), inner 5-fold GridSearchCV",
+  "seed": "1000*rep+fold",
+  "entry": "experiments/E013_strong_baselines/run.py",
+  "args": [
+   "1"
+  ],
+  "run_args": [],
+  "env": {},
+  "outputs": [
+   {
+    "remote": "experiments/E013_strong_baselines/results.jsonl",
+    "dest": null,
+    "type": "jsonl",
+    "required_keys": [
+     "model",
+     "branch",
+     "rep",
+     "fold",
+     "thr0.5",
+     "thr_val_youden"
+    ],
+    "unique_keys": [
+     "model",
+     "branch",
+     "rep",
+     "fold"
+    ],
+    "filter": {
+     "branch": "keep18"
+    },
+    "expected_rows": 225
+   },
+   {
+    "remote": "experiments/E013_strong_baselines/results.jsonl",
+    "dest": null,
+    "type": "jsonl",
+    "required_keys": [],
+    "unique_keys": [
+     "model",
+     "branch",
+     "rep",
+     "fold"
+    ],
+    "filter": {
+     "branch": "drop18"
+    },
+    "expected_rows": 225
+   }
+  ],
+  "depends_on": [],
+  "executor": "local",
+  "priority": 60,
+  "timeout_s": 21600,
+  "max_retries": 2,
+  "resources": {
+   "cpus": 1,
+   "ram_gb": 2,
+   "est_cpu_hours": 1.0
+  },
+  "commit": "a99519d4a52fe40d94774fa681a9d26dd8f9fda1",
+  "notes": "",
+  "job_id": "E013-baselines-all-a12e69b6",
+  "config_hash": "a12e69b6c47beb41053c79e437be9e7c673da3e31eba18f4e625cd13bb6d41a4"
+ },
+ "run": {
+  "boot_id": "8d657ec4-6749-43cf-ba77-bb6003cd79f4",
+  "cmd": [
+   ".venv/bin/python",
+   "experiments/E013_strong_baselines/run.py",
+   "1"
+  ],
+  "executor": "local",
+  "exit_file": "results/raw_logs/E013-baselines-all-a12e69b6/attempt2.exit",
+  "log": "results/raw_logs/E013-baselines-all-a12e69b6/attempt2.log",
+  "next_poll": 1796816461.311138,
+  "pid": 1158,
+  "poll_interval": 341.71875,
+  "started": 1796815399.5631866,
+  "submitted_at": "2026-12-09T11:23:19Z",
+  "finished_at": 1796816463.0476866,
+  "exit_code": 0
+ },
+ "validated": true,
+ "checks": [
+  {
+   "path": "/home/user/KQML---Liver---Enhanced/experiments/E013_strong_baselines/results.jsonl",
+   "ok": true,
+   "errors": [],
+   "sha256": "b9212d3eebb8ff956acc5d83d1af4dafeef2d346bf4d06861a39884d05cf6de9",
+   "bytes": 453828,
+   "rows_total": 450,
+   "rows_selected": 225,
+   "rows_unique": 225
+  },
+  {
+   "path": "/home/user/KQML---Liver---Enhanced/experiments/E013_strong_baselines/results.jsonl",
+   "ok": true,
+   "errors": [],
+   "sha256": "b9212d3eebb8ff956acc5d83d1af4dafeef2d346bf4d06861a39884d05cf6de9",
+   "bytes": 453828,
+   "rows_total": 450,
+   "rows_selected": 225,
+   "rows_unique": 225
+  }
+ ],
+ "at": "2026-12-09T11:41:03Z"
+}

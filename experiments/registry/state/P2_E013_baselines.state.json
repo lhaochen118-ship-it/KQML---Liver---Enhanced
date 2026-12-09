@@ -45,6 +45,16 @@
      "from": "dispatching",
      "t": "2026-12-09T11:23:19Z",
      "to": "running"
+    },
+    {
+     "from": "running",
+     "t": "2026-12-09T11:41:03Z",
+     "to": "finished"
+    },
+    {
+     "from": "finished",
+     "t": "2026-12-09T11:41:03Z",
+     "to": "validated"
     }
    ],
    "last_error": "process vanished without exit code (container restart?)",
@@ -128,17 +138,20 @@
      "1"
     ],
     "executor": "local",
+    "exit_code": 0,
     "exit_file": "results/raw_logs/E013-baselines-all-a12e69b6/attempt2.exit",
+    "finished_at": 1796816463.0476866,
     "log": "results/raw_logs/E013-baselines-all-a12e69b6/attempt2.log",
     "next_poll": 1796816461.311138,
     "pid": 1158,
     "poll_interval": 341.71875,
     "started": 1796815399.5631866,
-    "submitted_at": "2026-12-09T11:23:19Z"
+    "submitted_at": "2026-12-09T11:23:19Z",
+    "validated_at": 1796816463.082776
    },
-   "state": "running"
+   "state": "validated"
   }
  },
  "jobset": "P2_E013_baselines",
- "updated": "2026-12-09T11:37:02Z"
+ "updated": "2026-12-09T11:41:03Z"
 }

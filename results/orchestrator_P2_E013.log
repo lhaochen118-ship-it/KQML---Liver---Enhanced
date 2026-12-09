@@ -189,3 +189,24 @@
  "failures": {}
 }
 {"t": "2026-12-09T11:37:03Z", "planned_total": 1, "submitted_ever": 1, "running": 1}
+{"t": "2026-12-09T11:37:33Z", "planned_total": 1, "submitted_ever": 1, "running": 1}
+{"t": "2026-12-09T11:38:03Z", "planned_total": 1, "submitted_ever": 1, "running": 1}
+{"t": "2026-12-09T11:38:33Z", "planned_total": 1, "submitted_ever": 1, "running": 1}
+{"t": "2026-12-09T11:39:03Z", "planned_total": 1, "submitted_ever": 1, "running": 1}
+{"t": "2026-12-09T11:39:33Z", "planned_total": 1, "submitted_ever": 1, "running": 1}
+{"t": "2026-12-09T11:40:03Z", "planned_total": 1, "submitted_ever": 1, "running": 1}
+{"t": "2026-12-09T11:40:33Z", "planned_total": 1, "submitted_ever": 1, "running": 1}
+{"t": "2026-12-09T11:41:03Z", "planned_total": 1, "submitted_ever": 1, "validated": 1}
+{
+ "jobset": "P2_E013_baselines",
+ "counts": {
+  "planned_total": 1,
+  "submitted_ever": 1,
+  "validated": 1
+ },
+ "cpu_hours_validated": 0.295,
+ "executors": {
+  "local": {}
+ },
+ "failures": {}
+}

@@ -6,3 +6,5 @@
 {"t": "2026-12-09T11:12:19Z", "job_id": "E013-baselines-all-a12e69b6", "event": "state", "frm": "retry_wait", "to": "planned", "reason": "retry backoff elapsed"}
 {"t": "2026-12-09T11:23:19Z", "job_id": "E013-baselines-all-a12e69b6", "event": "state", "frm": "planned", "to": "dispatching", "executor": "local", "attempt": 2}
 {"t": "2026-12-09T11:23:19Z", "job_id": "E013-baselines-all-a12e69b6", "event": "state", "frm": "dispatching", "to": "running", "executor": "local"}
+{"t": "2026-12-09T11:41:03Z", "job_id": "E013-baselines-all-a12e69b6", "event": "state", "frm": "running", "to": "finished", "finished_at": 1796816463.0476866, "exit_code": 0}
+{"t": "2026-12-09T11:41:03Z", "job_id": "E013-baselines-all-a12e69b6", "event": "state", "frm": "finished", "to": "validated", "validated_at": 1796816463.082776}
