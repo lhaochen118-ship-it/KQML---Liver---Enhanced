@@ -1,0 +1,1611 @@
+{
+ "datasets": {
+  "DS-01": {
+   "ds_id": "DS-01",
+   "name": "ILPD (drop18)",
+   "organ": "liver",
+   "n": 554,
+   "d": 10,
+   "n_pos": 403,
+   "prevalence": 0.7274368231046932,
+   "target_definition": "Sickness: 1 = liver patient (UCI 'Selector'=1), 0 = non-patient (Selector=2); nhãn 'labeled by the experts' (UCI), tiêu chí không công bố",
+   "rows_removed": {
+    "manual_18_rows (D-010)": 18,
+    "exact_duplicate": 11
+   },
+   "excluded_columns": {},
+   "missing_cells": 4,
+   "rows_with_missing": 4,
+   "license": "CC BY 4.0 (UCI id 225; xem data/external/DS-01_ILPD_UCI)",
+   "citation": "Ramana, Babu, Venkateswarlu (2012); UCI doi:10.24432/C5D314 [doi theo UCI API]",
+   "sha256": "087742ae192b7391e194eba5b332cadbc230a7f847289a6a1684539a7905bac3",
+   "feature_types": {
+    "continuous": 9,
+    "binary": 1,
+    "ordinal": 0,
+    "nominal": 0
+   },
+   "features": {
+    "continuous": [
+     "Age",
+     "TB",
+     "DB",
+     "Alkphos",
+     "Sgpt",
+     "Sgot",
+     "TP",
+     "ALB",
+     "A/G"
+    ],
+    "binary": [
+     "Gender"
+    ],
+    "ordinal": [],
+    "nominal": []
+   },
+   "notes": [
+    "Age > 89 bị mã hoá 90 (UCI)",
+    "không có patient ID → không kiểm tra được nhiều bản ghi / bệnh nhân"
+   ],
+   "cleaning": [
+    "src.kqml.data.load_ilpd: Gender Male→0 Female→1; nhãn 2→0; drop_duplicates"
+   ],
+   "missing_by_column": {
+    "A/G": {
+     "n_missing": 4,
+     "frac": 0.0072,
+     "rate_y1": 0.005,
+     "rate_y0": 0.0132,
+     "fisher_p": 0.3000232547595811
+    }
+   },
+   "auroc_n_missing_vs_label": 0.4958588730218724,
+   "feature_duplicates_after_cleaning": 0,
+   "feature_duplicate_groups_with_conflicting_labels": 0,
+   "univariate_auroc_top5": {
+    "TB": 0.7097,
+    "Sgot": 0.7046,
+    "DB": 0.7043,
+    "Alkphos": 0.688,
+    "Sgpt": 0.6834
+   },
+   "univariate_auroc_gt_0.95": [],
+   "near_constant_features(top_value_share>0.97)": {},
+   "spearman_gt_0.95_pairs": [
+    [
+     "TB",
+     "DB",
+     0.9591
+    ]
+   ]
+  },
+  "DS-01-keep18": {
+   "ds_id": "DS-01-keep18",
+   "name": "ILPD (keep18)",
+   "organ": "liver",
+   "n": 570,
+   "d": 10,
+   "n_pos": 406,
+   "prevalence": 0.712280701754386,
+   "target_definition": "Sickness: 1 = liver patient (UCI 'Selector'=1), 0 = non-patient (Selector=2); nhãn 'labeled by the experts' (UCI), tiêu chí không công bố",
+   "rows_removed": {
+    "manual_18_rows (D-010)": 0,
+    "exact_duplicate": 13
+   },
+   "excluded_columns": {},
+   "missing_cells": 4,
+   "rows_with_missing": 4,
+   "license": "CC BY 4.0 (UCI id 225; xem data/external/DS-01_ILPD_UCI)",
+   "citation": "Ramana, Babu, Venkateswarlu (2012); UCI doi:10.24432/C5D314 [doi theo UCI API]",
+   "sha256": "087742ae192b7391e194eba5b332cadbc230a7f847289a6a1684539a7905bac3",
+   "feature_types": {
+    "continuous": 9,
+    "binary": 1,
+    "ordinal": 0,
+    "nominal": 0
+   },
+   "features": {
+    "continuous": [
+     "Age",
+     "TB",
+     "DB",
+     "Alkphos",
+     "Sgpt",
+     "Sgot",
+     "TP",
+     "ALB",
+     "A/G"
+    ],
+    "binary": [
+     "Gender"
+    ],
+    "ordinal": [],
+    "nominal": []
+   },
+   "notes": [
+    "Age > 89 bị mã hoá 90 (UCI)",
+    "không có patient ID → không kiểm tra được nhiều bản ghi / bệnh nhân"
+   ],
+   "cleaning": [
+    "src.kqml.data.load_ilpd: Gender Male→0 Female→1; nhãn 2→0; drop_duplicates"
+   ],
+   "missing_by_column": {
+    "A/G": {
+     "n_missing": 4,
+     "frac": 0.007,
+     "rate_y1": 0.0049,
+     "rate_y0": 0.0122,
+     "fisher_p": 0.3264964870157026
+    }
+   },
+   "auroc_n_missing_vs_label": 0.4963654932115824,
+   "feature_duplicates_after_cleaning": 0,
+   "feature_duplicate_groups_with_conflicting_labels": 0,
+   "univariate_auroc_top5": {
+    "TB": 0.7008,
+    "Sgot": 0.698,
+    "DB": 0.6933,
+    "Sgpt": 0.6853,
+    "Alkphos": 0.6748
+   },
+   "univariate_auroc_gt_0.95": [],
+   "near_constant_features(top_value_share>0.97)": {},
+   "spearman_gt_0.95_pairs": [
+    [
+     "TB",
+     "DB",
+     0.9584
+    ]
+   ]
+  },
+  "DS-02": {
+   "ds_id": "DS-02",
+   "name": "HCV data",
+   "organ": "liver",
+   "n": 608,
+   "d": 12,
+   "n_pos": 75,
+   "prevalence": 0.12335526315789473,
+   "target_definition": "y=1: Category ∈ {1=Hepatitis, 2=Fibrosis, 3=Cirrhosis} (bệnh nhân HCV); y=0: '0=Blood Donor'; loại '0s=suspect Blood Donor' (nhãn mơ hồ)",
+   "rows_removed": {
+    "suspect_blood_donor (label ambiguous)": 7
+   },
+   "excluded_columns": {
+    "Unnamed: 0": "row id",
+    "Category": "nguồn nhãn"
+   },
+   "missing_cells": 31,
+   "rows_with_missing": 26,
+   "exact_duplicates_found": 0,
+   "license": "CC BY 4.0 (theo trang UCI, xem SOURCE.md)",
+   "citation": "Lichtinghagen, Klawonn, Hoffmann. HCV data. UCI doi:10.24432/C5D612; Hoffmann et al. 2018 JLPM doi:10.21037/jlpm.2018.06.01",
+   "sha256": "0fafa2c4ae94db98b95f35cd41e9f4cedbd1e105282ab0cd7b5ed3effe5a05d8",
+   "feature_types": {
+    "continuous": 11,
+    "binary": 1,
+    "ordinal": 0,
+    "nominal": 0
+   },
+   "features": {
+    "continuous": [
+     "Age",
+     "ALB",
+     "ALP",
+     "ALT",
+     "AST",
+     "BIL",
+     "CHE",
+     "CHOL",
+     "CREA",
+     "GGT",
+     "PROT"
+    ],
+    "binary": [
+     "Sex"
+    ],
+    "ordinal": [],
+    "nominal": []
+   },
+   "notes": [],
+   "cleaning": [
+    "Sex f→1 m→0"
+   ],
+   "missing_by_column": {
+    "ALB": {
+     "n_missing": 1,
+     "frac": 0.0016,
+     "rate_y1": 0.0133,
+     "rate_y0": 0.0,
+     "fisher_p": 0.12335526315789473
+    },
+    "ALP": {
+     "n_missing": 18,
+     "frac": 0.0296,
+     "rate_y1": 0.24,
+     "rate_y0": 0.0,
+     "fisher_p": 6.122876613943721e-18
+    },
+    "ALT": {
+     "n_missing": 1,
+     "frac": 0.0016,
+     "rate_y1": 0.0133,
+     "rate_y0": 0.0,
+     "fisher_p": 0.12335526315789473
+    },
+    "CHOL": {
+     "n_missing": 10,
+     "frac": 0.0164,
+     "rate_y1": 0.04,
+     "rate_y0": 0.0131,
+     "fisher_p": 0.1142766967349452
+    },
+    "PROT": {
+     "n_missing": 1,
+     "frac": 0.0016,
+     "rate_y1": 0.0133,
+     "rate_y0": 0.0,
+     "fisher_p": 0.12335526315789473
+    }
+   },
+   "auroc_n_missing_vs_label": 0.6203627267041901,
+   "feature_duplicates_after_cleaning": 0,
+   "feature_duplicate_groups_with_conflicting_labels": 0,
+   "univariate_auroc_top5": {
+    "AST": 0.9469,
+    "GGT": 0.8645,
+    "BIL": 0.8341,
+    "CHOL": 0.7392,
+    "ALP": 0.653
+   },
+   "univariate_auroc_gt_0.95": [],
+   "near_constant_features(top_value_share>0.97)": {},
+   "spearman_gt_0.95_pairs": []
+  },
+  "DS-03": {
+   "ds_id": "DS-03",
+   "name": "Hepatitis (UCI)",
+   "organ": "liver",
+   "n": 155,
+   "d": 19,
+   "n_pos": 32,
+   "prevalence": 0.2064516129032258,
+   "target_definition": "y=1: Class=1 (DIE), y=0: Class=2 (LIVE); thời điểm/khung theo dõi tử vong không được mô tả",
+   "rows_removed": {},
+   "excluded_columns": {},
+   "missing_cells": 167,
+   "rows_with_missing": 75,
+   "exact_duplicates_found": 0,
+   "license": "CC BY 4.0 (theo trang UCI, xem SOURCE.md)",
+   "citation": "Hepatitis. UCI doi:10.24432/C5Q59J (donor G. Gong, CMU, 1988; nguồn gốc ghi 'unknown')",
+   "sha256": "8573c2898714fb32ef8162291dcabd483a1ba9701123cab262f5acace3112d87",
+   "feature_types": {
+    "continuous": 6,
+    "binary": 13,
+    "ordinal": 0,
+    "nominal": 0
+   },
+   "features": {
+    "continuous": [
+     "AGE",
+     "BILIRUBIN",
+     "ALK_PHOSPHATE",
+     "SGOT",
+     "ALBUMIN",
+     "PROTIME"
+    ],
+    "binary": [
+     "SEX",
+     "STEROID",
+     "ANTIVIRALS",
+     "FATIGUE",
+     "MALAISE",
+     "ANOREXIA",
+     "LIVER_BIG",
+     "LIVER_FIRM",
+     "SPLEEN_PALPABLE",
+     "SPIDERS",
+     "ASCITES",
+     "VARICES",
+     "HISTOLOGY"
+    ],
+    "ordinal": [],
+    "nominal": []
+   },
+   "notes": [
+    "HISTOLOGY = có làm sinh thiết hay không (biến quy trình, không phải kết quả mô học)"
+   ],
+   "cleaning": [
+    "mã 1/2 → 0/1 (SEX: male→0, female→1; các biến no/yes: no→0, yes→1)",
+    "'?' → NaN"
+   ],
+   "missing_by_column": {
+    "STEROID": {
+     "n_missing": 1,
+     "frac": 0.0065,
+     "rate_y1": 0.0,
+     "rate_y0": 0.0081,
+     "fisher_p": 1.0
+    },
+    "FATIGUE": {
+     "n_missing": 1,
+     "frac": 0.0065,
+     "rate_y1": 0.0,
+     "rate_y0": 0.0081,
+     "fisher_p": 1.0
+    },
+    "MALAISE": {
+     "n_missing": 1,
+     "frac": 0.0065,
+     "rate_y1": 0.0,
+     "rate_y0": 0.0081,
+     "fisher_p": 1.0
+    },
+    "ANOREXIA": {
+     "n_missing": 1,
+     "frac": 0.0065,
+     "rate_y1": 0.0,
+     "rate_y0": 0.0081,
+     "fisher_p": 1.0
+    },
+    "LIVER_BIG": {
+     "n_missing": 10,
+     "frac": 0.0645,
+     "rate_y1": 0.1562,
+     "rate_y0": 0.0407,
+     "fisher_p": 0.032221713249273455
+    },
+    "LIVER_FIRM": {
+     "n_missing": 11,
+     "frac": 0.071,
+     "rate_y1": 0.1562,
+     "rate_y0": 0.0488,
+     "fisher_p": 0.05021568180973519
+    },
+    "SPLEEN_PALPABLE": {
+     "n_missing": 5,
+     "frac": 0.0323,
+     "rate_y1": 0.0312,
+     "rate_y0": 0.0325,
+     "fisher_p": 1.0
+    },
+    "SPIDERS": {
+     "n_missing": 5,
+     "frac": 0.0323,
+     "rate_y1": 0.0312,
+     "rate_y0": 0.0325,
+     "fisher_p": 1.0
+    },
+    "ASCITES": {
+     "n_missing": 5,
+     "frac": 0.0323,
+     "rate_y1": 0.0312,
+     "rate_y0": 0.0325,
+     "fisher_p": 1.0
+    },
+    "VARICES": {
+     "n_missing": 5,
+     "frac": 0.0323,
+     "rate_y1": 0.0312,
+     "rate_y0": 0.0325,
+     "fisher_p": 1.0
+    },
+    "BILIRUBIN": {
+     "n_missing": 6,
+     "frac": 0.0387,
+     "rate_y1": 0.0625,
+     "rate_y0": 0.0325,
+     "fisher_p": 0.6040648084642283
+    },
+    "ALK_PHOSPHATE": {
+     "n_missing": 29,
+     "frac": 0.1871,
+     "rate_y1": 0.25,
+     "rate_y0": 0.1707,
+     "fisher_p": 0.3153850177190646
+    },
+    "SGOT": {
+     "n_missing": 4,
+     "frac": 0.0258,
+     "rate_y1": 0.0625,
+     "rate_y0": 0.0163,
+     "fisher_p": 0.18882500368568472
+    },
+    "ALBUMIN": {
+     "n_missing": 16,
+     "frac": 0.1032,
+     "rate_y1": 0.1562,
+     "rate_y0": 0.0894,
+     "fisher_p": 0.3257491747580635
+    },
+    "PROTIME": {
+     "n_missing": 67,
+     "frac": 0.4323,
+     "rate_y1": 0.4375,
+     "rate_y0": 0.4309,
+     "fisher_p": 1.0
+    }
+   },
+   "auroc_n_missing_vs_label": 0.5788871951219512,
+   "feature_duplicates_after_cleaning": 0,
+   "feature_duplicate_groups_with_conflicting_labels": 0,
+   "univariate_auroc_top5": {
+    "ALBUMIN": 0.8039,
+    "BILIRUBIN": 0.7553,
+    "SPIDERS": 0.7259,
+    "HISTOLOGY": 0.7077,
+    "PROTIME": 0.7052
+   },
+   "univariate_auroc_gt_0.95": [],
+   "near_constant_features(top_value_share>0.97)": {},
+   "spearman_gt_0.95_pairs": []
+  },
+  "DS-04": {
+   "ds_id": "DS-04",
+   "name": "Cirrhosis patient survival (Mayo PBC, trial subset)",
+   "organ": "liver",
+   "n": 269,
+   "d": 17,
+   "n_pos": 75,
+   "prevalence": 0.2788104089219331,
+   "target_definition": "y=1: tử vong (Status=D) với N_Days ≤ 4 năm (1461 ngày); y=0: theo dõi > 4 năm (bất kể Status); loại: kiểm duyệt (C) hoặc ghép gan (CL) trước 4 năm (không biết outcome tại mốc). Chỉ 312 bệnh nhân trong RCT",
+   "rows_removed": {
+    "non_trial_patients (106; thiếu cấu trúc 9 biến)": 106,
+    "censored_or_transplant_before_horizon": 43
+   },
+   "excluded_columns": {
+    "ID": "id",
+    "N_Days": "thời gian theo dõi (leakage)",
+    "Status": "nguồn nhãn"
+   },
+   "missing_cells": 62,
+   "rows_with_missing": 35,
+   "exact_duplicates_found": 0,
+   "license": "CC BY 4.0 (theo trang UCI, xem SOURCE.md)",
+   "citation": "Cirrhosis Patient Survival Prediction. UCI doi:10.24432/C5R02G; dữ liệu Mayo Clinic PBC trial 1974–1984 (Fleming & Harrington 1991, Counting Processes and Survival Analysis [UNVERIFIED trang/edition])",
+   "sha256": "f60d6eb4591cd5aa4a65ca6d3f1b054a9b09203ab219730288743cc2103655b8",
+   "feature_types": {
+    "continuous": 10,
+    "binary": 5,
+    "ordinal": 2,
+    "nominal": 0
+   },
+   "features": {
+    "continuous": [
+     "Age",
+     "Bilirubin",
+     "Cholesterol",
+     "Albumin",
+     "Copper",
+     "Alk_Phos",
+     "SGOT",
+     "Tryglicerides",
+     "Platelets",
+     "Prothrombin"
+    ],
+    "binary": [
+     "Drug",
+     "Sex",
+     "Ascites",
+     "Hepatomegaly",
+     "Spiders"
+    ],
+    "ordinal": [
+     "Edema",
+     "Stage"
+    ],
+    "nominal": []
+   },
+   "notes": [],
+   "cleaning": [
+    "Age ngày→năm",
+    "Drug D-penicillamine→1 Placebo→0",
+    "Sex F→1",
+    "Y/N→1/0",
+    "Edema N→0, S→0.5 (phù không điều trị lợi tiểu / đã khỏi), Y→1 (như bộ pbc của R survival)"
+   ],
+   "missing_by_column": {
+    "Cholesterol": {
+     "n_missing": 27,
+     "frac": 0.1004,
+     "rate_y1": 0.12,
+     "rate_y0": 0.0928,
+     "fisher_p": 0.5031418373214703
+    },
+    "Copper": {
+     "n_missing": 2,
+     "frac": 0.0074,
+     "rate_y1": 0.0133,
+     "rate_y0": 0.0052,
+     "fisher_p": 0.4806358541863174
+    },
+    "Tryglicerides": {
+     "n_missing": 29,
+     "frac": 0.1078,
+     "rate_y1": 0.12,
+     "rate_y0": 0.1031,
+     "fisher_p": 0.6664589989522265
+    },
+    "Platelets": {
+     "n_missing": 4,
+     "frac": 0.0149,
+     "rate_y1": 0.0,
+     "rate_y0": 0.0206,
+     "fisher_p": 0.5787872096129634
+    }
+   },
+   "auroc_n_missing_vs_label": 0.5037800687285223,
+   "feature_duplicates_after_cleaning": 0,
+   "feature_duplicate_groups_with_conflicting_labels": 0,
+   "univariate_auroc_top5": {
+    "Bilirubin": 0.8758,
+    "Copper": 0.8144,
+    "Prothrombin": 0.7694,
+    "Stage": 0.7642,
+    "Albumin": 0.7584
+   },
+   "univariate_auroc_gt_0.95": [],
+   "near_constant_features(top_value_share>0.97)": {},
+   "spearman_gt_0.95_pairs": []
+  },
+  "DS-05": {
+   "ds_id": "DS-05",
+   "name": "BUPA Liver Disorders (target = drinks dichotomised)",
+   "organ": "liver-related (alcohol)",
+   "n": 341,
+   "d": 5,
+   "n_pos": 173,
+   "prevalence": 0.5073313782991202,
+   "target_definition": "y = 1{drinks ≥ 3 half-pint/ngày} (median split). KHÔNG dùng 'selector' (là biến chia train/test, không phải nhãn bệnh — ghi chú UCI). Đây là bài toán dự đoán mức uống rượu từ xét nghiệm, KHÔNG phải chẩn đoán bệnh gan",
+   "rows_removed": {
+    "exact_duplicate": 4
+   },
+   "excluded_columns": {
+    "selector": "biến chia train/test của BUPA — không phải nhãn (UCI note; L-024)",
+    "drinks": "nguồn nhãn"
+   },
+   "missing_cells": 0,
+   "rows_with_missing": 0,
+   "exact_duplicates_found": 4,
+   "license": "CC BY 4.0 (theo trang UCI, xem SOURCE.md)",
+   "citation": "Liver Disorders. UCI doi:10.24432/C54G67; McDermott & Forsyth 2016 PRL 73:41–43 (L-024)",
+   "sha256": "839c8b8c3cd0383e2106afa9b97be01305a905c854813de054e87e9efaa52a1c",
+   "feature_types": {
+    "continuous": 5,
+    "binary": 0,
+    "ordinal": 0,
+    "nominal": 0
+   },
+   "features": {
+    "continuous": [
+     "mcv",
+     "alkphos",
+     "sgpt",
+     "sgot",
+     "gammagt"
+    ],
+    "binary": [],
+    "ordinal": [],
+    "nominal": []
+   },
+   "exact_duplicates_after_label": 0,
+   "notes": [
+    "bupa.names: 'It appears that drinks>5 is some sort of a selector on this database'",
+    "ngưỡng dichotomise của Turney 1995 / Forsyth & Rada 1986 chưa xác minh [UNVERIFIED]"
+   ],
+   "cleaning": [],
+   "missing_by_column": {},
+   "auroc_n_missing_vs_label": null,
+   "feature_duplicates_after_cleaning": 0,
+   "feature_duplicate_groups_with_conflicting_labels": 0,
+   "univariate_auroc_top5": {
+    "gammagt": 0.6529,
+    "mcv": 0.6307,
+    "sgot": 0.6093,
+    "sgpt": 0.5435,
+    "alkphos": 0.5137
+   },
+   "univariate_auroc_gt_0.95": [],
+   "near_constant_features(top_value_share>0.97)": {},
+   "spearman_gt_0.95_pairs": []
+  },
+  "DS-07": {
+   "ds_id": "DS-07",
+   "name": "Chronic Kidney Disease",
+   "organ": "kidney",
+   "n": 400,
+   "d": 24,
+   "n_pos": 250,
+   "prevalence": 0.625,
+   "target_definition": "y=1: class='ckd', y=0: 'notckd'",
+   "rows_removed": {},
+   "excluded_columns": {},
+   "missing_cells": 1012,
+   "rows_with_missing": 242,
+   "exact_duplicates_found": 0,
+   "license": "CC BY 4.0 (theo trang UCI, xem SOURCE.md)",
+   "citation": "Chronic Kidney Disease. UCI doi:10.24432/C5G020 (Rubini, Soundarapandian, Eswaran 2015)",
+   "sha256": "0eeea8d17f5ad8792d854999d6ddf1602ec4e116616f6ccdfdaef0ba8109e694",
+   "feature_types": {
+    "continuous": 11,
+    "binary": 10,
+    "ordinal": 3,
+    "nominal": 0
+   },
+   "features": {
+    "continuous": [
+     "age",
+     "bp",
+     "bgr",
+     "bu",
+     "sc",
+     "sod",
+     "pot",
+     "hemo",
+     "pcv",
+     "wbcc",
+     "rbcc"
+    ],
+    "binary": [
+     "rbc",
+     "pc",
+     "pcc",
+     "ba",
+     "htn",
+     "dm",
+     "cad",
+     "appet",
+     "pe",
+     "ane"
+    ],
+    "ordinal": [
+     "sg",
+     "al",
+     "su"
+    ],
+    "nominal": []
+   },
+   "notes": [],
+   "cleaning": [
+    "strip khoảng trắng/tab trong giá trị chuỗi ('\\tno'→'no', 'ckd\\t'→'ckd')",
+    "rbc/pc: abnormal→1; pcc/ba: present→1; htn/dm/cad/pe/ane: yes→1; appet: poor→1"
+   ],
+   "missing_by_column": {
+    "age": {
+     "n_missing": 9,
+     "frac": 0.0225,
+     "rate_y1": 0.032,
+     "rate_y0": 0.0067,
+     "fisher_p": 0.1623512059574777
+    },
+    "bp": {
+     "n_missing": 12,
+     "frac": 0.03,
+     "rate_y1": 0.04,
+     "rate_y0": 0.0133,
+     "fisher_p": 0.2241928092410287
+    },
+    "sg": {
+     "n_missing": 47,
+     "frac": 0.1175,
+     "rate_y1": 0.168,
+     "rate_y0": 0.0333,
+     "fisher_p": 2.062230851420273e-05
+    },
+    "al": {
+     "n_missing": 46,
+     "frac": 0.115,
+     "rate_y1": 0.164,
+     "rate_y0": 0.0333,
+     "fisher_p": 3.453784929946749e-05
+    },
+    "su": {
+     "n_missing": 49,
+     "frac": 0.1225,
+     "rate_y1": 0.176,
+     "rate_y0": 0.0333,
+     "fisher_p": 1.226138590170728e-05
+    },
+    "rbc": {
+     "n_missing": 152,
+     "frac": 0.38,
+     "rate_y1": 0.572,
+     "rate_y0": 0.06,
+     "fisher_p": 6.957719503934575e-28
+    },
+    "pc": {
+     "n_missing": 65,
+     "frac": 0.1625,
+     "rate_y1": 0.224,
+     "rate_y0": 0.06,
+     "fisher_p": 9.738854828674577e-06
+    },
+    "pcc": {
+     "n_missing": 4,
+     "frac": 0.01,
+     "rate_y1": 0.0,
+     "rate_y0": 0.0267,
+     "fisher_p": 0.019281912678865625
+    },
+    "ba": {
+     "n_missing": 4,
+     "frac": 0.01,
+     "rate_y1": 0.0,
+     "rate_y0": 0.0267,
+     "fisher_p": 0.019281912678865625
+    },
+    "bgr": {
+     "n_missing": 44,
+     "frac": 0.11,
+     "rate_y1": 0.152,
+     "rate_y0": 0.04,
+     "fisher_p": 0.0004164671486885557
+    },
+    "bu": {
+     "n_missing": 19,
+     "frac": 0.0475,
+     "rate_y1": 0.052,
+     "rate_y0": 0.04,
+     "fisher_p": 0.6371520841303628
+    },
+    "sc": {
+     "n_missing": 17,
+     "frac": 0.0425,
+     "rate_y1": 0.048,
+     "rate_y0": 0.0333,
+     "fisher_p": 0.6120810150865614
+    },
+    "sod": {
+     "n_missing": 87,
+     "frac": 0.2175,
+     "rate_y1": 0.328,
+     "rate_y0": 0.0333,
+     "fisher_p": 4.5994080451012396e-14
+    },
+    "pot": {
+     "n_missing": 88,
+     "frac": 0.22,
+     "rate_y1": 0.332,
+     "rate_y0": 0.0333,
+     "fisher_p": 2.4364848077129772e-14
+    },
+    "hemo": {
+     "n_missing": 52,
+     "frac": 0.13,
+     "rate_y1": 0.184,
+     "rate_y0": 0.04,
+     "fisher_p": 1.267756011564169e-05
+    },
+    "pcv": {
+     "n_missing": 71,
+     "frac": 0.1775,
+     "rate_y1": 0.268,
+     "rate_y0": 0.0267,
+     "fisher_p": 3.304385486887346e-11
+    },
+    "wbcc": {
+     "n_missing": 106,
+     "frac": 0.265,
+     "rate_y1": 0.396,
+     "rate_y0": 0.0467,
+     "fisher_p": 1.449936807268453e-16
+    },
+    "rbcc": {
+     "n_missing": 131,
+     "frac": 0.3275,
+     "rate_y1": 0.496,
+     "rate_y0": 0.0467,
+     "fisher_p": 1.546211289638948e-23
+    },
+    "htn": {
+     "n_missing": 2,
+     "frac": 0.005,
+     "rate_y1": 0.0,
+     "rate_y0": 0.0133,
+     "fisher_p": 0.1400375939849624
+    },
+    "dm": {
+     "n_missing": 2,
+     "frac": 0.005,
+     "rate_y1": 0.0,
+     "rate_y0": 0.0133,
+     "fisher_p": 0.1400375939849624
+    },
+    "cad": {
+     "n_missing": 2,
+     "frac": 0.005,
+     "rate_y1": 0.0,
+     "rate_y0": 0.0133,
+     "fisher_p": 0.1400375939849624
+    },
+    "appet": {
+     "n_missing": 1,
+     "frac": 0.0025,
+     "rate_y1": 0.0,
+     "rate_y0": 0.0067,
+     "fisher_p": 0.375
+    },
+    "pe": {
+     "n_missing": 1,
+     "frac": 0.0025,
+     "rate_y1": 0.0,
+     "rate_y0": 0.0067,
+     "fisher_p": 0.375
+    },
+    "ane": {
+     "n_missing": 1,
+     "frac": 0.0025,
+     "rate_y1": 0.0,
+     "rate_y0": 0.0067,
+     "fisher_p": 0.375
+    }
+   },
+   "auroc_n_missing_vs_label": 0.8224266666666665,
+   "feature_duplicates_after_cleaning": 0,
+   "feature_duplicate_groups_with_conflicting_labels": 0,
+   "univariate_auroc_top5": {
+    "hemo": 0.9671,
+    "pcv": 0.9524,
+    "sc": 0.9215,
+    "sg": 0.8884,
+    "rbcc": 0.8563
+   },
+   "univariate_auroc_gt_0.95": [
+    "hemo",
+    "pcv"
+   ],
+   "near_constant_features(top_value_share>0.97)": {},
+   "spearman_gt_0.95_pairs": []
+  },
+  "DS-08": {
+   "ds_id": "DS-08",
+   "name": "Heart Disease (Cleveland, processed 14 attr.)",
+   "organ": "heart",
+   "n": 303,
+   "d": 13,
+   "n_pos": 139,
+   "prevalence": 0.45874587458745875,
+   "target_definition": "y = 1{num > 0} (hẹp > 50% ít nhất một mạch vành trên angiography); 0 = num 0",
+   "rows_removed": {},
+   "excluded_columns": {},
+   "missing_cells": 6,
+   "rows_with_missing": 6,
+   "exact_duplicates_found": 0,
+   "license": "CC BY 4.0 (theo trang UCI, xem SOURCE.md)",
+   "citation": "Heart Disease. UCI doi:10.24432/C52P4X (Janosi, Steinbrunn, Pfisterer, Detrano 1988)",
+   "sha256": "b17cd273da9ce1caa4710fce80227ea454d4dbf9fcbc8e6a9121672751563adc",
+   "feature_types": {
+    "continuous": 5,
+    "binary": 3,
+    "ordinal": 2,
+    "nominal": 3
+   },
+   "features": {
+    "continuous": [
+     "age",
+     "trestbps",
+     "chol",
+     "thalach",
+     "oldpeak"
+    ],
+    "binary": [
+     "sex",
+     "fbs",
+     "exang"
+    ],
+    "ordinal": [
+     "slope",
+     "ca"
+    ],
+    "nominal": [
+     "cp",
+     "restecg",
+     "thal"
+    ]
+   },
+   "notes": [],
+   "cleaning": [
+    "'?' → NaN (ca: 4, thal: 2)",
+    "cp/restecg/thal → mã 0..k-1 (nominal)"
+   ],
+   "missing_by_column": {
+    "ca": {
+     "n_missing": 4,
+     "frac": 0.0132,
+     "rate_y1": 0.0072,
+     "rate_y0": 0.0183,
+     "fisher_p": 0.6276603658253659
+    },
+    "thal": {
+     "n_missing": 2,
+     "frac": 0.0066,
+     "rate_y1": 0.0072,
+     "rate_y0": 0.0061,
+     "fisher_p": 1.0
+    }
+   },
+   "auroc_n_missing_vs_label": 0.494999122653097,
+   "feature_duplicates_after_cleaning": 0,
+   "feature_duplicate_groups_with_conflicting_labels": 0,
+   "univariate_auroc_top5": {
+    "thal": 0.764,
+    "cp": 0.7543,
+    "ca": 0.7495,
+    "thalach": 0.7453,
+    "oldpeak": 0.7352
+   },
+   "univariate_auroc_gt_0.95": [],
+   "near_constant_features(top_value_share>0.97)": {},
+   "spearman_gt_0.95_pairs": []
+  },
+  "DS-09": {
+   "ds_id": "DS-09",
+   "name": "Pima Indians Diabetes (OpenML 37)",
+   "organ": "endocrine",
+   "n": 768,
+   "d": 8,
+   "n_pos": 268,
+   "prevalence": 0.3489583333333333,
+   "target_definition": "y=1: class='tested_positive' (tiêu chí WHO, xem mô tả OpenML), 0: 'tested_negative'",
+   "rows_removed": {},
+   "excluded_columns": {},
+   "missing_cells": 652,
+   "rows_with_missing": 376,
+   "exact_duplicates_found": 0,
+   "license": "OpenML licence = 'Public' (xem SOURCE.md); nguồn gốc UCI",
+   "citation": "Smith et al. 1988 (Proc. SCAMC, 261–265); OpenML d/37",
+   "sha256": "4eddd5b2b64679e8888348e306520a393d6a28e1ddc9643cfb76fc5d912d6d40",
+   "feature_types": {
+    "continuous": 8,
+    "binary": 0,
+    "ordinal": 0,
+    "nominal": 0
+   },
+   "features": {
+    "continuous": [
+     "preg",
+     "plas",
+     "pres",
+     "skin",
+     "insu",
+     "mass",
+     "pedi",
+     "age"
+    ],
+    "binary": [],
+    "ordinal": [],
+    "nominal": []
+   },
+   "zeros_recoded_missing": {
+    "plas": 5,
+    "pres": 35,
+    "skin": 227,
+    "insu": 374,
+    "mass": 11
+   },
+   "notes": [],
+   "cleaning": [
+    "0 không hợp lý sinh lý ở plas/pres/skin/insu/mass → NaN"
+   ],
+   "missing_by_column": {
+    "plas": {
+     "n_missing": 5,
+     "frac": 0.0065,
+     "rate_y1": 0.0075,
+     "rate_y0": 0.006,
+     "fisher_p": 1.0
+    },
+    "pres": {
+     "n_missing": 35,
+     "frac": 0.0456,
+     "rate_y1": 0.0597,
+     "rate_y0": 0.038,
+     "fisher_p": 0.20349217683059723
+    },
+    "skin": {
+     "n_missing": 227,
+     "frac": 0.2956,
+     "rate_y1": 0.3284,
+     "rate_y0": 0.278,
+     "fisher_p": 0.15856060285627174
+    },
+    "insu": {
+     "n_missing": 374,
+     "frac": 0.487,
+     "rate_y1": 0.5149,
+     "rate_y0": 0.472,
+     "fisher_p": 0.28902799109765326
+    },
+    "mass": {
+     "n_missing": 11,
+     "frac": 0.0143,
+     "rate_y1": 0.0075,
+     "rate_y0": 0.018,
+     "fisher_p": 0.3455163824316555
+    }
+   },
+   "auroc_n_missing_vs_label": 0.5284402985074628,
+   "feature_duplicates_after_cleaning": 0,
+   "feature_duplicate_groups_with_conflicting_labels": 0,
+   "univariate_auroc_top5": {
+    "plas": 0.7915,
+    "age": 0.6869,
+    "mass": 0.686,
+    "insu": 0.656,
+    "skin": 0.6285
+   },
+   "univariate_auroc_gt_0.95": [],
+   "near_constant_features(top_value_share>0.97)": {},
+   "spearman_gt_0.95_pairs": []
+  },
+  "DS-10": {
+   "ds_id": "DS-10",
+   "name": "Breast Cancer Wisconsin (Diagnostic)",
+   "organ": "breast",
+   "n": 569,
+   "d": 30,
+   "n_pos": 212,
+   "prevalence": 0.37258347978910367,
+   "target_definition": "y=1: Diagnosis=M (malignant), 0: B",
+   "rows_removed": {},
+   "excluded_columns": {
+    "ID": "id",
+    "Diagnosis": "nguồn nhãn"
+   },
+   "missing_cells": 0,
+   "rows_with_missing": 0,
+   "exact_duplicates_found": 0,
+   "license": "CC BY 4.0 (theo trang UCI, xem SOURCE.md)",
+   "citation": "Wolberg, Mangasarian, Street, Street. UCI doi:10.24432/C5DW2B; Street et al. 1993 SPIE 1905",
+   "sha256": "bc154869ef13f753f9e2b5a17e248cfe1ba4b6721db7c4da9f4880e40b05d3af",
+   "feature_types": {
+    "continuous": 30,
+    "binary": 0,
+    "ordinal": 0,
+    "nominal": 0
+   },
+   "features": {
+    "continuous": [
+     "radius_mean",
+     "texture_mean",
+     "perimeter_mean",
+     "area_mean",
+     "smoothness_mean",
+     "compactness_mean",
+     "concavity_mean",
+     "concave_points_mean",
+     "symmetry_mean",
+     "fractal_dimension_mean",
+     "radius_se",
+     "texture_se",
+     "perimeter_se",
+     "area_se",
+     "smoothness_se",
+     "compactness_se",
+     "concavity_se",
+     "concave_points_se",
+     "symmetry_se",
+     "fractal_dimension_se",
+     "radius_worst",
+     "texture_worst",
+     "perimeter_worst",
+     "area_worst",
+     "smoothness_worst",
+     "compactness_worst",
+     "concavity_worst",
+     "concave_points_worst",
+     "symmetry_worst",
+     "fractal_dimension_worst"
+    ],
+    "binary": [],
+    "ordinal": [],
+    "nominal": []
+   },
+   "id_duplicates": 0,
+   "notes": [],
+   "cleaning": [],
+   "missing_by_column": {},
+   "auroc_n_missing_vs_label": null,
+   "feature_duplicates_after_cleaning": 0,
+   "feature_duplicate_groups_with_conflicting_labels": 0,
+   "univariate_auroc_top5": {
+    "perimeter_worst": 0.9755,
+    "radius_worst": 0.9704,
+    "area_worst": 0.9698,
+    "concave_points_worst": 0.9667,
+    "concave_points_mean": 0.9644
+   },
+   "univariate_auroc_gt_0.95": [
+    "concave_points_mean",
+    "radius_worst",
+    "perimeter_worst",
+    "area_worst",
+    "concave_points_worst"
+   ],
+   "near_constant_features(top_value_share>0.97)": {},
+   "spearman_gt_0.95_pairs": [
+    [
+     "radius_mean",
+     "perimeter_mean",
+     0.9978
+    ],
+    [
+     "radius_mean",
+     "area_mean",
+     0.9996
+    ],
+    [
+     "radius_mean",
+     "radius_worst",
+     0.9786
+    ],
+    [
+     "radius_mean",
+     "perimeter_worst",
+     0.9716
+    ],
+    [
+     "radius_mean",
+     "area_worst",
+     0.9789
+    ],
+    [
+     "perimeter_mean",
+     "area_mean",
+     0.9971
+    ],
+    [
+     "perimeter_mean",
+     "radius_worst",
+     0.9812
+    ],
+    [
+     "perimeter_mean",
+     "perimeter_worst",
+     0.979
+    ],
+    [
+     "perimeter_mean",
+     "area_worst",
+     0.9809
+    ],
+    [
+     "area_mean",
+     "radius_worst",
+     0.9793
+    ],
+    [
+     "area_mean",
+     "perimeter_worst",
+     0.9718
+    ],
+    [
+     "area_mean",
+     "area_worst",
+     0.9803
+    ],
+    [
+     "radius_se",
+     "perimeter_se",
+     0.9577
+    ],
+    [
+     "radius_se",
+     "area_se",
+     0.9529
+    ],
+    [
+     "radius_worst",
+     "perimeter_worst",
+     0.9935
+    ],
+    [
+     "radius_worst",
+     "area_worst",
+     0.9989
+    ],
+    [
+     "perimeter_worst",
+     "area_worst",
+     0.9924
+    ]
+   ]
+  },
+  "DS-11": {
+   "ds_id": "DS-11",
+   "name": "Haberman's Survival (OpenML 43)",
+   "organ": "breast (survival)",
+   "n": 306,
+   "d": 3,
+   "n_pos": 81,
+   "prevalence": 0.2647058823529412,
+   "target_definition": "y=1: Survival_status=2 (chết trong 5 năm sau mổ), 0: sống ≥ 5 năm",
+   "rows_removed": {},
+   "excluded_columns": {},
+   "missing_cells": 0,
+   "rows_with_missing": 0,
+   "exact_duplicates_found": 17,
+   "license": "OpenML licence = 'Public' (xem SOURCE.md); nguồn gốc UCI",
+   "citation": "Haberman 1976; UCI 'Haberman's Survival' doi:10.24432/C5XK51 [DOI UNVERIFIED]; OpenML d/43",
+   "sha256": "ace4afc95cd85865c060d2abebd9cd807da6bdfdeebf94fd44373d71ca9ee390",
+   "feature_types": {
+    "continuous": 3,
+    "binary": 0,
+    "ordinal": 0,
+    "nominal": 0
+   },
+   "features": {
+    "continuous": [
+     "age",
+     "year_of_operation",
+     "positive_axillary_nodes"
+    ],
+    "binary": [],
+    "ordinal": [],
+    "nominal": []
+   },
+   "notes": [
+    "dòng trùng giữ lại: 3 biến nguyên, trùng ngẫu nhiên giữa bệnh nhân khác nhau là hợp lý"
+   ],
+   "cleaning": [
+    "year_of_operation (nominal trong ARFF) → số"
+   ],
+   "missing_by_column": {},
+   "auroc_n_missing_vs_label": null,
+   "feature_duplicates_after_cleaning": 23,
+   "feature_duplicate_groups_with_conflicting_labels": 6,
+   "univariate_auroc_top5": {
+    "positive_axillary_nodes": 0.7041,
+    "age": 0.5366,
+    "year_of_operation": 0.5049
+   },
+   "univariate_auroc_gt_0.95": [],
+   "near_constant_features(top_value_share>0.97)": {},
+   "spearman_gt_0.95_pairs": []
+  },
+  "DS-12": {
+   "ds_id": "DS-12",
+   "name": "Vertebral Column 2C (OpenML 1524)",
+   "organ": "spine",
+   "n": 310,
+   "d": 6,
+   "n_pos": 210,
+   "prevalence": 0.6774193548387096,
+   "target_definition": "y=1: Abnormal (Disk Hernia ∪ Spondylolisthesis), 0: Normal. Mã ARFF '1'=Abnormal suy ra từ số lượng (210 vs 100, khớp mô tả)",
+   "rows_removed": {},
+   "excluded_columns": {},
+   "missing_cells": 0,
+   "rows_with_missing": 0,
+   "exact_duplicates_found": 0,
+   "license": "OpenML licence = 'Public' (xem SOURCE.md); nguồn gốc UCI",
+   "citation": "Barreto, Rocha Neto, da Mota Filho; UCI 'Vertebral Column' [DOI UNVERIFIED]; OpenML d/1524",
+   "sha256": "53c237fab381bd34bf4a86f3eb5a345556a3f019baf331018af802a8987c2cad",
+   "feature_types": {
+    "continuous": 6,
+    "binary": 0,
+    "ordinal": 0,
+    "nominal": 0
+   },
+   "features": {
+    "continuous": [
+     "pelvic_incidence",
+     "pelvic_tilt",
+     "lumbar_lordosis_angle",
+     "sacral_slope",
+     "pelvic_radius",
+     "grade_of_spondylolisthesis"
+    ],
+    "binary": [],
+    "ordinal": [],
+    "nominal": []
+   },
+   "identity_PI_eq_PT_plus_SS_max_abs_residual": 1.0000000116860974e-06,
+   "notes": [
+    "tên cột theo thứ tự mô tả OpenML/UCI; pelvic_incidence = pelvic_tilt + sacral_slope (đẳng thức hình học)"
+   ],
+   "cleaning": [],
+   "missing_by_column": {},
+   "auroc_n_missing_vs_label": null,
+   "feature_duplicates_after_cleaning": 0,
+   "feature_duplicate_groups_with_conflicting_labels": 0,
+   "univariate_auroc_top5": {
+    "grade_of_spondylolisthesis": 0.8664,
+    "pelvic_incidence": 0.7229,
+    "pelvic_radius": 0.7214,
+    "pelvic_tilt": 0.699,
+    "lumbar_lordosis_angle": 0.6943
+   },
+   "univariate_auroc_gt_0.95": [],
+   "near_constant_features(top_value_share>0.97)": {},
+   "spearman_gt_0.95_pairs": []
+  },
+  "DS-13": {
+   "ds_id": "DS-13",
+   "name": "Thoracic Surgery 1-year survival (OpenML 4329)",
+   "organ": "lung (surgery)",
+   "n": 470,
+   "d": 16,
+   "n_pos": 70,
+   "prevalence": 0.14893617021276595,
+   "target_definition": "y=1: Risk1Yr=T (tử vong trong 1 năm sau mổ), 0: F",
+   "rows_removed": {},
+   "excluded_columns": {},
+   "missing_cells": 0,
+   "rows_with_missing": 0,
+   "exact_duplicates_found": 0,
+   "license": "OpenML licence = 'Public' (xem SOURCE.md); nguồn gốc UCI",
+   "citation": "Zięba et al. 2014, Applied Soft Computing [UNVERIFIED chi tiết]; UCI 'Thoracic Surgery Data'; OpenML d/4329",
+   "sha256": "a92b446b681138619ac3e210d5641744fe77b039c2b7219456a21533e36f3015",
+   "feature_types": {
+    "continuous": 3,
+    "binary": 10,
+    "ordinal": 2,
+    "nominal": 1
+   },
+   "features": {
+    "continuous": [
+     "PRE4",
+     "PRE5",
+     "AGE"
+    ],
+    "binary": [
+     "PRE7",
+     "PRE8",
+     "PRE9",
+     "PRE10",
+     "PRE11",
+     "PRE17",
+     "PRE19",
+     "PRE25",
+     "PRE30",
+     "PRE32"
+    ],
+    "ordinal": [
+     "PRE6",
+     "PRE14"
+    ],
+    "nominal": [
+     "DGN"
+    ]
+   },
+   "notes": [],
+   "cleaning": [
+    "T/F → 1/0",
+    "PRE6 PRZ0..2 → 0..2 (Zubrod)",
+    "PRE14 OC11..14 → 0..3 (kích thước u)",
+    "DGN → mã nominal"
+   ],
+   "missing_by_column": {},
+   "auroc_n_missing_vs_label": null,
+   "feature_duplicates_after_cleaning": 0,
+   "feature_duplicate_groups_with_conflicting_labels": 0,
+   "univariate_auroc_top5": {
+    "PRE14": 0.6053,
+    "PRE6": 0.5605,
+    "PRE10": 0.5579,
+    "PRE5": 0.5549,
+    "PRE30": 0.5463
+   },
+   "univariate_auroc_gt_0.95": [],
+   "near_constant_features(top_value_share>0.97)": {
+    "PRE19": 0.9957,
+    "PRE25": 0.983,
+    "PRE32": 0.9957
+   },
+   "spearman_gt_0.95_pairs": []
+  },
+  "DS-14": {
+   "ds_id": "DS-14",
+   "name": "Heart Failure Clinical Records (60-day mortality)",
+   "organ": "heart",
+   "n": 290,
+   "d": 11,
+   "n_pos": 54,
+   "prevalence": 0.18620689655172415,
+   "target_definition": "y=1: DEATH_EVENT=1 với time ≤ 60 ngày; y=0: time > 60 ngày; loại: kiểm duyệt (DEATH_EVENT=0) trước 60 ngày",
+   "rows_removed": {
+    "censored_before_horizon": 9
+   },
+   "excluded_columns": {
+    "time": "thời gian theo dõi (leakage mạnh)",
+    "DEATH_EVENT": "nguồn nhãn"
+   },
+   "missing_cells": 0,
+   "rows_with_missing": 0,
+   "exact_duplicates_found": 0,
+   "license": "CC BY 4.0 (theo trang UCI, xem SOURCE.md)",
+   "citation": "Heart Failure Clinical Records. UCI doi:10.24432/C5Z89R [DOI UNVERIFIED]; Chicco & Jurman 2020 BMC MIDM 20:16; Ahmad et al. 2017 PLoS ONE",
+   "sha256": "f0739603e2f9573ffc7d509573cbf9bcb4cc889e4eea0f35a75bec68fc9163d7",
+   "feature_types": {
+    "continuous": 6,
+    "binary": 5,
+    "ordinal": 0,
+    "nominal": 0
+   },
+   "features": {
+    "continuous": [
+     "age",
+     "creatinine_phosphokinase",
+     "ejection_fraction",
+     "platelets",
+     "serum_creatinine",
+     "serum_sodium"
+    ],
+    "binary": [
+     "anaemia",
+     "diabetes",
+     "high_blood_pressure",
+     "sex",
+     "smoking"
+    ],
+    "ordinal": [],
+    "nominal": []
+   },
+   "notes": [
+    "platelets có giá trị thập phân (vd. 263358.03) → có thể đã impute bằng trung bình ở nguồn [UNVERIFIED]"
+   ],
+   "cleaning": [],
+   "missing_by_column": {},
+   "auroc_n_missing_vs_label": null,
+   "feature_duplicates_after_cleaning": 0,
+   "feature_duplicate_groups_with_conflicting_labels": 0,
+   "univariate_auroc_top5": {
+    "serum_creatinine": 0.6673,
+    "age": 0.6408,
+    "high_blood_pressure": 0.6139,
+    "serum_sodium": 0.6045,
+    "ejection_fraction": 0.578
+   },
+   "univariate_auroc_gt_0.95": [],
+   "near_constant_features(top_value_share>0.97)": {},
+   "spearman_gt_0.95_pairs": []
+  },
+  "DS-15": {
+   "ds_id": "DS-15",
+   "name": "Diabetic Retinopathy Debrecen (Messidor features)",
+   "organ": "eye",
+   "n": 1146,
+   "d": 19,
+   "n_pos": 606,
+   "prevalence": 0.5287958115183246,
+   "target_definition": "y=1: Class=1 (có dấu hiệu DR; Messidor grade 1–3), 0: không",
+   "rows_removed": {
+    "exact_duplicate": 5
+   },
+   "excluded_columns": {},
+   "missing_cells": 0,
+   "rows_with_missing": 0,
+   "exact_duplicates_found": 5,
+   "license": "CC BY 4.0 (theo trang UCI, xem SOURCE.md)",
+   "citation": "Antal & Hajdu 2014, Knowledge-Based Systems (theo UCI); UCI doi:10.24432/C5XP4P [DOI UNVERIFIED]",
+   "sha256": "64ee2dbaffc69dab77cc0fb7458fa93cb21a20f15938cafacdc195a5e2226b2c",
+   "feature_types": {
+    "continuous": 16,
+    "binary": 3,
+    "ordinal": 0,
+    "nominal": 0
+   },
+   "features": {
+    "continuous": [
+     "ma_a05",
+     "ma_a06",
+     "ma_a07",
+     "ma_a08",
+     "ma_a09",
+     "ma_a10",
+     "ex_1",
+     "ex_2",
+     "ex_3",
+     "ex_4",
+     "ex_5",
+     "ex_6",
+     "ex_7",
+     "ex_8",
+     "macula_opticdisc_distance",
+     "opticdisc_diameter"
+    ],
+    "binary": [
+     "quality",
+     "pre_screening",
+     "am_fm_classification"
+    ],
+    "ordinal": [],
+    "nominal": []
+   },
+   "notes": [
+    "feature là output của thuật toán xử lý ảnh (pre_screening, am_fm_classification là output bộ phân loại khác)",
+    "Messidor: có thể nhiều ảnh/bệnh nhân (2 mắt) → không độc lập [UNVERIFIED]"
+   ],
+   "cleaning": [],
+   "missing_by_column": {},
+   "auroc_n_missing_vs_label": null,
+   "feature_duplicates_after_cleaning": 0,
+   "feature_duplicate_groups_with_conflicting_labels": 0,
+   "univariate_auroc_top5": {
+    "ma_a05": 0.6618,
+    "ma_a06": 0.647,
+    "ma_a07": 0.6304,
+    "ma_a08": 0.6114,
+    "ex_6": 0.6077
+   },
+   "univariate_auroc_gt_0.95": [],
+   "near_constant_features(top_value_share>0.97)": {
+    "quality": 0.9965
+   },
+   "spearman_gt_0.95_pairs": [
+    [
+     "ma_a05",
+     "ma_a06",
+     0.9975
+    ],
+    [
+     "ma_a05",
+     "ma_a07",
+     0.9915
+    ],
+    [
+     "ma_a05",
+     "ma_a08",
+     0.9783
+    ],
+    [
+     "ma_a05",
+     "ma_a09",
+     0.9566
+    ],
+    [
+     "ma_a06",
+     "ma_a07",
+     0.9965
+    ],
+    [
+     "ma_a06",
+     "ma_a08",
+     0.9861
+    ],
+    [
+     "ma_a06",
+     "ma_a09",
+     0.9668
+    ],
+    [
+     "ma_a07",
+     "ma_a08",
+     0.9943
+    ],
+    [
+     "ma_a07",
+     "ma_a09",
+     0.9792
+    ],
+    [
+     "ma_a08",
+     "ma_a09",
+     0.9911
+    ],
+    [
+     "ma_a08",
+     "ma_a10",
+     0.9655
+    ],
+    [
+     "ma_a09",
+     "ma_a10",
+     0.981
+    ]
+   ]
+  }
+ },
+ "ilpd_repo_vs_uci": {
+  "repo_shape": [
+   583,
+   11
+  ],
+  "uci_zip_shape": [
+   583,
+   11
+  ],
+  "uci_zip_has_header": false,
+  "identical_values_after_header_rename": true,
+  "n_differing_cells": null
+ }
+}
