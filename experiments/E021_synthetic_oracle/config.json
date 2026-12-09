@@ -1,0 +1,31 @@
+{
+  "experiment": "E021_synthetic_oracle",
+  "phase": "P4.5",
+  "gate_criterion": "G1-F4: oracle recovers ground-truth interaction graph with recall >= 0.9 at low noise; unit tests pass",
+  "threads": 1,
+  "unit_tests": {"cmd": ["-m", "pytest", "benchmarks/synthetic", "-q", "-p", "no:cacheprovider"]},
+  "oracle": {
+    "families": "all",
+    "seeds": [0, 1, 2, 3, 4],
+    "reference_pool": "task.X_full (the family's own n rows, complete inputs)",
+    "n_mc": 2000,
+    "mc_seed": 2021,
+    "h_n": 120,
+    "eval_noise_frac": 0.1,
+    "recall_threshold": 0.9,
+    "primary_estimator": "tii (superset / total-interaction index, pick-freeze MC) vs edges_superset",
+    "secondary_estimators": ["pure pick-freeze vs edges_pure", "H2_unnorm vs edges_pure",
+                              "tii with evaluation noise sd=0.1*sd(f)", "tii on probability scale",
+                              "tii triples vs hyperedges"]
+  },
+  "ebm_sanity": {
+    "families": ["additive_smooth", "pairwise_sparse_low", "xor_pairwise", "parity3"],
+    "seeds": [0, 1, 2, 3, 4],
+    "n_train": "family default (1000)",
+    "n_test": 5000,
+    "test_data_seed_offset": 100000,
+    "models": {"ebm_additive": {"interactions": 0}, "ebm_pairwise": {"interactions": 10}},
+    "common": {"outer_bags": 8, "n_jobs": 1},
+    "tii_n_mc": 1000
+  }
+}
