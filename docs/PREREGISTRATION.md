@@ -96,4 +96,15 @@ Mọi lưới qua orchestrator (`configs/experiment_manifest.yaml`, `experiments
 - Loại khỏi mọi vùng: DS-03, DS-05, DS-07, DS-09, DS-11, DS-12, DS-13, DS-15 (lý do từng dataset: D-028).
 - Phân vùng tạm thời: exploratory = synthetic seed 0–9 + DS-01 ILPD drop18; development = DS-08 Cleveland (+ dataset mới); confirmatory locked = DS-04 Mayo PBC, DS-14 Heart Failure (+ dataset mới chưa từng chạm); synthetic seed 1000–1019; sanity = DS-02, DS-10.
 - Dataset thay thế: chọn theo tiêu chí R1–R5 (D-028); ứng viên confirmatory chỉ được thống kê mô tả trước khi gán vùng. Phân vùng cuối ghi ở addendum A2. Không thay đổi nào khác của v1.0 (metric, margin, thống kê).
+### A2 — 2026-12-09: phân vùng cuối sau thẩm định dataset uy tín (D-029; trước mọi phân tích confirmatory)
+| Vùng | Dataset |
+|---|---|
+| Exploratory | synthetic seed 0–9; DS-01 ILPD drop18 |
+| Development | DS-08 Heart Disease Cleveland; DS-17 Colon trial (Moertel 1990, tái phát/tử vong ≤ 5 năm); DS-18 FLChain (Dispenzieri 2012, tử vong ≤ 5 năm); DS-19 Heart Disease Hungarian (Detrano 1989) |
+| Confirmatory locked | DS-04 Mayo PBC; DS-14 Heart Failure; **DS-16 GBSG2** (Schumacher 1994 RCT, tái phát/tử vong ≤ 3 năm — chưa từng chạy mô hình); synthetic seed 1000–1019 |
+| Sanity | DS-02 HCV, DS-10 WDBC |
+| Dự trữ (không dùng cho claim) | DS-20 Rotterdam — cùng bài toán với GBSG2 nên **không bao giờ** ở development; chỉ có thể dùng sau G3 như kiểm tra transport post-hoc |
+- Đây là ngoại lệ có chủ đích với §2 ("dataset mới chỉ vào development hoặc vùng confirmatory pre-register riêng"): A2 chính là pre-registration riêng đó cho DS-16, được viết trước khi có bất kỳ mô hình nào trên DS-16 (chỉ thống kê mô tả, `datasets/REPUTABLE_DATASET_REVIEW.md`).
+- Nhãn survival: sự kiện trước mốc = 1, theo dõi qua mốc = 0, kiểm duyệt trước mốc bị loại (như DS-04/DS-14); mốc và quy tắc chọn mốc ở review §6.
+- DS-18 (n 7679): mọi mô hình (cổ điển và lượng tử) huấn luyện trên subsample phân tầng min(n_outer_train, 2000) của mỗi outer fold, seed 2026 + fold_id; test là toàn bộ outer-test. Kết quả cổ điển trên toàn bộ train chỉ báo cáo phụ.
 - Addendum tiếp theo dự kiến tại G3: kiến trúc phương pháp khoá + danh sách so sánh confirmatory.

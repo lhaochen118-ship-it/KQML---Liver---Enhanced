@@ -2,7 +2,7 @@
 
 Cập nhật P4.1: 2026-12-09. Chi tiết audit: `datasets/DATASET_AUDIT_REPORT.md`; thống kê: `datasets/audit_stats.json`;
 loader thống nhất: `datasets/loaders.py` (`load(ds_id) -> (X, y, meta)`); tải lại raw: `datasets/download_external.py`.
-Interaction screening: `experiments/E020_interaction_screening/`. Đề xuất phân vùng: `datasets/PARTITION_PROPOSAL.md` (**chưa quyết định**).
+Interaction screening: `experiments/E020_interaction_screening/`. Chỉ dùng dataset uy tín (D-028): `datasets/REPUTABLE_DATASET_REVIEW.md`. Phân vùng cuối: D-029 / PREREGISTRATION addendum A2.
 
 ## Có trong repo
 | ID | Dataset | File | sha256 | Kích thước | Nhãn | Nguồn / license | Audit |
@@ -30,6 +30,18 @@ Biến: Age, Gender (Male→0, Female→1), TB, DB, Alkphos, Sgpt, Sgot, TP, ALB
 
 sha256 đầy đủ: `SHA256SUMS` trong từng thư mục (loader kiểm tra mỗi lần đọc).
 
+## Thêm sau thẩm định uy tín — D-028/D-029 (raw trong `data/external/DS-16..DS-20_*/`, loader `datasets/loaders.py`)
+| ID | Dataset | n × d | Nhãn (dương) | Nguồn | Vùng |
+|---|---|---|---|---|---|
+| DS-16 | GBSG2 (German Breast Cancer Study Group RCT) | 555 × 8 | tái phát/tử vong ≤ 3 năm (40.4%) | Schumacher 1994 JCO, doi:10.1200/JCO.1994.12.10.2086 | **confirmatory** (chỉ thống kê mô tả) |
+| DS-17 | Colon cancer adjuvant trial (NCCTG/Intergroup) | 915 × 11 | tái phát/tử vong ≤ 5 năm (52.2%) | Moertel 1990 NEJM, doi:10.1056/NEJM199002083220602 | development |
+| DS-18 | FLChain (Olmsted County) | 7679 × 7 | tử vong ≤ 5 năm (12.2%) | Dispenzieri 2012 Mayo Clin Proc, doi:10.1016/j.mayocp.2012.03.009 | development (subsample 2000/fold, A2) |
+| DS-19 | Heart Disease — Hungarian site | 293 × 10 | num > 0 (36.2%) | Detrano 1989 Am J Cardiol, doi:10.1016/0002-9149(89)90524-9 | development |
+| DS-20 | Rotterdam breast cancer | 2837 × 10 | tái phát/tử vong ≤ 5 năm (44.6%) | Foekens 2000 Cancer Res, PMID 10676647 | dự trữ (không dùng cho claim) |
+
+## Bị loại theo D-028 (không dùng ở bất kỳ vùng nào)
+DS-03 Hepatitis, DS-05 BUPA, DS-07 CKD, DS-09 Pima, DS-11 Haberman, DS-12 Vertebral, DS-13 Thoracic, DS-15 Diabetic Retinopathy — lý do: D-028. File raw giữ lại để tái lập lịch sử E020.
+
 ## Bị loại / hoãn
 | ID | Dataset | Quyết định | Lý do |
 |---|---|---|---|
@@ -40,8 +52,8 @@ sha256 đầy đủ: `SHA256SUMS` trong từng thư mục (loader kiểm tra m�
 | DS-OML | OpenML-CC18 subset | ◐ một phần | đã lấy 4 dataset OpenML y sinh (DS-09, DS-11..DS-13); chưa lấy subset tabular không y sinh |
 | DS-SYN | Synthetic interaction suite | ⏸ P4.5 | ground truth ANOVA |
 
-## Phân vùng exploratory/development/confirmatory
-**Chưa quyết định** (P4.3). Đề xuất: `datasets/PARTITION_PROPOSAL.md` — cần người dùng duyệt; sau khi duyệt ghi tại đây + `docs/DECISION_LOG.md`.
+## Phân vùng exploratory/development/confirmatory (D-029, PREREGISTRATION A2 — khoá)
+Exploratory: synthetic 0–9, DS-01 ILPD drop18 · Development: DS-08, DS-17, DS-18, DS-19 · Confirmatory: DS-04, DS-14, DS-16, synthetic 1000–1019 · Sanity: DS-02, DS-10 · Dự trữ: DS-20.
 
 ## Interaction screening (E020, P4.2 — sơ bộ)
 ΔAUROC EBM pair − main [CI95, Nadeau–Bengio, 15 fold]: DS-15 +0.033 [+0.015, +0.050] (nhưng LR ≥ EBM_pair → nghi artifact cộng tuyến);
