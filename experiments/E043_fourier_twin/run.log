@@ -2,3 +2,10 @@ chain 200 0 fourier_matched 0.719
 chain 200 0 fourier_mismatched 0.579
 chain 200 0 fourier_additive 0.602
 chain 200 1 fourier_matched 0.724
+chain 200 1 fourier_mismatched 0.571
+chain 200 1 fourier_additive 0.599
+chain 200 2 fourier_matched 0.749
+chain 200 2 fourier_mismatched 0.587
+chain 200 2 fourier_additive 0.633
+chain 200 3 fourier_matched 0.699
+chain 200 3 fourier_mismatched 0.584
