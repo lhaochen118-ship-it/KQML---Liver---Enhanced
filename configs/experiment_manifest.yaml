@@ -111,6 +111,23 @@ experiments:
     seed_collected: true
     est_min_per_unit: 3
 
+  E040_tint_topology:   # T-INT I2 pilot, exploratory, synthetic only (RQ*-mq; D-020..D-022, D-025)
+    phase: P6 (Stage II exploratory, pre-G1)
+    hypotheses: [H-S05, H-S04, Conj-2]
+    decision_rule: "matched vs mismatched/none/all2all PQC and vs ebm_matched: paired over seeds per (family, n); report, do not select"
+    priority: 40
+    command: python experiments/E040_tint_topology/run.py {family} {n} {seed} {cpu}
+    matrix:
+      family: [chain, star, pairwise_sparse_low, pairwise_sparse_high, xor_pairwise, parity3, additive_smooth]
+      n: [200, 1000]
+      seed: [0, 1, 2, 3, 4]
+    bundle_extra: [benchmarks, experiments/E040_tint_topology/run.py, experiments/E040_tint_topology/qmodel.py]
+    collect: ["experiments/E040_tint_topology/runs/*.jsonl"]
+    pip: [torch==2.9.1+cpu, --extra-index-url, "https://download.pytorch.org/whl/cpu", scikit-learn==1.7.1,
+          interpret-core==0.7.8]
+    est_min_per_unit: 12
+    timeout_min: 180
+
   E901_cross_backend:   # reproducibility check: C00 drop18 shard 0/5 (5 folds already done locally) on Kaggle
     phase: P2 infra
     hypotheses: []

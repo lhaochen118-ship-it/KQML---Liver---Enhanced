@@ -1,0 +1,10 @@
+(a) n_gates = 29 | RX(0.3) RY(0.1) RX(0.3) RY(0.2) RX(0.3) RY(0.3) RX(0.3) RY(0.4) RX(0.3) RY(0.5) RX(0.3) RY(0.6) RX(0.3) RY(0.7) RX(0.3) RY(0.8) RX(0.3) RY(0.9) RX(0.3) RY(1.0) RX(0.3) RY(1.1) RX(0.3) RY(1.2) RX(0.3) RY(1.3) RX(0.3) RX(0.7) RX(0.9)
+    default local_field: ('Y', None)
+(b) PennyLane QNode, 4 random parameter draws, N=64 grid: {'highfreq': '2.1e-16', 'decomp': '7.5e-16', 'parity': '3.0e-16', 'phisum': '7.2e-16', 'bloch': '5.2e-15', 'wsym': '0.0e+00'}
+(c) draw 0: exact rank J_g = 14 (of 14), exact rank J_EO = 13 (of 13); exact coords vs PennyLane max err = 2.4e-15
+(c) draw 1: exact rank J_g = 14 (of 14), exact rank J_EO = 13 (of 13); exact coords vs PennyLane max err = 2.2e-15
+(c) draw 2: exact rank J_g = 14 (of 14), exact rank J_EO = 13 (of 13); exact coords vs PennyLane max err = 2.1e-15
+(c) draw 3: exact rank J_g = 14 (of 14), exact rank J_EO = 13 (of 13); exact coords vs PennyLane max err = 2.4e-15
+(c) draw 4: exact rank J_g = 14 (of 14), exact rank J_EO = 13 (of 13); exact coords vs PennyLane max err = 2.8e-15
+(c) draw 5: exact rank J_g = 14 (of 14), exact rank J_EO = 13 (of 13); exact coords vs PennyLane max err = 2.6e-15
+(c) => dim image = 14 (and 13 for (E,O)) certified in exact rational arithmetic.
