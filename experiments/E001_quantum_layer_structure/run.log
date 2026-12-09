@@ -1,0 +1,32 @@
+{
+  "gate_counts": {
+    "RX": 16,
+    "RY": 13
+  },
+  "n_data_encoding_gates": 14,
+  "n_two_qubit_gates": 0,
+  "fourier": {
+    "max_nonzero_frequency_over_5_random_inits": 14,
+    "max_abs_coeff_above_n_enc": 1.311836905464671e-16,
+    "mean_abs_coeff_by_frequency_0_to_16": [
+      0.32379,
+      0.19994,
+      0.16251,
+      0.11852,
+      0.07514,
+      0.0595,
+      0.03728,
+      0.0347,
+      0.01716,
+      0.00578,
+      0.00198,
+      0.00047,
+      5e-05,
+      1e-05,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "conclusion": "Single wire, 0 two-qubit gates: no entanglement and no ZZ couplings are executed. The layer maps the scalar KAN output z to a trigonometric polynomial of degree <= 14 (numerically confirmed), i.e. a learnable periodic 1-D link function; it is exactly representable by a classical truncated Fourier series with <= 2*deg+1 coefficients."
+}
