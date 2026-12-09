@@ -65,6 +65,12 @@ Ký hiệu mức độ: 🔴 nghiêm trọng (ảnh hưởng trực tiếp tính
 - Paper nói Hadamard initialization (Eq. 4); `QAOAEmbedding` không có Hadamard.
 - Dataset gốc và LICENSE (Apache-2.0) đã bị xoá khỏi HEAD của repo gốc; đã khôi phục từ history kèm checksum.
 
+### PF-09 🟠 Class weighting ENS gần như không hoạt động (lỗi `reduction`) — *bổ sung trong P2.1*
+- Cell 38 gọi `BinaryFocalLoss(alpha=0.3, gamma=1.0)` với dòng `# reduction="mean"` bị comment → dùng mặc định `reduction="mean"` → `criterion(out, y)` trả về **scalar**. Cell 41 lại ghi chú "raw loss dạng vector, vì reduction='none'" rồi tính `(raw_loss * batch_weights.unsqueeze(1)).mean()`.
+- Hệ quả (đọc code, kiểm chứng): trong mỗi batch, hai lớp có trọng số như nhau; trọng số ENS `{0: 1.858, 1: 0.142}` chỉ nhân **toàn batch** với trọng số trung bình của batch. Với Adam (gần bất biến với hệ số tỉ lệ gradient), hiệu ứng còn lại chỉ là thay đổi tỉ lệ giữa các bước. Cân bằng lớp thực tế chỉ đến từ Focal α=0.3.
+- Giải thích khả dĩ cho PF-08 (mô hình vẫn thiên về lớp dương dù trọng số 13:1).
+- Mức ảnh hưởng thực nghiệm: **chưa đo** → E012 config C03 (`weighting=none`) và C04 (`per_sample`, đúng ý định ghi chú) so với C00.
+
 ## 4. Điểm mạnh có thể khai thác
 1. Ý tưởng *KAN nén → mạch lượng tử nông* hợp lý về tài nguyên NISQ; khung diễn giải 3 góc (importance, symbolic, interaction) là khung đúng để nâng cấp.
 2. PF-02 biến điểm yếu thành câu hỏi khoa học sắc: *hybrid KAN–PQC thực chất là KAN với edge/link function thuộc lớp Fourier có cấu trúc* → mở hướng lý thuyết (function class, spectral bias, dequantization) và hướng phương pháp (thiết kế topology mạch theo cấu trúc tương tác).

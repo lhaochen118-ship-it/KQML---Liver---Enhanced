@@ -14,7 +14,7 @@
 - Mỗi thí nghiệm: `experiments/E{NNN}_{slug}/` với script, config, seed, log, results; đăng ký trong `EXPERIMENT_REGISTRY.md`.
 - Sau mỗi Step quan trọng: cập nhật `RESEARCH_STATE.md`, registries, `DECISION_LOG.md`; commit `[Pn.k] mô tả`; push.
 - Phân biệt: đã kiểm chứng / sơ bộ / giả thuyết / conjecture / chưa chạy. Không báo cáo việc chưa làm như đã xong.
-- Không triển khai Phase nào khi Master Plan chưa được duyệt (hiện **chưa duyệt**). Thay đổi lớn về mục tiêu/ngân sách → đề xuất cho người dùng.
+- Master Plan v0.1 đã được duyệt (D-009); chỉ triển khai Phase theo plan và gate. Thay đổi lớn về mục tiêu/ngân sách → đề xuất cho người dùng.
 - Khi người dùng yêu cầu chuyển giao → `docs/RESEARCH_HANDOFF_PROTOCOL.md`.
 
 ## Môi trường

@@ -21,5 +21,16 @@ Mỗi finding: ID, nội dung, bối cảnh, Phase/Iteration, bằng chứng, th
 ### F-004 — Trần hiệu năng ILPD dưới CV cho mô hình tham chiếu ≈ AUROC 0.75–0.76
 - Bằng chứng: E000 (LR 0.750 giữ dữ liệu, 0.763 khi loại 18 dòng; RF 0.73–0.75). Tin cậy: trung bình (chưa tuning, chưa nested). Hàm ý: ILPD không phù hợp làm nơi chứng minh lợi thế phương pháp; dùng như case study.
 
+### F-005 — KQML-Liver được tái lập chính xác (bit-level ở confusion matrix) trong môi trường pinned
+- Phase: P2.1. Bằng chứng: E010. Tin cậy: **cao**.
+- v2026 (ψ=0.502, 223 epoch): TP81/FN0/TN10/FP20, AUROC 0.6996, Brier 0.1534 — trùng notebook; loss epoch 1 (train 0.0890 / val 0.0934) trùng output notebook.
+- v_git_history (ψ=0.5, 200 epoch): cùng confusion matrix; AUROC 0.6984 (notebook 0.6959), Brier 0.1527 (0.1536) — lệch nhỏ, nhiều khả năng do khác phiên bản thư viện.
+- Val loss nhỏ nhất ở epoch 18 (v2026), mô hình huấn luyện tới 223 epoch không early stopping (liên quan PF-06).
+- Chế độ tăng tốc (KAN `symbolic_enabled=False` + PQC simulator thuần torch `PQCSim`) cho **cùng** confusion matrix, AUROC, Brier và loss 5 epoch đầu trên split gốc; `PQCSim` khớp PennyLane (1–4 qubit) tới ≤1.4e-6 output, ≤9e-6 gradient, cùng khởi tạo (`E010/check_pqc_sim.json`). Dùng cho E011/E012.
+
+### F-006 — Class weighting ENS của bản gốc gần như không hoạt động (PF-09)
+- Bằng chứng: đọc code cell 38/41 (kiểm chứng); ảnh hưởng thực nghiệm chờ E012 C03/C04. Tin cậy: **cao** về cơ chế; **chưa đo** về hiệu ứng.
+- Ý nghĩa: mô tả "ENS weighting + focal" trong paper không phản ánh tối ưu hoá thực tế.
+
 ### Quan sát (chưa thành finding) — O-001
 Ở tham số ngẫu nhiên, biên độ hệ số Fourier của mạch 1 qubit giảm nhanh theo tần số (E001) → H-S03.
