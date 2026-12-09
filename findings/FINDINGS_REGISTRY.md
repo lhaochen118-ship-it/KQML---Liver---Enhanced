@@ -55,10 +55,11 @@ Mỗi finding: ID, nội dung, bối cảnh, Phase/Iteration, bằng chứng, th
 - Ý nghĩa: hỗ trợ H-S01, H-S02; RQ\*-1q gần như đóng ở mức thực nghiệm trên ILPD (còn n-sweep + FourierLink ràng buộc, D-020); đóng góp tiềm năng chuyển sang RQ\*-mq hoặc kịch bản γ (audit/negative result).
 
 ### F-011 — (thăm dò, synthetic) Lợi ích của topology khớp đồ thị tương tác là lợi ích cấu trúc, không đặc thù lượng tử
-- Phát biểu: với encoding feature-separable, PQC có CZ trên đồ thị tương tác thật hơn PQC không khớp/không entangle/all-to-all +0.08…+0.44 AUROC trên family có tương tác mạnh; nhưng EBM (GA2M) giới hạn trên **cùng tập cặp** ≥ PQC khớp trên mọi family pairwise (+0.02…+0.07; ngang ở pairwise_sparse_low n=1000). PQC không entangle ≈ EBM additive. Recovery AP ≈ 1 của mô hình "khớp" là theo cấu trúc (oracle); không oracle, `ebm_auto` phục hồi đồ thị tốt hơn `pqc_all2all`.
-- Ngoại lệ chưa giải quyết: parity3 (term bậc 3 thuần) PQC khớp ≫ EBM — confound vì EBM không có term bậc 3; E041 kiểm tra.
-- Bằng chứng: E040 (70 unit, 5 seed, p không hiệu chỉnh). Tin cậy: **trung bình** (thăm dò; một kiến trúc PQC, không tune).
-- Ý nghĩa: hỗ trợ prior âm của H-S05 dạng mạnh; nghiêng về kịch bản β/γ; buộc đối chứng cổ điển cùng **bậc** tương tác trong protocol (PREREGISTRATION §3.3).
+- Phát biểu: với encoding feature-separable, PQC có CZ trên đồ thị tương tác thật hơn PQC không khớp/không entangle/all-to-all +0.08…+0.44 AUROC (E040). Nhưng **mọi** lợi ích đó được mô hình cổ điển cùng cấu trúc tái tạo: (a) EBM giới hạn trên cùng tập cặp ≥ PQC khớp trên mọi family bậc 2 (+0.02…+0.07); (b) Fourier twin (logistic trên đặc trưng lượng giác, cùng tập (hyper)cạnh, refit chỉ train) ≥ PQC khớp ở 13/14 ô (E043), kể cả parity3 bậc 3 (n=200: 0.914 vs 0.887; n=1000: 0.944 vs 0.941); (c) HGB giới hạn vào feature của đồ thị thật bắt kịp PQC ở parity3 n=1000 (E041). Twin cũng có hiệu ứng "khớp ≫ không khớp" y hệt PQC.
+- Ngoại lệ parity3 của E040 (PQC ≫ EBM) = confound bậc tương tác (EBM chỉ bậc ≤ 2), đã giải quyết bởi E043.
+- Recovery AP ≈ 1 của mô hình "khớp" là theo cấu trúc (oracle); không oracle, `ebm_auto` phục hồi đồ thị tốt hơn `pqc_all2all`.
+- Bằng chứng: E040 (70 unit), E041 (70), E043 (420 fit; seed 0–9). Tin cậy: **trung bình–cao** cho synthetic với oracle structure (5 seed ghép cặp, p không hiệu chỉnh; một kiến trúc PQC — robustness tuning: E042).
+- Ý nghĩa: H-S05 dạng mạnh không được hỗ trợ ở bậc 2 và 3; kịch bản G2 nghiêng **β** (twin certification CD-1 là đóng góp thực nghiệm) hoặc γ; cửa sổ α còn lại: CD-2 (không oracle) và CD-3 (Fourier wall).
 
 ### Quan sát (chưa thành finding) — O-001
 Ở tham số ngẫu nhiên, biên độ hệ số Fourier của mạch 1 qubit giảm nhanh theo tần số (E001) → H-S03.

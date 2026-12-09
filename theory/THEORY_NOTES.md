@@ -36,3 +36,13 @@ g = cos φ·E + sin φ·O (proved*); ≤ 14 tham số tự do vs 29 hệ số �
 
 ## Th3, Th4 (kế hoạch)
 Th3: so sánh bậc tự do của PQC (số tham số) với kích thước tập tần số → khi nào hệ số bị ràng buộc mạnh (regularization ngầm). Th4: tăng trưởng tập tần số theo m, số lần re-upload và hệ quả cho chi phí surrogate trong regime n nhỏ.
+
+## Review adversarial độc lập (2026-12-09) — `theory/review/REVIEW_2026-12-09.md`, code `theory/review/*.py` (~2640 mạch, mọi đồ thị liên thông ≤ 6 đỉnh × mọi gốc)
+Trạng thái sau review (thay "proved*" ở trên):
+- F9.1–F9.3, ≤ 14 tham số / độ đo 0: **proved (reviewed)** — khớp QNode PennyLane 0.42.3 thật. **F9.4** (chiều đúng 14; 13 cho (E,O)): **proved, computer-assisted** (Jacobian hữu tỉ chính xác tại điểm góc Pythagore, hạng 14 ở 6/6 điểm).
+- Thm N, Cor N1 (gồm cận bậc — không chặt nói chung: bằng ở 1016/1316 kiểm tra), Thm C, Prop S: **proved (reviewed)**.
+- Lem P, Thm T, Prop P2, Cor P2′: **proved (reviewed) với giả định tường minh**: tham số đều trên [0, 2π) (giả định **bản chất**, không phải quy ước — dưới U[0,π] hoặc U[−1,1] các "structural zero" thành khác 0, rel. var 1e−8…4e−3) **và có lớp rotation đầu W₀**. Phản ví dụ phạm vi khi bỏ W₀: m=2, L=1, CZ, readout — path test dự đoán main {1} ≠ 0 nhưng thực tế = 0; sửa bằng điều kiện cuối "Pauli string cuối ∈ {I,Z}^m".
+- Bằng chứng "401/401", "183/183" chỉ là **kiểm tra nhất quán** giữa hai test tổ hợp, không phải so với mô phỏng. Mô phỏng vét cạn: P2 khớp 1376/1378 (graph, q); 2 sai lệch là artefact ngưỡng (term thật ~1e−22), không phải phản ví dụ.
+- Conj T\* (chiều ngược Thm T), chiều ngược P2, tính chặt cone symplectic: reviewer viết một lập luận ngắn (review §3) — **cần người đọc thứ hai** trước khi gọi là proved; chỉ đúng với SU(2) đầy đủ độc lập ở mọi chỗ + có W₀. Mô phỏng 220/220 (CZ/CNOT/CY/SWAP/iSWAP); với rotation chỉ RY (như KQML) **sai** (70/80).
+- §7.3 "obstruction chỉ ở biên cone": 0 phản ví dụ, **chưa chứng minh**.
+- Phạm vi áp dụng: các zero mức term **không** chuyển sang dữ liệu kiểu ILPD hay KQML như thực chạy (encoding/tham số không đều, RY-only). Novelty mức Pauli-path cần kiểm thêm literature (vd. Nemkov et al. `[UNVERIFIED]`) trước khi claim.
