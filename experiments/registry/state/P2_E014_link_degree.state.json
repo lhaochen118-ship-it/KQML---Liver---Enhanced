@@ -1,0 +1,414 @@
+{
+ "created": "2026-12-09T10:52:13Z",
+ "executors": {},
+ "jobs": {
+  "E014-C11_fourier_r1-678131e6": {
+   "attempts": 0,
+   "history": [],
+   "manifest": {
+    "args": [
+     "C11_fourier_r1"
+    ],
+    "commit": "e625b0d37d97076fefe69a7d2de581aa6844f32a",
+    "config_hash": "678131e69f03e164d20c52b50878a8aa3ac77ca35767073eb6d9180894262ef9",
+    "dataset": "ILPD@sha256:087742ae drop18 (D-010)",
+    "depends_on": [],
+    "entry": "experiments/E014_link_degree_ladder/run.py",
+    "env": {},
+    "executor": "local",
+    "experiment": "E014",
+    "hypothesis": "H-S01 / H-S03 (new mechanism candidate: link frequency capacity -> late-epoch overfitting)",
+    "job_id": "E014-C11_fourier_r1-678131e6",
+    "max_retries": 2,
+    "method": "KAN backbone + link C11_fourier_r1",
+    "name": "E014-C11_fourier_r1",
+    "notes": "",
+    "outputs": [
+     {
+      "dest": null,
+      "expected_rows": 25,
+      "filter": {},
+      "remote": "experiments/E014_link_degree_ladder/runs/C11_fourier_r1.jsonl",
+      "required_keys": [
+       "branch",
+       "rep",
+       "fold",
+       "last",
+       "best_val"
+      ],
+      "type": "jsonl",
+      "unique_keys": [
+       "branch",
+       "rep",
+       "fold"
+      ]
+     }
+    ],
+    "priority": 40,
+    "resources": {
+     "cpus": 1,
+     "est_cpu_hours": 0.1,
+     "ram_gb": 1
+    },
+    "run_args": [
+     "1"
+    ],
+    "seed": "1000*rep+fold",
+    "split": "RepeatedStratifiedKFold(5x5, seed=2026) = E011/E012 folds; inner train/val 50/50",
+    "timeout_s": 7200
+   },
+   "planned_at": "2026-12-09T10:52:13Z",
+   "state": "planned"
+  },
+  "E014-C12_fourier_r2-b1f62816": {
+   "attempts": 0,
+   "history": [],
+   "manifest": {
+    "args": [
+     "C12_fourier_r2"
+    ],
+    "commit": "e625b0d37d97076fefe69a7d2de581aa6844f32a",
+    "config_hash": "b1f62816d4b098d7af05fabcf253f3d698217824bbc84407b5e0792e72931843",
+    "dataset": "ILPD@sha256:087742ae drop18 (D-010)",
+    "depends_on": [],
+    "entry": "experiments/E014_link_degree_ladder/run.py",
+    "env": {},
+    "executor": "local",
+    "experiment": "E014",
+    "hypothesis": "H-S01 / H-S03 (new mechanism candidate: link frequency capacity -> late-epoch overfitting)",
+    "job_id": "E014-C12_fourier_r2-b1f62816",
+    "max_retries": 2,
+    "method": "KAN backbone + link C12_fourier_r2",
+    "name": "E014-C12_fourier_r2",
+    "notes": "",
+    "outputs": [
+     {
+      "dest": null,
+      "expected_rows": 25,
+      "filter": {},
+      "remote": "experiments/E014_link_degree_ladder/runs/C12_fourier_r2.jsonl",
+      "required_keys": [
+       "branch",
+       "rep",
+       "fold",
+       "last",
+       "best_val"
+      ],
+      "type": "jsonl",
+      "unique_keys": [
+       "branch",
+       "rep",
+       "fold"
+      ]
+     }
+    ],
+    "priority": 40,
+    "resources": {
+     "cpus": 1,
+     "est_cpu_hours": 0.1,
+     "ram_gb": 1
+    },
+    "run_args": [
+     "1"
+    ],
+    "seed": "1000*rep+fold",
+    "split": "RepeatedStratifiedKFold(5x5, seed=2026) = E011/E012 folds; inner train/val 50/50",
+    "timeout_s": 7200
+   },
+   "planned_at": "2026-12-09T10:52:13Z",
+   "state": "planned"
+  },
+  "E014-C13_fourier_r4-6f77c4aa": {
+   "attempts": 0,
+   "history": [],
+   "manifest": {
+    "args": [
+     "C13_fourier_r4"
+    ],
+    "commit": "e625b0d37d97076fefe69a7d2de581aa6844f32a",
+    "config_hash": "6f77c4aae91c7eba444721d6c4eb8821fba691b038d8dfc629b97b0d51942214",
+    "dataset": "ILPD@sha256:087742ae drop18 (D-010)",
+    "depends_on": [],
+    "entry": "experiments/E014_link_degree_ladder/run.py",
+    "env": {},
+    "executor": "local",
+    "experiment": "E014",
+    "hypothesis": "H-S01 / H-S03 (new mechanism candidate: link frequency capacity -> late-epoch overfitting)",
+    "job_id": "E014-C13_fourier_r4-6f77c4aa",
+    "max_retries": 2,
+    "method": "KAN backbone + link C13_fourier_r4",
+    "name": "E014-C13_fourier_r4",
+    "notes": "",
+    "outputs": [
+     {
+      "dest": null,
+      "expected_rows": 25,
+      "filter": {},
+      "remote": "experiments/E014_link_degree_ladder/runs/C13_fourier_r4.jsonl",
+      "required_keys": [
+       "branch",
+       "rep",
+       "fold",
+       "last",
+       "best_val"
+      ],
+      "type": "jsonl",
+      "unique_keys": [
+       "branch",
+       "rep",
+       "fold"
+      ]
+     }
+    ],
+    "priority": 40,
+    "resources": {
+     "cpus": 1,
+     "est_cpu_hours": 0.1,
+     "ram_gb": 1
+    },
+    "run_args": [
+     "1"
+    ],
+    "seed": "1000*rep+fold",
+    "split": "RepeatedStratifiedKFold(5x5, seed=2026) = E011/E012 folds; inner train/val 50/50",
+    "timeout_s": 7200
+   },
+   "planned_at": "2026-12-09T10:52:13Z",
+   "state": "planned"
+  },
+  "E014-C14_fourier_r8-1e409f3a": {
+   "attempts": 0,
+   "history": [],
+   "manifest": {
+    "args": [
+     "C14_fourier_r8"
+    ],
+    "commit": "e625b0d37d97076fefe69a7d2de581aa6844f32a",
+    "config_hash": "1e409f3a9b68bd3534ed292efd565cfeebe9a52fe95443b7803da9e2b5ec1a9e",
+    "dataset": "ILPD@sha256:087742ae drop18 (D-010)",
+    "depends_on": [],
+    "entry": "experiments/E014_link_degree_ladder/run.py",
+    "env": {},
+    "executor": "local",
+    "experiment": "E014",
+    "hypothesis": "H-S01 / H-S03 (new mechanism candidate: link frequency capacity -> late-epoch overfitting)",
+    "job_id": "E014-C14_fourier_r8-1e409f3a",
+    "max_retries": 2,
+    "method": "KAN backbone + link C14_fourier_r8",
+    "name": "E014-C14_fourier_r8",
+    "notes": "",
+    "outputs": [
+     {
+      "dest": null,
+      "expected_rows": 25,
+      "filter": {},
+      "remote": "experiments/E014_link_degree_ladder/runs/C14_fourier_r8.jsonl",
+      "required_keys": [
+       "branch",
+       "rep",
+       "fold",
+       "last",
+       "best_val"
+      ],
+      "type": "jsonl",
+      "unique_keys": [
+       "branch",
+       "rep",
+       "fold"
+      ]
+     }
+    ],
+    "priority": 40,
+    "resources": {
+     "cpus": 1,
+     "est_cpu_hours": 0.1,
+     "ram_gb": 1
+    },
+    "run_args": [
+     "1"
+    ],
+    "seed": "1000*rep+fold",
+    "split": "RepeatedStratifiedKFold(5x5, seed=2026) = E011/E012 folds; inner train/val 50/50",
+    "timeout_s": 7200
+   },
+   "planned_at": "2026-12-09T10:52:13Z",
+   "state": "planned"
+  },
+  "E014-C15_pqc_L1_r2-fa7db45e": {
+   "attempts": 0,
+   "history": [],
+   "manifest": {
+    "args": [
+     "C15_pqc_L1_r2"
+    ],
+    "commit": "e625b0d37d97076fefe69a7d2de581aa6844f32a",
+    "config_hash": "fa7db45e75c2d871615e40c34974ba4818e57e7a63361306e828aa9a08486dd4",
+    "dataset": "ILPD@sha256:087742ae drop18 (D-010)",
+    "depends_on": [],
+    "entry": "experiments/E014_link_degree_ladder/run.py",
+    "env": {},
+    "executor": "local",
+    "experiment": "E014",
+    "hypothesis": "H-S01 / H-S03 (new mechanism candidate: link frequency capacity -> late-epoch overfitting)",
+    "job_id": "E014-C15_pqc_L1_r2-fa7db45e",
+    "max_retries": 2,
+    "method": "KAN backbone + link C15_pqc_L1_r2",
+    "name": "E014-C15_pqc_L1_r2",
+    "notes": "",
+    "outputs": [
+     {
+      "dest": null,
+      "expected_rows": 25,
+      "filter": {},
+      "remote": "experiments/E014_link_degree_ladder/runs/C15_pqc_L1_r2.jsonl",
+      "required_keys": [
+       "branch",
+       "rep",
+       "fold",
+       "last",
+       "best_val"
+      ],
+      "type": "jsonl",
+      "unique_keys": [
+       "branch",
+       "rep",
+       "fold"
+      ]
+     }
+    ],
+    "priority": 40,
+    "resources": {
+     "cpus": 1,
+     "est_cpu_hours": 0.1,
+     "ram_gb": 1
+    },
+    "run_args": [
+     "1"
+    ],
+    "seed": "1000*rep+fold",
+    "split": "RepeatedStratifiedKFold(5x5, seed=2026) = E011/E012 folds; inner train/val 50/50",
+    "timeout_s": 7200
+   },
+   "planned_at": "2026-12-09T10:52:13Z",
+   "state": "planned"
+  },
+  "E014-C16_pqc_L3_r4-5d8507b2": {
+   "attempts": 0,
+   "history": [],
+   "manifest": {
+    "args": [
+     "C16_pqc_L3_r4"
+    ],
+    "commit": "e625b0d37d97076fefe69a7d2de581aa6844f32a",
+    "config_hash": "5d8507b2697ec179a43ca463dcebd70799fcf23dd1a7c7f57d225cc6bf445b0c",
+    "dataset": "ILPD@sha256:087742ae drop18 (D-010)",
+    "depends_on": [],
+    "entry": "experiments/E014_link_degree_ladder/run.py",
+    "env": {},
+    "executor": "local",
+    "experiment": "E014",
+    "hypothesis": "H-S01 / H-S03 (new mechanism candidate: link frequency capacity -> late-epoch overfitting)",
+    "job_id": "E014-C16_pqc_L3_r4-5d8507b2",
+    "max_retries": 2,
+    "method": "KAN backbone + link C16_pqc_L3_r4",
+    "name": "E014-C16_pqc_L3_r4",
+    "notes": "",
+    "outputs": [
+     {
+      "dest": null,
+      "expected_rows": 25,
+      "filter": {},
+      "remote": "experiments/E014_link_degree_ladder/runs/C16_pqc_L3_r4.jsonl",
+      "required_keys": [
+       "branch",
+       "rep",
+       "fold",
+       "last",
+       "best_val"
+      ],
+      "type": "jsonl",
+      "unique_keys": [
+       "branch",
+       "rep",
+       "fold"
+      ]
+     }
+    ],
+    "priority": 40,
+    "resources": {
+     "cpus": 1,
+     "est_cpu_hours": 0.1,
+     "ram_gb": 1
+    },
+    "run_args": [
+     "1"
+    ],
+    "seed": "1000*rep+fold",
+    "split": "RepeatedStratifiedKFold(5x5, seed=2026) = E011/E012 folds; inner train/val 50/50",
+    "timeout_s": 7200
+   },
+   "planned_at": "2026-12-09T10:52:13Z",
+   "state": "planned"
+  },
+  "E014-C17_pqc_L7_r8-2173c2ab": {
+   "attempts": 0,
+   "history": [],
+   "manifest": {
+    "args": [
+     "C17_pqc_L7_r8"
+    ],
+    "commit": "e625b0d37d97076fefe69a7d2de581aa6844f32a",
+    "config_hash": "2173c2abfa560d29e057586cd762c021af57264412f280d60dd9dfacb275cc02",
+    "dataset": "ILPD@sha256:087742ae drop18 (D-010)",
+    "depends_on": [],
+    "entry": "experiments/E014_link_degree_ladder/run.py",
+    "env": {},
+    "executor": "local",
+    "experiment": "E014",
+    "hypothesis": "H-S01 / H-S03 (new mechanism candidate: link frequency capacity -> late-epoch overfitting)",
+    "job_id": "E014-C17_pqc_L7_r8-2173c2ab",
+    "max_retries": 2,
+    "method": "KAN backbone + link C17_pqc_L7_r8",
+    "name": "E014-C17_pqc_L7_r8",
+    "notes": "",
+    "outputs": [
+     {
+      "dest": null,
+      "expected_rows": 25,
+      "filter": {},
+      "remote": "experiments/E014_link_degree_ladder/runs/C17_pqc_L7_r8.jsonl",
+      "required_keys": [
+       "branch",
+       "rep",
+       "fold",
+       "last",
+       "best_val"
+      ],
+      "type": "jsonl",
+      "unique_keys": [
+       "branch",
+       "rep",
+       "fold"
+      ]
+     }
+    ],
+    "priority": 40,
+    "resources": {
+     "cpus": 1,
+     "est_cpu_hours": 0.1,
+     "ram_gb": 1
+    },
+    "run_args": [
+     "1"
+    ],
+    "seed": "1000*rep+fold",
+    "split": "RepeatedStratifiedKFold(5x5, seed=2026) = E011/E012 folds; inner train/val 50/50",
+    "timeout_s": 7200
+   },
+   "planned_at": "2026-12-09T10:52:13Z",
+   "state": "planned"
+  }
+ },
+ "jobset": "P2_E014_link_degree",
+ "updated": "2026-12-09T10:52:13Z"
+}

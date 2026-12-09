@@ -102,7 +102,7 @@ def section_c(df):
             d = df[(df.model == model) & (df.branch == branch) & (df.state == state) & (df.thr == thr)]
             if len(d) < 2:
                 continue
-            lines.append(f"| {label} [{branch}] | 5×5 CV seed 2026, n={len(d)} folds | ~111 | {mean_ci(d.auroc)} | "
+            lines.append(f"| {label} [{branch}] | 5×5 CV seed 2026, n={len(d)} folds | ~{111 if branch == 'drop18' else 114} | {mean_ci(d.auroc)} | "
                          f"{d.accuracy.mean():.3f} | {d.recall.mean():.3f} | {d.specificity.mean():.3f} | "
                          f"{mean_ci(d.balanced_accuracy)} |")
     return lines

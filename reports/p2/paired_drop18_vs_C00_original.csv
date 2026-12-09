@@ -1,2 +1,9 @@
 model,state,vs,metric,mean_diff,p_corrected_t,n_pairs,p_holm
-C00_original,best_val,C00_original[last],auroc,0.08529279171644767,0.023117385619830275,25,0.023117385619830275
+C01_kan_fourier14,last,C00_original[last],auroc,-0.009959876543209867,0.7480479755438755,25,1.0
+C02_kan_only,last,C00_original[last],auroc,0.06242568697729988,0.03571608721092247,25,0.28572869768737974
+C03_no_class_weights,last,C00_original[last],auroc,-0.002813799283154097,0.888345231846774,25,1.0
+C04_per_sample_weights,last,C00_original[last],auroc,-0.0016321319527412602,0.9651763909709993,25,1.0
+C05_raw_features,last,C00_original[last],auroc,-0.014411469534050156,0.709611092003149,25,1.0
+C06_no_xcosx,last,C00_original[last],auroc,0.0026386632151865273,0.9499862121789128,25,1.0
+C07_mlp_backbone_pqc,last,C00_original[last],auroc,0.013834694013009461,0.7621234096254692,25,1.0
+C08_pqc2q_zz_cnot,last,C00_original[last],auroc,-0.017278271899936568,0.6165523786687518,18,1.0

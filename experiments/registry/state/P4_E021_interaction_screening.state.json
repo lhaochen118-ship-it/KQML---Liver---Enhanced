@@ -1,0 +1,472 @@
+{
+ "created": "2026-12-09T10:55:26Z",
+ "executors": {},
+ "jobs": {
+  "E021-cirrhosis_stage4-46c960f9": {
+   "attempts": 0,
+   "history": [],
+   "manifest": {
+    "args": [
+     "cirrhosis_stage4"
+    ],
+    "commit": "fd9292080bd062f563d6802672e317a0cd132ae7",
+    "config_hash": "46c960f9c37e8619e5d6ea5ab4b0f86336b3e4cbf817a2b5d612a07804b917eb",
+    "dataset": "cirrhosis_stage4 (data/external UCI 2026-12-09 or data/raw ILPD; see E020 sha256)",
+    "depends_on": [],
+    "entry": "experiments/E021_interaction_screening/run.py",
+    "env": {},
+    "executor": "local",
+    "experiment": "E021",
+    "hypothesis": "H-S06 (interaction signal in public liver data is weak) ; input to P4.3 partitioning",
+    "job_id": "E021-cirrhosis_stage4-46c960f9",
+    "max_retries": 2,
+    "method": "EBM interactions=0 vs interactions=10 (FAST), paired",
+    "name": "E021-cirrhosis_stage4",
+    "notes": "",
+    "outputs": [
+     {
+      "dest": null,
+      "expected_rows": 25,
+      "filter": {},
+      "remote": "experiments/E021_interaction_screening/runs/cirrhosis_stage4.jsonl",
+      "required_keys": [
+       "dataset",
+       "rep",
+       "fold",
+       "auroc_main",
+       "auroc_pair10",
+       "pair_importance_share"
+      ],
+      "type": "jsonl",
+      "unique_keys": [
+       "rep",
+       "fold"
+      ]
+     }
+    ],
+    "priority": 30,
+    "resources": {
+     "cpus": 1,
+     "est_cpu_hours": 0.1,
+     "ram_gb": 2
+    },
+    "run_args": [
+     "1"
+    ],
+    "seed": "1000*rep+fold",
+    "split": "RepeatedStratifiedKFold(5x5, seed=2026)",
+    "timeout_s": 10800
+   },
+   "planned_at": "2026-12-09T10:55:26Z",
+   "state": "planned"
+  },
+  "E021-ckd-dba95511": {
+   "attempts": 0,
+   "history": [],
+   "manifest": {
+    "args": [
+     "ckd"
+    ],
+    "commit": "fd9292080bd062f563d6802672e317a0cd132ae7",
+    "config_hash": "dba95511b642c478a0da7d396c96002275bed48b0e33fa9e96fd257adaccc839",
+    "dataset": "ckd (data/external UCI 2026-12-09 or data/raw ILPD; see E020 sha256)",
+    "depends_on": [],
+    "entry": "experiments/E021_interaction_screening/run.py",
+    "env": {},
+    "executor": "local",
+    "experiment": "E021",
+    "hypothesis": "H-S06 (interaction signal in public liver data is weak) ; input to P4.3 partitioning",
+    "job_id": "E021-ckd-dba95511",
+    "max_retries": 2,
+    "method": "EBM interactions=0 vs interactions=10 (FAST), paired",
+    "name": "E021-ckd",
+    "notes": "",
+    "outputs": [
+     {
+      "dest": null,
+      "expected_rows": 25,
+      "filter": {},
+      "remote": "experiments/E021_interaction_screening/runs/ckd.jsonl",
+      "required_keys": [
+       "dataset",
+       "rep",
+       "fold",
+       "auroc_main",
+       "auroc_pair10",
+       "pair_importance_share"
+      ],
+      "type": "jsonl",
+      "unique_keys": [
+       "rep",
+       "fold"
+      ]
+     }
+    ],
+    "priority": 30,
+    "resources": {
+     "cpus": 1,
+     "est_cpu_hours": 0.1,
+     "ram_gb": 2
+    },
+    "run_args": [
+     "1"
+    ],
+    "seed": "1000*rep+fold",
+    "split": "RepeatedStratifiedKFold(5x5, seed=2026)",
+    "timeout_s": 10800
+   },
+   "planned_at": "2026-12-09T10:55:26Z",
+   "state": "planned"
+  },
+  "E021-hcv-78d25913": {
+   "attempts": 0,
+   "history": [],
+   "manifest": {
+    "args": [
+     "hcv"
+    ],
+    "commit": "fd9292080bd062f563d6802672e317a0cd132ae7",
+    "config_hash": "78d25913e3c20d2fecbec86cfeb0d77b53abed051d8174e35a4c559c0aa03571",
+    "dataset": "hcv (data/external UCI 2026-12-09 or data/raw ILPD; see E020 sha256)",
+    "depends_on": [],
+    "entry": "experiments/E021_interaction_screening/run.py",
+    "env": {},
+    "executor": "local",
+    "experiment": "E021",
+    "hypothesis": "H-S06 (interaction signal in public liver data is weak) ; input to P4.3 partitioning",
+    "job_id": "E021-hcv-78d25913",
+    "max_retries": 2,
+    "method": "EBM interactions=0 vs interactions=10 (FAST), paired",
+    "name": "E021-hcv",
+    "notes": "",
+    "outputs": [
+     {
+      "dest": null,
+      "expected_rows": 25,
+      "filter": {},
+      "remote": "experiments/E021_interaction_screening/runs/hcv.jsonl",
+      "required_keys": [
+       "dataset",
+       "rep",
+       "fold",
+       "auroc_main",
+       "auroc_pair10",
+       "pair_importance_share"
+      ],
+      "type": "jsonl",
+      "unique_keys": [
+       "rep",
+       "fold"
+      ]
+     }
+    ],
+    "priority": 30,
+    "resources": {
+     "cpus": 1,
+     "est_cpu_hours": 0.1,
+     "ram_gb": 2
+    },
+    "run_args": [
+     "1"
+    ],
+    "seed": "1000*rep+fold",
+    "split": "RepeatedStratifiedKFold(5x5, seed=2026)",
+    "timeout_s": 10800
+   },
+   "planned_at": "2026-12-09T10:55:26Z",
+   "state": "planned"
+  },
+  "E021-heart-2dc8c71f": {
+   "attempts": 0,
+   "history": [],
+   "manifest": {
+    "args": [
+     "heart"
+    ],
+    "commit": "fd9292080bd062f563d6802672e317a0cd132ae7",
+    "config_hash": "2dc8c71fede66688decca073dbfe1fde13f37efe59493382b76aa88d4b16985e",
+    "dataset": "heart (data/external UCI 2026-12-09 or data/raw ILPD; see E020 sha256)",
+    "depends_on": [],
+    "entry": "experiments/E021_interaction_screening/run.py",
+    "env": {},
+    "executor": "local",
+    "experiment": "E021",
+    "hypothesis": "H-S06 (interaction signal in public liver data is weak) ; input to P4.3 partitioning",
+    "job_id": "E021-heart-2dc8c71f",
+    "max_retries": 2,
+    "method": "EBM interactions=0 vs interactions=10 (FAST), paired",
+    "name": "E021-heart",
+    "notes": "",
+    "outputs": [
+     {
+      "dest": null,
+      "expected_rows": 25,
+      "filter": {},
+      "remote": "experiments/E021_interaction_screening/runs/heart.jsonl",
+      "required_keys": [
+       "dataset",
+       "rep",
+       "fold",
+       "auroc_main",
+       "auroc_pair10",
+       "pair_importance_share"
+      ],
+      "type": "jsonl",
+      "unique_keys": [
+       "rep",
+       "fold"
+      ]
+     }
+    ],
+    "priority": 30,
+    "resources": {
+     "cpus": 1,
+     "est_cpu_hours": 0.1,
+     "ram_gb": 2
+    },
+    "run_args": [
+     "1"
+    ],
+    "seed": "1000*rep+fold",
+    "split": "RepeatedStratifiedKFold(5x5, seed=2026)",
+    "timeout_s": 10800
+   },
+   "planned_at": "2026-12-09T10:55:26Z",
+   "state": "planned"
+  },
+  "E021-hepatitis-8e2a25b7": {
+   "attempts": 0,
+   "history": [],
+   "manifest": {
+    "args": [
+     "hepatitis"
+    ],
+    "commit": "fd9292080bd062f563d6802672e317a0cd132ae7",
+    "config_hash": "8e2a25b7fb339a1f1b1faed2cad91e24d2977033dd4abdbed417bca7a01a1521",
+    "dataset": "hepatitis (data/external UCI 2026-12-09 or data/raw ILPD; see E020 sha256)",
+    "depends_on": [],
+    "entry": "experiments/E021_interaction_screening/run.py",
+    "env": {},
+    "executor": "local",
+    "experiment": "E021",
+    "hypothesis": "H-S06 (interaction signal in public liver data is weak) ; input to P4.3 partitioning",
+    "job_id": "E021-hepatitis-8e2a25b7",
+    "max_retries": 2,
+    "method": "EBM interactions=0 vs interactions=10 (FAST), paired",
+    "name": "E021-hepatitis",
+    "notes": "",
+    "outputs": [
+     {
+      "dest": null,
+      "expected_rows": 25,
+      "filter": {},
+      "remote": "experiments/E021_interaction_screening/runs/hepatitis.jsonl",
+      "required_keys": [
+       "dataset",
+       "rep",
+       "fold",
+       "auroc_main",
+       "auroc_pair10",
+       "pair_importance_share"
+      ],
+      "type": "jsonl",
+      "unique_keys": [
+       "rep",
+       "fold"
+      ]
+     }
+    ],
+    "priority": 30,
+    "resources": {
+     "cpus": 1,
+     "est_cpu_hours": 0.1,
+     "ram_gb": 2
+    },
+    "run_args": [
+     "1"
+    ],
+    "seed": "1000*rep+fold",
+    "split": "RepeatedStratifiedKFold(5x5, seed=2026)",
+    "timeout_s": 10800
+   },
+   "planned_at": "2026-12-09T10:55:26Z",
+   "state": "planned"
+  },
+  "E021-ilpd_drop18-c11d7a17": {
+   "attempts": 0,
+   "history": [],
+   "manifest": {
+    "args": [
+     "ilpd_drop18"
+    ],
+    "commit": "fd9292080bd062f563d6802672e317a0cd132ae7",
+    "config_hash": "c11d7a1790920404d90746a5bd0d10dd205efec8f471680aabb74f362b072f26",
+    "dataset": "ilpd_drop18 (data/external UCI 2026-12-09 or data/raw ILPD; see E020 sha256)",
+    "depends_on": [],
+    "entry": "experiments/E021_interaction_screening/run.py",
+    "env": {},
+    "executor": "local",
+    "experiment": "E021",
+    "hypothesis": "H-S06 (interaction signal in public liver data is weak) ; input to P4.3 partitioning",
+    "job_id": "E021-ilpd_drop18-c11d7a17",
+    "max_retries": 2,
+    "method": "EBM interactions=0 vs interactions=10 (FAST), paired",
+    "name": "E021-ilpd_drop18",
+    "notes": "",
+    "outputs": [
+     {
+      "dest": null,
+      "expected_rows": 25,
+      "filter": {},
+      "remote": "experiments/E021_interaction_screening/runs/ilpd_drop18.jsonl",
+      "required_keys": [
+       "dataset",
+       "rep",
+       "fold",
+       "auroc_main",
+       "auroc_pair10",
+       "pair_importance_share"
+      ],
+      "type": "jsonl",
+      "unique_keys": [
+       "rep",
+       "fold"
+      ]
+     }
+    ],
+    "priority": 30,
+    "resources": {
+     "cpus": 1,
+     "est_cpu_hours": 0.1,
+     "ram_gb": 2
+    },
+    "run_args": [
+     "1"
+    ],
+    "seed": "1000*rep+fold",
+    "split": "RepeatedStratifiedKFold(5x5, seed=2026)",
+    "timeout_s": 10800
+   },
+   "planned_at": "2026-12-09T10:55:26Z",
+   "state": "planned"
+  },
+  "E021-ilpd_keep18-4381344f": {
+   "attempts": 0,
+   "history": [],
+   "manifest": {
+    "args": [
+     "ilpd_keep18"
+    ],
+    "commit": "fd9292080bd062f563d6802672e317a0cd132ae7",
+    "config_hash": "4381344f27dd70f89f5b20ab378d4d25ab125c7980c552dd4469f7a15c682a86",
+    "dataset": "ilpd_keep18 (data/external UCI 2026-12-09 or data/raw ILPD; see E020 sha256)",
+    "depends_on": [],
+    "entry": "experiments/E021_interaction_screening/run.py",
+    "env": {},
+    "executor": "local",
+    "experiment": "E021",
+    "hypothesis": "H-S06 (interaction signal in public liver data is weak) ; input to P4.3 partitioning",
+    "job_id": "E021-ilpd_keep18-4381344f",
+    "max_retries": 2,
+    "method": "EBM interactions=0 vs interactions=10 (FAST), paired",
+    "name": "E021-ilpd_keep18",
+    "notes": "",
+    "outputs": [
+     {
+      "dest": null,
+      "expected_rows": 25,
+      "filter": {},
+      "remote": "experiments/E021_interaction_screening/runs/ilpd_keep18.jsonl",
+      "required_keys": [
+       "dataset",
+       "rep",
+       "fold",
+       "auroc_main",
+       "auroc_pair10",
+       "pair_importance_share"
+      ],
+      "type": "jsonl",
+      "unique_keys": [
+       "rep",
+       "fold"
+      ]
+     }
+    ],
+    "priority": 30,
+    "resources": {
+     "cpus": 1,
+     "est_cpu_hours": 0.1,
+     "ram_gb": 2
+    },
+    "run_args": [
+     "1"
+    ],
+    "seed": "1000*rep+fold",
+    "split": "RepeatedStratifiedKFold(5x5, seed=2026)",
+    "timeout_s": 10800
+   },
+   "planned_at": "2026-12-09T10:55:26Z",
+   "state": "planned"
+  },
+  "E021-wdbc-a611dfe9": {
+   "attempts": 0,
+   "history": [],
+   "manifest": {
+    "args": [
+     "wdbc"
+    ],
+    "commit": "fd9292080bd062f563d6802672e317a0cd132ae7",
+    "config_hash": "a611dfe9190c26c901bef947e0d9ccaff4b03ad67f7f00657384f024e24a0b60",
+    "dataset": "wdbc (data/external UCI 2026-12-09 or data/raw ILPD; see E020 sha256)",
+    "depends_on": [],
+    "entry": "experiments/E021_interaction_screening/run.py",
+    "env": {},
+    "executor": "local",
+    "experiment": "E021",
+    "hypothesis": "H-S06 (interaction signal in public liver data is weak) ; input to P4.3 partitioning",
+    "job_id": "E021-wdbc-a611dfe9",
+    "max_retries": 2,
+    "method": "EBM interactions=0 vs interactions=10 (FAST), paired",
+    "name": "E021-wdbc",
+    "notes": "",
+    "outputs": [
+     {
+      "dest": null,
+      "expected_rows": 25,
+      "filter": {},
+      "remote": "experiments/E021_interaction_screening/runs/wdbc.jsonl",
+      "required_keys": [
+       "dataset",
+       "rep",
+       "fold",
+       "auroc_main",
+       "auroc_pair10",
+       "pair_importance_share"
+      ],
+      "type": "jsonl",
+      "unique_keys": [
+       "rep",
+       "fold"
+      ]
+     }
+    ],
+    "priority": 30,
+    "resources": {
+     "cpus": 1,
+     "est_cpu_hours": 0.1,
+     "ram_gb": 2
+    },
+    "run_args": [
+     "1"
+    ],
+    "seed": "1000*rep+fold",
+    "split": "RepeatedStratifiedKFold(5x5, seed=2026)",
+    "timeout_s": 10800
+   },
+   "planned_at": "2026-12-09T10:55:26Z",
+   "state": "planned"
+  }
+ },
+ "jobset": "P4_E021_interaction_screening",
+ "updated": "2026-12-09T10:55:26Z"
+}
