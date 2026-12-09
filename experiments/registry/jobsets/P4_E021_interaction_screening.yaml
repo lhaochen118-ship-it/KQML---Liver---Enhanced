@@ -1,0 +1,27 @@
+# P4.2 interaction screening (E021): one job per dataset; runner resume-safe.
+jobset: P4_E021_interaction_screening
+defaults:
+  experiment: E021
+  hypothesis: "H-S06 (interaction signal in public liver data is weak) ; input to P4.3 partitioning"
+  method: "EBM interactions=0 vs interactions=10 (FAST), paired"
+  split: "RepeatedStratifiedKFold(5x5, seed=2026)"
+  seed: "1000*rep+fold"
+  executor: local
+  timeout_s: 10800
+  resources: {cpus: 1, ram_gb: 2, est_cpu_hours: 0.1}
+  priority: 30
+jobs:
+  - matrix:
+      vars: {ds: [ilpd_drop18, ilpd_keep18, hcv, hepatitis, cirrhosis_stage4, heart, wdbc, ckd]}
+      template:
+        name: "E021-{ds}"
+        dataset: "{ds} (data/external UCI 2026-12-09 or data/raw ILPD; see E020 sha256)"
+        entry: experiments/E021_interaction_screening/run.py
+        args: ["{ds}"]
+        run_args: ["1"]
+        outputs:
+          - remote: "experiments/E021_interaction_screening/runs/{ds}.jsonl"
+            type: jsonl
+            required_keys: [dataset, rep, fold, auroc_main, auroc_pair10, pair_importance_share]
+            unique_keys: [rep, fold]
+            expected_rows: 25

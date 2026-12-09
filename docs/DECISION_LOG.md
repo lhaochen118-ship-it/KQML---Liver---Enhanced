@@ -66,3 +66,10 @@ Mỗi quyết định: bối cảnh, phương án cân nhắc, bằng chứng, l
 
 ### D-018 — Hoàn tất P2.2–P2.4 bằng executor local (2026-12-09)
 - E011/E012 (C00–C10) chạy bằng runner resume-safe (3 tiến trình); E013 keep18 chạy qua orchestrator (`experiments/registry/jobsets/P2_E013_baselines.yaml`) để kiểm chứng orchestrator trên việc thật. Ước lượng ≈ 4 CPU-giờ, trong ngân sách P2 (15–40).
+
+### D-019 — Q-07 đã trả lời (P3.6); **đề xuất** đảo nhánh chính sang `keep18` cho mọi claim mới — chờ người dùng (2026-12-09)
+- Bằng chứng: F-007/F-008. Tiêu chí loại của Donaire et al. là "test records misclassified across 10 runs" (model- và test-set-dependent), không phải khuyến nghị làm sạch; loại sau split, chỉ khỏi test; danh sách KQML khác danh sách Donaire 3 dòng.
+- Hệ quả với D-010: tiền đề ("paper Q1 khuyến nghị loại") không đúng như nguyên văn; ràng buộc (3) "không dùng tiêu chí phụ thuộc mô hình" bị vi phạm bởi chính nguồn của danh sách.
+- Đề xuất: (a) `drop18` chỉ dùng cho **tái lập** con số KQML (P2, Table 1 hiệu chỉnh); (b) mọi claim mới (P4–P10) dùng `keep18` (đủ 583 dòng, dedup) làm chính; `drop18` là sensitivity; (c) paper trích L-030 làm nguồn danh sách, nói rõ tiêu chí và khác biệt 18 vs 19.
+- Chi phí chuyển: ≈ 0 — mọi phân tích P2 đã có cả hai nhánh (C00–C02, E013); C03–C10, E014 chỉ chạy drop18 (là ablation cơ chế, so sánh nội nhánh).
+- Trạng thái: **chờ người dùng** (D-010 là quyết định của người dùng). Trong lúc chờ: báo cáo song song cả hai, không chọn gì dựa trên nhánh.

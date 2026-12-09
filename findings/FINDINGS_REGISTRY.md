@@ -32,5 +32,20 @@ Mỗi finding: ID, nội dung, bối cảnh, Phase/Iteration, bằng chứng, th
 - Bằng chứng: đọc code cell 38/41 (kiểm chứng); ảnh hưởng thực nghiệm chờ E012 C03/C04. Tin cậy: **cao** về cơ chế; **chưa đo** về hiệu ứng.
 - Ý nghĩa: mô tả "ENS weighting + focal" trong paper không phản ánh tối ưu hoá thực tế.
 
+### F-007 — Q-07: nguồn của 18 dòng là Table 8 của Donaire et al. (2026, L-030); tiêu chí là **lỗi dự đoán trên test set**, không phải khuyến nghị làm sạch
+- Phase: P3.6. Bằng chứng: toàn văn L-030 (§4.2 bước 4 p.6; caption Table 8 p.12) + code/data công bố (commit e50928c), `literature/ILPD_LITERATURE.md` §0–3, §7. Tin cậy: **cao** (trích nguyên văn + tái lập).
+- Nội dung: các bản ghi *test* bị mô hình QML của tác giả "consistently misclassified across all 10 executions" bị loại **khỏi test set, sau khi chia**; Table 8 công bố "for reproducibility reasons". Không có câu khuyến nghị người khác loại; không báo cáo hiệu năng trước/sau; "10 executions" không được định nghĩa, không có code.
+- KQML-18 ≠ Donaire-19: KQML thiếu CSV 41, 69, thêm CSV 33 (bản trùng của 34); KQML loại **trước** split trên toàn dataset.
+- Ý nghĩa: tiêu chí là model-dependent + test-set-dependent → mâu thuẫn ràng buộc (3) của D-010 và tiền đề "paper Q1 khuyến nghị loại" → đề xuất D-019 (chờ người dùng). Khớp F-002 (tập loại giàu ca âm khó): đây đúng là các ca mô hình đoán sai.
+- Giới hạn: Q1 của EAAI [UNVERIFIED]; không biết vì sao KQML khác danh sách (Q-07a).
+
+### F-008 — Code công bố của Donaire et al. có train/test overlap: 100/146 dòng test có bản sao trong training
+- Phase: P3.6. Bằng chứng: tái lập notebook công bố (`literature/ILPD_LITERATURE.md` §4): kích thước 432/146, 19 dòng in ra và `X_test` khớp `preprocessed_dataset.npz` tới max|Δ| = 0; nguyên nhân `df_cleaned.drop(test.index)` sau `reset_index` loại CSV 0..146 thay vì các dòng test. Metric notebook khớp Table 7 (AUC 0.9148). Tin cậy: **cao** cho code công bố; **trung bình** cho paper (tác giả có thể dùng code khác, nhưng mọi con số khớp).
+- Ý nghĩa: AUC 0.91 / Acc 84% của Donaire không là ước lượng held-out → không dùng làm baseline so sánh; nếu nhắc tới phải chú thích. Thêm: mean-imputation A/G trước split; "13 duplicated rows" nhưng code chỉ bỏ 5; mã hoá Gender trong text ngược code.
+- Hành động mở: có báo cho tác giả (erratum) hay không là quyết định của người dùng (Q-07c).
+
+### F-009 — Trích dẫn Donaire trong paper KQML-Liver sai (DOI không tồn tại); Table 1 KQML dùng số tự tái lập khác số Donaire báo cáo
+- Bằng chứng: ref [7] (PDF trong `original/` và arXiv:2611.15241 v1) ghi DOI 10.1016/j.engappai.2025.109327, vol 135 — doi.org responseCode 100, Crossref 404. Tin cậy: **cao**. Ý nghĩa: P13 phải trích đúng L-030; bổ sung vào danh sách sai lệch giữa paper và thực thi (cùng F-001, F-006).
+
 ### Quan sát (chưa thành finding) — O-001
 Ở tham số ngẫu nhiên, biên độ hệ số Fourier của mạch 1 qubit giảm nhanh theo tần số (E001) → H-S03.

@@ -2,7 +2,8 @@
 
 Trạng thái: proved / numerically supported / conjecture / refuted. Novelty verdict cập nhật ở P3.4.
 
-## Prop-1 (numerically supported; chứng minh chuẩn dự kiến là hệ quả trực tiếp của L-004 `[UNVERIFIED]`)
+## Prop-1 (numerically supported; novelty P3.4 = **PARTIALLY KNOWN** → trình bày như *Observation/Corollary*, 2026-12-09)
+**Novelty verdict (P3.4, `literature/P3_VERIFICATION_2026-12-09.md` §C.5):** nội dung toán học là hệ quả trực tiếp của L-004 (Fourier view), L-033/L-034 (1 qubit, r re-uploads ⇔ trig-poly bậc r bị chặn), L-006 footnote [19] + L-031/L-032 (encoding hàm preprocessing g(x) vẫn cho khai triển chuỗi). Chưa thấy công trình nào (a) viết tường minh đẳng thức *jointly-trained* NN/KAN ∘ head re-upload 1 qubit = NN/KAN ∘ trig-poly bậc r như công cụ audit, (b) dùng nó để dequantize một classifier y khoa đã công bố. ⇒ Đóng góp là **audit + dequantization chính xác của mô hình KQML-Liver thực thi**, không phải định lý mới. Trích: L-004, L-033, L-034, L-006, L-031. Lưu ý kỹ thuật: chiều "mô hình ⊆ trig-poly bậc r" luôn đúng (đủ cho dequantization); chiều ngược lại cần single-qubit gate đủ tổng quát — với gate set thực (13 RY + 2 RX) chưa chứng minh → không viết "exactly equal to the class of all bounded trig-polys".
 Cho KAN f: ℝ^15 → ℝ, mạch 1 qubit gồm r cổng mã hoá `RX(z)` xen kẽ các unitary trainable độc lập với z, và quan sát Z. Khi đó
   g(z) = ⟨0|U(z)† Z U(z)|0⟩ = c_0 + Σ_{k=1}^{r} (a_k cos kz + b_k sin kz),
 nên mô hình KQML-Liver (bản đã chạy, r = 14) là ŷ = σ(w·g(f(x)) + b): **KAN với link function lượng giác bậc ≤ 14**.
