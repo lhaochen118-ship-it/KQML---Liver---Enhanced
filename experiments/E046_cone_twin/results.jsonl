@@ -20,3 +20,9 @@
 {"family": "mixed_messy", "n": 100, "seed": 3, "model": "twin_cone_learned", "L": 1, "n_groups": 1, "K": 1, "C": 0.01, "val_auroc": 0.8125, "test_auroc": 0.6205571581715746, "n_feat": 24}
 {"family": "mixed_messy", "n": 100, "seed": 4, "model": "twin_cone_learned", "L": 2, "n_groups": 35, "K": 1, "C": 0.3, "val_auroc": 0.5520833333333334, "test_auroc": 0.5255017613751637, "n_feat": 240}
 {"family": "mixed_messy", "n": 100, "seed": 5, "model": "twin_cone_learned", "L": 2, "n_groups": 0, "K": 1, "C": 0.03, "val_auroc": 0.8484848484848484, "test_auroc": 0.5950601079018784, "n_feat": 20}
+{"family": "mixed_messy", "n": 100, "seed": 6, "model": "twin_cone_learned", "L": 1, "n_groups": 23, "K": 1, "C": 0.1, "val_auroc": 0.6979166666666667, "test_auroc": 0.5804016387363089, "n_feat": 148}
+{"family": "mixed_messy", "n": 100, "seed": 7, "model": "twin_cone_learned", "L": 1, "n_groups": 7, "K": 1, "C": 1, "val_auroc": 0.7142857142857142, "test_auroc": 0.6080444583925806, "n_feat": 56}
+{"family": "mixed_messy", "n": 100, "seed": 8, "model": "twin_cone_learned", "L": 3, "n_groups": 0, "K": 2, "C": 10, "val_auroc": 0.7738095238095238, "test_auroc": 0.5980058460623197, "n_feat": 40}
+{"family": "mixed_messy", "n": 100, "seed": 9, "model": "twin_cone_learned", "L": 2, "n_groups": 84, "K": 1, "C": 0.1, "val_auroc": 0.6071428571428572, "test_auroc": 0.6228498520608585, "n_feat": 580}
+{"family": "pairwise_sparse_low", "n": 100, "seed": 0, "model": "twin_cone_learned", "L": 2, "n_groups": 0, "K": 2, "C": 1, "val_auroc": 0.8080808080808082, "test_auroc": 0.6143814669856914, "n_feat": 40}
+{"family": "pairwise_sparse_low", "n": 100, "seed": 1, "model": "twin_cone_learned", "L": 3, "n_groups": 0, "K": 2, "C": 30, "val_auroc": 0.7604166666666667, "test_auroc": 0.6358446540213033, "n_feat": 40}
