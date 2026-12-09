@@ -42,3 +42,7 @@ sha256 đầy đủ: `SHA256SUMS` trong từng thư mục (loader kiểm tra m�
 
 ## Phân vùng exploratory/development/confirmatory
 **Chưa quyết định** (P4.3). Đề xuất: `datasets/PARTITION_PROPOSAL.md` — cần người dùng duyệt; sau khi duyệt ghi tại đây + `docs/DECISION_LOG.md`.
+
+## Interaction screening (E020, P4.2 — sơ bộ)
+ΔAUROC EBM pair − main [CI95, Nadeau–Bengio, 15 fold]: DS-15 +0.033 [+0.015, +0.050] (nhưng LR ≥ EBM_pair → nghi artifact cộng tuyến);
+mọi dataset khác CI chứa 0 (ILPD drop18 −0.002 [−0.011, +0.007]); ceiling: DS-02, DS-07, DS-10. Chi tiết: `experiments/E020_interaction_screening/README.md`.

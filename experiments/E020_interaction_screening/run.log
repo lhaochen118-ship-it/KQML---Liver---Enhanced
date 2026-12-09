@@ -10,3 +10,19 @@
 [12:34:16] 150/169 done (DS-02); elapsed 1126s; last EBM_pair 12.11s
 [12:46:42] 169/169 done (DS-07); elapsed 1872s; last EBM_pair 38.42s
 [12:46:42] full-data descriptive fits
+[12:52:53] wrote results.json
+DS-15          EBMmain 0.769 Δebm +0.0325 [+0.0146,+0.0503] Δhgb +0.0541 [+0.0303,+0.0779] share 0.121 | interaction evidence (cả EBM và HGB)
+DS-14          EBMmain 0.715 Δebm +0.0092 [-0.0113,+0.0297] Δhgb -0.0055 [-0.0794,+0.0684] share 0.447 | inconclusive (CI rộng)
+DS-11          EBMmain 0.682 Δebm +0.0051 [-0.0251,+0.0352] Δhgb +0.0286 [-0.0344,+0.0917] share 0.199 | inconclusive (CI rộng)
+DS-12          EBMmain 0.917 Δebm +0.0050 [-0.0076,+0.0176] Δhgb +0.0385 [-0.0058,+0.0827] share 0.216 | inconclusive (CI rộng)
+DS-10          EBMmain 0.995 Δebm +0.0007 [-0.0018,+0.0033] Δhgb +0.0041 [-0.0023,+0.0106] share 0.051 | ceiling (EBM_main AUROC ≥ 0.97; Δ không thông tin)
+DS-04          EBMmain 0.912 Δebm +0.0001 [-0.0183,+0.0185] Δhgb +0.0059 [-0.0339,+0.0458] share 0.294 | inconclusive (CI rộng)
+DS-07          EBMmain 1.000 Δebm -0.0003 [-0.0014,+0.0008] Δhgb -0.0004 [-0.0023,+0.0015] share 0.161 | ceiling (EBM_main AUROC ≥ 0.97; Δ không thông tin)
+DS-09          EBMmain 0.842 Δebm -0.0009 [-0.0085,+0.0066] Δhgb +0.0114 [-0.0086,+0.0313] share 0.182 | inconclusive (CI rộng)
+DS-02          EBMmain 0.990 Δebm -0.0011 [-0.0056,+0.0034] Δhgb +0.0017 [-0.0099,+0.0132] share 0.097 | ceiling (EBM_main AUROC ≥ 0.97; Δ không thông tin)
+DS-05          EBMmain 0.637 Δebm -0.0018 [-0.0141,+0.0106] Δhgb +0.0783 [+0.0220,+0.1346] share 0.149 | weak/partial evidence (HGB only)
+DS-01          EBMmain 0.772 Δebm -0.0022 [-0.0110,+0.0066] Δhgb +0.0083 [-0.0214,+0.0380] share 0.269 | inconclusive (CI rộng)
+DS-01-keep18   EBMmain 0.745 Δebm -0.0056 [-0.0162,+0.0050] Δhgb +0.0080 [-0.0166,+0.0326] share 0.265 | inconclusive (CI rộng)
+DS-03          EBMmain 0.871 Δebm -0.0064 [-0.0364,+0.0236] Δhgb +0.0037 [-0.0387,+0.0461] share 0.443 | inconclusive (CI rộng)
+DS-08          EBMmain 0.911 Δebm -0.0090 [-0.0177,-0.0002] Δhgb -0.0078 [-0.0401,+0.0246] share 0.189 | inconclusive (CI rộng)
+DS-13          EBMmain 0.665 Δebm -0.0229 [-0.0782,+0.0325] Δhgb +0.0155 [-0.0870,+0.1179] share 0.366 | inconclusive (CI rộng)

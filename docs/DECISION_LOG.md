@@ -108,3 +108,10 @@ Mỗi quyết định: bối cảnh, phương án cân nhắc, bằng chứng, l
 - Ứng viên đóng góp lý thuyết còn lại (novel-as-far-as-searched): Thm C (ANOVA support của re-uploading nhiều lớp với CZ đúng bằng graph ball, generic) và Prop P2/Cor P2′ (cản trở GF(2) làm main effect triệt tiêu cấu trúc). Lem P, Thm T, F-009 dùng như công cụ/audit, trích dẫn L-035/L-036/L-030.
 - Đây là đóng góp nhỏ/kỹ thuật; vai trò trong paper: "reachable-term audit" cho thiết kế topology (E040) — không đủ làm đóng góp chính một mình. Chờ review độc lập (agent đang chạy) trước khi claim.
 - E040 (T-INT I2 pilot, 70 unit synthetic) chạy trên pool 16 tài khoản (D-023).
+
+### D-026 — P4.1–4.2 xong; chấp nhận phân vùng dataset (P4.3) — đóng băng trước P5 (2026-12-09)
+- 14 dataset ngoài ILPD được tải + audit (`datasets/DATASET_AUDIT_REPORT.md`; license từ trang UCI/OpenML; SHA256 kiểm tra khi đọc; self-test loader chạy lại OK ở phiên chính). Loại: BUPA-selector (là split), Parkinsons (leak theo subject), bản trùng OpenML; NHANES hoãn.
+- E020 (thay đổi protocol 5×5→5×3 ghi trước khi xem kết quả): H-S06 được hỗ trợ sơ bộ; trigger T2 của Strategy S ⇒ T-INT dựa chủ yếu trên synthetic, liver là case study.
+- **Phân vùng** (theo `datasets/PARTITION_PROPOSAL.md`, sha256 440636fa0586859c…): exploratory = synthetic + ILPD + DS-15; development = Hepatitis, Cleveland, Vertebral, Pima; **confirmatory (khoá)** = Cirrhosis, Heart Failure, Thoracic + seed synthetic mới; sanity = HCV, CKD, WDBC (BUPA, Haberman tuỳ chọn).
+- Integrity (công khai trong paper): E020 đã chạy baseline (EBM/HGB/LR, không phải phương pháp của dự án) trên các dataset confirmatory trong bước screening. Giới hạn: không dùng kết quả E020 trên các dataset này cho bất kỳ lựa chọn nào về phương pháp/siêu tham số; confirmatory dùng seed CV mới; phân vùng đóng băng từ commit này.
+- Bổ sung vào G1 checklist: F3 (≥ 4 dataset y sinh đạt audit, ≥ 2 liver) — đạt (liver: ILPD, HCV, Hepatitis, Cirrhosis, BUPA*).
