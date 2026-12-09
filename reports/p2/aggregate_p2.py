@@ -44,7 +44,14 @@ def load() -> pd.DataFrame:
                 rows.append({"family": "baseline", "model": r["model"], "branch": r["branch"], "rep": r["rep"],
                              "fold": r["fold"], "state": "-", "thr": thr, "seconds": r.get("seconds"),
                              **{m: r[thr][m] for m in METRICS}})
-    return pd.DataFrame(rows)
+    df = pd.DataFrame(rows)
+    # retries / merged shards may repeat a fold: keep the first record per key
+    key = ["family", "model", "branch", "rep", "fold", "state", "thr"]
+    n0 = len(df)
+    df = df.drop_duplicates(subset=key, keep="first").reset_index(drop=True)
+    if len(df) != n0:
+        print(f"dropped {n0 - len(df)} duplicate fold rows", file=sys.stderr)
+    return df
 
 
 def ci(x: np.ndarray) -> tuple[float, float]:

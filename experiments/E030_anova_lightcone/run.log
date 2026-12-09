@@ -1,0 +1,20 @@
+m=2 L=1 done 0.1s
+m=2 L=2 done 0.2s
+m=2 L=3 done 0.3s
+m=3 L=1 done 0.5s
+m=3 L=2 done 0.7s
+m=3 L=3 done 1.4s
+m=4 L=1 done 1.8s
+m=4 L=2 done 3.5s
+m=4 L=3 done 11.5s
+m=5 L=1 done 12.6s
+m=5 L=2 done 27.8s
+m=5 L=3 done 163.2s
+# E030 summary (tự sinh)
+
+Tổng số mạch: 2280; tổng vi phạm Conj-2 (term ngoài cone khác 0): **0**; số mạch thiếu ít nhất 1 term trong cone: **480**
+
+
+real	2m43.954s
+user	2m14.578s
+sys	0m4.734s
