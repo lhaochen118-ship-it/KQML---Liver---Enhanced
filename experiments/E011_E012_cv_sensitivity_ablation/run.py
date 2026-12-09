@@ -3,6 +3,7 @@
 Same outer folds as E013 (5x5 repeated stratified CV, seed 2026). See src/kqml/cv_runner.py for protocol.
 Usage: python run.py <config_name|all|comma,list> [n_jobs] [shard_i/N]
 """
+import os
 import sys
 from pathlib import Path
 
@@ -30,7 +31,7 @@ if __name__ == "__main__":
     name = sys.argv[1]
     n_jobs = int(sys.argv[2]) if len(sys.argv) > 2 else 4
     shard = tuple(int(v) for v in sys.argv[3].split("/")) if len(sys.argv) > 3 else (0, 1)
-    out_dir = Path(__file__).parent / "runs"
+    out_dir = Path(os.environ.get("KQML_RUNS_DIR", Path(__file__).parent / "runs"))  # override: E901 checks
     out_dir.mkdir(exist_ok=True)
     for n in (CONFIGS if name == "all" else name.split(",")):
         cfg, branches = CONFIGS[n]

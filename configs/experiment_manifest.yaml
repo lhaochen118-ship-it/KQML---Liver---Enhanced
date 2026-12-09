@@ -81,3 +81,13 @@ experiments:
     collect: ["experiments/E011_E012_cv_sensitivity_ablation/runs/*.shard*.jsonl"]
     seed_collected: true
     est_min_per_unit: 3
+
+  E901_cross_backend:   # reproducibility check: C00 drop18 shard 0/5 (5 folds already done locally) on Kaggle
+    phase: P2 infra
+    hypotheses: []
+    enabled: false      # run explicitly: orch.py run --backend kaggle --exp E901_cross_backend
+    priority: 70
+    command: KQML_RUNS_DIR=experiments/E901_cross_backend/runs python experiments/E011_E012_cv_sensitivity_ablation/run.py C00_original {cpu} 0/10
+    bundle_extra: [experiments/E011_E012_cv_sensitivity_ablation/run.py]
+    collect: ["experiments/E901_cross_backend/runs/*.jsonl"]
+    est_min_per_unit: 3

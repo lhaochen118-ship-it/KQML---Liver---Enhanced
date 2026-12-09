@@ -61,6 +61,10 @@ def main(spec_path: str, out_dir: str) -> int:
     status = "succeeded"
     for u in spec["units"]:
         argv = [a.replace("{cpu}", cpu) for a in shlex.split(u["command"])]
+        unit_env = dict(env)
+        while argv and "=" in argv[0] and argv[0].split("=", 1)[0].isidentifier():  # leading VAR=value tokens
+            k, v = argv.pop(0).split("=", 1)
+            unit_env[k] = v
         if argv and argv[0] in ("python", "python3"):
             argv[0] = sys.executable
         log_path = out / "logs" / f"{safe(u['key'])}.log"
@@ -68,7 +72,7 @@ def main(spec_path: str, out_dir: str) -> int:
         timeout = float(spec.get("timeout_min", 600)) * 60
         try:
             with open(log_path, "w") as lf:
-                rc = subprocess.run(argv, cwd=root, env=env, stdout=lf, stderr=subprocess.STDOUT,
+                rc = subprocess.run(argv, cwd=root, env=unit_env, stdout=lf, stderr=subprocess.STDOUT,
                                     timeout=timeout).returncode
         except subprocess.TimeoutExpired:
             rc = -9
