@@ -150,3 +150,7 @@ Mỗi quyết định: bối cảnh, phương án cân nhắc, bằng chứng, l
 - E044 (agent): PQC 1 qubit (simulator Bloch chính xác, khớp PQCSim tới bit), FourierLink đầy đủ / parity / MAP (prior phổ Monte-Carlo 10⁴ mẫu) / MAP-shuffled, KAN-only; DS-01 ILPD drop18 + development DS-08, DS-17, DS-18, DS-19; n ∈ {50, 100, 200, full}; outer 5×5. Chi phí ≈ 125 CPU-h (đo dưới tải nặng) — vượt ước tính 40 CPU-h của X-3 nhưng nhỏ so với năng lực pool Kaggle; chạy cả A và B một lần để tránh vòng chờ.
 - Lệch protocol ghi ở PREREGISTRATION A4 (sha256 `9eb67526e9c6f22c1b99ab14ebe23fbf07fc066be1f9f1a23b7ef0af242fed49`): 6 cấu hình/arm; Holm theo vùng dữ liệu; NB bảo thủ; contrast parity chỉ đo tham số hoá.
 - Quy tắc quyết định giữ như H-P01..H-P03/X-3 (TOST ±0.02; trigger H-P02).
+
+### D-033 — Kết quả người đọc thứ hai (X-2) và E047 (2026-12-09)
+- Lý thuyết: Thm T, Thm C, tính chặt cone symplectic proved; Conj T\* nâng thành Thm T\* với giả định A1–A6 nêu tường minh; chiều ngược P2 chỉ đúng khi có W₀ (refuted khi không). Đây là đóng góp lý thuyết khả dĩ cho kịch bản β (reachable-term audit chính xác), cần kiểm novelty mức Pauli-path trước khi claim.
+- E047 (F-013): cửa sổ α cuối (Fourier wall) đóng bởi twin CP low-rank. Cùng F-011, F-012: chuẩn bị G2 với kịch bản ưu tiên β, chờ E044 (RQ\*-1q trên dữ liệu thật) và E046.

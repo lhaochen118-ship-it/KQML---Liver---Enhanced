@@ -46,3 +46,12 @@ Trạng thái sau review (thay "proved*" ở trên):
 - Conj T\* (chiều ngược Thm T), chiều ngược P2, tính chặt cone symplectic: reviewer viết một lập luận ngắn (review §3) — **cần người đọc thứ hai** trước khi gọi là proved; chỉ đúng với SU(2) đầy đủ độc lập ở mọi chỗ + có W₀. Mô phỏng 220/220 (CZ/CNOT/CY/SWAP/iSWAP); với rotation chỉ RY (như KQML) **sai** (70/80).
 - §7.3 "obstruction chỉ ở biên cone": 0 phản ví dụ, **chưa chứng minh**.
 - Phạm vi áp dụng: các zero mức term **không** chuyển sang dữ liệu kiểu ILPD hay KQML như thực chạy (encoding/tham số không đều, RY-only). Novelty mức Pauli-path cần kiểm thêm literature (vd. Nemkov et al. `[UNVERIFIED]`) trước khi claim.
+
+## Người đọc thứ hai (X-2, 2026-12-09) — `theory/review/SECOND_READER_2026-12-09.md` (quyết định bằng số học chính xác mod p)
+- Thm T: **proved** (mọi cổng 1 qubit, kể cả tied/cố định; 0 vi phạm / 1470 cấu hình).
+- Conj T\* → **Thm T\* (proved với giả định A1–A6)**: W_l sau mỗi encoding, tham số không chia sẻ, phủ SU(2), θ liên tục, đo đều, có W₀ (hoặc điều kiện cuối {I,Z}^m). 1073/1073 cấu hình đối kháng trong phạm vi khớp; ngoài phạm vi (tied, RY-only, layout kiểu KQML) sai 121/397 ⇒ giả định là cần thiết.
+- Tính chặt cone symplectic: **proved** (cả khi không W₀; 451/451).
+- P2 / Cor P2′ "⇔": **proved khi có W₀** (102/102, 72/72); **refuted khi không W₀** (709/1378; nhỏ nhất: star 4 qubit, q=1).
+- Thm C: **proved** (600/600 cấu hình mới, m ≤ 10, L ≤ 4; cả RY-only 100/100).
+- §7.3: vẫn là conjecture. Ngưỡng 1e−22 khớp quyết định chính xác ở 1470/1470.
+- Wording cho paper: §4 của báo cáo người đọc thứ hai.

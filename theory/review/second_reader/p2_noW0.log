@@ -1,0 +1,4 @@
+rooted connected graphs <= 6 vertices, CZ, L=2, readout, Z_0: 1378 (graph, root, q) with d(0,q)=2; GF(2) solvable 1250 (always == coarse path with W_0); solvable but forbidden without W_0: 709
+smallest: m=4, edges=[(0, 3), (1, 3), (2, 3)], q=1
+   W_0 present: main effect {1} certified nonzero at 3/3 rational points; float rel. variance at point 1 = 2.31e-03
+   W_0 absent : main effect {1} certified nonzero at 0/3 rational points; float rel. variance at point 1 = 3.00e-33
