@@ -32,5 +32,17 @@ Mỗi finding: ID, nội dung, bối cảnh, Phase/Iteration, bằng chứng, th
 - Bằng chứng: đọc code cell 38/41 (kiểm chứng); ảnh hưởng thực nghiệm chờ E012 C03/C04. Tin cậy: **cao** về cơ chế; **chưa đo** về hiệu ứng.
 - Ý nghĩa: mô tả "ENS weighting + focal" trong paper không phản ánh tối ưu hoá thực tế.
 
+### F-007 — Tiêu chí loại 18 dòng ILPD bắt nguồn từ loại dòng dựa trên kết quả trên test set (Q-07)
+- Phát biểu: nguồn (Donaire et al., EAAI 164:113240, 2026) loại 18 bản ghi **khỏi test set của chính họ** vì mô hình của họ phân loại sai trong cả 10 lần chạy; KQML áp dụng 16/18 bản ghi đó (+ bản sao thứ hai của 2 cặp trùng) cho **toàn bộ dataset trước split**; paper KQML trích DOI không tồn tại.
+- Bằng chứng: toàn văn (§4.2 bước 4, Table 8) do P3 agent đọc; đối chiếu số liệu `literature/scripts/match_donaire_table8.py` (phiên chính chạy lại, kết quả trùng): khớp duy nhất mỗi bản ghi, thiếu idx 41, 69. Chi tiết `literature/Q07_18ROWS.md`. Tin cậy: **cao** cho đối chiếu dữ liệu; **trung bình-cao** cho trích dẫn toàn văn (phiên chính chưa tự đọc PDF).
+- Ý nghĩa: tiêu chí phụ thuộc mô hình/test set → vi phạm ràng buộc (3) của D-010 và AGENTS.md; kích hoạt D-019 (đề xuất keep-all làm cấu hình chính, chờ người dùng xác nhận). Kết hợp F-002: loại các ca âm khó làm lạc quan hoá metric.
+
+### F-008 — Novelty (P3.4, novel-as-far-as-searched): Prop-1 đã biết; Conj-2 và RQ\* đã biết một phần
+- Prop-1 (1 qubit re-uploading = trig poly bậc ≤ r) là kết quả đã biết (L-004, L-030, L-053) → chỉ dùng làm audit finding (F-001), không phải đóng góp lý thuyết.
+- Conj-2 chiều "cần" gần hiển nhiên từ causality (L-037); khoảng trống: chiều "đủ"/genericity cho re-uploading nhiều lớp, light-cone đại số.
+- RQ\*: phần "lớp hàm" phần lớn đã có (L-038 Fourier Wall; L-058/L-059 QKAN tái tạo cổ điển, lợi ích = implicit regularization); còn mở: đóng góp tương tác của PQC *bên trong hybrid KAN* so với surrogate cổ điển khớp cấu trúc tương tác, small-n clinical tabular; topology từ đồ thị tương tác **của target** (L-050/L-051 dùng tương quan feature, không thắng nhất quán).
+- Bằng chứng: `literature/NOVELTY_CHECK.md`, `literature/QUANTUM_KAN_LANDSCAPE.md`; nhiều bài mới đọc abstract → P3.3 deep reading đang chạy. Tin cậy: **trung bình**.
+- Ý nghĩa: trigger T1 của Strategy S: thu hẹp RQ\*, chuyển trọng tâm Conj-2 sang chiều "đủ", prior của H-S05 nghiêng về kết quả âm → thiết kế để kết quả âm vẫn công bố được (kịch bản γ được tăng trọng số).
+
 ### Quan sát (chưa thành finding) — O-001
 Ở tham số ngẫu nhiên, biên độ hệ số Fourier của mạch 1 qubit giảm nhanh theo tần số (E001) → H-S03.

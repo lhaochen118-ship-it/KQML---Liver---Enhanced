@@ -71,3 +71,16 @@ Ba góc nhìn: **Researcher** (giá trị), **Skeptic** (vì sao thất bại), 
 | Tốn tài nguyên trước khi biết giá trị? | Stage II dùng synthetic + simulator nhỏ; benchmark lớn chỉ ở Stage IV. |
 | Thiếu chiều sâu? | T-THEORY + P9 mechanistic understanding; nhưng nếu kịch bản γ xảy ra, chiều sâu giảm — đây là rủi ro chấp nhận có ý thức. |
 | Điểm yếu người thiết kế có thể bỏ qua | (a) **Thiên vị tự đánh giá**: S được chấm sau khi thấy A–E. (b) Phụ thuộc vào câu trả lời của người dùng về PF-03. (c) Phân tích dequantization cho mạch nhiều qubit có thể đắt nếu dùng exact Fourier; cần giới hạn qubit. (d) Tạp chí Q1 biomedical có thể đòi external validation lâm sàng mà dataset công khai không đáp ứng. |
+
+## Strategy S′ — S + parallel portfolio (tự phản biện theo §19.4, V3.2)
+| Câu hỏi | Trả lời & biện pháp |
+|---|---|
+| Vì sao có thể thất bại? | (1) **Experiment spam**: compute rẻ ⇒ chạy lưới lớn không phân biệt giả thuyết. *Biện pháp*: mỗi entry manifest phải gắn `hypotheses`; experiment không gắn hypothesis chỉ được ở tầng smoke/pilot; báo cáo throughput "finding có ích/giờ" chứ không chỉ số job (`reports/compute_utilization.md`). (2) **Rò rỉ quyết định từ thăm dò sớm**: thăm dò Stage II trước G1 có thể ảnh hưởng protocol. *Biện pháp*: thăm dò chỉ trên synthetic + exploratory datasets; dữ liệu confirmatory bị khoá (P4.3) và không có trong bundle trước G3. (3) **Bottleneck phân tích**: kết quả về nhanh hơn khả năng đọc. *Biện pháp*: aggregator tự sinh bảng; tối đa 3 agent phân tích song song; batch kế tiếp chỉ gửi khi batch trước đã được phân tích. |
+| Bỏ lỡ cơ hội? | Giống S; thêm: dồi dào compute cho phép thử hướng rủi ro cao (vd. m-qubit lớn hơn, TabPFN baseline) với chi phí thấp — dành ≤ 15% slot cho "high-risk probes" (§7 prompt). |
+| Nhiều thí nghiệm ít contribution? | Nguy cơ chính của S′ — xem (1). |
+| Quá tập trung kiến trúc gốc? | Không đổi so với S. |
+| Quá rộng? | Nhiều track song song ⇒ cần Decision Log cho mỗi track mới; track không có finding sau 2 iteration → Pause. |
+| Tốn tài nguyên trước khi biết giá trị? | Multi-fidelity + successive halving; full-budget chỉ sau screening; confirmatory chỉ sau G3. |
+| Thiếu chiều sâu lý thuyết/bằng chứng? | Không đổi so với S; T-THEORY không tăng tốc được bằng compute. |
+| Rủi ro riêng của V3.2 | (a) Phụ thuộc nền tảng ngoài (Kaggle đổi image/quota/API) ⇒ pin dependencies trong job, kiểm tra chéo backend (E901), local backend luôn là phương án dự phòng. (b) **Điều kiện sử dụng tài khoản**: gom nhiều tài khoản để vượt hạn mức có thể vi phạm điều khoản Kaggle (chính prompt §18.1 cấm) ⇒ chỉ tài khoản được xác nhận mới vào pool (D-017). (c) Token trong lịch sử chat ⇒ lưu ngoài repo, khuyến nghị người dùng thu hồi/tạo lại token sau dự án. |
+| Chiến lược khác xử lý thế nào? | D thuần chạy nhanh nhất nhưng novelty thấp; C có song song nhưng khó handoff. S′ giữ gate của S để kiểm soát (1)–(3). |

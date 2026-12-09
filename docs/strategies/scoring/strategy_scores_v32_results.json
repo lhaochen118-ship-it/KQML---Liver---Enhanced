@@ -1,0 +1,96 @@
+{
+  "criteria": [
+    "Q1 contribution potential",
+    "Scientific breakthrough potential",
+    "Discover new research direction",
+    "Develop new architecture/algorithm",
+    "Mathematical/theoretical depth",
+    "Discover learning mechanisms",
+    "Discover unexpected phenomena",
+    "Generalizability",
+    "Leverage original work",
+    "Hypothesis verification",
+    "Quality of obtainable evidence",
+    "Adaptivity to negative results",
+    "Avoid anchoring bias",
+    "Avoid local optimum",
+    "Compute efficiency",
+    "Research-time efficiency",
+    "Parallelizability",
+    "Reproducibility",
+    "Research risk (5 = lowest risk)",
+    "Convince reviewers",
+    "Practical applicability",
+    "Multi-agent handoff",
+    "Knowledge accumulation/reuse",
+    "Extensibility to future works",
+    "V1 Wall-clock (parallel CPU)",
+    "V2 Critical path (5 = short)",
+    "V3 Parallelisable fraction",
+    "V4 Failure-handling cost (5 = low)",
+    "V5 Informative experiments per hour"
+  ],
+  "strategies": [
+    "A Method-driven",
+    "B Discovery-driven",
+    "C Hybrid-adaptive",
+    "D Evidence-first",
+    "E Theory-first",
+    "S Staged synthesis",
+    "S' Staged synthesis + parallel portfolio"
+  ],
+  "uniform": {
+    "A-E": {
+      "D Evidence-first": 3.586,
+      "B Discovery-driven": 3.483,
+      "C Hybrid-adaptive": 3.448,
+      "E Theory-first": 3.069,
+      "A Method-driven": 2.724
+    },
+    "A-E+S+S'": {
+      "S' Staged synthesis + parallel portfolio": 4.31,
+      "S Staged synthesis": 4.103,
+      "D Evidence-first": 3.586,
+      "B Discovery-driven": 3.483,
+      "C Hybrid-adaptive": 3.448,
+      "E Theory-first": 3.069,
+      "A Method-driven": 2.724
+    }
+  },
+  "v32_emphasis": {
+    "A-E": {
+      "D Evidence-first": 3.795,
+      "C Hybrid-adaptive": 3.487,
+      "B Discovery-driven": 3.462,
+      "E Theory-first": 2.897,
+      "A Method-driven": 2.846
+    },
+    "A-E+S+S'": {
+      "S' Staged synthesis + parallel portfolio": 4.333,
+      "S Staged synthesis": 3.974,
+      "D Evidence-first": 3.795,
+      "C Hybrid-adaptive": 3.487,
+      "B Discovery-driven": 3.462,
+      "E Theory-first": 2.897,
+      "A Method-driven": 2.846
+    }
+  },
+  "dirichlet": {
+    "A-E": {
+      "A Method-driven": 0.0003,
+      "B Discovery-driven": 0.2213,
+      "C Hybrid-adaptive": 0.1739,
+      "D Evidence-first": 0.5913,
+      "E Theory-first": 0.0131
+    },
+    "A-E+S+S'": {
+      "A Method-driven": 0.0,
+      "B Discovery-driven": 0.0,
+      "C Hybrid-adaptive": 0.0,
+      "D Evidence-first": 0.0019,
+      "E Theory-first": 0.0,
+      "S Staged synthesis": 0.0,
+      "S' Staged synthesis + parallel portfolio": 0.9981
+    }
+  }
+}

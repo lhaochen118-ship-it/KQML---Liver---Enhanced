@@ -1,6 +1,8 @@
 # Research Strategy Selection (mục 19.5)
 
-**Trạng thái: ĐỀ XUẤT — chờ người dùng duyệt.**
+**Trạng thái: S đã duyệt (D-009, V3.1). Cập nhật V3.2 (2026-12-09): áp dụng S′ = S + parallel portfolio execution (D-014, D-016) — Agent tự quyết trong phạm vi mục tiêu theo V3.2 §19.6.**
+
+> Cập nhật V3.2: trục khoa học, cây α/β/γ và gate của S không đổi; thay đổi cách thực thi — xem `strategies/STRATEGY_S_PRIME_PARALLEL.md` và `RESEARCH_STRATEGY_COMPARISON.md` §V3.2 (Dirichlet A–E dưới 29 tiêu chí: D 59%, B 22%, C 17% ⇒ củng cố Stage I nhanh, đầy đủ).
 
 ## 1. Quyết định đề xuất
 Chọn **Strategy S — Evidence-gated Discovery-to-Method** (`strategies/STRATEGY_S_STAGED_SYNTHESIS.md`): tổng hợp D → (B + E, phân bổ kiểu C) → A, với cây kết quả α/β/γ định trước.
@@ -26,6 +28,7 @@ Chọn **Strategy S — Evidence-gated Discovery-to-Method** (`strategies/STRATE
 - T2: Tại G1, nếu không tìm được ≥ 2 dataset y sinh có tín hiệu interaction đáng kể → hạ trọng số T-INT, xem xét mở rộng sang tabular tổng quát (OpenML) làm bối cảnh chính, dữ liệu gan thành case study.
 - T3: Tại G2, kịch bản được xác định theo tiêu chí định lượng; nếu γ → rút gọn Stage III, chuyển thẳng P11.
 - T4: Người dùng thay đổi mục tiêu/ngân sách hoặc quyết định về PF-03.
+- T5 (V3.2): số tài khoản Kaggle dùng hợp lệ < 2 kéo dài ⇒ thu hẹp Stage IV (ít dataset/seed), lập lịch local + 1 tài khoản.
 
 ## 5. Những quyết định cần người dùng (chưa thể tự quyết)
 Xem `RESEARCH_STATE.md` §Open questions: Q-01 (18 dòng bị loại), Q-02 (merge vào `main`), Q-03 (phạm vi quantum hardware), Q-04 (ưu tiên venue biomedical vs ML/QML), Q-05 (mức độ liên hệ với paper ACIVS đang review).

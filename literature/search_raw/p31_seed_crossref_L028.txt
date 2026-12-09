@@ -1,0 +1,16 @@
+== 10.3390/biomedicines11020581
+10.3390/biomedicines11020581 | 2023 | Enhanced Preprocessing Approach Using Ensemble Machine Learning Algorithms for Detecting Liver Disease | Abdul Quadir Md, Sanika Kulkarni, Christy Jackson Joshua, Tejas Vaichole, Senthilkumar Mohan, Celestine Iwendi | Biomedicines vol=11 issue=2 page=581 art=None
+== 10.1016/j.imu.2022.101155
+10.1016/j.imu.2022.101155 | 2023 | Prediction of chronic liver disease patients using integrated projection based statistical feature extraction with machine learning algorithms | Ruhul Amin, Rubia Yasmin, Sabba Ruhi, Md Habibur Rahman, Md Shamim Reza | Informatics in Medicine Unlocked vol=36 issue=None page=101155 art=101155
+== 10.1007/978-981-97-6036-7_19
+10.1007/978-981-97-6036-7_19 | 2024 | Enhancing the Diagnosis of Liver Disease: Combining Machine Learning with the Indian Liver Patient Dataset | Eman Ibrahim Alyasin, Oguz Ata | Lecture Notes in Networks and Systems vol=None issue=None page=225-234 art=None
+== 10.1007/s11042-019-07978-3
+10.1007/s11042-019-07978-3 | 2020 | Liver disorder detection using variable- neighbor weighted fuzzy K nearest neighbor approach | Pushpendra Kumar, Ramjeevan Singh Thakur | Multimedia Tools and Applications vol=80 issue=11 page=16515-16535 art=None
+== 10.62411/faith.2024-12
+10.62411/faith.2024-12 | 2024 | Analyzing Quantum Feature Engineering and Balancing Strategies Effect on Liver Disease Classification | Achmad Nuruddin Safriandono, De Rosal Ignatius Moses Setiadi, Akhmad Dahlan, Farah Zakiyah Rahmanti, Iwan Setiawan Wibisono, Arnold Adimabua Ojugo | Journal of Future Artificial Intelligence and Technologies vol=1 issue=1 page=51-63 art=None
+== 10.1016/j.engappai.2025.109327
+urllib.error.HTTPError: HTTP Error 404: Not Found
+== 10.1016/j.engappai.2025.113240
+10.1016/j.engappai.2025.113240 | 2026 | A hybrid quantum-classical approach for liver disease detection using quantum machine learning | Laura María Donaire, Gloria Ortega, Francisco Orts, Ester Martín Garzón, Ernestas Filatovas | Engineering Applications of Artificial Intelligence vol=164 issue=None page=113240 art=113240
+== 10.24432/C5D02C
+urllib.error.HTTPError: HTTP Error 404: Not Found

@@ -1,0 +1,18 @@
+######## ti:"correlation aware" AND abs:quantum
+TOTAL 3
+[2606.21570v1] 2026-06-19 | A Correlation Aware Quantum Feature Map for Variational Quantum Classification | Murat Kurt | JR=None DOI=None
+   ABS: Quantum machine learning has emerged as a promising research area for learning complex data patterns. However, most existing quantum feature maps employ fixed encoding strategies that do not explicitly consider the relationships among features within a dataset. In this study, we propose a Correlation Aware Quantum Feature Map (CAQFM) which integrates feature dependencies into the quantum encoding process. The proposed approach utilizes Pearson, Spearman, Kendall Tau, Mutual Information, and Distance Correlation measures to identify relationships among features. Dependencies exceeding a predefined threshold are incorporated into the quantum circuit through controlled quantum gates, enabling the construction of richer quantum representations that better reflect the underlying structure of the data. The proposed method is evaluated using a Variational Quantum Classifier (VQC) on three bench
+[2606.08758v4] 2026-06-07 | Soft information from neural-network logits and correlation-aware matching gaps | David Dentelski | JR=None DOI=None
+   ABS: To utilize quantum error-correcting codes, a decoder must infer the logical sector from the measured syndrome. Beyond producing a hard logical decision, some decoders provide soft information that estimates the reliability of that decision. For minimum-weight perfect matching (MWPM), a common confidence measure is the complementary gap. Neural-network decoders trained with binary cross entropy naturally output a different confidence score, the logit, whose usefulness for post-selection has already been demonstrated. Here, we compare the logit of a pretrained graph neural-network (GNN) decoder with the complementary gaps of uncorrelated and correlation-aware MWPM, evaluated on identical syndromes from rotated-surface-code memory experiments under circuit-level noise. Incorporating correlations substantially improves matching-based hard decisions, post-selection performance, and calibratio
+[2610.00943v2] 2026-10-01 | Automated Many-Body Simulations of Strongly Correlated Systems Using a Correlation-Aware Agentic Framework | Tenghui Li, Chong Sun | JR=None DOI=None
+   ABS: We present CAFES, a correlation-aware agentic framework for electronic-structure simulations of strongly correlated systems. CAFES addresses two challenges: the fragmented software landscape for many-body calculations and the difficulty of selecting appropriate methods across diverse correlation regimes. It combines correlation diagnostics, adaptive method selection, and large language model (LLM) assistance for molecular, crystalline, and model-Hamiltonian systems. A study-task architecture separates study-level planning from task-level execution, while a curated scientific knowledge layer provides reusable guidance for method selection, workflow design, and result interpretation. We validate its correlation-aware method selection against DMRG for the dissociation curve of N$_2$ and demonstrate CAFES through three research-level studies: calculating the low-lying electronic states of lu
+######## abs:"entanglement" AND abs:"data-driven" AND abs:"ansatz" AND abs:"classification"
+TOTAL 0
+######## abs:"qubit connectivity" AND abs:"feature" AND abs:"quantum machine learning"
+TOTAL 0
+######## abs:"Shapley" AND abs:"quantum circuit" AND abs:"interaction"
+TOTAL 0
+######## abs:"entanglement" AND abs:"inductive bias" AND abs:"quantum neural network"
+TOTAL 0
+######## abs:"pairwise" AND abs:"feature map" AND abs:"quantum kernel" AND abs:"graph"
+TOTAL 0

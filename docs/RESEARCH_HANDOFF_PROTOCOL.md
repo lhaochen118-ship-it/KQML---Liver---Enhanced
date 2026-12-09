@@ -28,3 +28,9 @@ Giải nén + kiểm tra → README_CHUYEN_GIAO → RESEARCH_STATE → EXECUTIVE
 
 ## 7. Trong repo (không cần ZIP)
 Agent mới trong cùng repo: đọc `AGENTS.md` → `RESEARCH_STATE.md` → `docs/RESEARCH_MASTER_PLAN.md` → `docs/DECISION_LOG.md` → registries liên quan tới Next Actions.
+
+## 8. Thực thi song song & tài khoản (V3.2 §18, §21)
+- Gói handoff/agent mới phải có: `configs/experiment_manifest.yaml`, `experiments/job_registry.jsonl` (trạng thái job), `experiments/kaggle_resources.json`, `reports/compute_utilization.md`, `docs/KAGGLE_EXECUTION_PLAN.md`, `docs/PARALLEL_EXPERIMENT_PLAN.md`.
+- **Không** đóng gói token. Ghi: danh sách alias tài khoản được phép (`authorized`), cách nạp token (`/root/.config/kqml/kaggle_tokens.env`, dạng `KAGGLE_API_TOKEN__<ALIAS>=…`, chmod 600; nguồn: người dùng cung cấp lại), tệp mẫu `configs/kaggle_accounts.example.yaml`.
+- Tiếp nhận: cài `env/requirements-orchestration.txt` → nạp token → `orch.py accounts` → `orch.py status` (job đang chạy trên Kaggle vẫn thu được bằng `orch.py run`, vì slug/tài khoản nằm trong registry) → tiếp tục theo `PARALLEL_EXPERIMENT_PLAN.md` §3.
+- Agent con: mỗi agent có phạm vi file riêng, không chạy git; phiên chính tích hợp và commit (D-018).

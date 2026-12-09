@@ -1,0 +1,119 @@
+{
+  "checked_at": "2026-12-09T11:52:21Z",
+  "accounts": [
+    {
+      "alias": "anderson1202",
+      "authorized": false,
+      "max_slots_claimed": 5,
+      "credentials_present": true,
+      "username_known": true
+    },
+    {
+      "alias": "dinhthinh",
+      "authorized": false,
+      "max_slots_claimed": 5,
+      "credentials_present": true,
+      "username_known": true
+    },
+    {
+      "alias": "hieuho669",
+      "authorized": false,
+      "max_slots_claimed": 5,
+      "credentials_present": true,
+      "username_known": true
+    },
+    {
+      "alias": "huuhien95",
+      "authorized": false,
+      "max_slots_claimed": 5,
+      "credentials_present": true,
+      "username_known": true
+    },
+    {
+      "alias": "huyenco",
+      "authorized": false,
+      "max_slots_claimed": 5,
+      "credentials_present": true,
+      "username_known": true
+    },
+    {
+      "alias": "loinguyentran",
+      "authorized": false,
+      "max_slots_claimed": 5,
+      "credentials_present": true,
+      "username_known": true
+    },
+    {
+      "alias": "mucnokieu",
+      "authorized": false,
+      "max_slots_claimed": 5,
+      "credentials_present": true,
+      "username_known": true
+    },
+    {
+      "alias": "mxuanquy",
+      "authorized": false,
+      "max_slots_claimed": 5,
+      "credentials_present": true,
+      "username_known": true
+    },
+    {
+      "alias": "nguyenhoa99",
+      "authorized": false,
+      "max_slots_claimed": 5,
+      "credentials_present": true,
+      "username_known": true
+    },
+    {
+      "alias": "nguynduylm",
+      "authorized": false,
+      "max_slots_claimed": 5,
+      "credentials_present": true,
+      "username_known": true
+    },
+    {
+      "alias": "quynhle07",
+      "authorized": false,
+      "max_slots_claimed": 5,
+      "credentials_present": true,
+      "username_known": true
+    },
+    {
+      "alias": "quynhtran35",
+      "authorized": false,
+      "max_slots_claimed": 5,
+      "credentials_present": true,
+      "username_known": true
+    },
+    {
+      "alias": "synchan5704",
+      "authorized": false,
+      "max_slots_claimed": 5,
+      "credentials_present": true,
+      "username_known": true
+    },
+    {
+      "alias": "yeshenhi",
+      "authorized": false,
+      "max_slots_claimed": 5,
+      "credentials_present": true,
+      "username_known": true
+    },
+    {
+      "alias": "yuan1103",
+      "authorized": false,
+      "max_slots_claimed": 5,
+      "credentials_present": true,
+      "username_known": true
+    },
+    {
+      "alias": "nhatlong",
+      "authorized": true,
+      "max_slots_claimed": 5,
+      "credentials_present": true,
+      "username_known": true,
+      "auth_ok": true,
+      "detail": ""
+    }
+  ]
+}

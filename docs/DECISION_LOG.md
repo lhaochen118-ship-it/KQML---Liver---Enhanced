@@ -46,3 +46,34 @@ Mỗi quyết định: bối cảnh, phương án cân nhắc, bằng chứng, l
 
 ### D-013 — Q-05: được phép chạy nhiều cấu hình mạch khác (2026-12-09)
 - Thêm vào P2.3: PQC 2–3 qubit (QAOAEmbedding có ZZ + CNOT ring — khớp mô tả paper). Ghi chú: shape `(L, 2n−1)` của notebook chỉ đúng với n = 1, 2 (n = 3 cần `(L, 6)`); code mới dùng `qml.QAOAEmbedding.shape`.
+
+### D-014 — Áp dụng Master Prompt V3.2; Master Plan v0.2; S′ (2026-12-09)
+- V3.2 lưu tại `handoff/ORIGINAL_MASTER_PROMPT.pdf/.txt`; V3.1 chuyển sang `handoff/history/`; khác biệt: `handoff/PROMPT_CHANGES_V3.1_to_V3.2.md`.
+- §2.1 thực thi tự chủ: Agent tự chạy Phase tiếp theo khi điều kiện vào thoả; chỉ hỏi khi thiếu quyền/token/dữ liệu/tài nguyên hoặc đổi mục tiêu cốt lõi. Kế thừa toàn bộ quyết định D-001..D-013.
+- So sánh lại chiến lược với 5 tiêu chí song song (V1–V5): `RESEARCH_STRATEGY_COMPARISON.md` §V3.2; chọn **S′ = S + parallel portfolio execution** (`strategies/STRATEGY_S_PRIME_PARALLEL.md`). Trục khoa học, gate, cây α/β/γ không đổi.
+
+### D-015 — Thiết kế orchestrator (2026-12-09)
+- Kernel script tự chứa (bundle base64 pin theo commit) thay vì Kaggle Dataset: không lộ dữ liệu, không bước upload, tái lập theo sha256.
+- Backend local chạy *cùng* kernel script (emulate) ⇒ một đường code cho cả hai; registry sự kiện append-only + replay ⇒ resume giữa phiên/agent.
+- Phân lớp lỗi; retry có giới hạn chỉ với lỗi hạ tầng (`api`, `quota`, `lost`, `dependency`, `infra`).
+- Kiểm chứng: E900 smoke local + SMOKE_KAGGLE (a2) thành công.
+
+### D-016 — Pin môi trường Kaggle; cho phép trộn backend sau E901 (2026-12-09)
+- Kaggle (py3.13, torch 2.11, jax 0.11.1) làm hỏng import pennylane ⇒ gỡ jax/jaxlib, pin torch 2.9.1+cpu.
+- E901: shard C00 drop18 chạy trên Kaggle cho AUROC trùng local tới 1e-6 và cùng best_epoch ⇒ cho phép trộn local/Kaggle trong một experiment, với `env` ghi trong `job_meta.json`. Đổi image ⇒ lặp lại kiểm tra.
+
+### D-017 — Pool tài khoản Kaggle (2026-12-09)
+- Người dùng cung cấp 16 tài khoản; cả 16 xác thực được (kiểm tra read-only). Token lưu ngoài repo (`/root/.config/kqml/kaggle_tokens.env`, chmod 600); registry alias gitignored.
+- V3.2 §18.1 và điều khoản Kaggle: không dùng nhiều tài khoản để lách quota. Vì chưa có xác nhận rằng các tài khoản thuộc những người khác nhau đã đồng ý đóng góp compute, **chỉ bật 1 tài khoản (`nhatlong`)**; 15 tài khoản còn lại `authorized: false` chờ người dùng xác nhận. Khuyến nghị người dùng tạo lại token vì token đã được dán trong chat.
+
+### D-018 — ≤ 3 agent phân tích song song; P4 bắt đầu song song với P2/P3 (2026-12-09)
+- Người dùng cho phép tối đa 3 agent song song. Phân vùng file tách biệt cho mỗi agent; phiên chính giữ quyền commit.
+- Đợt 1: P3 literature (xong), P4.1–4.2 dataset audit + E020 (exploratory), P4.5 synthetic suite + E021. Đợt 2: P3.3 deep reading.
+- P4 bắt đầu trước khi P2 xong là thay đổi so với DAG v0.1 (P2→P4); hợp lệ vì P4.1/4.2/4.5 không phụ thuộc kết quả P2 và không chạm dữ liệu confirmatory (chưa có partition).
+
+### D-019 — Q-07 được trả lời; kích hoạt xem lại D-010 (2026-12-09) — **cần người dùng xác nhận**
+- Nguồn (P3 agent, toàn văn; phiên chính chạy lại `literature/scripts/match_donaire_table8.py` và tái lập kết quả): Donaire et al., EAAI 164:113240 (2026), DOI 10.1016/j.engappai.2025.113240. Bài **không khuyến nghị** loại dòng; họ loại 18 bản ghi **khỏi test set của chính họ** vì mô hình của họ phân loại sai trong cả 10 lần chạy (§4.2 bước 4, Table 8). Đây là tiêu chí phụ thuộc mô hình/kết quả trên test set.
+- `DROP_IDX_18` = 16/18 bản ghi Table 8 + bản sao thứ hai của 2 cặp trùng (33/34, 105/106); bỏ sót R05 (idx 69), R13 (idx 41). KQML loại trước split; Donaire loại khỏi test. Paper KQML trích dẫn DOI không tồn tại (…109327). Chi tiết: `literature/Q07_18ROWS.md` (→ F-mới, xem findings).
+- D-010 tự đặt ràng buộc (3) "không dùng tiêu chí phụ thuộc mô hình" và điều kiện "xem lại khi tìm được paper và tiêu chí" ⇒ điều kiện xem lại đã kích hoạt. AGENTS.md cũng cấm dùng test data để chọn.
+- **Đề xuất (chờ người dùng xác nhận vì D-010 là quyết định của người dùng):** cấu hình dữ liệu chính = **keep-all (chỉ loại duplicate chính xác, 570 dòng)**; drop18 = nhánh tái lập + sensitivity (báo cáo như một artifact của paper gốc). Trong lúc chờ: mọi so sánh then chốt chạy **cả hai nhánh** (chi phí nhỏ với orchestrator) để quyết định nào cũng có bằng chứng; bổ sung keep18 cho C03–C10 sau khi sweep hiện tại xong (không sửa `run.py` khi Kaggle đang submit).
+

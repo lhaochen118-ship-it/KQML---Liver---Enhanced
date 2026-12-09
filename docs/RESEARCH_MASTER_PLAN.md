@@ -2,9 +2,10 @@
 
 | | |
 |---|---|
-| Phiên bản | **v0.1 — ĐỀ XUẤT, chờ duyệt** (2026-12-09) |
-| Master Prompt | V3.1 (`handoff/ORIGINAL_MASTER_PROMPT.pdf`) |
-| Chiến lược | **S — Evidence-gated Discovery-to-Method** (`strategies/STRATEGY_S_STAGED_SYNTHESIS.md`) |
+| Phiên bản | **v0.2** (2026-12-09) — v0.1 duyệt ở D-009 (V3.1); v0.2 = cập nhật V3.2: thực thi tự chủ + overlay song song CPU (D-014..D-018) |
+| Master Prompt | V3.2 (`handoff/ORIGINAL_MASTER_PROMPT.pdf`; V3.1 ở `handoff/history/`; khác biệt: `handoff/PROMPT_CHANGES_V3.1_to_V3.2.md`) |
+| Chiến lược | **S′ = S + parallel portfolio execution** (`strategies/STRATEGY_S_STAGED_SYNTHESIS.md` + `strategies/STRATEGY_S_PRIME_PARALLEL.md`) |
+| Thực thi song song | `KAGGLE_EXECUTION_PLAN.md`, `PARALLEL_EXPERIMENT_PLAN.md`, `configs/experiment_manifest.yaml`, `scripts/orchestration/` |
 | Câu hỏi trung tâm | RQ\* — xem §1 |
 | Tài liệu đi kèm | ROADMAP, WORKFLOW, QUALITY_CRITERIA, DECISION_GATES, RESOURCE_PLAN, RISK_REGISTER, KNOWLEDGE_MANAGEMENT, HANDOFF_PROTOCOL, DECISION_LOG |
 
@@ -53,6 +54,8 @@ Song song được: P2 ∥ P3; trong P6 ba track song song; P9 ∥ phần đầu
 Bắt buộc tuần tự: G1 trước P5; G2 trước P8; G3 trước P11 (không tối ưu trên dữ liệu confirmatory).
 Có thể lặp: P5↔P7 (nhiều iteration), P12→P7.
 Có thể bỏ tuỳ kịch bản: P8–P10 (γ).
+
+**Overlay song song (v0.2, V3.2 §18):** mọi lưới thí nghiệm khai báo trong `configs/experiment_manifest.yaml` và chạy qua orchestrator (`scripts/orchestration/orch.py`: plan → kernel → schedule → monitor → collect → merge → retry/resume) trên local + Kaggle CPU. Song song thêm so với v0.1: P4.1/P4.2/P4.5 ∥ P2 (agent riêng); thăm dò T-MECH/T-INT (exploratory, chỉ dữ liệu exploratory/synthetic) bắt đầu trước G1. Không song song hoá qua gate: G1→P5 confirmatory, G3→P11 vẫn tuần tự. Wave/DAG/critical path: `PARALLEL_EXPERIMENT_PLAN.md`.
 
 ## 3. Ánh xạ với 18 Phase tham khảo
 | Prompt Phase | Plan | Ghi chú thay đổi |
@@ -260,9 +263,26 @@ Chạy đúng protocol đã khoá trên confirmatory datasets + development: str
 - **Knowledge management** sau mỗi Step quan trọng: cập nhật RESEARCH_STATE, registries, DECISION_LOG (`RESEARCH_KNOWLEDGE_MANAGEMENT.md`).
 - **Cumulative handoff** theo yêu cầu (`RESEARCH_HANDOFF_PROTOCOL.md`); repository là bộ nhớ chính.
 - **Self-critique** Researcher/Skeptic/Reviewer cho mọi finding quan trọng (`RESEARCH_WORKFLOW.md` §5).
-- **Resource tracking** CPU-giờ per experiment (`RESEARCH_RESOURCE_PLAN.md`).
+- **Resource tracking** CPU-giờ per experiment (`RESEARCH_RESOURCE_PLAN.md`); job-level qua `experiments/job_registry.jsonl` → `reports/compute_utilization.md` (`orch.py report`).
+- **Thực thi tự chủ (V3.2 §2.1)**: Agent tự chạy Phase/Step tiếp theo khi điều kiện vào thoả; chỉ hỏi người dùng khi thiếu quyền/token/dữ liệu/tài nguyên hoặc đổi mục tiêu cốt lõi. Job ID, trạng thái, checkpoint lưu trong repo để resume.
 
-## 5. Công việc đầu tiên sau khi được duyệt
+## 5. Trạng thái & việc tiếp theo (v0.2, 2026-12-09)
+| Phase | Trạng thái | Ghi chú |
+|---|---|---|
+| P0 | ✅ | + V3.2 adoption (D-014) |
+| P1 | ◐ sơ bộ | `reports/PRELIMINARY_AUDIT.md` |
+| P2.1 | ✅ | E010 exact reproduction |
+| P2.2–P2.4 | ◐ đang chạy | E011 (C00 xong), E012 qua orchestrator (local 2 slot + Kaggle), E013 strong baselines |
+| P2.5 | ☐ | Baseline Verification Report sau khi E011–E013 xong |
+| P3 | ◐ agent | xác minh literature + novelty Prop-1/Conj-2 |
+| P4.1–4.2 | ◐ agent | dataset audit + E020 interaction screening (exploratory) |
+| P4.5 | ◐ agent | synthetic suite + E021 oracle check |
+| P4.3/P4.4/P4.6 | ☐ | sau P2.5 + P3 + P4.1 (input G1) |
+| Hạ tầng V3.2 | ✅ | orchestrator smoke local (E900) + Kaggle; E901 tương đương backend |
+
+Tiếp theo (theo `PARALLEL_EXPERIMENT_PLAN.md` Wave 2–3): (1) P2.5 report; (2) tích hợp P3/P4 agent; (3) P4.3 partition + P4.6 pre-registration ⇒ G1; (4) thăm dò T-MECH M1 (dequantization C01 đã chạy trong E011) & T-INT I1 trên synthetic.
+
+### 5.1 (Lịch sử v0.1) Công việc đầu tiên sau khi được duyệt
 1. P2.1 exact reproduction (script hoá notebook, pinned env) — ước lượng 1 session.
 2. Song song: P3.1–P3.2 xác minh literature seed + tìm kiếm có hệ thống; P3.4 novelty check cho Prop-1/Conj-2 (sớm vì ảnh hưởng chiến lược).
 3. P2.3(b) dequantization 1-qubit (H-S01) — thí nghiệm rẻ, thông tin cao.

@@ -28,6 +28,7 @@ Seed hypotheses (`H-Snn`) từ audit sơ bộ — **tất cả: chưa kiểm ch�
 ### H-S05 — Topology khớp đồ thị tương tác cải thiện sample efficiency so với topology không khớp và all-to-all
 - RQ: RQ-03. Alternatives: lợi ích chỉ do ít tham số hơn (regularization) → kiểm soát bằng surrogate cổ điển cùng cấu trúc tương tác (I-09).
 - Thí nghiệm: T-INT I2, synthetic, n ∈ {50,…,800}.
+- Cập nhật 2026-12-09 (F-008): literature (L-008, L-051, L-058, L-059) làm prior nghiêng về **âm**; baseline bắt buộc: surrogate cổ điển (Fourier/GA2M) dùng cùng tập tương tác; kết quả âm được báo cáo như đóng góp (γ).
 
 ### H-S06 — Interaction tín hiệu trong dữ liệu liver công khai là yếu; phần lớn tín hiệu là additive
 - RQ: RQ-07. Thí nghiệm: P4.2 (EBM pairwise gain, H-statistic, permutation). Implication nếu đúng: T-INT dùng synthetic + dataset tabular giàu interaction; liver là case study (trigger T2).
