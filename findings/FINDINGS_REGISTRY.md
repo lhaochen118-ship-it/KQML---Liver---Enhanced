@@ -67,5 +67,10 @@ Mỗi finding: ID, nội dung, bối cảnh, Phase/Iteration, bằng chứng, th
 - Bằng chứng: E045. Tin cậy: trung bình–cao (synthetic; một bộ học đồ thị).
 - Ý nghĩa: H-P13 (không lợi thế mẫu) được hỗ trợ; RQ\*-mq cho G2 nghiêng β/γ; còn X-7 (Fourier wall) là phép thử α cuối.
 
+### F-013 — (thăm dò, synthetic) "Fourier wall" có thật nhưng bị twin low-rank cổ điển đóng lại (X-7)
+- Phát biểu: với tương tác bậc k = 2..5 (d = 10, 10 seed), PQC vượt twin Fourier đầy đủ có ý nghĩa chỉ ở product_k5 n=800 (twin đầy đủ cần ~3000 hệ số); ở đúng ô đó twin CP low-rank (R ≤ 4, cùng cỡ tham số PQC) ≥ PQC. Không ô nào PQC vượt CP tốt nhất hay vượt mọi mô hình cổ điển (Holm). Ở k thấp PQC kém twin/CP rõ rệt.
+- Bằng chứng: E047 (`experiments/E047_fourier_wall/summary.md`). Tin cậy: trung bình–cao (oracle hyperedge, một topology star; PQC học ít tương tác ở k ≥ 4 — có thể là tối ưu hoá).
+- Ý nghĩa: cửa sổ α cuối (CD-3) đóng; cùng F-011, F-012 ⇒ G2 nghiêng mạnh về β.
+
 ### Quan sát (chưa thành finding) — O-001
 Ở tham số ngẫu nhiên, biên độ hệ số Fourier của mạch 1 qubit giảm nhanh theo tần số (E001) → H-S03.
