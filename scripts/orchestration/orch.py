@@ -646,7 +646,7 @@ def main():
     exps = load_manifest(Path(args.manifest))
     only = args.exp
     if args.cmd == "smoke":
-        only = ["SMOKE"]
+        only = ["SMOKE_KAGGLE" if args.backend == "kaggle" else "SMOKE"]
     jobs = plan_jobs(exps, only)
     if args.cmd == "plan":
         for j in jobs:

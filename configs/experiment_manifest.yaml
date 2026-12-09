@@ -29,6 +29,18 @@ experiments:
     timeout_min: 30
     max_attempts: 1
 
+  SMOKE_KAGGLE:         # same task on a Kaggle CPU session (installs pinned deps; Internet ON)
+    phase: P0/P2 infra
+    hypotheses: []
+    enabled: false
+    priority: 100
+    command: python experiments/E900_orchestrator_smoke/smoke_task.py {cpu}
+    bundle_extra: [experiments/E900_orchestrator_smoke/smoke_task.py]
+    collect: ["experiments/E900_orchestrator_smoke/out/*.json"]
+    est_min_per_unit: 5
+    timeout_min: 30
+    max_attempts: 2
+
   E011_C00_resume:      # finish the 2 missing keep18 folds of the original configuration
     phase: P2.2
     hypotheses: [H-S02]
