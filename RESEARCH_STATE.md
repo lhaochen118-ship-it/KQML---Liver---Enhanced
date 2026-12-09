@@ -7,7 +7,7 @@
 | Research Master Plan | **v0.2** (v0.1 duyệt D-009; v0.2 = overlay V3.2 thực thi tự chủ + song song) |
 | Chiến lược | **S′ = S + parallel portfolio execution** (`docs/strategies/STRATEGY_S_PRIME_PARALLEL.md`) |
 | Phase hiện tại | **Stage I: P2 ∥ P3 ∥ P4 — đang chạy song song** |
-| Phase status | P0 ✅ · P1 ◐ · P2 ◐ (P2.1 ✅; E011 C00 ✅; E012 qua orchestrator; E013 gần xong) · P3 ◐ (P3.1/P3.2/P3.4/Q-07 ✅; P3.3 deep reading đang chạy) · P4 ◐ (P4.1–4.2, P4.5 bởi agent) · P5–P13 ⏸ |
+| Phase status | P0 ✅ · P1 ◐ · P2 ◐ (P2.1 ✅; E011 C00 ✅; E012 qua orchestrator; E013 gần xong) · P3 ✅ phần lõi (P3.1–P3.4, Q-07; 12 deep reads) · T-THEORY ◐ agent (F-009, Conj-2 nhiều lớp) · P4 ◐ (P4.1–4.2, P4.5 bởi agent) · P5–P13 ⏸ |
 | Branch | `claude/happy-thompson-819fjn` |
 | Repo gốc | `nhatlong113/KQML-Liver` @ `c49b57f15581905b861d783fbd653cd25b57d366` |
 | Compute | local 4 lõi + Kaggle CPU (1 tài khoản bật, D-017); trạng thái job: `orch.py status`; `reports/compute_utilization.md` |
@@ -24,7 +24,9 @@
 2. 18 dòng bị loại giàu ca âm khó (F-002); **nguồn của tiêu chí là loại dòng dựa trên lỗi phân loại trên test set** của một paper khác, KQML áp dụng trước split (F-007).
 3. LR vượt KQML-Liver trên cùng split (F-003); trần ILPD ≈ AUROC 0.75–0.76 (F-004).
 4. Class weighting ENS gần như không hoạt động (F-006).
-5. Novelty: RQ\* đã biết một phần; khoảng trống còn lại hẹp hơn (tương tác trong hybrid KAN vs surrogate cổ điển khớp cấu trúc; topology từ đồ thị tương tác của target) (F-008).
+5. Link 1 qubit = cos φ·E + sin φ·O (E chẵn, O lẻ), ~14 bậc tự do (F-009, E031).
+6. Conj-2: 0 vi phạm chiều cần; algebraic light-cone giải thích 2270/2280 mạch (E030). RQ\* tách RQ\*-1q / RQ\*-mq (D-020).
+7. Novelty: RQ\* đã biết một phần; khoảng trống còn lại hẹp hơn (tương tác trong hybrid KAN vs surrogate cổ điển khớp cấu trúc; topology từ đồ thị tương tác của target) (F-008).
 
 ## Đang chờ / blockers
 | ID | Câu hỏi cho người dùng | Ảnh hưởng |
@@ -46,4 +48,4 @@ Chưa có phương pháp mới. Baseline tham chiếu: logistic regression (clas
 2. Sau sweep: thêm keep18 cho C03–C10 (D-019) qua manifest.
 3. Tích hợp agent P4 (dataset audit, E020), P4.5 (synthetic, E021), P3.3 (deep reads) → P4.3 partition, P4.4 protocol, P4.6 pre-registration → G1.
 4. Thăm dò Stage II (exploratory): T-MECH M1, T-INT I1 trên synthetic.
-Không làm lại: E000, E001, E010, E901.
+Không làm lại: E000, E001, E010, E901, E030, E031.

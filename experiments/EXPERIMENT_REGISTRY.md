@@ -10,6 +10,7 @@
 | E900 | Orchestrator smoke (local + Kaggle) | P0 hạ tầng (V3.2 §19.4) | — | ✅ done | local py3.11; Kaggle py3.13.18 (gỡ jax, torch 2.9.1+cpu) | — | < 0.01 | local a1 OK; Kaggle a1 lỗi import pennylane (jax) → a2 OK | `E900_orchestrator_smoke/` |
 | E901 | Cross-backend reproducibility: C00 drop18 shard 0/10 trên Kaggle vs local | P2 hạ tầng | D-016 | ✅ done | Kaggle py3.13 / local py3.11 | 2026 | < 0.05 | AUROC trùng tới 1e-6, cùng best_epoch (5 fold) | `E901_cross_backend/` |
 | E030 | ANOVA support của PQC re-uploading vs light-cone (không dữ liệu) | Stage II thăm dò (T-INT I1/T-THEORY) | Conj-2, H-S04 | ✅ done | py3.11 numpy | 2026 (10/cấu hình) | 0.05 | 0/2280 vi phạm chiều cần; algebraic cone giải thích 2270/2280; zero cấu trúc chỉ với CZ; ngoại lệ term-level ring-4 CZ L=2 | `E030_anova_lightcone/` |
+| E031 | Cấu trúc parity của link 1 qubit thực thi (mạch PennyLane thật, không dữ liệu) | P2.3 / T-MECH | H-S01, F-009 | ✅ done | py3.11 pennylane 0.42.3 | 2026 (20 lần rút) | < 0.01 | g = cos φ·E + sin φ·O, sai số ≤ 1.1e-15 | `E031_link_parity/` |
 | E020 | Interaction screening datasets (exploratory) | P4.2 | H-S06 | ◐ agent | — | — | — | — | `E020_*` |
 | E021 | Synthetic interaction suite + oracle recovery | P4.5 | F4 (G1) | ◐ agent | — | — | — | — | `E021_*` |
 

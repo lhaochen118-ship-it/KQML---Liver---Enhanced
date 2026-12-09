@@ -44,5 +44,10 @@ Mỗi finding: ID, nội dung, bối cảnh, Phase/Iteration, bằng chứng, th
 - Bằng chứng: `literature/NOVELTY_CHECK.md`, `literature/QUANTUM_KAN_LANDSCAPE.md`; nhiều bài mới đọc abstract → P3.3 deep reading đang chạy. Tin cậy: **trung bình**.
 - Ý nghĩa: trigger T1 của Strategy S: thu hẹp RQ\*, chuyển trọng tâm Conj-2 sang chiều "đủ", prior của H-S05 nghiêng về kết quả âm → thiết kế để kết quả âm vẫn công bố được (kịch bản γ được tăng trọng số).
 
+### F-009 — Link 1 qubit thực thi = cos(φ)·E(z) + sin(φ)·O(z) (E chẵn, O lẻ): ~14 bậc tự do hiệu dụng thay vì 29
+- Phát biểu: với QAOAEmbedding (1 qubit, 13 lớp, local_field Y) + 2 RX trainable, mọi bộ trọng số cho g(z) = cos(φ)E(z) + sin(φ)O(z), φ = tổng 2 góc RX; E (φ=0) là chuỗi cosin, O (φ=π/2) là chuỗi sin, đều bậc ≤ 14 và cùng do 13 góc RY quyết định.
+- Bằng chứng: P3.3 agent phát hiện (5 lần rút); phiên chính tái kiểm trên mạch PennyLane thật, 20 lần rút: phần lẻ của E = 0, phần chẵn của O ≤ 3e-16, sai số phân tích ≤ 1.1e-15 (E031). Tin cậy: **cao** (numerically verified; chứng minh giải tích chưa viết).
+- Ý nghĩa: link lượng tử là họ con bị ràng buộc của FourierLink bậc 14 (29 hệ số) ⇒ C01 là dequantization *bao trùm*; cần thêm baseline FourierLink có ràng buộc parity/regularization (B1 trong `literature/DEEP_READ_SYNTHESIS.md`) để tách "biểu diễn" khỏi "regularization ngầm" (L-058).
+
 ### Quan sát (chưa thành finding) — O-001
 Ở tham số ngẫu nhiên, biên độ hệ số Fourier của mạch 1 qubit giảm nhanh theo tần số (E001) → H-S03.

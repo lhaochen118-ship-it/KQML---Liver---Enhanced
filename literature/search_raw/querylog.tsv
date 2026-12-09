@@ -133,3 +133,6 @@
 2026-12-09	arXiv API	abs:"Fourier expansion" AND abs:"variational quantum" AND abs:"local observable"	total=0
 2026-12-09	arXiv API	abs:"Kolmogorov-Arnold" AND abs:"quantum" AND abs:"classical surrogate"	total=0
 2026-12-09	arXiv API	id_list=2604.04292,2411.03450 (abstracts, P3.3 snowball from L-037)	2
+2026-12-09	arXiv PDF	P3.3 full-text fetch (scratch only, not committed): 2607.15815 2609.35489 2403.07059 2509.14026 2610.00841 2205.07848 2008.08605 2302.03389 2503.21336 2606.21570	10
+2026-12-09	Frontiers HTML	P3.3 full-text fetch: doi:10.3389/frqst.2026.1991584 (L-051)	1
+2026-12-09	Research Square PDF	P3.3 full-text fetch: doi:10.21203/rs.3.rs-10200068/v2 (L-059)	1
