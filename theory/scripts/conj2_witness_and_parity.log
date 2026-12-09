@@ -6,3 +6,4 @@
    diamond = ring4 + chord 1-3              predicted zero terms in cone: []; exact == predicted (3 seeds): True
    ring4 + pendant 2-4                      predicted zero terms in cone: [(2,)]; exact == predicted (3 seeds): True
    ring4 + chord 0-2 (no boundary)          predicted zero terms in cone: []; exact == predicted (3 seeds): True
+(C) CNOT random circuits: 200; symplectic may-cone == path features: 188; E030 sequential cone == path features: 171

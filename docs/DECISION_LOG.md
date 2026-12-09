@@ -88,3 +88,8 @@ Mỗi quyết định: bối cảnh, phương án cân nhắc, bằng chứng, l
 - Skeptic: với f không nhiễu, TII của cặp không tương tác = 0 chính xác ⇒ F4 chứng minh tính đúng của pipeline, **không** chứng minh khả năng học tương tác từ dữ liệu nhiễu; khả năng học được đo ở T-INT I2.
 - Ràng buộc cho T-INT (ghi vào protocol P4.4): topology khớp dựng từ `gt.edges_*` (cột bị hoán vị theo seed), topology không khớp giữ cùng số cạnh; đo tương tác trên thang **logit**; với feature tương quan, ground truth là định nghĩa interventional; H/EBM pair không thấy 3-way thuần; nêu rõ phổ encoding (họ tần số cao); khi KAN nén feature → qubit, đo recovery trên input.
 - pytest 9.2.0 cài vào `.venv` → `env/requirements-dev.txt` (đặt ngoài bundle? `env/` nằm trong bundle Kaggle nhưng file đã commit ⇒ không làm bẩn bundle).
+
+### D-022 — Kết quả T-THEORY: định vị đóng góp lý thuyết khả dĩ cho RQ\*-mq (2026-12-09)
+- Chứng minh do agent viết (`theory/PROOF_F009_parity.md`, `theory/CONJ2_MULTILAYER.md`); kiểm số tái lập được. Trước khi dùng làm claim: (1) review độc lập (reviewer agent, adversarial) từng chứng minh; (2) đọc toàn văn L-035 + arXiv:2604.04292 để chốt novelty.
+- Ứng viên đóng góp lý thuyết (nếu qua review + novelty): đặc trưng ANOVA support của re-uploading nhiều lớp với CZ (mức feature, chính xác) + tiêu chuẩn parity mức term (GF(2)) — cung cấp "reachable-term audit" (baseline B7) để thiết kế topology cho RQ\*-mq.
+- Hệ quả thiết kế: topology entangler cho T-INT I2 phải được kiểm bằng reachable-term audit trước khi huấn luyện (tránh topology "khớp đồ thị" nhưng triệt tiêu term mục tiêu, như ring-4 CZ).
