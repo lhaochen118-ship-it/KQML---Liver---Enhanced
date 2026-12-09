@@ -141,3 +141,8 @@
 {"family": "chain", "n": 1600, "seed": 0, "model": "twin_cone_learned", "L": 3, "n_groups": 84, "K": 1, "C": 0.01, "val_auroc": 0.7824481458202389, "test_auroc": 0.7525599047727429, "n_feat": 580}
 {"family": "chain", "n": 1600, "seed": 1, "model": "twin_cone_learned", "L": 2, "n_groups": 56, "K": 1, "C": 0.01, "val_auroc": 0.7708576253467895, "test_auroc": 0.7783184718471847, "n_feat": 384}
 {"family": "chain", "n": 1600, "seed": 2, "model": "twin_cone_learned", "L": 2, "n_groups": 84, "K": 1, "C": 0.01, "val_auroc": 0.786128078817734, "test_auroc": 0.7826003477780032, "n_feat": 580}
+{"family": "chain", "n": 1600, "seed": 3, "model": "twin_cone_learned", "L": 3, "n_groups": 56, "K": 1, "C": 0.01, "val_auroc": 0.7598528433329419, "test_auroc": 0.7544434443444344, "n_feat": 384}
+{"family": "chain", "n": 1600, "seed": 4, "model": "twin_cone_learned", "L": 3, "n_groups": 1, "K": 2, "C": 0.3, "val_auroc": 0.713103448275862, "test_auroc": 0.7058857318863481, "n_feat": 56}
+{"family": "chain", "n": 1600, "seed": 5, "model": "twin_cone_learned", "L": 1, "n_groups": 30, "K": 1, "C": 0.01, "val_auroc": 0.7387436811787296, "test_auroc": 0.7689716673192011, "n_feat": 204}
+{"family": "chain", "n": 1600, "seed": 6, "model": "twin_cone_learned", "L": 2, "n_groups": 77, "K": 1, "C": 0.01, "val_auroc": 0.7633596791317683, "test_auroc": 0.7758558591424313, "n_feat": 528}
+{"family": "chain", "n": 1600, "seed": 7, "model": "twin_cone_learned", "L": 1, "n_groups": 32, "K": 1, "C": 0.3, "val_auroc": 0.7782814270642022, "test_auroc": 0.7723362204638737, "n_feat": 208}
