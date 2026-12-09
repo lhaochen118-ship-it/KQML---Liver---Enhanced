@@ -16,6 +16,16 @@
      "from": "dispatching",
      "t": "2026-12-09T11:06:53Z",
      "to": "running"
+    },
+    {
+     "from": "running",
+     "t": "2026-12-09T11:14:53Z",
+     "to": "finished"
+    },
+    {
+     "from": "finished",
+     "t": "2026-12-09T11:14:53Z",
+     "to": "validated"
     }
    ],
    "manifest": {
@@ -80,15 +90,18 @@
      "1"
     ],
     "executor": "local",
+    "exit_code": 0,
     "exit_file": "results/raw_logs/E014-C11_fourier_r1-678131e6/attempt1.exit",
+    "finished_at": 1796814893.7027845,
     "log": "results/raw_logs/E014-C11_fourier_r1-678131e6/attempt1.log",
     "next_poll": 1796814865.5553658,
     "pid": 526,
     "poll_interval": 151.875,
     "started": 1796814413.2393034,
-    "submitted_at": "2026-12-09T11:06:53Z"
+    "submitted_at": "2026-12-09T11:06:53Z",
+    "validated_at": 1796814893.7079282
    },
-   "state": "running"
+   "state": "validated"
   },
   "E014-C12_fourier_r2-b1f62816": {
    "attempts": 1,
@@ -102,6 +115,16 @@
      "from": "dispatching",
      "t": "2026-12-09T11:06:53Z",
      "to": "running"
+    },
+    {
+     "from": "running",
+     "t": "2026-12-09T11:14:53Z",
+     "to": "finished"
+    },
+    {
+     "from": "finished",
+     "t": "2026-12-09T11:14:53Z",
+     "to": "validated"
     }
    ],
    "manifest": {
@@ -166,15 +189,18 @@
      "1"
     ],
     "executor": "local",
+    "exit_code": 0,
     "exit_file": "results/raw_logs/E014-C12_fourier_r2-b1f62816/attempt1.exit",
+    "finished_at": 1796814893.7094758,
     "log": "results/raw_logs/E014-C12_fourier_r2-b1f62816/attempt1.log",
     "next_poll": 1796814865.560376,
     "pid": 528,
     "poll_interval": 151.875,
     "started": 1796814413.369826,
-    "submitted_at": "2026-12-09T11:06:53Z"
+    "submitted_at": "2026-12-09T11:06:53Z",
+    "validated_at": 1796814893.7127926
    },
-   "state": "running"
+   "state": "validated"
   },
   "E014-C13_fourier_r4-6f77c4aa": {
    "attempts": 1,
@@ -188,6 +214,16 @@
      "from": "dispatching",
      "t": "2026-12-09T11:06:53Z",
      "to": "running"
+    },
+    {
+     "from": "running",
+     "t": "2026-12-09T11:14:53Z",
+     "to": "finished"
+    },
+    {
+     "from": "finished",
+     "t": "2026-12-09T11:14:53Z",
+     "to": "validated"
     }
    ],
    "manifest": {
@@ -252,19 +288,43 @@
      "1"
     ],
     "executor": "local",
+    "exit_code": 0,
     "exit_file": "results/raw_logs/E014-C13_fourier_r4-6f77c4aa/attempt1.exit",
+    "finished_at": 1796814893.714306,
     "log": "results/raw_logs/E014-C13_fourier_r4-6f77c4aa/attempt1.log",
     "next_poll": 1796814865.561599,
     "pid": 530,
     "poll_interval": 151.875,
     "started": 1796814413.4153547,
-    "submitted_at": "2026-12-09T11:06:53Z"
+    "submitted_at": "2026-12-09T11:06:53Z",
+    "validated_at": 1796814893.7169795
    },
-   "state": "running"
+   "state": "validated"
   },
   "E014-C14_fourier_r8-1e409f3a": {
-   "attempts": 0,
-   "history": [],
+   "attempts": 1,
+   "history": [
+    {
+     "from": "planned",
+     "t": "2026-12-09T11:14:53Z",
+     "to": "dispatching"
+    },
+    {
+     "from": "dispatching",
+     "t": "2026-12-09T11:14:53Z",
+     "to": "running"
+    },
+    {
+     "from": "running",
+     "t": "2026-12-09T11:22:53Z",
+     "to": "finished"
+    },
+    {
+     "from": "finished",
+     "t": "2026-12-09T11:22:53Z",
+     "to": "validated"
+    }
+   ],
    "manifest": {
     "args": [
      "C14_fourier_r8"
@@ -318,11 +378,52 @@
     "timeout_s": 7200
    },
    "planned_at": "2026-12-09T10:52:13Z",
-   "state": "planned"
+   "run": {
+    "boot_id": "8d657ec4-6749-43cf-ba77-bb6003cd79f4",
+    "cmd": [
+     ".venv/bin/python",
+     "experiments/E014_link_degree_ladder/run.py",
+     "C14_fourier_r8",
+     "1"
+    ],
+    "executor": "local",
+    "exit_code": 0,
+    "exit_file": "results/raw_logs/E014-C14_fourier_r8-1e409f3a/attempt1.exit",
+    "finished_at": 1796815373.8101406,
+    "log": "results/raw_logs/E014-C14_fourier_r8-1e409f3a/attempt1.log",
+    "next_poll": 1796815345.6649148,
+    "pid": 1058,
+    "poll_interval": 151.875,
+    "started": 1796814893.721747,
+    "submitted_at": "2026-12-09T11:14:53Z",
+    "validated_at": 1796815373.8149872
+   },
+   "state": "validated"
   },
   "E014-C15_pqc_L1_r2-fa7db45e": {
-   "attempts": 0,
-   "history": [],
+   "attempts": 1,
+   "history": [
+    {
+     "from": "planned",
+     "t": "2026-12-09T11:14:53Z",
+     "to": "dispatching"
+    },
+    {
+     "from": "dispatching",
+     "t": "2026-12-09T11:14:53Z",
+     "to": "running"
+    },
+    {
+     "from": "running",
+     "t": "2026-12-09T11:22:53Z",
+     "to": "finished"
+    },
+    {
+     "from": "finished",
+     "t": "2026-12-09T11:22:53Z",
+     "to": "validated"
+    }
+   ],
    "manifest": {
     "args": [
      "C15_pqc_L1_r2"
@@ -376,11 +477,52 @@
     "timeout_s": 7200
    },
    "planned_at": "2026-12-09T10:52:13Z",
-   "state": "planned"
+   "run": {
+    "boot_id": "8d657ec4-6749-43cf-ba77-bb6003cd79f4",
+    "cmd": [
+     ".venv/bin/python",
+     "experiments/E014_link_degree_ladder/run.py",
+     "C15_pqc_L1_r2",
+     "1"
+    ],
+    "executor": "local",
+    "exit_code": 0,
+    "exit_file": "results/raw_logs/E014-C15_pqc_L1_r2-fa7db45e/attempt1.exit",
+    "finished_at": 1796815373.817302,
+    "log": "results/raw_logs/E014-C15_pqc_L1_r2-fa7db45e/attempt1.log",
+    "next_poll": 1796815345.6683965,
+    "pid": 1060,
+    "poll_interval": 151.875,
+    "started": 1796814893.7258525,
+    "submitted_at": "2026-12-09T11:14:53Z",
+    "validated_at": 1796815373.8219743
+   },
+   "state": "validated"
   },
   "E014-C16_pqc_L3_r4-5d8507b2": {
-   "attempts": 0,
-   "history": [],
+   "attempts": 1,
+   "history": [
+    {
+     "from": "planned",
+     "t": "2026-12-09T11:14:53Z",
+     "to": "dispatching"
+    },
+    {
+     "from": "dispatching",
+     "t": "2026-12-09T11:14:53Z",
+     "to": "running"
+    },
+    {
+     "from": "running",
+     "t": "2026-12-09T11:26:53Z",
+     "to": "finished"
+    },
+    {
+     "from": "finished",
+     "t": "2026-12-09T11:26:53Z",
+     "to": "validated"
+    }
+   ],
    "manifest": {
     "args": [
      "C16_pqc_L3_r4"
@@ -434,11 +576,42 @@
     "timeout_s": 7200
    },
    "planned_at": "2026-12-09T10:52:13Z",
-   "state": "planned"
+   "run": {
+    "boot_id": "8d657ec4-6749-43cf-ba77-bb6003cd79f4",
+    "cmd": [
+     ".venv/bin/python",
+     "experiments/E014_link_degree_ladder/run.py",
+     "C16_pqc_L3_r4",
+     "1"
+    ],
+    "executor": "local",
+    "exit_code": 0,
+    "exit_file": "results/raw_logs/E014-C16_pqc_L3_r4-5d8507b2/attempt1.exit",
+    "finished_at": 1796815613.8540642,
+    "log": "results/raw_logs/E014-C16_pqc_L3_r4-5d8507b2/attempt1.log",
+    "next_poll": 1796815601.6357038,
+    "pid": 1062,
+    "poll_interval": 227.8125,
+    "started": 1796814893.7350934,
+    "submitted_at": "2026-12-09T11:14:53Z",
+    "validated_at": 1796815613.8632002
+   },
+   "state": "validated"
   },
   "E014-C17_pqc_L7_r8-2173c2ab": {
-   "attempts": 0,
-   "history": [],
+   "attempts": 1,
+   "history": [
+    {
+     "from": "planned",
+     "t": "2026-12-09T11:22:53Z",
+     "to": "dispatching"
+    },
+    {
+     "from": "dispatching",
+     "t": "2026-12-09T11:22:53Z",
+     "to": "running"
+    }
+   ],
    "manifest": {
     "args": [
      "C17_pqc_L7_r8"
@@ -492,9 +665,26 @@
     "timeout_s": 7200
    },
    "planned_at": "2026-12-09T10:52:13Z",
-   "state": "planned"
+   "run": {
+    "boot_id": "8d657ec4-6749-43cf-ba77-bb6003cd79f4",
+    "cmd": [
+     ".venv/bin/python",
+     "experiments/E014_link_degree_ladder/run.py",
+     "C17_pqc_L7_r8",
+     "1"
+    ],
+    "executor": "local",
+    "exit_file": "results/raw_logs/E014-C17_pqc_L7_r8-2173c2ab/attempt1.exit",
+    "log": "results/raw_logs/E014-C17_pqc_L7_r8-2173c2ab/attempt1.log",
+    "next_poll": 1796815825.7406507,
+    "pid": 1149,
+    "poll_interval": 151.875,
+    "started": 1796815373.8288243,
+    "submitted_at": "2026-12-09T11:22:53Z"
+   },
+   "state": "running"
   }
  },
  "jobset": "P2_E014_link_degree",
- "updated": "2026-12-09T11:11:53Z"
+ "updated": "2026-12-09T11:27:53Z"
 }

@@ -1,0 +1,87 @@
+{
+ "job": {
+  "name": "E014-C15_pqc_L1_r2",
+  "experiment": "E014",
+  "hypothesis": "H-S01 / H-S03 (new mechanism candidate: link frequency capacity -> late-epoch overfitting)",
+  "method": "KAN backbone + link C15_pqc_L1_r2",
+  "dataset": "ILPD@sha256:087742ae drop18 (D-010)",
+  "split": "RepeatedStratifiedKFold(5x5, seed=2026) = E011/E012 folds; inner train/val 50/50",
+  "seed": "1000*rep+fold",
+  "entry": "experiments/E014_link_degree_ladder/run.py",
+  "args": [
+   "C15_pqc_L1_r2"
+  ],
+  "run_args": [
+   "1"
+  ],
+  "env": {},
+  "outputs": [
+   {
+    "remote": "experiments/E014_link_degree_ladder/runs/C15_pqc_L1_r2.jsonl",
+    "dest": null,
+    "type": "jsonl",
+    "required_keys": [
+     "branch",
+     "rep",
+     "fold",
+     "last",
+     "best_val"
+    ],
+    "unique_keys": [
+     "branch",
+     "rep",
+     "fold"
+    ],
+    "filter": {},
+    "expected_rows": 25
+   }
+  ],
+  "depends_on": [],
+  "executor": "local",
+  "priority": 40,
+  "timeout_s": 7200,
+  "max_retries": 2,
+  "resources": {
+   "cpus": 1,
+   "ram_gb": 1,
+   "est_cpu_hours": 0.1
+  },
+  "commit": "872f3f09e55dabdf79233be11de0d1f1576f0ba6",
+  "notes": "",
+  "job_id": "E014-C15_pqc_L1_r2-fa7db45e",
+  "config_hash": "fa7db45e75c2d871615e40c34974ba4818e57e7a63361306e828aa9a08486dd4"
+ },
+ "run": {
+  "executor": "local",
+  "pid": 1060,
+  "boot_id": "8d657ec4-6749-43cf-ba77-bb6003cd79f4",
+  "log": "results/raw_logs/E014-C15_pqc_L1_r2-fa7db45e/attempt1.log",
+  "exit_file": "results/raw_logs/E014-C15_pqc_L1_r2-fa7db45e/attempt1.exit",
+  "started": 1796814893.7258525,
+  "cmd": [
+   ".venv/bin/python",
+   "experiments/E014_link_degree_ladder/run.py",
+   "C15_pqc_L1_r2",
+   "1"
+  ],
+  "poll_interval": 151.875,
+  "next_poll": 1796815345.6683965,
+  "submitted_at": "2026-12-09T11:14:53Z",
+  "finished_at": 1796815373.817302,
+  "exit_code": 0
+ },
+ "validated": true,
+ "checks": [
+  {
+   "path": "/home/user/KQML---Liver---Enhanced/experiments/E014_link_degree_ladder/runs/C15_pqc_L1_r2.jsonl",
+   "ok": true,
+   "errors": [],
+   "sha256": "77d42d6b20f414dc50a8a42c1f1c4a1739f6ee73c0b1aa11707713b4d18959f0",
+   "bytes": 55428,
+   "rows_total": 25,
+   "rows_selected": 25,
+   "rows_unique": 25
+  }
+ ],
+ "at": "2026-12-09T11:22:53Z"
+}

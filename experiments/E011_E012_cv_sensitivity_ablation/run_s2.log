@@ -18,3 +18,4 @@ running C06_no_xcosx
 running C07_mlp_backbone_pqc
 running C08_pqc2q_zz_cnot
 running C09_pqc3q_zz_cnot
+running C10_val_frac_0.2

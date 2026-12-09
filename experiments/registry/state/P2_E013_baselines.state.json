@@ -5,7 +5,7 @@
  },
  "jobs": {
   "E013-baselines-all-a12e69b6": {
-   "attempts": 1,
+   "attempts": 2,
    "history": [
     {
      "from": "planned",
@@ -35,6 +35,16 @@
      "reason": "retry backoff elapsed",
      "t": "2026-12-09T11:12:19Z",
      "to": "planned"
+    },
+    {
+     "from": "planned",
+     "t": "2026-12-09T11:23:19Z",
+     "to": "dispatching"
+    },
+    {
+     "from": "dispatching",
+     "t": "2026-12-09T11:23:19Z",
+     "to": "running"
     }
    ],
    "last_error": "process vanished without exit code (container restart?)",
@@ -111,26 +121,24 @@
    "planned_at": "2026-12-09T10:43:07Z",
    "retry_at": 1796814739.509152,
    "run": {
-    "boot_id": "c14561ad-63eb-4f6a-9c39-47012fac351a",
+    "boot_id": "8d657ec4-6749-43cf-ba77-bb6003cd79f4",
     "cmd": [
      ".venv/bin/python",
      "experiments/E013_strong_baselines/run.py",
      "1"
     ],
-    "ended_at": 1796814619.5041504,
     "executor": "local",
-    "exit_file": "results/raw_logs/E013-baselines-all-a12e69b6/attempt1.exit",
-    "log": "results/raw_logs/E013-baselines-all-a12e69b6/attempt1.log",
-    "next_poll": 1796814594.5145879,
-    "pid": 1408,
-    "poll_interval": 512.578125,
-    "retryable": true,
-    "started": 1796813001.9110613,
-    "submitted_at": "2026-12-09T10:43:21Z"
+    "exit_file": "results/raw_logs/E013-baselines-all-a12e69b6/attempt2.exit",
+    "log": "results/raw_logs/E013-baselines-all-a12e69b6/attempt2.log",
+    "next_poll": 1796815680.8276794,
+    "pid": 1158,
+    "poll_interval": 101.25,
+    "started": 1796815399.5631866,
+    "submitted_at": "2026-12-09T11:23:19Z"
    },
-   "state": "planned"
+   "state": "running"
   }
  },
  "jobset": "P2_E013_baselines",
- "updated": "2026-12-09T11:12:19Z"
+ "updated": "2026-12-09T11:26:19Z"
 }
