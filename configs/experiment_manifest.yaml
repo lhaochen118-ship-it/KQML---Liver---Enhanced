@@ -1,0 +1,67 @@
+# Experiment manifest for scripts/orchestration/orch.py (Master Prompt V3.2 §18.2 "experiment planner").
+# Each experiment expands to units = cartesian product of `matrix`; `units_per_job` units are packed into one job.
+# Job ids are deterministic (hash of unit keys) so re-planning never duplicates work; state lives in
+# experiments/job_registry.jsonl. `{cpu}` is filled at submit time (local: cpu_local, Kaggle: cpu).
+# Fields: phase, hypotheses (traceability), priority (higher first), est_min_per_unit (1 slot), depends_on,
+# collect (globs copied back and merged; *.jsonl are line-union merged), seed_collected (ship already collected
+# outputs so resumable runners skip finished folds), bundle/bundle_extra (files embedded in the job), pip (Kaggle only).
+version: 1
+project: kqml-liver-enhanced
+defaults:
+  cpu: 4                # Kaggle CPU session = 4 cores (to be verified at smoke test)
+  cpu_local: 1
+  max_attempts: 3
+  timeout_min: 540      # below Kaggle's 12 h session limit [UNVERIFIED limit; re-check at smoke test]
+  units_per_job: 1
+  bundle: [src, scripts/orchestration/job_entry.py, data/raw, env]
+  pip: [pykan==0.2.8, pennylane==0.42.3, scikit-learn==1.7.1]
+
+experiments:
+  SMOKE:
+    phase: P0/P2 infra
+    hypotheses: []
+    enabled: false      # only via `orch.py smoke`
+    priority: 100
+    command: python experiments/E900_orchestrator_smoke/smoke_task.py {cpu}
+    bundle_extra: [experiments/E900_orchestrator_smoke/smoke_task.py]
+    collect: ["experiments/E900_orchestrator_smoke/out/*.json"]
+    est_min_per_unit: 1
+    timeout_min: 30
+    max_attempts: 1
+
+  E011_C00_resume:      # finish the 2 missing keep18 folds of the original configuration
+    phase: P2.2
+    hypotheses: [H-S02]
+    priority: 60
+    command: python experiments/E011_E012_cv_sensitivity_ablation/run.py C00_original {cpu}
+    bundle_extra: [experiments/E011_E012_cv_sensitivity_ablation/run.py]
+    collect: ["experiments/E011_E012_cv_sensitivity_ablation/runs/C00_original.jsonl"]
+    seed_collected: true
+    est_min_per_unit: 2
+
+  E012_2branch:         # key contrasts on both data branches (drop18, keep18): 50 folds per config
+    phase: P2.3
+    hypotheses: [H-S01, H-S02]
+    priority: 55
+    command: python experiments/E011_E012_cv_sensitivity_ablation/run.py {config} {cpu} {shard}
+    matrix:
+      config: [C01_kan_fourier14, C02_kan_only]
+      shard: [0/5, 1/5, 2/5, 3/5, 4/5]
+    bundle_extra: [experiments/E011_E012_cv_sensitivity_ablation/run.py]
+    collect: ["experiments/E011_E012_cv_sensitivity_ablation/runs/*.shard*.jsonl"]
+    seed_collected: true
+    est_min_per_unit: 5
+
+  E012_1branch:         # remaining ablations on drop18 only: 25 folds per config
+    phase: P2.3
+    hypotheses: [H-S01, PF-09, Q-05]
+    priority: 50
+    command: python experiments/E011_E012_cv_sensitivity_ablation/run.py {config} {cpu} {shard}
+    matrix:
+      config: [C03_no_class_weights, C04_per_sample_weights, C05_raw_features, C06_no_xcosx,
+               C07_mlp_backbone_pqc, C08_pqc2q_zz_cnot, C09_pqc3q_zz_cnot, C10_val_frac_0.2]
+      shard: [0/5, 1/5, 2/5, 3/5, 4/5]
+    bundle_extra: [experiments/E011_E012_cv_sensitivity_ablation/run.py]
+    collect: ["experiments/E011_E012_cv_sensitivity_ablation/runs/*.shard*.jsonl"]
+    seed_collected: true
+    est_min_per_unit: 3

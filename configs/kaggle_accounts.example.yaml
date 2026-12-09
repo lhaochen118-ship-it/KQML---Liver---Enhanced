@@ -1,0 +1,9 @@
+# Copy to configs/kaggle_accounts.local.yaml (gitignored) and fill in. NEVER put token values in this file.
+# Tokens: environment variable named by token_env (default KAGGLE_API_TOKEN__<ALIAS uppercased>), or a private
+# file ~/.config/kqml/kaggle_tokens.env with lines KAGGLE_API_TOKEN__<ALIAS>=<token> (chmod 600), or
+# config_dir: a directory holding a legacy kaggle.json / access_token.
+# authorized: include the account in the scheduling pool only if its use for this project is permitted under
+# the Kaggle Terms of Use (one account per person; no multiple accounts to get around quotas).
+# max_slots: concurrent CPU sessions the account may use (user-supplied, verified by observation).
+accounts:
+  - {alias: acc01, username: <kaggle_username>, token_env: KAGGLE_API_TOKEN__ACC01, max_slots: 5, authorized: false}

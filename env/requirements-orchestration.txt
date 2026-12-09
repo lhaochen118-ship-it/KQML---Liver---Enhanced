@@ -1,0 +1,4 @@
+# Orchestrator (scripts/orchestration) — installed into the same .venv as the research env
+kaggle==2.2.5
+kagglesdk==0.1.39
+pyyaml==6.0.4

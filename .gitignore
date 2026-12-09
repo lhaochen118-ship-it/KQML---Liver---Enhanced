@@ -6,3 +6,7 @@ data/processed/
 catboost_info/
 kaggle/dist/
 kaggle_work/
+.orch/
+configs/kaggle_accounts.local.yaml
+configs/kaggle_accounts.yaml
+*.env
