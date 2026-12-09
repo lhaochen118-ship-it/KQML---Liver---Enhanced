@@ -230,7 +230,7 @@ Trường: (1) ID · (2) RQ · (3) Phát biểu · (4) Cơ sở lý thuyết · 
 7. **Alternatives**: H-P10 (PQC có prior/cấu trúc mà twin tuyến tính không có).
 8. **Null** (non-inferiority): PQC − twin > δ_S.
 9. **Prediction**: twin ≥ PQC ở mọi ô (như EBM ở E040); bằng hoặc tốt hơn EBM matched ở family tần số cao.
-10. **Setup**: E040 setup (split, test 5000, `data_seed = 100000 + seed`), seed 0–9; PQC: E040 cho seed 0–4 + chạy mới 5–9; twin: ridge-logistic, C chọn trên val.
+10. **Setup**: E040 setup (split, test 5000, `data_seed = 100000 + seed`), seed 0–9; PQC: E040 cho seed 0–4 + chạy mới 5–9; twin: ridge-logistic, C chọn trên val. (Phiên chính đã đăng ký và đang chạy E043 `fourier_twin` seed 0–9 và E042 `pqc_tuning_gap` seed 5–9 — phủ phần oracle; phần còn thiếu: twin trên G học trong inner CV.)
 11. **Baselines/controls**: EBM matched, EBM auto, HGB, HGB matched (E041), LR; reachable-term audit trước train (B7).
 12. **Dataset**: synthetic exploratory seed 0–9 (claim G2); confirmatory 1000–1019 chỉ sau G3.
 13. **Metrics**: AUROC; AP/recall@|E| (fanova_mc, thang logit); số tham số.

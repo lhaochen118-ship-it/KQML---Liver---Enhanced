@@ -1,7 +1,7 @@
 # Research Decision Gates
 
 Quyết định khả dĩ tại mọi gate/step: **Continue, Refine, Expand, Combine, Simplify, Pivot, Pause, Reject** (mục 16). Mỗi quyết định ghi `DECISION_LOG.md` với bối cảnh, phương án, bằng chứng, lý do, điều kiện xem xét lại. Không tiếp tục chỉ vì đã đầu tư nhiều; không chuyển hướng vì một thất bại đơn lẻ.
-Ngưỡng định lượng dưới đây là **đề xuất**, được khoá cùng protocol tại G1 (có thể điều chỉnh trước khi khoá, có ghi lý do).
+Ngưỡng định lượng dưới đây là đề xuất ban đầu; **giá trị đã khoá tại G1 nằm ở `docs/PREREGISTRATION.md` §4.3 và §6** (vd. δ_R = 0.02 AUROC cho dữ liệu thực; δ_S = 0.01 cho synthetic) — khi mâu thuẫn, PREREGISTRATION thắng.
 
 ## G1 — Foundation Gate (sau P2–P4)
 | ID | Tiêu chí | Đạt khi |

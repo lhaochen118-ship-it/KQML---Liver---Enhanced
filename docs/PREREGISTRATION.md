@@ -107,4 +107,7 @@ Mọi lưới qua orchestrator (`configs/experiment_manifest.yaml`, `experiments
 - Đây là ngoại lệ có chủ đích với §2 ("dataset mới chỉ vào development hoặc vùng confirmatory pre-register riêng"): A2 chính là pre-registration riêng đó cho DS-16, được viết trước khi có bất kỳ mô hình nào trên DS-16 (chỉ thống kê mô tả, `datasets/REPUTABLE_DATASET_REVIEW.md`).
 - Nhãn survival: sự kiện trước mốc = 1, theo dõi qua mốc = 0, kiểm duyệt trước mốc bị loại (như DS-04/DS-14); mốc và quy tắc chọn mốc ở review §6.
 - DS-18 (n 7679): mọi mô hình (cổ điển và lượng tử) huấn luyện trên subsample phân tầng min(n_outer_train, 2000) của mỗi outer fold, seed 2026 + fold_id; test là toàn bộ outer-test. Kết quả cổ điển trên toàn bộ train chỉ báo cáo phụ.
+### A3 — 2026-12-09: làm rõ seed cho G2 và ngân sách tuning Stage II (D-030; trước khi chạy các thí nghiệm liên quan)
+- §1 H-S05 "synthetic confirmatory seeds" chỉ áp dụng cho claim **confirmatory sau G3**. Quyết định G2 (thăm dò, Stage II) dùng seed exploratory 0–9 (≥ 10 seed theo §6); seed 5–9 đóng vai replication held-out của E040. Seed 1000–1019 khoá tới G3.
+- Ngân sách tuning Stage II thăm dò: tối thiểu 3 cấu hình/mô hình, **bằng nhau** giữa các mô hình được so (thay mặc định 20 của §3.1, vốn áp dụng cho đánh giá nested CV development/confirmatory). Đánh giá development/confirmatory giữ 20.
 - Addendum tiếp theo dự kiến tại G3: kiến trúc phương pháp khoá + danh sách so sánh confirmatory.

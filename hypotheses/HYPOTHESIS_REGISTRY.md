@@ -38,6 +38,9 @@ Seed hypotheses (`H-Snn`) từ audit sơ bộ — **tất cả: chưa kiểm ch�
 - RQ: RQ-07. Thí nghiệm: P4.2 (EBM pairwise gain, H-statistic, permutation). Implication nếu đúng: T-INT dùng synthetic + dataset tabular giàu interaction; liver là case study (trigger T2).
 - **Trạng thái 2026-12-09: được hỗ trợ (sơ bộ)** — E020: không dataset liver nào có lợi từ pair terms (ILPD drop18 ΔAUROC −0.002 [−0.011, +0.007]; Hepatitis/Cirrhosis CI rộng; HCV ở trần). Trên 15 biến thể dataset chỉ DS-15 có tín hiệu (+0.033) và có thể là artifact (LR ≈ EBM-pair). Không mô hình có tương tác nào vượt LR (post-hoc). ⇒ trigger T2: T-INT dựa chủ yếu trên synthetic.
 
+- Cập nhật 2026-12-09 (D-028/D-029): DS-15 đã bị loại (không uy tín đủ); trên các dataset còn giữ (ILPD, Cleveland, Mayo PBC, Heart Failure) không có dataset nào cho thấy tín hiệu tương tác (E020). Development mới (Colon, FLChain, Hungarian) chưa screening.
+- Vòng P5 (2026-12-09): 24 hypothesis chi tiết H-P01..H-P24 ở `hypotheses/HYPOTHESES_P5_ROUND1.md` (tinh chỉnh H-S0x).
+
 ### H-S07 — Diễn giải trên feature gốc của bản gốc không trung thực (unfaithful) do projection + `x·cos x`
 - RQ: RQ-05. Thí nghiệm: P1.2 + faithfulness (deletion/insertion) so với EBM/SHAP trên LR.
 
