@@ -1,0 +1,30 @@
+######## abs:"random Fourier features" AND abs:dequantiz
+TOTAL 0
+######## abs:"classical surrogate" AND abs:"quantum machine learning"
+TOTAL 5
+[2206.11740v1] 2022-06-23 | Classical surrogates for quantum learning models | Franz J. Schreiber, Jens Eisert, Johannes Jakob Meyer | JR=Phys. Rev. Lett. 131, 100803 (2023) DOI=10.1103/PhysRevLett.131.100803
+[2302.01365v3] 2023-02-02 | Contextuality and inductive bias in quantum machine learning | Joseph Bowles, Victoria J Wright, Máté Farkas, Nathan Killoran et al. | JR=None DOI=None
+[2508.06131v1] 2025-08-08 | Enhancing the Scalability of Classical Surrogates for Real-World Quantum Machine Learning Applications | Philip Anton Hernicht, Alona Sakhnenko, Corey O'Meara, Giorgio Cortiana et al. | JR=None DOI=10.1007/s42484-026-00420-6
+[2609.17789v1] 2026-09-15 | QiT: Quantum-Inspired Transformer for Visual Recognition Task | Badri N. Patro, Vijay Agneeswaran | JR=None DOI=None
+[2608.18155v1] 2026-08-13 | How Quantum Is the Advantage? A Fair, Calibration- and Noise-Aware Benchmark and Attribution Audit of Quantum Machine Learning for Network Intrusion Detection | Syeda Anshrah Gillani, Mirza Samad Ahmed Baig, Shahid Munir Shah, Asher Ali et al. | JR=None DOI=None
+######## ti:"barren plateaus" AND ti:"classical simulability"
+TOTAL 2
+[2312.09121v3] 2023-12-14 | Does provable absence of barren plateaus imply classical simulability? | M. Cerezo, Martin Larocca, Diego García-Martín, N. L. Diaz et al. | JR=Nature Communications 16, 7907 (2025) DOI=10.1038/s41467-025-63099-6
+[2602.04676v1] 2026-02-04 | Pre-optimization of quantum circuits, barren plateaus and classical simulability: tensor networks to unlock the variational quantum eigensolver | Baptiste Anselme Martin, Thomas Ayral | JR=None DOI=None
+######## ti:"Shadows of quantum machine learning"
+TOTAL 1
+[2306.00061v2] 2023-05-31 | Shadows of quantum machine learning | Sofiene Jerbi, Casper Gyurik, Simon C. Marshall, Riccardo Molteni et al. | JR=Nature Communications 15, 5676 (2024) DOI=10.1038/s41467-024-49877-8
+######## abs:dequantiz AND abs:"variational quantum" AND abs:"machine learning"
+TOTAL 1
+[2307.06937v2] 2023-07-13 | Dequantizing quantum machine learning models using tensor networks | Seongwook Shin, Yong Siah Teo, Hyunseok Jeong | JR=Phys. Rev. Res. 6(2) 2024 023218 DOI=10.1103/PhysRevResearch.6.023218
+######## abs:"Pauli propagation" AND abs:"quantum machine learning"
+TOTAL 3
+[2610.17755v1] 2026-10-13 | PADO-Pauli: A GPU-Accelerated Implementation of Pauli Propagation | Hyunwoo Kim, Youngseok Lee | JR=None DOI=None
+[2610.32571v1] 2026-10-23 | Classical Pre-Training of Large Shallow Parametrized Quantum Circuits through Pauli Propagation and deployment on Quantum Hardware | Saverio Monaco, Jamal Slim, Ran Xue, Dirk Krücker et al. | JR=None DOI=None
+[2512.16674v6] 2025-12-18 | Symbolic Pauli Propagation for Gradient-Enabled Pre-Training of Quantum Circuits | Saverio Monaco, Jamal Slim, Florian Rehm, Dirk Krücker et al. | JR=None DOI=None
+######## abs:"quantum convolutional neural networks" AND abs:"classically simulable"
+TOTAL 4
+[2408.12739v2] 2024-08-22 | Quantum Convolutional Neural Networks are Effectively Classically Simulable | Pablo Bermejo, Paolo Braccia, Manuel S. Rudolph, Zoë Holmes et al. | JR=PRX Quantum 7, 020304 (2026) DOI=10.1103/8qt9-72ts
+[2405.01554v1] 2024-03-16 | Early-stage detection of cognitive impairment by hybrid quantum-classical algorithm using resting-state functional MRI time-series | Junggu Choi, Tak Hur, Daniel K. Park, Na-Young Shin et al. | JR=None DOI=None
+[2606.14822v1] 2026-06-12 | Quantum Machine Learning for Industrial Applications | Léo Monbroussou | JR=Sorbonne University, EDITE doctoral school, LIP6 laboratory, 2025 DOI=10.70675/78b65d31z6c74z4ccfz8ce3zdbde6bf748e9
+[2408.08701v4] 2024-08-16 | Quantum convolutional neural networks for jet images classification | Hala Elhag, Tobias Hartung, Karl Jansen, Lento Nagano et al. | JR=None DOI=None

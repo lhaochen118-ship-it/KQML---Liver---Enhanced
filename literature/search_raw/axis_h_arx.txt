@@ -1,0 +1,12 @@
+######## abs:"Indian Liver Patient"
+TOTAL 6
+[2611.15241v1] 2026-11-11 | KQML-Liver: Interpretable Hybrid Quantum Machine Learning with Kolmogorov-Arnold Networks for Liver Disease Classification | Nhat-Long Nguyen, Viet-Loi Dinh, Trong-Nghia Pham | JR=None DOI=None
+[2212.12534v1] 2022-12-23 | A Privacy-Preserving Model based on Differential Approach for Sensitive Data in Cloud Environment | Ashutosh Kumar Singh, Rishabh Gupta | JR=Multimedia Tools and Applications (2022) DOI=10.1007/s11042-021-11751-w
+[2412.21156v1] 2024-12-30 | Unified dimensionality reduction techniques in chronic liver disease detection | Anand Karna, Naina Khan, Rahul Rauniyar, Prashant Giridhar Shambharkar | JR=None DOI=None
+[2611.09102v1] 2026-11-06 | COMBIO: Automated Discovery of a Compact Composite Biomarker from Routine Laboratory Panels | Tomer D. Meirman, Lior S. Rokach, Bracha Shapira, Seffi Cohen et al. | JR=None DOI=None
+[2209.13836v3] 2022-09-28 | Mutual Information Assisted Ensemble Recommender System for Identifying Critical Risk Factors in Healthcare Prognosis | Abhishek Dey, Debayan Goswami, Rahul Roy, Susmita Ghosh et al. | JR=None DOI=None
+[2412.13350v1] 2024-12-17 | A Novel Machine Learning Classifier Based on Genetic Algorithms and Data Importance Reformatting | A. K. Alkhayyata, N. M. Hewahi | JR=Agrociencia 57 (10), 2023 DOI=None
+######## abs:ILPD AND abs:liver
+TOTAL 2
+[2611.15241v1] 2026-11-11 | KQML-Liver: Interpretable Hybrid Quantum Machine Learning with Kolmogorov-Arnold Networks for Liver Disease Classification | Nhat-Long Nguyen, Viet-Loi Dinh, Trong-Nghia Pham | JR=None DOI=None
+[2412.21156v1] 2024-12-30 | Unified dimensionality reduction techniques in chronic liver disease detection | Anand Karna, Naina Khan, Rahul Rauniyar, Prashant Giridhar Shambharkar | JR=None DOI=None

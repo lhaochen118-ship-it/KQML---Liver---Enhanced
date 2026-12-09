@@ -42,7 +42,7 @@ Chưa có phương pháp mới. Baseline tham chiếu mạnh nhất đã đo: lo
 Đã trả lời: Q-01 (→ D-010), Q-03 (→ D-011), Q-04 (→ D-012), Q-05 (→ D-013), Q-06 (→ D-009).
 
 ## Next actions — chi tiết `docs/RESEARCH_MASTER_PLAN.md` §5
-1. Chờ E011/E012 (CV 5×5, 11 config) và E013 (9 baseline nested CV) → tổng hợp, CI, test thống kê → `reports/BASELINE_VERIFICATION_REPORT.md` (Table 1 đã hiệu chỉnh).
-2. ∥ P3: agent literature đang xác minh seed L-001..L-028, novelty Prop-1/Conj-2/RQ\*, tìm paper Q1 về 18 dòng (Q-07).
+1. (Đã dừng theo yêu cầu người dùng; kết quả partial ở `reports/p2/tables.md`: drop18 — C00 AUROC 0.623 [last] / 0.708 [best_val] vs LR 0.764, SVM 0.775.) Chạy tiếp E011/E012 (C01–C10) và E013 keep18 → tổng hợp, CI, test thống kê → `reports/BASELINE_VERIFICATION_REPORT.md` (Table 1 đã hiệu chỉnh).
+2. P3: agent literature bị dừng giữa chừng (chỉ có `literature/search_raw`, `literature/scripts`, CHƯA review; ứng viên Q-07: Donaire et al. 2026, EAAI 164:113240 [UNVERIFIED]); cần xác minh seed L-001..L-028, novelty Prop-1/Conj-2/RQ\*, tìm paper Q1 về 18 dòng (Q-07).
 3. Cập nhật H-S01 (dequantization), H-S02, PF-09 theo kết quả; rồi P4 (datasets, pre-registration, synthetic suite) → G1.
 Không làm lại: E000, E001, E010 (trừ khi đổi env/dữ liệu).

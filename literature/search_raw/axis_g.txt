@@ -1,0 +1,14 @@
+######## ti:"Purifying Interaction Effects"
+TOTAL 1
+[1911.04974v3] 2019-11-12 | Purifying Interaction Effects with the Functional ANOVA: An Efficient Algorithm for Recovering Identifiable Additive Models | Benjamin Lengerich, Sarah Tan, Chun-Hao Chang, Giles Hooker et al. | JR=None DOI=None
+######## ti:"shapiq"
+TOTAL 1
+[2410.01649v1] 2024-10-02 | shapiq: Shapley Interactions for Machine Learning | Maximilian Muschalik, Hubert Baniecki, Fabian Fumagalli, Patrick Kolpaczki et al. | JR=None DOI=None
+######## ti:"Faith-Shap"
+TOTAL 1
+[2203.00870v3] 2022-03-02 | Faith-Shap: The Faithful Shapley Interaction Index | Che-Ping Tsai, Chih-Kuan Yeh, Pradeep Ravikumar | JR=None DOI=None
+######## ti:"How does this interaction affect me"
+TOTAL 1
+[2006.10965v1] 2020-06-19 | How does this interaction affect me? Interpretable attribution for feature interactions | Michael Tsang, Sirisha Rambhatla, Yan Liu | JR=None DOI=None
+######## abs:"functional ANOVA" AND abs:"neural network" AND abs:identifiab
+TOTAL 0

@@ -1,0 +1,9 @@
+######## abs:"mutual information" AND abs:"feature map" AND abs:entangl AND abs:quantum
+TOTAL 0
+######## abs:"data-driven" AND abs:"entangling" AND abs:"feature map"
+TOTAL 2
+[2608.17495v1] 2026-08-18 | Noise Resilience of Quantum Support Vector Machine with Selected Feature Maps | Muhammad Ahsan Shakeel, Saad Muzammil, Danyal Tayyub, Muhammad Faryad | JR=IEEE Optoelectronics Global Conference (IEEE OGC), Shenzhen, China September 8-11, (2026) DOI=None
+[2612.13210v1] 2026-12-08 | UnMix-SEM: Uncalibrated Multi-Detector Intrinsics Extraction and Denoising in Single-View Scanning Electron Microscopy | Marek Konecny, Martin Cadik, Tomas Polasek | JR=None DOI=None
+######## abs:"correlation" AND abs:"qubit" AND abs:"feature" AND abs:"entanglement structure" AND abs:classif
+TOTAL 1
+[2608.04379v1] 2026-08-05 | Image Classification Using CNN-QNN Hybrid Model with Optimized Correlated Features | Minseo Seong, Youngwook Kim | JR=None DOI=None

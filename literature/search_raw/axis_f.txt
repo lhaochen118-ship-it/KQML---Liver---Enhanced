@@ -1,0 +1,45 @@
+######## abs:"Kolmogorov-Arnold" AND abs:tabular
+TOTAL 25
+[2505.04775v2] 2025-05-07 | Prediction via Shapley Value Regression | Amr Alkhatib, Roman Bresson, Henrik Boström, Michalis Vazirgiannis | JR=None DOI=None
+[2501.15757v3] 2025-01-27 | Efficiency Bottlenecks of Convolutional Kolmogorov-Arnold Networks: A Comprehensive Scrutiny with ImageNet, AlexNet, LeNet and Tabular Classification | Ashim Dahal, Saydul Akbar Murad, Nick Rahimi | JR=None DOI=None
+[2512.09084v3] 2025-12-09 | GS-KAN: Parameter-Efficient Kolmogorov-Arnold Networks via Sprecher-Type Shared Basis Functions | Oscar Eliasson | JR=None DOI=None
+[2409.08806v2] 2024-09-13 | TabKANet: Tabular Data Modeling with Kolmogorov-Arnold Network and Transformer | Weihao Gao, Zheng Gong, Zhuo Deng, Fuju Rong et al. | JR=None DOI=None
+[2406.14529v1] 2024-06-20 | A Benchmarking Study of Kolmogorov-Arnold Networks on Tabular Data | Eleonora Poeta, Flavio Giobergia, Eliana Pastor, Tania Cerquitelli et al. | JR=None DOI=10.1109/AICT61888.2024.10740444
+[2601.19449v2] 2026-01-27 | Fixed Aggregation Features Can Rival GNNs | Celia Rubio-Madrigal, Rebekka Burkholz | JR=None DOI=None
+[2504.06559v3] 2025-04-09 | TabKAN: Advancing Tabular Data Analysis using Kolmogorov-Arnold Network | Ali Eslamian, Alireza Afzal Aghaei, Qiang Cheng | JR=Machine Learning for Computational Science and Engineering, 1(2): 40, 2025 DOI=10.1007/s44379-025-00042-y
+[2602.22777v1] 2026-02-26 | KMLP: A Scalable Hybrid Architecture for Web-Scale Tabular Data Modeling | Mingming Zhang, Pengfei Shi, Zhiqing Xiao, Feng Zhao et al. | JR=None DOI=None
+[2412.02097v3] 2024-12-03 | Beyond Tree Models: A Hybrid Model of KAN and gMLP for Large-Scale Financial Tabular Data | Mingming Zhang, Jiahao Hu, Pengfei Shi, Ningtao Wang et al. | JR=None DOI=None
+[2603.20184v1] 2026-03-20 | Kolmogorov-Arnold causal generative models | Alejandro Almodóvar, Mar Elizo, Patricia A. Apellániz, Santiago Zazo et al. | JR=None DOI=None
+[2509.16750v3] 2025-09-20 | Interpretable Clinical Classification with Kolmogorov-Arnold Networks | Alejandro Almodóvar, Patricia A. Apellániz, Alba Garrido, Fernando Fernández-Salvador et al. | JR=None DOI=None
+[2507.02466v2] 2025-07-03 | Variational Kolmogorov-Arnold Network | Francesco Alesiani, Henrik Christiansen, Federico Errica | JR=None DOI=None
+[2606.25434v1] 2026-06-24 | Interpretable Concept-Guided Polynomial Tabular Kolmogorov-Arnold Network for EEG-Based Mild Cognitive Impairment Detection | Yosef Bernardus Wirian, Qiang Cheng | JR=None DOI=None
+[2507.14121v2] 2025-07-18 | Are Kolmogorov-Arnold Networks (KANs) Suitable for Imbalanced Data Classification? | Pankaj Yadav, Vivek Vijay | JR=IEEE Transactions on Emerging Topics in Computational Intelligence, 2026 DOI=10.1109/TETCI.2026.3747841
+[2607.13413v1] 2026-07-15 | Is the Statistical Advantage Worth the Cost? An Empirical Comparison of KANs and MLPs for Structured Data Classification | Matthew Steven P. Toledo, Justine Raphael H. Jacinto, Vivekjeet Singh Chambal, Rodolfo C. Camaclang et al. | JR=None DOI=None
+[2509.07103v2] 2025-09-08 | Lookup multivariate Kolmogorov-Arnold Networks | Sergey Pozdnyakov, Philippe Schwaller | JR=None DOI=None
+[2609.17825v1] 2026-09-15 | NObSP: Functional Decomposition of Neural Networks via Oblique Subspace Projections | Alexander Caicedo, Víctor De La Hoz, Santiago Alférez | JR=None DOI=None
+[2511.14852v1] 2025-11-18 | PolyKAN: Efficient Fused GPU Operators for Polynomial Kolmogorov-Arnold Network Variants | Mingkun Yu, Heming Zhong, Dan Huang, Yutong Lu et al. | JR=None DOI=None
+[2610.37001v1] 2026-10-27 | Meta Models: Models that Model Learning | Peihang Li, Ziming Liu | JR=None DOI=None
+[2606.17886v3] 2026-06-16 | Monotonic Kolmogorov-Arnold Networks: A Theoretical and Empirical Study of Monotonicity as an Inductive Bias | Mikhail Krasnov, Blaž Bertalanič, Carolina Fortuna | JR=None DOI=None
+[2509.23366v3] 2025-09-27 | Splines-Based Feature Importance in Kolmogorov-Arnold Networks: A Framework for Supervised Tabular Data Dimensionality Reduction | Ange-Clément Akazan, Verlon Roel Mbingui | JR=None DOI=None
+[2608.23276v2] 2026-08-24 | A Multidimensional Data-Driven Hybrid Transformer Framework for Non-invasive Continuous Blood Pressure Prediction | Yuexin Ma, Jingqi Hou, Yuxuan Kang, Zhaoying Liu | JR=None DOI=None
+[2407.04819v1] 2024-07-05 | RPN: Reconciled Polynomial Network Towards Unifying PGMs, Kernel SVMs, MLP and KAN | Jiawei Zhang | JR=None DOI=None
+[2611.02856v1] 2026-11-02 | Kolmogorov-Arnold Networks vs. Multi-Layer Perceptrons: A Rigorous Statistical Benchmark on Clinical Tabular Data | Rafał Wodziński, Paweł Szczerbiak | JR=None DOI=None
+[2611.25942v1] 2026-11-19 | Gradient Boosting with Kolmogorov-Arnold Units for Interpretable Regression beyond Pairwise Interactions | Minjong Cheon, Hanseon Joo, Eunji Lee | JR=None DOI=None
+######## ti:"Fourier" AND ti:"Kolmogorov-Arnold"
+TOTAL 6
+[2502.06018v3] 2025-02-09 | Kolmogorov-Arnold Fourier Networks | Jusheng Zhang, Yijia Fan, Kaitong Cai, Keze Wang et al. | JR=None DOI=None
+[2411.17296v3] 2024-11-26 | GrokFormer: Graph Fourier Kolmogorov-Arnold Transformers | Guoguo Ai, Guansong Pang, Hezhe Qiao, Yuan Gao et al. | JR=None DOI=None
+[2409.09323v3] 2024-09-14 | Implicit Neural Representations with Fourier Kolmogorov-Arnold Networks | Ali Mehrabian, Parsa Mojarad Adi, Moein Heidari, Ilker Hacihaliloglu | JR=None DOI=None
+[2601.06406v1] 2026-01-10 | Representing Sounds as Neural Amplitude Fields: A Benchmark of Coordinate-MLPs and A Fourier Kolmogorov-Arnold Framework | Linfei Li, Lin Zhang, Zhong Wang, Fengyi Zhang et al. | JR=None DOI=10.1609/aaai.v39i23.34624
+[2512.12001v1] 2025-12-12 | HWF-PIKAN: A Multi-Resolution Hybrid Wavelet-Fourier Physics-Informed Kolmogorov-Arnold Network for solving Collisionless Boltzmann Equation | Mohammad E. Heravifard, Kazem Hejranfar | JR=None DOI=None
+[2503.23647v2] 2025-03-31 | Introducing the Short-Time Fourier Kolmogorov Arnold Network: A Dynamic Graph CNN Approach for Tree Species Classification in 3D Point Clouds | Said Ohamouddou, Mohamed Ohamouddou, Hanaa El Afia, Abdellatif El Afia et al. | JR=None DOI=None
+######## abs:"Kolmogorov-Arnold" AND abs:interpretab AND abs:interaction
+TOTAL 0
+######## abs:"Kolmogorov-Arnold" AND abs:"additive model"
+TOTAL 4
+[2205.06376v1] 2022-05-12 | KASAM: Spline Additive Models for Function Approximation | Heinrich van Deventer, Pieter Janse van Rensburg, Anna Bosman | JR=None DOI=None
+[2509.16750v3] 2025-09-20 | Interpretable Clinical Classification with Kolmogorov-Arnold Networks | Alejandro Almodóvar, Patricia A. Apellániz, Alba Garrido, Fernando Fernández-Salvador et al. | JR=None DOI=None
+[2605.23082v2] 2026-05-21 | KAPLAN: Kolmogorov-Arnold Prognostic Learnable Activation Networks for Survival Analysis | Stelios Boulitsakis Logothetis, Angela Wood, Pietro Liò | JR=None DOI=None
+[2604.00400v2] 2026-04-01 | Explainable Functional Relation Discovery for Battery State-of-Health Using Kolmogorov-Arnold Network | Sanchita Ghosh, Tanushree Roy | JR=None DOI=None
+######## abs:"Kolmogorov-Arnold" AND (abs:clinical OR abs:medical) AND abs:interpretab
+TOTAL 0
