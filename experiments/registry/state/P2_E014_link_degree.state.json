@@ -1,15 +1,28 @@
 {
  "created": "2026-12-09T10:52:13Z",
- "executors": {},
+ "executors": {
+  "local": {}
+ },
  "jobs": {
   "E014-C11_fourier_r1-678131e6": {
-   "attempts": 0,
-   "history": [],
+   "attempts": 1,
+   "history": [
+    {
+     "from": "planned",
+     "t": "2026-12-09T11:06:53Z",
+     "to": "dispatching"
+    },
+    {
+     "from": "dispatching",
+     "t": "2026-12-09T11:06:53Z",
+     "to": "running"
+    }
+   ],
    "manifest": {
     "args": [
      "C11_fourier_r1"
     ],
-    "commit": "e625b0d37d97076fefe69a7d2de581aa6844f32a",
+    "commit": "872f3f09e55dabdf79233be11de0d1f1576f0ba6",
     "config_hash": "678131e69f03e164d20c52b50878a8aa3ac77ca35767073eb6d9180894262ef9",
     "dataset": "ILPD@sha256:087742ae drop18 (D-010)",
     "depends_on": [],
@@ -58,16 +71,44 @@
     "timeout_s": 7200
    },
    "planned_at": "2026-12-09T10:52:13Z",
-   "state": "planned"
+   "run": {
+    "boot_id": "8d657ec4-6749-43cf-ba77-bb6003cd79f4",
+    "cmd": [
+     ".venv/bin/python",
+     "experiments/E014_link_degree_ladder/run.py",
+     "C11_fourier_r1",
+     "1"
+    ],
+    "executor": "local",
+    "exit_file": "results/raw_logs/E014-C11_fourier_r1-678131e6/attempt1.exit",
+    "log": "results/raw_logs/E014-C11_fourier_r1-678131e6/attempt1.log",
+    "next_poll": 1796814488.5551386,
+    "pid": 526,
+    "poll_interval": 45.0,
+    "started": 1796814413.2393034,
+    "submitted_at": "2026-12-09T11:06:53Z"
+   },
+   "state": "running"
   },
   "E014-C12_fourier_r2-b1f62816": {
-   "attempts": 0,
-   "history": [],
+   "attempts": 1,
+   "history": [
+    {
+     "from": "planned",
+     "t": "2026-12-09T11:06:53Z",
+     "to": "dispatching"
+    },
+    {
+     "from": "dispatching",
+     "t": "2026-12-09T11:06:53Z",
+     "to": "running"
+    }
+   ],
    "manifest": {
     "args": [
      "C12_fourier_r2"
     ],
-    "commit": "e625b0d37d97076fefe69a7d2de581aa6844f32a",
+    "commit": "872f3f09e55dabdf79233be11de0d1f1576f0ba6",
     "config_hash": "b1f62816d4b098d7af05fabcf253f3d698217824bbc84407b5e0792e72931843",
     "dataset": "ILPD@sha256:087742ae drop18 (D-010)",
     "depends_on": [],
@@ -116,16 +157,44 @@
     "timeout_s": 7200
    },
    "planned_at": "2026-12-09T10:52:13Z",
-   "state": "planned"
+   "run": {
+    "boot_id": "8d657ec4-6749-43cf-ba77-bb6003cd79f4",
+    "cmd": [
+     ".venv/bin/python",
+     "experiments/E014_link_degree_ladder/run.py",
+     "C12_fourier_r2",
+     "1"
+    ],
+    "executor": "local",
+    "exit_file": "results/raw_logs/E014-C12_fourier_r2-b1f62816/attempt1.exit",
+    "log": "results/raw_logs/E014-C12_fourier_r2-b1f62816/attempt1.log",
+    "next_poll": 1796814488.617692,
+    "pid": 528,
+    "poll_interval": 45.0,
+    "started": 1796814413.369826,
+    "submitted_at": "2026-12-09T11:06:53Z"
+   },
+   "state": "running"
   },
   "E014-C13_fourier_r4-6f77c4aa": {
-   "attempts": 0,
-   "history": [],
+   "attempts": 1,
+   "history": [
+    {
+     "from": "planned",
+     "t": "2026-12-09T11:06:53Z",
+     "to": "dispatching"
+    },
+    {
+     "from": "dispatching",
+     "t": "2026-12-09T11:06:53Z",
+     "to": "running"
+    }
+   ],
    "manifest": {
     "args": [
      "C13_fourier_r4"
     ],
-    "commit": "e625b0d37d97076fefe69a7d2de581aa6844f32a",
+    "commit": "872f3f09e55dabdf79233be11de0d1f1576f0ba6",
     "config_hash": "6f77c4aae91c7eba444721d6c4eb8821fba691b038d8dfc629b97b0d51942214",
     "dataset": "ILPD@sha256:087742ae drop18 (D-010)",
     "depends_on": [],
@@ -174,7 +243,24 @@
     "timeout_s": 7200
    },
    "planned_at": "2026-12-09T10:52:13Z",
-   "state": "planned"
+   "run": {
+    "boot_id": "8d657ec4-6749-43cf-ba77-bb6003cd79f4",
+    "cmd": [
+     ".venv/bin/python",
+     "experiments/E014_link_degree_ladder/run.py",
+     "C13_fourier_r4",
+     "1"
+    ],
+    "executor": "local",
+    "exit_file": "results/raw_logs/E014-C13_fourier_r4-6f77c4aa/attempt1.exit",
+    "log": "results/raw_logs/E014-C13_fourier_r4-6f77c4aa/attempt1.log",
+    "next_poll": 1796814488.6242962,
+    "pid": 530,
+    "poll_interval": 45.0,
+    "started": 1796814413.4153547,
+    "submitted_at": "2026-12-09T11:06:53Z"
+   },
+   "state": "running"
   },
   "E014-C14_fourier_r8-1e409f3a": {
    "attempts": 0,
@@ -183,7 +269,7 @@
     "args": [
      "C14_fourier_r8"
     ],
-    "commit": "e625b0d37d97076fefe69a7d2de581aa6844f32a",
+    "commit": "872f3f09e55dabdf79233be11de0d1f1576f0ba6",
     "config_hash": "1e409f3a9b68bd3534ed292efd565cfeebe9a52fe95443b7803da9e2b5ec1a9e",
     "dataset": "ILPD@sha256:087742ae drop18 (D-010)",
     "depends_on": [],
@@ -241,7 +327,7 @@
     "args": [
      "C15_pqc_L1_r2"
     ],
-    "commit": "e625b0d37d97076fefe69a7d2de581aa6844f32a",
+    "commit": "872f3f09e55dabdf79233be11de0d1f1576f0ba6",
     "config_hash": "fa7db45e75c2d871615e40c34974ba4818e57e7a63361306e828aa9a08486dd4",
     "dataset": "ILPD@sha256:087742ae drop18 (D-010)",
     "depends_on": [],
@@ -299,7 +385,7 @@
     "args": [
      "C16_pqc_L3_r4"
     ],
-    "commit": "e625b0d37d97076fefe69a7d2de581aa6844f32a",
+    "commit": "872f3f09e55dabdf79233be11de0d1f1576f0ba6",
     "config_hash": "5d8507b2697ec179a43ca463dcebd70799fcf23dd1a7c7f57d225cc6bf445b0c",
     "dataset": "ILPD@sha256:087742ae drop18 (D-010)",
     "depends_on": [],
@@ -357,7 +443,7 @@
     "args": [
      "C17_pqc_L7_r8"
     ],
-    "commit": "e625b0d37d97076fefe69a7d2de581aa6844f32a",
+    "commit": "872f3f09e55dabdf79233be11de0d1f1576f0ba6",
     "config_hash": "2173c2abfa560d29e057586cd762c021af57264412f280d60dd9dfacb275cc02",
     "dataset": "ILPD@sha256:087742ae drop18 (D-010)",
     "depends_on": [],
@@ -410,5 +496,5 @@
   }
  },
  "jobset": "P2_E014_link_degree",
- "updated": "2026-12-09T10:52:13Z"
+ "updated": "2026-12-09T11:07:23Z"
 }

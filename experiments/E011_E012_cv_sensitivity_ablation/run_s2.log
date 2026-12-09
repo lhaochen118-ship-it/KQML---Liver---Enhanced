@@ -8,3 +8,13 @@ running C06_no_xcosx
 running C07_mlp_backbone_pqc
 running C08_pqc2q_zz_cnot
 running C09_pqc3q_zz_cnot
+running C00_original
+running C01_kan_fourier14
+running C02_kan_only
+running C03_no_class_weights
+running C04_per_sample_weights
+running C05_raw_features
+running C06_no_xcosx
+running C07_mlp_backbone_pqc
+running C08_pqc2q_zz_cnot
+running C09_pqc3q_zz_cnot

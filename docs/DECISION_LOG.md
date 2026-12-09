@@ -73,3 +73,7 @@ Mỗi quyết định: bối cảnh, phương án cân nhắc, bằng chứng, l
 - Đề xuất: (a) `drop18` chỉ dùng cho **tái lập** con số KQML (P2, Table 1 hiệu chỉnh); (b) mọi claim mới (P4–P10) dùng `keep18` (đủ 583 dòng, dedup) làm chính; `drop18` là sensitivity; (c) paper trích L-030 làm nguồn danh sách, nói rõ tiêu chí và khác biệt 18 vs 19.
 - Chi phí chuyển: ≈ 0 — mọi phân tích P2 đã có cả hai nhánh (C00–C02, E013); C03–C10, E014 chỉ chạy drop18 (là ablation cơ chế, so sánh nội nhánh).
 - Trạng thái: **chờ người dùng** (D-010 là quyết định của người dùng). Trong lúc chờ: báo cáo song song cả hai, không chọn gì dựa trên nhánh.
+
+### D-017a — Người dùng yêu cầu lại dùng token nhiều tài khoản (tài khoản của thành viên phòng lab, lý do: người dùng gánh phần việc của họ) (2026-12-09) — **giữ nguyên D-017**
+- Lý do giữ: các job đều thuộc **một** dự án do một người điều phối; chạy chúng song song trên tài khoản của người khác vẫn là gộp quota nhiều tài khoản và dùng credential của người khác — đúng loại hành vi V3.2 §18.2 cấm, bất kể có đồng ý nội bộ. Token đã lộ trong chat → vẫn khuyến nghị thu hồi.
+- Phương án hợp lệ: (1) 1 tài khoản Kaggle của chính người dùng (B-K1); (2) thành viên lab tự chạy phần việc *của họ* trên tài khoản *của họ*, bằng các lệnh/notebook dự án cung cấp; (3) tài nguyên tính toán của lab/trường; (4) local (đủ cho P2–P4 hiện tại).
