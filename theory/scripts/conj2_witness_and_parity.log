@@ -1,1 +1,8 @@
 (A) Clifford witness: 168 (graph, q) pairs; max | |f| - |cos x_q| | = 5.55e-16; f(0) = -f(pi) = +-1 in all
+(B) L=2 boundary main effects: 401 (graph,q); GF(2) system == Pauli-path criterion: 401; structural zeros: 23; corollary applicable: 183, agrees: 183
+   K24 (0,1 | 2..5)                                 predicted zero terms in cone: [(1,)]; exact == predicted (3 seeds): True
+   K23 (0,1 | 2,3,4)                                predicted zero terms in cone: []; exact == predicted (3 seeds): True
+   K23 (0 on 2-side? no: 0 on 3-side) (0,1,2 | 3,4) predicted zero terms in cone: [(1,), (1, 2), (2,)]; exact == predicted (3 seeds): True
+   diamond = ring4 + chord 1-3                      predicted zero terms in cone: []; exact == predicted (3 seeds): True
+   ring4 + pendant 2-4                              predicted zero terms in cone: [(2,)]; exact == predicted (3 seeds): True
+   ring4 + chord 0-2 (no boundary)                  predicted zero terms in cone: []; exact == predicted (3 seeds): True
