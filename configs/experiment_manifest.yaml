@@ -128,6 +128,22 @@ experiments:
     est_min_per_unit: 12
     timeout_min: 180
 
+  E041_higher_order_classical:   # classical order>=3 controls for E040 (parity3 confound), same tasks/splits/test
+    phase: P6 (Stage II exploratory, pre-G1)
+    hypotheses: [H-S05, H-S04]
+    decision_rule: "compare pqc_matched vs hgb/hgb_matched/mlp paired over seeds per (family, n); report, do not select"
+    priority: 41
+    command: python experiments/E041_higher_order_classical/run.py {family} {n} {seed}
+    matrix:
+      family: [chain, star, pairwise_sparse_low, pairwise_sparse_high, xor_pairwise, parity3, additive_smooth]
+      n: [200, 1000]
+      seed: [0, 1, 2, 3, 4]
+    bundle_extra: [benchmarks, experiments/E040_tint_topology/run.py, experiments/E041_higher_order_classical/run.py]
+    collect: ["experiments/E041_higher_order_classical/runs/*.jsonl"]
+    pip: [scikit-learn==1.7.1]
+    est_min_per_unit: 10
+    timeout_min: 120
+
   E901_cross_backend:   # reproducibility check: C00 drop18 shard 0/5 (5 folds already done locally) on Kaggle
     phase: P2 infra
     hypotheses: []

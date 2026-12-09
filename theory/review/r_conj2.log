@@ -1,2 +1,7 @@
 [A] CZ random: 240 circuits | Thm N 240 | Cor N1 deg bound 240 (tight 1016/1316 feature-seeds) | Thm C 240 | Thm T 240 | Conj T* 240 | seed-dependent 0 | max zero rel 1.4e-29, min nonzero rel 5.4e-16
     (A: 144s)
+[B] Prop S counterexample: exact features [0, 1], sequential cone [0, 1, 2], path/symplectic features [0, 1]
+[B] CNOT/mixed random: 260 circuits | Thm N(seq) 260 | per-layer degree bound 260 | Thm T 260 | Conj T* 260 | seed-dependent 0 | seq-cone feature set exact 215 | symplectic/path feature set exact 260
+    (B: 178s)
+[C] other observables: 200 circuits | Thm T 200 | Conj T* 200 | seed-dependent 0
+    (C: 152s)
