@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| Trạng thái | **code + smoke xong; sweep CHƯA chạy** (phiên chính submit qua orchestrator). Chưa có kết quả khoa học nào. |
+| Trạng thái | ✅ **sweep xong** (2026-12-09, Kaggle, 120 job = 600 unit = 7500 dòng (fold, sub); đủ 25 outer fold mọi ô). Kết quả §9; số liệu tự sinh ở `summary.md`, `summary_contrasts.json`. Thăm dò/development — không phải confirmatory. |
 | Plan | `ideas/PRIORITY_AND_DEPENDENCIES.md` §3, iteration P7.1, dòng X-3 |
 | Hypotheses | H-P01, H-P03 (+ H-P02 có điều kiện) — `hypotheses/HYPOTHESES_P5_ROUND1.md`; tinh chỉnh H-S01 (PREREG §1) |
 | Protocol | `docs/PREREGISTRATION.md` v1.0 + A1–A3 (outer 5×5, inner 5-fold, δ_R = 0.02, Nadeau–Bengio, Holm, DS-18 A2) |
@@ -229,3 +229,25 @@ Kiểm tra trước khi submit: `orch.py plan` (100 job cho A+B), commit trướ
     nhìn trước ở mức "dải siêu tham số", cần khai báo trong addendum.
 12. Arm H-P02 (Random14 subspace, Deg7, tanh-bound) **chưa cài** — chỉ chạy nếu trigger H-P02 bật.
 13. Timing của Kaggle chưa đo; `est_min_per_unit`/`timeout_min` là ước theo CPU-time local.
+
+## 9. Kết quả (2026-12-10; `aggregate.py` → `summary.md`; phân tích phụ ở cuối mục đánh dấu post-hoc)
+
+### 9.1 Quyết định theo quy tắc khai báo trước (§5, A4)
+| Quy tắc | Kết quả |
+|---|---|
+| H-P01 (TOST ±0.02 PQC vs mỗi FourierLink, mọi n có CI đủ hẹp, ILPD **và** ≥ 1 development) | **không kết luận**: không bác bỏ (0/60 contrast PQC − Fourier có \|Δ\| > δ_R với p_Holm < 0.05; p thô nhỏ nhất 0.21), nhưng cũng không xác nhận — với NB bảo thủ (n_train = n) nửa độ rộng CI 90% ≥ 0.023 ở mọi ô, nên TOST không thể đạt. DS-08 n=200: CI 90% [−0.024, +0.023] (sát margin). |
+| X-3 / RQ\*-1q | **chưa đóng theo quy tắc hình thức** (thiếu power cho TOST); về thực chất: không có dấu hiệu nào PQC khác FourierLink |
+| Trigger H-P02 (PQC − Full > δ_R ở n ≤ 100, p_Holm < 0.05) | **không** — Δ(PQC − Full) ở n ≤ 100 nằm trong [−0.000, +0.041], không ô nào có ý nghĩa ⇒ arm Random14/Deg7/tanh-bound không chạy |
+| H-P03 (MAP ≡ PQC ở mọi n; MAP − Σ xáo trộn > 0) | **chưa xác nhận**: PQC − MAP trong [−0.052, +0.022], không ý nghĩa, TOST không đạt; MAP − mapshuf trong [−0.009, +0.019], TOST đạt duy nhất ở DS-08 n=200 ⇒ hình dạng prior phổ không có tác dụng đo được |
+
+### 9.2 Kết quả chính (AUROC, trung bình 25 outer fold)
+- **PQC ≈ FourierLink**: \|Δ\| giữa PQC và FourierLink đầy đủ ≤ 0.046 ở cả 20 ô (5 dataset × 4 n), dấu không nhất quán (Δ thô từ −0.046 (DS-18 full) tới +0.041 (DS-18 n=50)); tương tự với parity và MAP. Với sensitivity NB n_pool, CI 90% hẹp hơn (DS-08 n=200 [−0.022, +0.022]; DS-19 n=100 [−0.022, +0.026]) nhưng vẫn chưa nằm gọn trong ±0.02.
+- **KAN-only (bỏ link) tốt nhất ở 20/20 ô**, hơn link tốt nhất +0.011…+0.060 (trung bình +0.028); PQC − KAN-only âm ở 20/20 ô (−0.012…−0.068). Riêng từng ô không qua Holm (NB bảo thủ); CI 90% NB loại 0 ở 3 ô (DS-08 n=200, DS-18 full, DS-19 n=200). Contrast này là control đã khai báo; mẫu hình 20/20 là quan sát mô tả, không phải kiểm định khai báo trước (Wilcoxon qua 4 dataset development không thể < 0.125, §4.2).
+- Thứ hạng của PQC trong 6 arm: 2–6 (không ổn định) — không có chế độ n nào PQC nhất quán đứng đầu.
+- Metric phụ (Brier): PQC thấp hơn FourierLink đầy đủ ở 14/20 ô (vd. DS-08 full 0.179 vs 0.193; mô tả, chưa kiểm định) nhưng cao hơn KAN-only ở 16/20 ô (4 ô còn lại: DS-17, chênh ≤ 0.002) ⇒ không có lợi thế phụ so với baseline cùng kiến trúc.
+- DS-18 (FLChain) n ≤ 200: CI NB rất rộng (±0.15…±0.56) vì n_test/n_train lớn (pool 2000, test ~1580); kết luận DS-18 dựa chủ yếu vào n = full.
+
+### 9.3 Diễn giải
+1. Trên dữ liệu thật development, link 1 qubit không mang lợi ích ở bất kỳ n nào so với FourierLink cổ điển cùng bậc — nhất quán với F-009 (PQC là họ con ~14 chiều của FourierLink) và F-010 (ILPD). Prior phổ của PQC (H-P03) không có tác dụng đo được.
+2. Mọi link 1-D (lượng tử hay cổ điển) đặt sau KAN đều làm **giảm** AUROC so với bỏ link: latent z của KAN đã là bộ phân loại tốt; link tuần hoàn thêm phi tuyến trên đoạn hẹp của z và tăng phương sai khi tune head_lr. Thành phần "lượng tử" trong KQML-Liver không chỉ bỏ được (F-010) mà còn có hại nhẹ, nhất quán qua 5 dataset.
+3. Hạn chế: K = 6 cấu hình (A4); KAN-only 1 cấu hình (bất lợi cho nó, nên hướng kết luận 2 là bảo thủ); NB với n_train = n rất bảo thủ ở n nhỏ; một kiến trúc KAN cố định (của KQML gốc).

@@ -219,6 +219,7 @@ Mỗi iteration `P7.i`: Observation → Hypothesis → Theory → Method → Exp
 
 ## G2 — Mechanism / Scenario Gate
 Xác định α/β/γ theo tiêu chí định lượng (`RESEARCH_DECISION_GATES.md` §G2). Báo cáo so sánh + đề xuất cho người dùng nếu đổi mục tiêu.
+- **2026-12-10: đạt — kịch bản β** (D-034, `reports/G2_GATE_REVIEW.md`). P8 chỉ giữ M-β1, M-β2 (+ M-x); M-α1/M-α2 bỏ.
 
 ## P8 — Method Design & Screening (α, β)
 | Trường | Nội dung |

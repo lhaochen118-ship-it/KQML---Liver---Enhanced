@@ -7,6 +7,7 @@ Seed hypotheses (`H-Snn`) từ audit sơ bộ — **tất cả: chưa kiểm ch�
 - Cơ chế dự kiến: lớp hàm trùng nhau; khác biệt chỉ đến từ tham số hoá/optimization.
 - Alternatives: (a) tham số hoá PQC tạo regularization ngầm (hệ số Fourier bị ràng buộc) → PQC tốt hơn ở n nhỏ; (b) PQC khó tối ưu hơn → kém hơn.
 - **Trạng thái 2026-12-09: được hỗ trợ (equivalence, ILPD)** — E012 C01 vs C00 best_val: ΔAUROC −0.014 [90% CI −0.041, +0.012] (drop18), −0.002 [−0.042, +0.038] (keep18); TOST ±0.05 đạt. Alternative (a) chưa loại trừ ở n rất nhỏ (L-058) → kiểm bằng n-sweep + FourierLink ràng buộc parity (F-009). `reports/BASELINE_VERIFICATION_REPORT.md` §3.
+- **Cập nhật 2026-12-10 (E044, F-014, development)**: PQC ≈ FourierLink đầy đủ/parity/MAP ở mọi n ∈ {50, 100, 200, full} trên 5 dataset (\|Δ\| ≤ 0.052, 0/60 khác biệt); TOST ±0.02 chưa đạt do power (NB bảo thủ) ⇒ hỗ trợ về hướng, chưa xác nhận hình thức. Alternative (a) (regularization ngầm có lợi ở n nhỏ) **không được hỗ trợ**: không trigger H-P02.
 - Null: AUROC(PQC) = AUROC(Fourier deg-14) (TOST margin 0.01).
 - Thí nghiệm: P2.3(b), 20 seeds × 5×5 CV, ILPD (cả hai nhánh dữ liệu). Metrics: AUROC, Brier, train curves.
 - Xác nhận: equivalence; Bác bỏ: chênh lệch có ý nghĩa (p<0.05, |Δ|>0.01).
@@ -32,7 +33,7 @@ Seed hypotheses (`H-Snn`) từ audit sơ bộ — **tất cả: chưa kiểm ch�
 - Thí nghiệm: T-INT I2, synthetic, n ∈ {50,…,800}.
 - Cập nhật 2026-12-09 (F-008): literature (L-008, L-051, L-058, L-059) làm prior nghiêng về **âm**; baseline bắt buộc: surrogate cổ điển (Fourier/GA2M) dùng cùng tập tương tác; kết quả âm được báo cáo như đóng góp (γ).
 
-- Cập nhật 2026-12-09 (E040, F-011, thăm dò): dạng yếu (khớp > không khớp **trong họ PQC**) được hỗ trợ; dạng mạnh (PQC khớp > surrogate cổ điển cùng cấu trúc) **không được hỗ trợ** trên tương tác bậc 2 (EBM cùng cặp ≥ PQC). Bậc 3 (parity3): E041/E043 — Fourier twin cùng cấu trúc ≥ PQC (0.914 vs 0.887 ở n=200) ⇒ dạng mạnh cũng không được hỗ trợ ở bậc 3 (oracle structure). E045 (đồ thị học trên train, n-sweep, quy tắc khai báo trước): 0/21 ô có lợi thế PQC (F-012).
+- Cập nhật 2026-12-09 (E040, F-011, thăm dò): dạng yếu (khớp > không khớp **trong họ PQC**) được hỗ trợ; dạng mạnh (PQC khớp > surrogate cổ điển cùng cấu trúc) **không được hỗ trợ** trên tương tác bậc 2 (EBM cùng cặp ≥ PQC). Bậc 3 (parity3): E041/E043 — Fourier twin cùng cấu trúc ≥ PQC (0.914 vs 0.887 ở n=200) ⇒ dạng mạnh cũng không được hỗ trợ ở bậc 3 (oracle structure). E045 (đồ thị học trên train, n-sweep, quy tắc khai báo trước): 0/21 ô có lợi thế PQC (F-012). E046 (twin trên reachable support), E047 (Fourier wall: CP low-rank đóng lại, F-013). **G2 (D-034): dạng mạnh không được hỗ trợ ⇒ kịch bản β.**
 
 ### H-S06 — Interaction tín hiệu trong dữ liệu liver công khai là yếu; phần lớn tín hiệu là additive
 - RQ: RQ-07. Thí nghiệm: P4.2 (EBM pairwise gain, H-statistic, permutation). Implication nếu đúng: T-INT dùng synthetic + dataset tabular giàu interaction; liver là case study (trigger T2).

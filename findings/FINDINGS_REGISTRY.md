@@ -72,5 +72,11 @@ Mỗi finding: ID, nội dung, bối cảnh, Phase/Iteration, bằng chứng, th
 - Bằng chứng: E047 (`experiments/E047_fourier_wall/summary.md`). Tin cậy: trung bình–cao (oracle hyperedge, một topology star; PQC học ít tương tác ở k ≥ 4 — có thể là tối ưu hoá).
 - Ý nghĩa: cửa sổ α cuối (CD-3) đóng; cùng F-011, F-012 ⇒ G2 nghiêng mạnh về β.
 
+### F-014 — (development, dữ liệu thật) Link 1 qubit không khác FourierLink cổ điển ở bất kỳ n nào; mọi link sau KAN đều kém bỏ link (X-3)
+- Phát biểu: cùng KAN của KQML gốc, nested 5×5, n ∈ {50, 100, 200, full}, ILPD drop18 + Cleveland, Colon, FLChain, Hungarian: (a) PQC − FourierLink (đầy đủ / parity / MAP prior phổ) có \|Δ AUROC\| ≤ 0.052, dấu không nhất quán, 0/60 contrast khác biệt có ý nghĩa; TOST ±0.02 không đạt vì CI Nadeau–Bengio (bảo thủ) quá rộng ⇒ H-P01 "không kết luận" theo quy tắc hình thức, không bác bỏ; trigger H-P02 không bật. (b) Prior phổ không có tác dụng đo được (MAP ≈ MAP-Σ xáo trộn). (c) KAN-only (bỏ link) có AUROC cao nhất ở **20/20** ô (+0.028 so với link tốt nhất, trung bình); PQC − KAN-only âm 20/20 (−0.012…−0.068), riêng ô không qua Holm.
+- Bằng chứng: E044 (7500 dòng, 600 unit). Tin cậy: **cao** cho "không có lợi ích PQC" (5 dataset, mọi n); **trung bình** cho "link có hại" (mẫu hình nhất quán nhưng từng ô không có ý nghĩa sau hiệu chỉnh; KAN-only chỉ 1 cấu hình nên hướng này bảo thủ).
+- Giới hạn: K = 6 cấu hình/arm (A4); một kiến trúc KAN; development, không confirmatory.
+- Ý nghĩa: RQ\*-1q đóng về thực chất (đóng hình thức cần power lớn hơn: ≥ 50 outer fold hoặc margin rộng hơn); củng cố F-010 trên 4 dataset ngoài ILPD. Cùng F-011..F-013 ⇒ G2 = β (`reports/G2_GATE_REVIEW.md`, D-034).
+
 ### Quan sát (chưa thành finding) — O-001
 Ở tham số ngẫu nhiên, biên độ hệ số Fourier của mạch 1 qubit giảm nhanh theo tần số (E001) → H-S03.

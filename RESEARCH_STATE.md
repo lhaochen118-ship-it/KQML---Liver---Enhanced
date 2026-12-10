@@ -2,12 +2,12 @@
 
 | | |
 |---|---|
-| Cập nhật | 2026-12-09 (phiên V3.2) |
+| Cập nhật | 2026-12-10 (phiên V3.2) |
 | Master Prompt | **V3.2** (D-014; V3.1 ở `handoff/history/`) |
 | Research Master Plan | **v0.2** (v0.1 duyệt D-009; v0.2 = overlay V3.2 thực thi tự chủ + song song) |
 | Chiến lược | **S′ = S + parallel portfolio execution** (`docs/strategies/STRATEGY_S_PRIME_PARALLEL.md`) |
-| Phase hiện tại | **G1 đạt (D-027) → Stage II (P5–P7), trigger T2: T-INT chủ yếu synthetic, gan là case study** |
-| Phase status | P0 ✅ · P1 ◐ · P2 ✅ (E010–E013; `reports/BASELINE_VERIFICATION_REPORT.md`; drop18 chính theo D-024) · P3 ✅ phần lõi (P3.1–P3.4, Q-07; 12 deep reads) · T-THEORY ◐ (chứng minh F-009 + Conj-2 nhiều lớp đã viết; review độc lập + novelty L-035/2604.04292 đang chạy, D-022) · P4 ✅ (P4.1–4.3: 14 dataset, E020, phân vùng D-026; P4.4/P4.6: `docs/PREREGISTRATION.md` v1.0 đóng băng; P4.5 E021) · **G1 ✅** (`reports/G1_GATE_REVIEW.md`) · E040/E041/E043 ✅ (F-011) · E042 ✅ · T-THEORY review ✅ · P5 vòng 1 ✅ · P6–P7 ▶ · P8–P13 ⏸ |
+| Phase hiện tại | **G2 đạt — kịch bản β (D-034, `reports/G2_GATE_REVIEW.md`) → P8 Method Design & Screening (M-β1, M-β2)** |
+| Phase status | P0 ✅ · P1 ◐ · P2 ✅ (E010–E013; `reports/BASELINE_VERIFICATION_REPORT.md`; drop18 chính theo D-024) · P3 ✅ phần lõi (P3.1–P3.4, Q-07; 12 deep reads) · T-THEORY ◐ (chứng minh F-009 + Conj-2 nhiều lớp đã viết; review độc lập + novelty L-035/2604.04292 đang chạy, D-022) · P4 ✅ (P4.1–4.3: 14 dataset, E020, phân vùng D-026; P4.4/P4.6: `docs/PREREGISTRATION.md` v1.0 đóng băng; P4.5 E021) · **G1 ✅** (`reports/G1_GATE_REVIEW.md`) · E040/E041/E043 ✅ (F-011) · E042 ✅ · T-THEORY review ✅ · P5 vòng 1 ✅ · P6–P7 ✅ (E040–E047) · **G2 ✅ β** · P8 ▶ · P9–P13 ⏸ |
 | Branch | `claude/happy-thompson-819fjn` |
 | Repo gốc | `nhatlong113/KQML-Liver` @ `c49b57f15581905b861d783fbd653cd25b57d366` |
 | Compute | local 4 lõi + Kaggle CPU (16 tài khoản, D-023; smoke pool đang chạy); trạng thái job: `orch.py status`; `reports/compute_utilization.md` |
@@ -30,6 +30,8 @@
 8. Novelty: RQ\* đã biết một phần; khoảng trống còn lại hẹp hơn (tương tác trong hybrid KAN vs surrogate cổ điển khớp cấu trúc; topology từ đồ thị tương tác của target) (F-008).
 9. E040/E041/E043 (thăm dò): topology khớp giúp PQC, nhưng mô hình cổ điển cùng cấu trúc (EBM cùng cặp; Fourier twin cùng (hyper)cạnh) ≥ PQC ở mọi family bậc 2 và 3 — ngoại lệ parity3 là confound bậc (F-011, D-031).
 11. E045 (X-4, topology học trên train, n-sweep): 0/21 ô có lợi thế PQC theo quy tắc khai báo trước; PQC < bar cổ điển tốt nhất ở 21/21 ô (F-012).
+12. E046/E047: twin trên reachable support thu hẹp ngoại lệ parity3; Fourier wall bị twin CP low-rank đóng lại (F-013).
+13. E044 (dữ liệu thật, 5 dataset, n-sweep): PQC 1 qubit ≈ FourierLink (0/60 khác biệt, TOST ±0.02 thiếu power); KAN-only tốt nhất 20/20 ô (F-014) ⇒ **G2 = β** (D-034).
 10. Review lý thuyết: không lỗi toán; cần nêu giả định độ đo đều + W₀; F9.4 proved (computer-assisted); Conj T\* cần người đọc thứ hai (D-031).
 
 ## Đang chờ / blockers
@@ -38,15 +40,16 @@
 | Q-02 | Merge branch vào `main`? | Prompt §1 |
 
 ## Hypotheses đang mở
-H-S01, H-S02 hỗ trợ (F-010); H-S06 hỗ trợ sơ bộ (E020); H-S05 dạng mạnh không được hỗ trợ trên bậc 2 (E040, thăm dò); còn lại chưa kiểm chứng (`hypotheses/HYPOTHESIS_REGISTRY.md`).
+H-S01, H-S02 hỗ trợ (F-010, F-014; H-S01 chưa TOST ±0.02 hình thức); H-S06 hỗ trợ sơ bộ (E020); H-S05 dạng mạnh không được hỗ trợ (F-011..F-013); H-P01 không kết luận, H-P02 không kích hoạt, H-P03 chưa xác nhận, H-P13 hỗ trợ; còn lại chưa kiểm chứng (`hypotheses/HYPOTHESIS_REGISTRY.md`).
 
 ## Phương pháp tốt nhất hiện tại
 Chưa có phương pháp mới. Baseline tham chiếu: logistic regression (class-balanced) CV AUROC 0.750 (dedup-only); SVM-RBF 0.775 (drop18, partial).
 
 Đã trả lời: Q-10 (→ D-028/D-029: chỉ dataset uy tín; 8 dataset loại; thêm GBSG2 (confirmatory), Colon, FLChain, Heart Hungarian (development)), Q-01 (→ D-010), Q-03..Q-06, Q-07 (→ F-007), Q-08 (→ D-024: drop18 chính, giảm tái lập), Q-09 (→ D-023: 16 tài khoản Kaggle).
 
-## Next actions (chi tiết `docs/PARALLEL_EXPERIMENT_PLAN.md` §3, Master Plan §5)
-1. ✅ E041/E043 (F-011); ✅ review lý thuyết (D-031). ✅ E042: tuning PQC không đóng khoảng cách với EBM cùng cặp (F-011 đứng vững). Đang chạy: X-2 (người đọc thứ hai lý thuyết), X-3/E044 (đóng RQ\*-1q, đang viết code).
-3. ✅ P5 vòng 1 (D-030): 25 RQ, 53 ý tưởng, 9 direction, 24 hypothesis; ưu tiên CD-1 twin certification → CD-2 topology học trong inner CV + n-sweep → CD-3 Fourier wall vs twin low-rank.
-4. Stage II thí nghiệm ưu tiên: T-INT I2 n-sweep với topology **học trong inner CV** (không oracle) + reachable-term audit; T-MECH M1 FourierLink ràng buộc parity vs PQC 1 qubit trên development (H-S01, B1/B8).
-Không làm lại: E000, E001, E010, E901, E030, E031, E040. Không chạy thêm keep18 (D-024).
+## Next actions (Master Plan §P8; G2 review §3)
+1. P8 vòng 1: đặc tả toán + prototype M-β1 (twin Fourier trên reachable support / CP low-rank đặt trong KAN) và M-β2 (KAN + lớp tương tác ANOVA thưa); + M-x nếu có cơ sở từ IDEA_BANK.
+2. Screening trên ILPD drop18 + DS-08/17/18/19 theo PREREG §6 (loại nếu thua baseline mạnh nhất > δ_R trên ≥ 2/3 development mà không có lợi thế phụ); baseline EBM/GA2M, HGB, LR, KAN-only.
+3. Orchestrator: seed_collected chỉ gói kết quả của chính unit (tránh script phình > giới hạn Kaggle, sự cố E044_B); sửa lại phân loại lỗi SaveKernel 400.
+4. (P9, tuỳ chọn) TOST δ_S ô parity3 learned n=400 với seed 10–19 để chứng nhận twin chặt.
+Không làm lại: E000, E001, E010, E901, E030, E031, E040–E047. Không chạy thêm keep18 (D-024). Vùng confirmatory khoá tới G3.

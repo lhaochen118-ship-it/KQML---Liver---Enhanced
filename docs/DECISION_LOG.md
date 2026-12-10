@@ -154,3 +154,10 @@ Mỗi quyết định: bối cảnh, phương án cân nhắc, bằng chứng, l
 ### D-033 — Kết quả người đọc thứ hai (X-2) và E047 (2026-12-09)
 - Lý thuyết: Thm T, Thm C, tính chặt cone symplectic proved; Conj T\* nâng thành Thm T\* với giả định A1–A6 nêu tường minh; chiều ngược P2 chỉ đúng khi có W₀ (refuted khi không). Đây là đóng góp lý thuyết khả dĩ cho kịch bản β (reachable-term audit chính xác), cần kiểm novelty mức Pauli-path trước khi claim.
 - E047 (F-013): cửa sổ α cuối (Fourier wall) đóng bởi twin CP low-rank. Cùng F-011, F-012: chuẩn bị G2 với kịch bản ưu tiên β, chờ E044 (RQ\*-1q trên dữ liệu thật) và E046.
+
+### D-034 — G2: kịch bản β (2026-12-10)
+- Bằng chứng: E040–E047 + lý thuyết (`reports/G2_GATE_REVIEW.md`). α không đạt: không ô synthetic nào PQC topology khớp vượt surrogate tốt nhất cùng cấu trúc (oracle E043, không oracle E045/E046, bậc cao E047); dữ liệu thật E044: PQC ≈ FourierLink, kém KAN-only 20/20 ô (F-014). γ không thoả đúng chữ: twin Fourier quantum-inspired vượt EBM khi tương tác bậc ≥ 3 (parity3).
+- Quyết định: **β** — đóng góp = chứng nhận twin (surrogate cổ điển cùng cấu trúc tái tạo mọi lợi ích PQC) + lý thuyết reachable-term (Thm T/T\*/C) + audit KQML-Liver (F-007, F-009, F-010, F-014) + phương pháp quantum-inspired cổ điển (P8).
+- P8: bỏ M-α1/M-α2; screening M-β1 (twin trên reachable support / CP low-rank trong KAN), M-β2 (KAN + lớp tương tác ANOVA thưa); baseline bắt buộc EBM/GA2M, HGB, LR, KAN-only.
+- Điều kiện xét lại: nếu cuối P8 không ứng viên nào ngang EBM/HGB (non-inferior δ_R) với lợi thế phụ trên ≥ 1 dataset development ⇒ chuyển γ (benchmark + audit + negative result). RQ\*-1q: đóng về thực chất, không về hình thức (TOST ±0.02 thiếu power).
+- Không đổi mục tiêu cốt lõi (β là một trong ba contribution đã khai báo ở Master Plan §1), nên agent tự tiếp tục; báo cáo người dùng.

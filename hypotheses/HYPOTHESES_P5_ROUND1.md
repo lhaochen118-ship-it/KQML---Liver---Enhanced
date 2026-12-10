@@ -33,6 +33,7 @@ Trường: (1) ID · (2) RQ · (3) Phát biểu · (4) Cơ sở lý thuyết · 
 ## M2 — Tham số hoá / prior của link 1 qubit (RQ\*-1q; tinh chỉnh H-S01)
 
 ### H-P01 — Link 1 qubit không mang lợi ích ở bất kỳ n nào
+- **Trạng thái 2026-12-10 (E044, F-014): không kết luận** — không bác bỏ (0/60 \|Δ\| > δ_R có ý nghĩa), không xác nhận (TOST ±0.02 không đạt: nửa độ rộng CI 90% NB ≥ 0.023).
 1. **ID**: H-P01 (tinh chỉnh H-S01; idea I-11, I-01).
 2. **RQ**: RQ-01, RQ\*-1q.
 3. **Phát biểu**: Với cùng KAN, ở mọi n ∈ {50, 100, 200, full} (subsample trong outer-train), AUROC của PQC 1 qubit, FourierLink ràng buộc parity (cos φ·E + sin φ·O) và FourierLink đầy đủ bậc 14 (tune L2) tương đương nhau trong ±δ_R.
@@ -55,6 +56,7 @@ Trường: (1) ID · (2) RQ · (3) Phát biểu · (4) Cơ sở lý thuyết · 
 20. **Tiếp theo**: H-P02, H-P03 (chỉ khi H-P01 bị bác bỏ ở n nhỏ); nếu đúng → không đầu tư thêm vào RQ\*-1q.
 
 ### H-P02 — Nếu PQC 1 qubit có lợi ở n nhỏ, đó là do số bậc tự do (~14), không do hình dạng đa tạp
+- **Trạng thái 2026-12-10: không kích hoạt** (E044: không có PQC − Full > δ_R ở n ≤ 100) ⇒ không chạy arm Random14/Deg7.
 1. **ID**: H-P02 (cạnh tranh H-P03; idea I-11).
 2. **RQ**: RQ-16, RQ-01.
 3. **Phát biểu**: Ở n ≤ 100, khoảng cách (PQC − FourierLink đầy đủ) được tái tạo (TOST ±δ_R) bởi FourierLink giới hạn trên không gian con ngẫu nhiên 14 chiều (hoặc bậc ≤ 7), nhưng không bởi FourierLink parity tự do (29–30 hệ số).
@@ -77,6 +79,7 @@ Trường: (1) ID · (2) RQ · (3) Phát biểu · (4) Cơ sở lý thuyết · 
 20. **Tiếp theo**: H-P03; nếu cả hai sai → nghiên cứu động lực tối ưu (I-13).
 
 ### H-P03 — Prior phổ của PQC (phương sai hệ số giảm theo tần số) được tái tạo bởi FourierLink MAP với prior khớp phổ
+- **Trạng thái 2026-12-10 (E044): chưa xác nhận** — PQC − MAP không ý nghĩa nhưng TOST không đạt; MAP ≈ MAP-Σ xáo trộn ⇒ prior phổ không có tác dụng đo được (phần 'MAP − shuffled > 0' không được hỗ trợ).
 1. **ID**: H-P03 (cạnh tranh H-P02; idea I-12, I-08; liên quan H-S03).
 2. **RQ**: RQ-16.
 3. **Phát biểu**: FourierLink với penalty Σ_k c_k²/Σ_k, Σ_k = Var_θ[c_k(θ)] ước lượng Monte-Carlo từ PQC ngẫu nhiên, đạt AUROC tương đương PQC (±δ_R) ở mọi n và tốt hơn FourierLink L2 đồng nhất ở n nhỏ nếu PQC tốt hơn.
@@ -313,6 +316,7 @@ Trường: (1) ID · (2) RQ · (3) Phát biểu · (4) Cơ sở lý thuyết · 
 20. **Tiếp theo**: chọn G "bảo thủ" (ít cạnh) cho PQC; đo trade-off.
 
 ### H-P13 — Không có lợi thế sample efficiency: PQC (G học) không cần ≤ 1/1.5 số mẫu của twin/EBM (G học) để đạt cùng AUROC ở bất kỳ n nào
+- **Trạng thái 2026-12-10: được hỗ trợ (thăm dò, synthetic)** — E045/E046: 0/21 ô PQC_learned vượt bar cổ điển (F-012).
 1. **ID**: H-P13 (I-22; test pre-register H-S05 phần sample efficiency).
 2. **RQ**: RQ-03, RQ-14.
 3. **Phát biểu**: Trên chain, star, pairwise_sparse_low, xor_pairwise, parity3, mixed_messy, small_n_pairwise, n ∈ {50, 100, 200, 400, 800, 1600}, đường cong học của PQC (G học) nằm dưới hoặc trong δ_S của twin/EBM (G học) ở mọi n.
