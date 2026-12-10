@@ -258,3 +258,49 @@ experiments:
     bundle_extra: [experiments/E011_E012_cv_sensitivity_ablation/run.py]
     collect: ["experiments/E901_cross_backend/runs/*.jsonl"]
     est_min_per_unit: 3
+
+  E050_p8_screening_real:   # P8 round 1 (beta, D-034): LCAM (M-beta1), AFLR (M-beta2) vs LR/EBM/HGB; n = full; nested 5x5 (E044 folds)
+    phase: P8.1 (screening; exploratory DS-01 + development)
+    hypotheses: [D-034 screening rule]
+    decision_rule: "methods/P8_METHOD_PORTFOLIO.md §5 (pre-declared): drop if Delta AUROC vs strongest baseline < -0.02 on >= 3/4 development datasets without a secondary advantage; pass = not dropped + non-inferior (CI90 lower > -0.02) on >= 2/4 + secondary advantage"
+    priority: 50
+    command: python experiments/E050_p8_screening/run.py real {dataset} {model} {rep} {cpu}
+    matrix:
+      dataset: [DS-01, DS-08, DS-17, DS-18, DS-19]
+      model: [lcam, aflr, lr, hgb, ebm]
+      rep: [0, 1, 2, 3, 4]
+    units_per_job: 5
+    bundle_extra: [datasets/__init__.py, datasets/loaders.py, data/external/DS-08_HeartDisease_Cleveland,
+                   data/external/DS-17_Colon_NCCTG, data/external/DS-18_FLChain_Olmsted,
+                   data/external/DS-19_HeartDisease_Hungarian, experiments/E044_rq1q_closure/run.py,
+                   experiments/E050_p8_screening/run.py, experiments/E050_p8_screening/models.py]
+    collect: ["experiments/E050_p8_screening/runs/real_*.jsonl"]
+    seed_collected: true
+    seed_pattern: "experiments/E050_p8_screening/runs/real_{dataset}_{model}_r{rep}.jsonl"
+    pip: [torch==2.9.1+cpu, --extra-index-url, "https://download.pytorch.org/whl/cpu", scikit-learn==1.7.1,
+          interpret-core==0.7.8]
+    est_min_per_unit: 6
+    timeout_min: 300
+
+  E050_p8_screening_syn:    # P8 round 1, synthetic arm (exploratory seeds 0-9): every model 20 configs on val
+    phase: P8.1 (screening; synthetic exploratory)
+    hypotheses: [D-034 screening rule §5.3(b)(c)]
+    decision_rule: "methods/P8_METHOD_PORTFOLIO.md §5.3(b)(c)"
+    priority: 49
+    command: python experiments/E050_p8_screening/run.py syn {family} {n} {seed} {model}
+    matrix:
+      family: [chain, star, pairwise_sparse_low, xor_pairwise, parity3, small_n_pairwise, mixed_messy]
+      n: [100, 400, 1600]
+      seed: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+      model: [lcam, aflr, lr, hgb, ebm]
+    units_per_job: 15
+    bundle_extra: [benchmarks, experiments/E040_tint_topology/run.py, experiments/E040_tint_topology/qmodel.py,
+                   experiments/E044_rq1q_closure/run.py, experiments/E050_p8_screening/run.py,
+                   experiments/E050_p8_screening/models.py]
+    collect: ["experiments/E050_p8_screening/runs/syn_*.jsonl"]
+    seed_collected: true
+    seed_pattern: "experiments/E050_p8_screening/runs/syn_{family}_n{n}_s{seed}_{model}.jsonl"
+    pip: [torch==2.9.1+cpu, --extra-index-url, "https://download.pytorch.org/whl/cpu", scikit-learn==1.7.1,
+          interpret-core==0.7.8]
+    est_min_per_unit: 2
+    timeout_min: 300
