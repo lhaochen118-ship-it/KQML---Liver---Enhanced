@@ -80,7 +80,7 @@ def load_manifest(path: Path = MANIFEST) -> dict:
         for c in combos:
             vals = dict(zip(keys, c))
             key = "|".join(f"{k}={str(v).replace('/', 'of')}" for k, v in vals.items()) or "all"
-            units.append({"key": key, "command": e["command"].format(cpu="{cpu}", **vals)})
+            units.append({"key": key, "vals": vals, "command": e["command"].format(cpu="{cpu}", **vals)})
         e["units"] = units
         exps[eid] = e
     return exps
@@ -199,7 +199,11 @@ def make_kernel(job: dict, exp: dict, attempt: int, backend: str, cpu: int, allo
     run_id = f"{job['job_id']}-a{attempt}"
     seeds = []
     if exp.get("seed_collected", False):
-        for pattern in exp.get("collect", []):
+        # seed_pattern (per-unit format string, e.g. "runs/{dataset}_{arm}_n{n}_r{rep}.jsonl") ships only this job's own
+        # collected outputs; without it every collected file is shipped, which can exceed Kaggle's script size limit.
+        pats = ([exp["seed_pattern"].format(**u.get("vals", {})) for u in job["units"]] if exp.get("seed_pattern")
+                else exp.get("collect", []))
+        for pattern in pats:
             seeds += [Path(f) for f in glob.glob(str(ROOT / pattern), recursive=True)]
     raw, info = bundle_bytes(exp.get("bundle", []) + exp.get("bundle_extra", []), seeds)
     if info["dirty"] and backend == "kaggle" and not allow_dirty:
@@ -213,6 +217,10 @@ def make_kernel(job: dict, exp: dict, attempt: int, backend: str, cpu: int, allo
             .replace("__SPEC_JSON__", json.dumps(spec)).replace("__PIP_JSON__", json.dumps(exp.get("pip", [])))
             .replace("__PIP_UNINSTALL_JSON__", json.dumps(exp.get("pip_uninstall", [])))
             .replace("__RUN_ID__", run_id).replace("__COMMIT__", info["commit"] + (" (dirty)" if info["dirty"] else "")))
+    lim = float(exp.get("max_script_mb", 2.0))  # E044_B: a ~6 MB script was refused by Kaggle (SaveKernel 400)
+    if backend == "kaggle" and len(code) > lim * 2**20:
+        raise RuntimeError(f"bundle too large: script {len(code) / 2**20:.1f} MB > {lim} MB "
+                           "(use seed_pattern / seed_collected: false or trim bundle_extra)")
     kdir = WORK / "runs" / run_id / "kernel"
     if kdir.exists():
         shutil.rmtree(kdir)
@@ -387,9 +395,8 @@ def classify(meta: dict, text: str = "") -> str:
         return "dependency"
     if re.search(r"(?i)quota|session count|maximum.*sessions", blob):
         return "quota"
-    # Kaggle SaveKernel 400 on push = account-level refusal (limits/verification), not a code error
-    if re.search(r"push failed: 400 .*SaveKernel", blob):
-        return "quota"
+    if re.search(r"bundle too large", blob):
+        return "bundle"
     if re.search(r"ConnectionError|HTTPError|Temporary failure", blob):
         return "infra"
     return "code"

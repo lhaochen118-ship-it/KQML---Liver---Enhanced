@@ -50,6 +50,6 @@ Chưa có phương pháp mới. Baseline tham chiếu: logistic regression (clas
 ## Next actions (Master Plan §P8; G2 review §3)
 1. P8 vòng 1: đặc tả toán + prototype M-β1 (twin Fourier trên reachable support / CP low-rank đặt trong KAN) và M-β2 (KAN + lớp tương tác ANOVA thưa); + M-x nếu có cơ sở từ IDEA_BANK.
 2. Screening trên ILPD drop18 + DS-08/17/18/19 theo PREREG §6 (loại nếu thua baseline mạnh nhất > δ_R trên ≥ 2/3 development mà không có lợi thế phụ); baseline EBM/GA2M, HGB, LR, KAN-only.
-3. Orchestrator: seed_collected chỉ gói kết quả của chính unit (tránh script phình > giới hạn Kaggle, sự cố E044_B); sửa lại phân loại lỗi SaveKernel 400.
+3. ✅ Orchestrator: `seed_pattern` (chỉ gói kết quả của chính unit; script DS-18 6 MB → 0.7 MB), chặn script > `max_script_mb` (mặc định 2) trước khi push, bỏ quy tắc SaveKernel 400 = quota (chẩn đoán sai).
 4. (P9, tuỳ chọn) TOST δ_S ô parity3 learned n=400 với seed 10–19 để chứng nhận twin chặt.
 Không làm lại: E000, E001, E010, E901, E030, E031, E040–E047. Không chạy thêm keep18 (D-024). Vùng confirmatory khoá tới G3.

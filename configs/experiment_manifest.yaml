@@ -3,6 +3,7 @@
 # Job ids are deterministic (hash of unit keys) so re-planning never duplicates work; state lives in
 # experiments/job_registry.jsonl. `{cpu}` is filled at submit time (local: cpu_local, Kaggle: cpu).
 # Fields: phase, hypotheses (traceability), priority (higher first), est_min_per_unit (1 slot), depends_on,
+# seed_pattern (per-unit format string: ship only the job's own collected files), max_script_mb (default 2; kaggle guard),
 # collect (globs copied back and merged; *.jsonl are line-union merged), seed_collected (ship already collected
 # outputs so resumable runners skip finished folds), bundle/bundle_extra (files embedded in the job), pip (Kaggle only).
 version: 1
@@ -218,6 +219,7 @@ experiments:
                    experiments/E044_rq1q_closure/spectrum_prior.json]
     collect: ["experiments/E044_rq1q_closure/runs/*.jsonl"]
     seed_collected: true
+    seed_pattern: "experiments/E044_rq1q_closure/runs/{dataset}_{arm}_n{n}_r{rep}.jsonl"
     pip: [torch==2.9.1+cpu, --extra-index-url, "https://download.pytorch.org/whl/cpu", pykan==0.2.8,
           pennylane==0.42.3, scikit-learn==1.7.1]
     est_min_per_unit: 5      # wall minutes on a 4-core slot (≈ 12 CPU-min/unit average; DS-18 units up to ~60 CPU-min)
@@ -240,7 +242,8 @@ experiments:
                    experiments/E044_rq1q_closure/run.py, experiments/E044_rq1q_closure/heads.py,
                    experiments/E044_rq1q_closure/spectrum_prior.json]
     collect: ["experiments/E044_rq1q_closure/runs/*.jsonl"]
-    seed_collected: false  # 2026-12-09: seeding 16 MB of collected runs made scripts ~6 MB -> Kaggle SaveKernel 400
+    seed_collected: true
+    seed_pattern: "experiments/E044_rq1q_closure/runs/{dataset}_{arm}_n{n}_r{rep}.jsonl"  # 2026-12-09: shipping all 16 MB of runs gave ~6 MB scripts -> Kaggle SaveKernel 400
     pip: [torch==2.9.1+cpu, --extra-index-url, "https://download.pytorch.org/whl/cpu", pykan==0.2.8,
           pennylane==0.42.3, scikit-learn==1.7.1]
     est_min_per_unit: 8
