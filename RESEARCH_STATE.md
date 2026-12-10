@@ -33,11 +33,13 @@
 12. E046/E047: twin trên reachable support thu hẹp ngoại lệ parity3; Fourier wall bị twin CP low-rank đóng lại (F-013).
 13. E044 (dữ liệu thật, 5 dataset, n-sweep): PQC 1 qubit ≈ FourierLink (0/60 khác biệt, TOST ±0.02 thiếu power); KAN-only tốt nhất 20/20 ô (F-014) ⇒ **G2 = β** (D-034).
 10. Review lý thuyết: không lỗi toán; cần nêu giả định độ đo đều + W₀; F9.4 proved (computer-assisted); Conj T\* cần người đọc thứ hai (D-031).
+14. E050 (P8 vòng 1): LCAM/AFLR không qua sàng lọc; LR mạnh nhất 3/4 dataset development (F-015, D-035).
+15. E014 (chạy trên nhánh `main`, phiên song song): overfit epoch cuối do link tuần hoàn, không theo bậc tần số (F-016). Nhánh `main` phân kỳ với nhánh này — `handoff/PHU_LUC_DAY_DU.md` mục O.
 
 ## Đang chờ / blockers
 | ID | Câu hỏi cho người dùng | Ảnh hưởng |
 |---|---|---|
-| Q-02 | Merge branch vào `main`? | Prompt §1 |
+| Q-02 | Merge branch vào `main`? (nhánh cũ đã merge sớm `94e3b5b`; `main` sau đó phân kỳ — `handoff/PHU_LUC_DAY_DU.md` mục O) | Prompt §1 |
 
 ## Hypotheses đang mở
 H-S01, H-S02 hỗ trợ (F-010, F-014; H-S01 chưa TOST ±0.02 hình thức); H-S06 hỗ trợ sơ bộ (E020); H-S05 dạng mạnh không được hỗ trợ (F-011..F-013); H-P01 không kết luận, H-P02 không kích hoạt, H-P03 chưa xác nhận, H-P13 hỗ trợ; P8 vòng 1: LCAM/AFLR không qua (F-015); còn lại chưa kiểm chứng (`hypotheses/HYPOTHESIS_REGISTRY.md`).
@@ -58,6 +60,6 @@ Trạng thái khi dừng (2026-12-10): **không còn job nào chạy**; E050 xon
 4. **G3 / confirmatory** (DS-04, DS-14, DS-16, synthetic 1000–1019) vẫn **khoá** — chỉ mở sau khi khoá phương pháp + protocol cuối (P10). Không chạm trước.
 5. Lý thuyết: novelty mức Pauli-path đã kiểm một phần (`literature/NOVELTY_CHECK_THEORY_2026-12-09.md`: L-035, L-036, L-097, L-098); còn mở: companion paper của L-036, các bài trích dẫn L-036, Strobl et al., Angrisani/Rudolph `[UNVERIFIED]`; kiểm mạch ngoại lệ reflection c₀ ≡ 0 của L-036 có vi phạm A1–A6 không (§13, phụ lục D.3).
 6. Vận hành: nạp lại token Kaggle (người dùng cung cấp lại; chỉ vào `/root/.config/kqml/kaggle_tokens.env`, chmod 600), `orch.py status` để xác nhận không còn job; giới hạn background ~2h ⇒ chạy orch với `--max-hours 1.9` rồi chạy lại `orch.py run` để thu.
-7. Q-02 (merge vào `main`) vẫn chờ người dùng.
+7. Q-02 (merge vào `main`) vẫn chờ người dùng — đọc phụ lục mục O trước (nhánh `main` phân kỳ, trùng ID khác nghĩa). Quan hệ với paper ACIVS (Q-05/R-11) cần hỏi người dùng trước P13.
 
 Không làm lại: E000, E001, E010, E901, E030, E031, E040–E047, E050. Không chạy thêm keep18 (D-024). Vùng confirmatory khoá tới G3.

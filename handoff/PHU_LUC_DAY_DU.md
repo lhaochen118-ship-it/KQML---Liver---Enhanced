@@ -2,7 +2,7 @@
 
 Bổ sung cho `handoff/README_CHUYEN_GIAO.md` (đọc README trước). Mục tiêu: **không sót nội dung hữu ích** — mọi quyết định, câu hỏi, thí nghiệm, ý tưởng, RQ, mệnh đề lý thuyết, literature, audit, dataset, protocol, rủi ro, và các mâu thuẫn tài liệu. Nội dung được rút từ file trong repo (nguồn ghi ở cuối từng phần); trạng thái suy ra từ findings mới hơn ghi "cập nhật". Không chứa token/credential.
 
-Mục lục: L. Chỉ thị người dùng · I. Quyết định D-001..D-035 · J. Câu hỏi Q-01..Q-10 · K. Số liệu từng thí nghiệm · A. Ý tưởng I-01..I-53 · B. RQ + GAP · C. Novelty/CD/rủi ro direction · D. Lý thuyết · E. Literature · F. Audit & báo cáo · G. Dataset · H. Protocol, chiến lược, rủi ro, Master Plan · M. Mâu thuẫn tài liệu.
+Mục lục: L. Chỉ thị người dùng · I. Quyết định D-001..D-035 · J. Câu hỏi Q-01..Q-10 · K. Số liệu từng thí nghiệm · A. Ý tưởng I-01..I-53 · B. RQ + GAP · C. Novelty/CD/rủi ro direction · D. Lý thuyết · E. Literature · F. Audit & báo cáo · G. Dataset · H. Protocol, chiến lược, rủi ro, Master Plan · M. Mâu thuẫn tài liệu · N. Giới hạn từng thí nghiệm · O. Nhánh song song trên `main` · P. Tài khoản Kaggle (alias) · Q. Ghi chú repo khác · R. Negative results NR-001..NR-019 · S. Claim–Evidence Matrix (OC-01..OC-09, C-01..C-06).
 
 ## L. Chỉ thị của người dùng (toàn bộ, theo thứ tự — phiên sau phải giữ)
 1. Thực thi Master Prompt (V3.1 → V3.2) tự chủ; notebook = code paper, CSV = dữ liệu ILPD; mục tiêu bài báo Q1 (D-012: không ước lượng được xác suất accept).
@@ -60,7 +60,7 @@ Mục lục: L. Chỉ thị người dùng · I. Quyết định D-001..D-035 ·
 | ID | Câu hỏi | Trả lời / trạng thái |
 |---|---|---|
 | Q-01 | 18 dòng bị loại: giữ hay loại? | loại (D-010, xác nhận D-024) |
-| Q-02 | Merge branch vào `main`? | **chưa trả lời** — chưa merge |
+| Q-02 | Merge branch vào `main`? | **chưa trả lời**; lưu ý: nhánh cũ đã được merge vào `main` sớm (`94e3b5b`), sau đó `main` và nhánh này phân kỳ — xem mục O |
 | Q-03 | Phạm vi quantum hardware? | chỉ simulator (D-011) |
 | Q-04 | Ưu tiên venue biomedical vs ML/QML? | venue mở, chọn ở P13 (D-012) |
 | Q-05 | Ghi chú mâu thuẫn tài liệu: `RESEARCH_STRATEGY_SELECTION.md` ghi Q-05 = "liên hệ với paper ACIVS đang review", còn D-013 ghi Q-05 = "được chạy nhiều cấu hình mạch". Câu trả lời đã ghi: được chạy nhiều cấu hình mạch (D-013). **Quan hệ với paper ACIVS 2026 (overlap, disclosure, extended-work policy) chưa được giải quyết rõ** — Master Plan P13.4, rủi ro R-11 | một phần |
@@ -897,3 +897,105 @@ Nguồn đã đọc: `handoff/README_CHUYEN_GIAO.md`; `findings/FINDINGS_REGISTR
 | 26 | Hai quy tắc chọn mốc survival: DS-04/DS-14 "≤ 15%" vs DS-16..20 "5 năm, ≤ 20%" | ghi nhận; cả hai đã khai báo trước trong A1/A2 — nêu trong paper |
 | 27 | A1 không có sha256 riêng trong Decision Log | ghi nhận (sha256 hiện tại của PREREG = sau A4 `9eb67526…`, không đổi sau A4) |
 | 28 | NOVELTY_CHECK.md §1–§2 có hai lỗi mô tả (đổi cơ sở; Lemma 2 của L-037) | đã đính chính trước đó trong DEEP_READ_SYNTHESIS C1–C2 |
+
+## N. Giới hạn và lệch protocol của từng thí nghiệm (gom từ README từng thư mục — cần nêu khi viết paper)
+
+| ID | Giới hạn / lệch |
+|---|---|
+| E000 | Baseline chưa tuning, chưa nested; "độ khó" OOF dựa trên một mô hình (LR) — đã kiểm lại ở P2 với nhiều mô hình |
+| E001 | Kiểm với tham số ngẫu nhiên (không có checkpoint gốc); kết luận cấu trúc không phụ thuộc tham số |
+| E014 (nhánh `main`) | Một dataset; ngưỡng Youden val; Spearman trên fold không độc lập (chỉ mô tả) |
+| E020 | EBM outer_bags 8 (không phải 14), siêu tham số cố định (không tuning); 15 fold (DS-07/DS-10 chỉ 5); không permutation test; H² không có null; imputation không indicator (cố ý); "additive-consistent" ≠ chứng minh không có tương tác |
+| E030 | Lưới nhỏ (m ≤ 5, L ≤ 3, Z₀, encoding RX, một kiểu Rot) — chỉ numerical support (sau đó được chứng minh ở theory/) |
+| E040 | Một kiến trúc PQC (L = 2), không tune; 5 seed; n ∈ {200, 1000}; edges oracle; p không hiệu chỉnh; parity3 confound bậc (giải quyết ở E041/E043) |
+| E041 | hgb_matched dùng oracle feature như pqc_matched; lợi thế PQC ở parity3 n=200 biến mất ở n=1000 |
+| E043 | Oracle structure; u = (π/2)x cố định (twin không học thang encoding); 5 seed cho so sánh ghép cặp; p không hiệu chỉnh |
+| E044 (13 điểm, README §8) | (1) K = 6 cấu hình ≠ PREREG §3.1 (20) → addendum A4; (2) chi phí vượt dự kiến (~101–125 CPU-h); (3) họ Holm: hypothesis × dataset (chính) vs hypothesis × vùng (PREREG §4.4) — cả hai báo cáo, **phải chọn một cho claim**; (4) NB với n_train = n subsample rất bảo thủ ở n ≤ 100 (quyết định nhiều ô "không kết luận"), sensitivity n_pool; (5) missing indicator (> 5%) thêm — khác E020 (DS-18 creatinine 17%, DS-19 chol 7.5%), giống nhau mọi arm; (6) arm parity = cùng lớp hàm với FourierLink đầy đủ về tập hợp → contrast parity − full chỉ đo tham số hoá; (7) prior MAP từ phân phối init U[0,2π], không phải sau train; (8) kan_only 1 cấu hình (bất lợi cho nó ⇒ kết luận bảo thủ); (9) n = 50: inner-val ~10 dòng (DS-18 ~1 ca dương/fold) → chọn cấu hình nhiễu; (10) thay đổi code sau smoke không đổi số (kiểm trùng bit); (11) patience 20, max_epochs 223, head_lr, lưới λ hiệu chỉnh trên fold 0 / sub 0 của repeat 0 (DS-01, DS-08, DS-19; chỉ inner-val) — "nhìn trước dải siêu tham số", phải khai báo; (12) arm H-P02 chưa cài; (13) timing Kaggle chưa đo trước |
+| E045 | Một bộ học đồ thị (FAST + chọn k theo twin); PQC 3 cấu hình (L ∈ {1,2,3}, lr 0.05); synthetic |
+| E046 | Twin trên light cone của đồ thị học — cùng giới hạn bộ học đồ thị như E045 |
+| E047 | Oracle hyperedge; một topology (star); PQC/CP/MLP 3 cấu hình, twin_full 16; highrank_k2 rank ≤ 3 (CP R=4 biểu diễn chính xác, không phải "rank cao" thật); t-test 5 seed cho cut rule (power thấp; claim G2-α cần ≥ 10 seed); PQC dừng sớm, năng lượng tương tác học được thấp ở k ≥ 4 (0.07–0.19 vs GT 0.69) ⇒ thua có thể do tối ưu hoá; PQC 141/191 tham số — cùng cỡ CP R=4 (85–145), nhỏ hơn twin đầy đủ chỉ khi K=2, k ≥ 4 (649/3145) |
+| E050 | Một vòng thiết kế; LCAM hiện thực hẹp hơn I-29 (logistic Fourier + FAST + tam giác); LR class-balanced là "baseline mạnh nhất" nhưng hiệu chuẩn kém (ECE DS-08 0.215, DS-17 0.143) ⇒ so sánh Brier/ECE có thể thiên vị; EBM outer_bags 8; DS-18 train subsample ≤ 2000; 20 cấu hình/mô hình; synthetic t-test 10 seed; job EBM là đuôi dài (≈ 1 giờ chờ 3 job cuối) |
+
+## O. Nhánh song song trên `main` (phát hiện khi rà soát lần 2) — **quan trọng cho Q-02**
+
+- Lịch sử: nhánh nghiên cứu cũ `claude/stoic-thompson-a47ovf` đã được merge vào `main` lúc 2026-12-09 10:21 (commit `94e3b5b`). Sau đó **một phiên khác làm tiếp trên `main`** (2026-12-09 10:45–11:41, 16 commit, tới `980bbc5`), còn nhánh này (`claude/happy-thompson-819fjn`) đi tiếp từ `94e3b5b`. Hai nhánh **phân kỳ**: `main` có 16 commit không có ở đây; nhánh này có ~89 commit không có ở `main`. ⇒ Q-02 không phải "chưa merge gì": đã có merge sớm; phần sau phân kỳ.
+- Nội dung chỉ có trên `main` (xem bằng `git show origin/main:<path>` hoặc `git log 94e3b5b..origin/main`):
+  - **E014 link-degree ladder** (`experiments/E014_link_degree_ladder/`, `reports/p2/e014_tables.md`): kết quả đã đưa vào nhánh này thành **F-016** (bảng trong FINDINGS_REGISTRY).
+  - Orchestrator khác (`tools/experiment_orchestrator/`: executors, spec, store, validate, tests với fake Kaggle CLI) — nhánh này dùng `scripts/orchestration/orch.py`.
+  - `src/kqml/datasets_ext.py`, `src/kqml/synthetic.py`, `tests/test_synthetic.py` (suite synthetic phiên bản `main`, "Bayes-AUROC calibration") — nhánh này dùng `benchmarks/synthetic/`.
+  - `reports/p2/` bản `main` (bvr_tables, paired CSV, summary_long) — số liệu P2 cùng nguồn E011–E013.
+  - `AGENTS.md` trên `main` đã **bỏ** quy tắc credential/tài khoản Kaggle ("user request", commit `e95f4b7`); nhánh này vẫn giữ quy tắc token (D-017/D-023).
+- **Trùng/xung đột ID** (cùng số, khác nghĩa) nếu merge:
+
+| ID | `main` | nhánh này |
+|---|---|---|
+| F-010 | KQML kém LR rõ rệt; checkpoint quan trọng hơn kiến trúc | mọi thành phần lượng tử bỏ được; kém LR/SVM/EBM (bao trùm F-010 + F-011 của `main`) |
+| F-011 | Fourier14 ≈ PQC; bỏ PQC ≈; 2–3 qubit ≈ 1 qubit | topology khớp = lợi ích cấu trúc (synthetic) |
+| F-012 | E014: overfit do link tuần hoàn | không lợi thế sample efficiency (E045) → E014 = **F-016** ở đây |
+| D-015..D-019 | V3.2 adoption, Master Plan v0.2 đề xuất, không dùng token nhiều tài khoản, P2 local, Q-07 đề xuất keep18 | orchestrator, pin Kaggle, pool tài khoản, ≤ 3 agent, Q-07 |
+| D-017a | **giữ** chính sách 1 tài khoản dù người dùng yêu cầu lại (lý do: gộp quota) | không có; thay bằng D-023 (người dùng xác nhận chủ 15 tài khoản là teammates đồng ý đóng góp compute) |
+| E020 / E021 | E020 = dataset acquisition (8 UCI); E021 = interaction screening (chưa chạy) | E020 = interaction screening (đã chạy); E021 = synthetic oracle |
+| NR-003/004 | PQC không cải thiện; dose-response bị bác bỏ | **đã đồng bộ cùng nghĩa** (NR-003, NR-004) |
+
+- Khuyến nghị: **không merge thẳng**. Nếu người dùng muốn hợp nhất vào `main`: lấy nhánh này làm gốc (đầy đủ và mới hơn), đánh số lại các ID của `main` (F-010..F-012 → bảng trên; D-015..D-019, D-017a → D-0xx mới hoặc ghi "lịch sử nhánh main"), giữ E014 (không trùng), bỏ orchestrator/synthetic trùng chức năng hoặc lưu ở `history/`. Chính sách tài khoản: D-023 (người dùng quyết định sau) thay D-017a.
+
+## P. Tài khoản Kaggle (alias, không có token)
+
+16 alias, tất cả `authorized: true` (D-023), `max_slots` 5: anderson1202, dinhthinh, hieuho669, huuhien95, huyenco, loinguyentran, mucnokieu, mxuanquy, nguyenhoa99, nguynduylm, quynhle07, quynhtran35, synchan5704, yeshenhi, yuan1103, nhatlong (username `nhatlong1103`). Registry alias: `configs/kaggle_accounts.local.yaml` (gitignored; mẫu `configs/kaggle_accounts.example.yaml`). Token: người dùng cung cấp lại → `/root/.config/kqml/kaggle_tokens.env` (chmod 600, `KAGGLE_API_TOKEN__<ALIAS>=…`). Tiếp nhận: cài `env/requirements-orchestration.txt` → nạp token → `orch.py accounts` → `orch.py status`. Tài nguyên/giới hạn đã đo: `experiments/kaggle_resources.json`. Khuyến nghị (D-017, D-023): token đã dán trong chat ⇒ nên tạo lại.
+
+## Q. Ghi chú repo khác
+- `UPSTREAM_SNAPSHOT_STATUS.md` (commit đầu `fb876a9`) mô tả snapshot upstream "một phần" — **lỗi thời**: D-002 sau đó nhập đầy đủ công trình gốc vào `original/` (gồm PDF paper, 2 notebook, LICENSE từ git history), pin upstream `c49b57f…`.
+- `assets/` chứa hình minh hoạ của repo gốc (`Fig2_...jpg`) và `temp.md` (1 dòng, placeholder) — không có nội dung nghiên cứu.
+- `claims/CLAIM_EVIDENCE_MATRIX.md` (OC-01..OC-09, C-01..C-06) và `negative_results/NEGATIVE_RESULTS.md` (NR-001..NR-019) đã cập nhật đầy đủ 2026-12-10.
+- Code thí nghiệm không được nhắc riêng (vd. `E044_rq1q_closure/heads.py`, `spectrum_prior.py`, `cost_probe.py`; `E040_tint_topology/qmodel.py` — PQC nhiều qubit dùng lại ở E042/E045/E047; `E047_fourier_wall/tasks.py`; `kaggle/kernel/run_shard.py`; `docs/strategies/scoring/strategy_scores*.py`) nằm trong thư mục thí nghiệm tương ứng.
+
+## R. Negative results đầy đủ (bản sao `negative_results/NEGATIVE_RESULTS.md`, 2026-12-10)
+
+| ID | Kết quả | Bằng chứng | Ý nghĩa | Ngày |
+|---|---|---|---|---|
+| NR-001 | Bản KQML-Liver đã chạy không vượt logistic regression trên chính test split của nó (AUROC 0.700 vs 0.815) | E000, F-003 | claim "outperforming existing baselines" không đứng dưới metric threshold-free | 2026-12-09 |
+| NR-002 | Hướng "tối đa hoá accuracy ILPD" bị loại khỏi phạm vi | F-004, PF-04 | trần thấp, test nhỏ, không tạo contribution Q1 | 2026-12-09 |
+| NR-003 | PQC (1–3 qubit) không cải thiện so với Fourier link cổ điển hoặc bỏ hẳn PQC (ILPD) | E011/E012, F-010 (trên `main`: F-011) | quantum layer không cần thiết trong KQML-Liver | 2026-12-09 |
+| NR-004 | Giả thuyết dose-response "bậc tần số link → overfit" bị bác bỏ | E014 (nhánh `main`), F-016 | cơ chế khác (tính tuần hoàn + không early stopping) | 2026-12-09 |
+| NR-005 | Mạch 2–3 qubit (ZZ + CNOT, như mô tả paper) không hơn 1 qubit | E012 C08/C09, F-010 | claim "tương tác bậc cao nhờ entanglement" không có hiệu ứng đo được | 2026-12-09 |
+| NR-006 | Topology PQC khớp đồ thị tương tác không vượt EBM cùng cặp (bậc 2) | E040, F-011 | lợi ích "topology" là lợi ích cấu trúc, không lượng tử | 2026-12-09 |
+| NR-007 | Tuning PQC rộng hơn không đóng khoảng cách tới EBM khớp | E042, F-011 | thất bại không do thiếu tuning | 2026-12-09 |
+| NR-008 | Twin Fourier cổ điển cùng cấu trúc ≥ PQC 13/14 ô; ngoại lệ parity3 là confound bậc | E041, E043, F-011 | không có lợi ích đặc thù lượng tử ở oracle structure | 2026-12-09 |
+| NR-009 | PQC với topology học từ dữ liệu: 0/21 ô α, PQC < bar cổ điển 21/21 | E045, E046, F-012 | không có lợi thế sample efficiency | 2026-12-09 |
+| NR-010 | "Fourier wall" (bậc k ≤ 5) bị twin CP hạng thấp đóng lại; 0 ô PQC > mọi cổ điển | E047, F-013 | cửa sổ α cuối cùng đóng | 2026-12-09 |
+| NR-011 | Link 1 qubit ≈ FourierLink (đầy đủ/parity/MAP) trên 5 dataset × 4 n; mọi link sau KAN kém KAN-only 20/20 ô | E044, F-014 | RQ\*-1q đóng về thực chất | 2026-12-10 |
+| NR-012 | Prior phổ PQC (MAP) không có tác dụng đo được (MAP ≈ MAP-Σ xáo trộn) | E044, H-P03 | "PQC như prior" không giải thích được gì | 2026-12-10 |
+| NR-013 | Arm H-P02 (Random14/Deg7) không chạy vì trigger không bật | E044 | — | 2026-12-10 |
+| NR-014 | PQC topology học bằng FAST không học được hyperedge bậc 3 ở n ≤ 400 (recall 0.07–0.13) | E045, H-P14 | nút thắt chung của mọi mô hình có cấu trúc khi không oracle | 2026-12-09 |
+| NR-015 | G2-α thất bại; M-α1/M-α2 bị bỏ | `reports/G2_GATE_REVIEW.md`, D-034 | kịch bản β | 2026-12-10 |
+| NR-016 | P8 vòng 1: LCAM, AFLR không qua sàng lọc (non-inferior nhưng không lợi thế; EBM > cả hai trên synthetic chain/star/xor n ≥ 400) | E050, F-015, D-035 | phần "phương pháp mới" của β chưa đứng ⇒ khuyến nghị γ | 2026-12-10 |
+| NR-017 | Chẩn đoán sai sự cố Kaggle SaveKernel 400 là "quota tài khoản" (thực tế: script quá lớn do gói kết quả) | E044_B, orchestrator | bài học vận hành: `seed_pattern` + `max_script_mb` | 2026-12-10 |
+| NR-018 | Đề xuất keep-all làm dữ liệu chính (D-019) không được áp dụng; E012_keep18 dừng 7/40 job | D-019, D-024 | người dùng quyết định drop18 | 2026-12-09 |
+| NR-019 | 8 dataset bị loại vì không đủ uy tín (DS-03, 05, 07, 09, 11, 12, 13, 15); kết quả E020 trên chúng không dùng tiếp | D-028 | — | 2026-12-09 |
+
+## S. Claim–Evidence Matrix (bản sao `claims/CLAIM_EVIDENCE_MATRIX.md`, 2026-12-10)
+
+### A. Claim của paper gốc (OC)
+
+| ID | Claim gốc | Bằng chứng | Đánh giá (2026-12-10) | Còn làm |
+|---|---|---|---|---|
+| OC-01 | Acc 82%, Recall 100% trên ILPD | E010 tái lập chính xác (TP81/FN0/TN10/FP20, AUROC 0.6996, F-005); nhưng single split, ngưỡng 0.5, 223 epoch không early stopping, 18 dòng loại trước split (F-002, F-007); CV 5×5: AUROC 0.708 (best_val) / 0.623 (last); accuracy/recall@0.5 không hơn majority classifier (H-S02) | **partially supported** (con số tái hiện được, nhưng là artifact protocol; không tổng quát hoá dưới CV) | — |
+| OC-02 | "Outperforming existing baselines" | LR AUROC 0.815 vs 0.700 cùng split (F-003); CV 5×5: kém LR −0.141 (last, p_Holm 0.011) / −0.056 (best_val); SVM 0.775, EBM 0.768, LR 0.764 (E013, F-010) | **rejected** | — |
+| OC-03 | PQC (2–3 qubit, ZZ, CNOT) mô hình hoá tương tác bậc cao bổ sung | code chạy 1 qubit, 0 cổng 2-qubit (F-001); link = trig poly bậc 14, ~14 bậc tự do (F-009, proved); bỏ/thay PQC không mất AUROC (F-010, F-014); 2–3 qubit ≈ 1 qubit (E012 C08/C09) | **rejected** | — |
+| OC-04 | Đánh giá leakage-free, giữ nguyên phân phối dữ liệu gốc | preprocessing fit trên train (đúng); nhưng 18 dòng loại trước split theo lỗi phân loại trên test set của Donaire et al. 2026 (F-007), tập loại giàu ca âm khó (F-002); loại 18 dòng tăng AUROC KQML +0.03/+0.04, LR +0.013 (F-010, H-P23) | **rejected** (phần "giữ nguyên phân phối"); leakage preprocessing: không phát hiện | — |
+| OC-05 | KAN cho diễn giải nội tại theo feature gốc (Table 2, Fig. 5) | input KAN là PCA/FA/LDA trộn mọi feature (PF), không có code back-projection | **untested**; lập luận cho thấy không trung thực (H-S07) | I-07 nếu cần |
+| OC-06 | Symbolic formula cho triển khai nhẹ | không có code/biểu thức | **untested** | — |
+| OC-07 | Feature augmentation (PCA+FA+LDA, x·cos x) tăng năng lực biểu diễn | E012 C05 (raw features), C06 (bỏ x·cos x): không khác biệt có ý nghĩa, CI rộng | **not supported** (không phát hiện lợi ích; chưa chứng minh tương đương) | — |
+| OC-08 | ENS + focal xử lý mất cân bằng hiệu quả | class weighting gần như không hoạt động: bỏ weighting C03 Δ +0.001 [−0.004, +0.006] (F-006); spec 0.335 ở ngưỡng 0.5 | **rejected** (weighting); calibration chưa đo riêng (H-S08) | — |
+| OC-09 | Trích dẫn nguồn cho việc loại 18 dòng | DOI trong paper KQML không tồn tại (…109327); nguồn thật là Donaire et al. EAAI 164:113240 (2026), bài **không** khuyến nghị loại dòng (F-007) | **rejected** (trích dẫn sai) | — |
+
+### B. Claim ứng viên của dự án Enhanced (C-NN) — **chưa claim nào confirmatory** (vùng confirmatory khoá tới G3)
+
+| ID | Claim ứng viên | Bằng chứng | Mức hiện tại | Điều kiện để claim trong paper |
+|---|---|---|---|---|
+| C-01 | KQML-Liver như đã chạy là KAN + link trig-poly 1-D; mọi thành phần lượng tử bỏ/thay cổ điển được không mất AUROC, và mô hình kém baseline cổ điển | F-001, F-005, F-009, F-010, F-014, F-016 | development (5 dataset) — **mạnh** | báo cáo kèm sensitivity keep-all (D-024); TOST ±0.02 hình thức cần power lớn hơn |
+| C-02 | Việc loại 18 dòng ILPD dựa trên lỗi phân loại trên test set của một bài khác và thổi phồng AUROC phụ thuộc mô hình | F-002, F-007, E011–E013 | verified (tài liệu) + development | trình bày trung thực, không cáo buộc |
+| C-03 | Tập term ANOVA biểu diễn được của PQC re-uploading nhiều lớp với CZ = light cone đại số / graph ball (Thm C), tiêu chuẩn path-signature (Thm T) và chiều ngược (Thm T\* dưới A1–A6) | `theory/`, E030, E032, review + người đọc thứ hai | proved (reviewed) | nêu "độ đo đều", "có W₀"; hoàn tất novelty Pauli-path |
+| C-04 | Lợi ích topology khớp của PQC nhiều qubit là lợi ích cấu trúc: twin cổ điển cùng support/bậc (Fourier, CP hạng thấp) tái tạo mọi lợi ích (twin certification) | F-011, F-012, F-013 | exploratory (synthetic, 10 seed) | chạy lại trên synthetic confirmatory 1000–1019 ở P11 |
+| C-05 | Phương pháp quantum-inspired cổ điển (LCAM/AFLR) non-inferior với baseline mạnh nhất nhưng không vượt trội trên dữ liệu lâm sàng uy tín | F-015 | development | chỉ dùng như negative/benchmark result (γ) trừ khi vòng 2 thay đổi |
+| C-06 | Tín hiệu tương tác trong dữ liệu y sinh dạng bảng uy tín yếu; mô hình cộng tính (LR) mạnh nhất | E020, F-014, F-015, H-S06 | development | đo hồ sơ cấu trúc trực tiếp (I-44) nếu dùng làm claim chính |

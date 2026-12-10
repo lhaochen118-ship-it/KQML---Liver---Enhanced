@@ -84,5 +84,10 @@ Mỗi finding: ID, nội dung, bối cảnh, Phase/Iteration, bằng chứng, th
 - Giới hạn: một vòng thiết kế; LR class-balanced hiệu chuẩn kém nên so sánh Brier/ECE với "baseline mạnh nhất theo AUROC" có thể thiên vị; development, không confirmatory.
 - Ý nghĩa: P8 vòng 1 không cho ứng viên β (D-035) ⇒ vòng 2 hoặc γ. Cùng F-014: trên dữ liệu thật y tế dạng bảng cỡ nhỏ–trung bình, cả lớp link lượng tử lẫn twin cổ điển của nó không thêm giá trị so với mô hình cộng tính.
 
+### F-016 — (exploratory, ILPD; kết quả từ nhánh `main`) Overfit ở epoch cuối do link tuần hoàn, không theo bậc tần số (E014)
+- Nguồn: thí nghiệm E014 chạy bởi một phiên song song trên nhánh `main` (commit `a99519d`/`980bbc5`, 2026-12-09), **không có trên nhánh này**; bảng: `git show origin/main:reports/p2/e014_tables.md`. Trên `main` đây là "F-012" (trùng số với F-012 của nhánh này — xem `handoff/PHU_LUC_DAY_DU.md` mục O).
+- Phát biểu: ILPD drop18, CV 5×5, ngưỡng Youden val: KAN + link Fourier bậc r ∈ {1, 2, 4, 8, 14} và PQC r ∈ {2, 4, 8, 14} (L = 1, 3, 7, 13 lớp) đều kém identity (KAN-only, AUROC last 0.686) ở epoch cuối: Δ −0.062…−0.107 (r = 1 tệ nhất, −0.107 [−0.190, −0.024]); ở best_val tất cả tương đương identity (Δ −0.023…+0.002, CI chứa 0). Spearman ρ(r, AUROC last) âm nhẹ (fourier −0.19, pqc −0.28; fold không độc lập — chỉ mô tả).
+- Tin cậy: trung bình–cao (một dataset, 25 fold). Bác bỏ dạng dose-response "bậc tần số link → overfit"; cơ chế khả dĩ: tính tuần hoàn của link + không early stopping. Nhất quán với F-010, F-014 (KAN-only ≥ mọi link).
+
 ### Quan sát (chưa thành finding) — O-001
 Ở tham số ngẫu nhiên, biên độ hệ số Fourier của mạch 1 qubit giảm nhanh theo tần số (E001) → H-S03.

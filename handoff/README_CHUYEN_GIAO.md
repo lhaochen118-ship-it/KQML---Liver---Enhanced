@@ -13,7 +13,8 @@ Quy ước mức chứng cứ: **[kiểm chứng]** đã kiểm bằng số/toá
 
 ---
 
-> **Phụ lục đầy đủ:** `handoff/PHU_LUC_DAY_DU.md` — toàn bộ D-001..D-035, Q-01..Q-10, số liệu từng thí nghiệm, 53 ý tưởng, 25 RQ + 8 GAP, CD-1..CD-9, mọi mệnh đề lý thuyết, literature (deep reads, B1–B12, novelty), audit PF-01..PF-09, 20 dataset + ứng viên bị loại, protocol/prereg A1–A4, chiến lược + trigger, rủi ro R-01..R-16, và 28 mâu thuẫn tài liệu đã phát hiện/xử lý (mục M).
+> **Tóm tắt điều hành:** `handoff/EXECUTIVE_SUMMARY.md` · **Lịch sử:** `handoff/CHANGELOG.md`.
+> **Phụ lục đầy đủ:** `handoff/PHU_LUC_DAY_DU.md` — nhánh song song trên `main` (mục O), tài khoản Kaggle alias (mục P), giới hạn từng thí nghiệm (mục N), toàn bộ D-001..D-035, Q-01..Q-10, số liệu từng thí nghiệm, 53 ý tưởng, 25 RQ + 8 GAP, CD-1..CD-9, mọi mệnh đề lý thuyết, literature (deep reads, B1–B12, novelty), audit PF-01..PF-09, 20 dataset + ứng viên bị loại, protocol/prereg A1–A4, chiến lược + trigger, rủi ro R-01..R-16, và 28 mâu thuẫn tài liệu đã phát hiện/xử lý (mục M).
 
 ## 0. Tóm tắt một trang
 
@@ -61,6 +62,7 @@ Quy ước mức chứng cứ: **[kiểm chứng]** đã kiểm bằng số/toá
 | H-P03 | Prior phổ PQC ≡ MAP FourierLink: chưa xác nhận; MAP ≈ MAP-Σ xáo trộn (prior không có tác dụng) | [development] | E044 |
 | G2-α | Không đạt (i)(ii)(iii) | — | `reports/G2_GATE_REVIEW.md` |
 | E020 | Chỉ DS-15 có tín hiệu tương tác (nghi artifact; dataset sau đó bị loại vì không đủ uy tín) | [development] | E020, D-028 |
+| E014 | Overfit epoch cuối do link tuần hoàn, không theo bậc tần số (F-016; chạy trên nhánh `main`) | [exploratory, ILPD] | E014 |
 | P8 vòng 1 | LCAM/AFLR không qua sàng lọc; non-inferior nhưng không lợi thế; LR/EBM mạnh nhất (F-015) | [development + thăm dò] | E050 |
 
 Phương pháp/ý tưởng đã thử và thất bại (không xoá, để tránh lặp): tuning PQC rộng hơn (E042); PQC topology học bằng FAST (E045); prior phổ MAP cho FourierLink (E044); M-α1/M-α2 bị bỏ sau G2; arm H-P02 (Random14/Deg7) không chạy vì không trigger.
@@ -73,6 +75,7 @@ Phương pháp/ý tưởng đã thử và thất bại (không xoá, để trán
 | E001 | Cấu trúc tầng lượng tử | 1 qubit, trig poly bậc 14 (F-001) | − |
 | E010 | Tái lập chính xác | trùng bit (F-005) | + (tái lập) |
 | E011/E012 | CV 5×5 + 11 ablation | mọi thành phần lượng tử bỏ được (F-010) | − |
+| E014 (nhánh `main`) | Link-degree ladder Fourier r 1–14, PQC r 2–14 | mọi link tuần hoàn kém KAN-only ở epoch cuối (−0.06…−0.11), không dose-response; best_val tương đương (F-016) | − |
 | E013 | 9 baseline mạnh nested | SVM 0.775, EBM 0.768, LR 0.764 vs KQML 0.708/0.623 | − |
 | E020 | Sàng lọc tương tác 15 dataset | tương tác yếu (H-S06) | − |
 | E021 | Synthetic suite + oracle | pipeline đúng | + (hạ tầng) |
@@ -135,7 +138,8 @@ Hoàn tất 2026-12-10: 1175/1175 unit (thật 125, synthetic 1050), 95 job Kagg
 - RQ\*-1q đóng về thực chất, **không** về hình thức (cần ≥ 50 outer fold hoặc margin rộng hơn để TOST ±0.02 đạt).
 - Ô parity3 (đồ thị học, n=400): PQC 0.671 vs twin_cone 0.629 (không ý nghĩa; HGB 0.678 ≥ PQC) — nếu cần chứng nhận twin chặt cho paper: TOST δ_S với seed exploratory 10–19.
 - Rủi ro β: giá trị của phương pháp quantum-inspired trên dữ liệu thật (P8) — xem §5.
-- Q-02 (merge vào `main`?) chưa trả lời — chưa merge.
+- Q-02 (merge vào `main`?) chưa trả lời. **Lưu ý:** nhánh cũ đã merge vào `main` sớm (`94e3b5b`); sau đó một phiên khác làm tiếp trên `main` (16 commit: E014, orchestrator `tools/`, ID F-010..F-012/D-015..D-019/E020–E021 **khác nghĩa**) ⇒ hai nhánh phân kỳ; không merge thẳng — phụ lục mục O.
+- Quan hệ với paper ACIVS 2026 đang review (overlap, disclosure) chưa có quyết định (Q-05/R-11) — cần trước P13.
 
 ## 8. Việc tiếp theo (khi người dùng cho chạy tiếp)
 Trạng thái khi dừng (2026-12-10): **không còn job nào chạy**; E050 xong và đã tổng hợp; G2 = β (D-034); P8 vòng 1 = không ứng viên nào qua (D-035). Phiên mới làm theo thứ tự:
@@ -148,7 +152,7 @@ Trạng thái khi dừng (2026-12-10): **không còn job nào chạy**; E050 xon
 4. **G3 / confirmatory** (DS-04, DS-14, DS-16, synthetic 1000–1019) vẫn **khoá** — chỉ mở sau khi khoá phương pháp + protocol cuối (P10). Không chạm trước.
 5. Lý thuyết: novelty mức Pauli-path đã kiểm một phần (`literature/NOVELTY_CHECK_THEORY_2026-12-09.md`: L-035, L-036, L-097, L-098); còn mở: companion paper của L-036, các bài trích dẫn L-036, Strobl et al., Angrisani/Rudolph `[UNVERIFIED]`; kiểm mạch ngoại lệ reflection c₀ ≡ 0 của L-036 có vi phạm A1–A6 không (§13, phụ lục D.3).
 6. Vận hành: nạp lại token Kaggle (người dùng cung cấp lại; chỉ vào `/root/.config/kqml/kaggle_tokens.env`, chmod 600), `orch.py status` để xác nhận không còn job; giới hạn background ~2h ⇒ chạy orch với `--max-hours 1.9` rồi chạy lại `orch.py run` để thu.
-7. Q-02 (merge vào `main`) vẫn chờ người dùng.
+7. Q-02 (merge vào `main`) vẫn chờ người dùng — đọc phụ lục mục O trước (nhánh `main` phân kỳ, trùng ID khác nghĩa). Quan hệ với paper ACIVS (Q-05/R-11) cần hỏi người dùng trước P13.
 
 ---
 

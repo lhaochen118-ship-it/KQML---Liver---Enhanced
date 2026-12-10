@@ -1,0 +1,53 @@
+# CHANGELOG — lịch sử theo commit (nhánh `claude/happy-thompson-819fjn`; bỏ commit checkpoint/registry/WIP)
+
+Lịch sử nhánh song song trên `main`: `git log 94e3b5b..origin/main` (phụ lục mục O).
+
+- 2026-12-09 12:11 · `2b893ae` · Create README
+- 2026-12-09 09:24 · `092868a` · [P0][P1-pre][§19] Initialize research repo, preliminary audit, strategies and Research Master Plan v0.1 (pending approval)
+- 2026-12-09 10:10 · `86c3fed` · [P2.1] Exact reproduction of KQML-Liver (E010), src/kqml package, CV & baseline runners
+- 2026-12-09 10:14 · `073713c` · [P2.2] Shardable CV runner (run.py <cfgs> <n_jobs> <i/N>) for splitting sweeps across machines
+- 2026-12-09 10:21 · `94e3b5b` · Merge research branch claude/stoic-thompson-a47ovf into main (README: keep research README, point to upstream README)
+- 2026-12-09 11:34 · `64dd57c` · [P0-V3.2][P2.2] Adopt Master Prompt V3.2; experiment orchestrator (local + Kaggle backends) with local smoke test
+- 2026-12-09 11:34 · `30dcee1` · [P2.2] Orchestrator: separate Kaggle smoke experiment
+- 2026-12-09 11:36 · `fc5bf2a` · [P2.2] Orchestrator: uninstall jax + pin torch 2.9.1+cpu in Kaggle jobs (smoke a1 failed: jax/pennylane import error)
+- 2026-12-09 11:39 · `bafa622` · [P2.2] Kaggle smoke passed (a2); job_entry VAR=value support; E901 cross-backend check experiment
+- 2026-12-09 11:41 · `9731457` · [P2.2] run.py: create KQML_RUNS_DIR parents (E901 a1 failed)
+- 2026-12-09 11:45 · `e90beed` · [P2.2] E901 cross-backend check: Kaggle py3.13 == local py3.11 (AUROC identical to 1e-6, same best epoch)
+- 2026-12-09 11:53 · `21bb02e` · [P0.5] Adopt Master Prompt V3.2: S′ strategy, Master Plan v0.2, Kaggle/parallel plans, D-014..D-019; P3 literature verification, novelty check, Q-07
+- 2026-12-09 12:03 · `16404f8` · [P6.0] E030 exploratory: ANOVA support vs algebraic light-cone (Conj-2), no data; register E900/E901/E030
+- 2026-12-09 12:10 · `4d1a3d5` · [P3.3] Deep reads (12 full texts) + synthesis; E031 link parity (F-009); D-020 split RQ* into 1q/mq
+- 2026-12-09 12:24 · `eab514d` · [P2.5] Baseline Verification Report: corrected Table 1, ablations (TOST), H-S01/H-S02 supported (F-010)
+- 2026-12-09 12:25 · `496bd16` · [P2.3] E012_keep18 manifest entry (D-019): C03-C10 on keep-all branch; KQML_BRANCHES override
+- 2026-12-09 12:29 · `2e4c4a8` · [P4.5] Synthetic interaction suite (13 families, 80 tests) + E021 oracle check; D-021
+- 2026-12-09 12:32 · `0a6e408` · [P6.1] T-THEORY: F-009 proof, Conj-2 multi-layer (algebraic cone, CZ feature-level, parity/GF(2) term criterion); E032; D-022
+- 2026-12-09 12:35 · `88f03cc` · [P0.6] D-023 prep: SMOKE_POOL experiment; stop E012_keep18 (user: drop18 primary, limit reproduction)
+- 2026-12-09 12:36 · `a23ae86` · [P0.6] D-023 (16 Kaggle accounts enabled), D-024 (drop18 primary, limit reproduction); pool smoke submitted
+- 2026-12-09 12:44 · `3f66258` · [P6.2] E040 T-INT I2 pilot: multi-qubit re-uploading PQC (CZ graph) matched/mismatched/none/all2all vs EBM matched; pool smoke 16/16 OK
+- 2026-12-09 12:46 · `955286f` · [P3.4] Theory novelty check (L-035, L-097..L-099); D-025
+- 2026-12-09 12:55 · `40d7296` · [P4.3] Datasets acquired+audited (14), E020 interaction screening (H-S06 supported, prelim), partition frozen (D-026)
+- 2026-12-09 13:04 · `41497b4` · [P6.2] E040 complete (70/70) + E041 higher-order classical controls (manifest)
+- 2026-12-09 13:07 · `b4adc51` · [P4.6] Pre-registration v1.0 frozen; G1 gate review (pass, T2); E040 write-up (F-011)
+- 2026-12-09 13:12 · `0713a5e` · [P4.3] D-028: reputable datasets only (8 removed); prereg addendum A1; E042 PQC tuning-gap script + manifest
+- 2026-12-09 13:24 · `8b51261` · [P6.2] E043 Fourier twin (B5-lite) script; registry rows E041-E043
+- 2026-12-09 13:27 · `b3af7fb` · [P4.3] D-029: final reputable-only partition (prereg addendum A2); DS-16..DS-20 registered
+- 2026-12-09 13:30 · `7cee7a6` · [P5.5] P5 round 1 integrated (D-030); prereg addendum A3 (G2 seeds, Stage II tuning budget)
+- 2026-12-09 13:34 · `2e627d6` · [P6.3] E041/E043 results (Fourier twin >= PQC, parity3 confound resolved); theory review integrated (D-031)
+- 2026-12-09 13:38 · `82254d8` · [P7.1] E042 complete: PQC tuning does not close the gap to EBM-matched (F-011 robust)
+- 2026-12-09 13:40 · `586c3a7` · [P7.2] E045 (X-4 first half): learned-topology n-sweep script + manifest
+- 2026-12-09 14:24 · `5b93b46` · [P7.2] E045 complete: no PQC advantage with learned topology (0/21 cells, F-012); E046 running
+- 2026-12-09 14:55 · `78d315e` · [P7.3] E047 Fourier-wall experiment (X-7) code + manifest (10 seeds)
+- 2026-12-09 14:55 · `7829570` · [P7.3] E047: 3 units per Kaggle job
+- 2026-12-09 15:16 · `07abacf` · [P7.1] E044 (X-3) manifest stage A+B with mapshuf; prereg addendum A4; D-032
+- 2026-12-09 15:38 · `391f7ae` · [P7.3] E047 complete: Fourier wall closed by low-rank CP twin (F-013); no alpha cell
+- 2026-12-09 15:45 · `e19eef1` · [P6.3] Second-reader theory results integrated (Thm T* proved under A1-A6; P2 converse needs W0); D-033
+- 2026-12-09 15:47 · `7b129a8` · [P7.2] E046 complete: cone twin closes most of parity3 gap; HGB >= PQC
+- 2026-12-09 15:48 · `2f37a5c` · [P7.2] orch: classify Kaggle SaveKernel 400 as account quota (pause account, retriable)
+- 2026-12-10 01:54 · `35e92a7` · [P7→G2] E044 aggregated (F-014); G2 gate review: scenario beta (D-034)
+- 2026-12-10 01:54 · `d87d0b0` · [P7.2] orch: per-unit seed_pattern, script size guard; revert SaveKernel-400=quota rule
+- 2026-12-10 02:12 · `e632f39` · [P8.1] P8 round 1: candidate portfolio (LCAM, AFLR), pre-declared screening rule, E050 code + manifest
+- 2026-12-10 02:13 · `78e5913` · [P8.1] E050 aggregate.py implementing the pre-declared screening rule
+- 2026-12-10 02:13 · `a3c91d1` · [P8.1] research state: P8 round 1 running
+- 2026-12-10 02:59 · `833c0f8` · [P8.1] handoff: hypotheses, reasoning chain, development directions, lessons, literature, CD status
+- 2026-12-10 05:19 · `4f14f21` · [P8.1] E050 xong: không ứng viên qua sàng lọc (F-015, D-035); hoàn tất tài liệu chuyển giao
+- 2026-12-10 07:54 · `7a184c7` · [P8.1] Đồng bộ trạng thái hypothesis (H-S03..08, H-P04..23) và method registry theo E044–E050
+- 2026-12-10 07:58 · `3017dcf` · [P8.1] Phụ lục chuyển giao đầy đủ (PHU_LUC_DAY_DU.md) + sửa 20 chỗ tài liệu lỗi thời/mâu thuẫn
