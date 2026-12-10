@@ -160,7 +160,7 @@ Trạng thái khi dừng (2026-12-10): **không còn job nào chạy**; E050 xon
 | H-S03 | PQC re-uploading có spectral bias về tần số thấp mạnh hơn Fourier layer cổ điển | **chưa kiểm trực tiếp**; quan sát O-001 (biên độ hệ số ở init giảm từ 1.5e-1 (k=1) xuống 2.6e-6 (k=14)); prior phổ đưa vào MAP **không có tác dụng** trên dữ liệu thật (E044) ⇒ nếu có bias thì không quan trọng cho hiệu năng | E001, E044 |
 | H-S04 | Term ANOVA biểu diễn được ⊆ light cone (encoding + entangler) | **proved** (Thm N/C/T/T\*); 0/2280 vi phạm | E030, E032, theory/ |
 | H-S05 | Topology khớp đồ thị tương tác cải thiện sample efficiency vs không khớp/all-to-all | dạng yếu (trong họ PQC) **hỗ trợ**; dạng mạnh (vượt surrogate cổ điển cùng cấu trúc) **không hỗ trợ** ở bậc 2, 3, k ≤ 5, oracle và không oracle | E040–E047 |
-| H-S06 | Tín hiệu tương tác trong dữ liệu y sinh công khai yếu | **hỗ trợ sơ bộ** | E020 (+ E044: KAN-only/additive mạnh) |
+| H-S06 | Tín hiệu tương tác trong dữ liệu y sinh công khai yếu | **hỗ trợ** (mạnh hơn sau E050: LR mạnh nhất 3/4 dataset development uy tín; không mô hình có tương tác nào hơn LR) | E020, E044, E050 (F-015) |
 | H-S07 | Diễn giải trên feature gốc của bản gốc không trung thực (projection + x·cos x) | **chưa kiểm** (lập luận: PCA/FA/LDA trộn mọi feature ⇒ shape function của KAN không thuộc về feature gốc nào) | — |
 | H-S08 | Class weights 13:1 + focal α=0.3 + không early stopping ⇒ xác suất lệch, ngưỡng 0.5 thiên lệch | **một phần**: weighting thực ra gần như không hoạt động (F-006); ngưỡng 0.5 cho spec 0.335; calibration chưa đo riêng | E011, E012 |
 

@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | Ngày | 2026-12-09 |
-| Trạng thái | **tất cả: chưa kiểm chứng** (trừ khi ghi "[Scratch]" — tín hiệu sơ bộ, không phải bằng chứng) |
+| Trạng thái | ban đầu: tất cả chưa kiểm chứng; **cập nhật 2026-12-10**: xem dòng "Trạng thái 2026-12-…" dưới từng hypothesis (H-P06, H-P08, H-P17, H-P20, H-P21, H-P22, H-P24 vẫn chưa kiểm). "[Scratch]" = tín hiệu sơ bộ, không phải bằng chứng |
 | Quan hệ với registry | ID mới H-P01..; tinh chỉnh H-S01 (→ H-P01..P03), H-S03 (→ H-P24), H-S04 (→ H-P04..P06), H-S05 (→ H-P09..P17), H-S06 (→ H-P19..P21). H-S02/H-S07/H-S08 không tinh chỉnh ở vòng này. Phiên chính quyết định việc nhập vào `hypotheses/HYPOTHESIS_REGISTRY.md`. |
 | Khung khoá | `docs/PREREGISTRATION.md` v1.0: primary AUROC; margin **δ_S = 0.01** (synthetic, test 5000), **δ_R = 0.02** (thực), **ΔAP 0.05** (TOST) / **0.10** (SESOI α), sample efficiency **≤ 1/1.5**; Holm theo họ; paired t qua seed (≥ 10) + paired bootstrap CI; Nadeau–Bengio trên dữ liệu thật; ngân sách tuning bằng nhau; B1–B12; reachable-term audit trước train (B7); đối chứng cổ điển **cùng bậc** (§3.3). |
 | Dữ liệu (cập nhật 2026-12-09) | Synthetic: exploratory seed **0–9** (E040/E041 đã dùng 0–4 ⇒ đề xuất seed **5–9** làm "tái lập trong vùng exploratory" cho mọi giả thuyết sinh từ E040), confirmatory seed **1000–1019** chỉ sau G3. Thực: DS-01 ILPD drop18 (exploratory); "development datasets" (hiện DS-08 Cleveland + dataset thay thế đang thẩm định); "confirmatory datasets" (chỉ sau G3). **Không** dùng DS-03/05/07/09/11/12/13/15 (đã loại). Sanity (DS-02, DS-10) không dùng cho claim. |
@@ -106,6 +106,7 @@ Trường: (1) ID · (2) RQ · (3) Phát biểu · (4) Cơ sở lý thuyết · 
 ## M1 — Lớp hàm / representability (lý thuyết; tinh chỉnh H-S04)
 
 ### H-P04 — Support mức feature của re-uploading nhiều lớp với CZ = graph ball (Thm C) đúng ngoài lưới E030
+- **Trạng thái 2026-12-10 (tổng hợp chuyển giao):** **xác nhận** (600/600 cấu hình mới, m ≤ 10, L ≤ 4) — bằng chứng: X-2, theory/.
 1. **ID**: H-P04 (I-05, I-33).
 2. **RQ**: RQ-02.
 3. **Phát biểu**: Với θ ngẫu nhiên (generic), ⟨Z_j⟩ của mạch feature-separable, L ∈ {1..4} lớp, CZ trên đồ thị G bất kỳ (m ≤ 10), phụ thuộc **đúng** các feature trong B_G(j, r) (r = L có readout Rot, L − 1 nếu không).
@@ -128,6 +129,7 @@ Trường: (1) ID · (2) RQ · (3) Phát biểu · (4) Cơ sở lý thuyết · 
 20. **Tiếp theo**: H-P05 (mức term).
 
 ### H-P05 — Conj T\*: mọi term mức ANOVA S ≠ ∅ khả đạt theo parity là ≠ 0 generic, trừ khi có đối xứng frame (L-036) hoặc vật cản GF(2) (Prop P2)
+- **Trạng thái 2026-12-10 (tổng hợp chuyển giao):** **proved dưới A1–A6** (1073/1073 kiểm số) — bằng chứng: X-2.
 1. **ID**: H-P05 (I-35).
 2. **RQ**: RQ-02, RQ-19.
 3. **Phát biểu**: Tìm kiếm đối kháng có hướng trên (G, L, cổng, readout) không tìm được term S ≠ ∅ bị triệt tiêu generic mà không giải thích được bằng (a) đối xứng frame time-reversal/reflection (L-036) hoặc (b) tiêu chuẩn GF(2) của Prop P2.
@@ -176,6 +178,7 @@ Trường: (1) ID · (2) RQ · (3) Phát biểu · (4) Cơ sở lý thuyết · 
 ## M3 — Tối ưu hoá vs phương sai (RQ-18)
 
 ### H-P07 — Thâm hụt của PQC all-to-all so với PQC khớp là do phương sai (không gian giả thuyết lớn), không do tối ưu hoá
+- **Trạng thái 2026-12-10 (tổng hợp chuyển giao):** **chưa kiểm trực tiếp** (E040: all2all −0.08…−0.25 so với khớp) — bằng chứng: E040.
 1. **ID**: H-P07 (cạnh tranh H-P08; I-19).
 2. **RQ**: RQ-18.
 3. **Phát biểu**: Twin cổ điển trên reachable set của all2all chịu thâm hụt so với twin khớp ≥ 70% thâm hụt tương ứng của PQC (cùng family, n, seed).
@@ -224,6 +227,7 @@ Trường: (1) ID · (2) RQ · (3) Phát biểu · (4) Cơ sở lý thuyết · 
 ## M4 — Inductive bias cấu trúc vs đặc thù lượng tử (RQ-13; tinh chỉnh H-S05)
 
 ### H-P09 — Twin cổ điển cùng support (oracle và học) non-inferior với PQC khớp trên mọi family bậc 2
+- **Trạng thái 2026-12-10 (tổng hợp chuyển giao):** **hỗ trợ** (twin ≥ PQC; EBM cùng cặp ≥ PQC) — bằng chứng: E040, E043, E045.
 1. **ID**: H-P09 (I-15; tổng quát F-011 từ EBM sang Fourier twin).
 2. **RQ**: RQ-13, RQ-03.
 3. **Phát biểu**: Trên chain, star, pairwise_sparse_low/high, xor_pairwise, dense_weak, correlated_pairwise (n ∈ {200, 1000}), twin Fourier trên reachable set của G (oracle G và G học trong inner CV) đạt AUROC ≥ PQC cùng G − δ_S (non-inferiority), và recovery AP ≥ PQC − 0.05.
@@ -246,6 +250,7 @@ Trường: (1) ID · (2) RQ · (3) Phát biểu · (4) Cơ sở lý thuyết · 
 20. **Tiếp theo**: H-P11 (bậc 3), H-P15/16 (support lớn).
 
 ### H-P10 — (cạnh tranh, α) Tồn tại family synthetic mà PQC khớp vượt twin tốt nhất cùng support và cùng bậc
+- **Trạng thái 2026-12-10 (tổng hợp chuyển giao):** **không hỗ trợ** (0 ô sau Holm, kể cả Fourier wall khi có CP) — bằng chứng: E043, E045–E047.
 1. **ID**: H-P10 (cạnh tranh H-P09/H-P11; đại diện cho α(i) trong G2).
 2. **RQ**: RQ-13, RQ\*-mq.
 3. **Phát biểu**: Trên ≥ 1 family trong bộ 13 family + family Fourier-wall (H-P15), PQC topology khớp vượt **max**(twin Fourier, twin low-rank, EBM/GA2M matched, HGB matched, LCAM) với ΔAUROC ≥ δ_S **hoặc** ΔAP ≥ 0.10, p_Holm < 0.05 qua ≥ 10 seed.
@@ -268,6 +273,7 @@ Trường: (1) ID · (2) RQ · (3) Phát biểu · (4) Cơ sở lý thuyết · 
 20. **Tiếp theo**: nếu đúng: điều kiện dữ liệu cho ô thắng; kiểm hồ sơ cấu trúc dataset thật có nằm trong ô đó không (H-P21).
 
 ### H-P11 — Ngoại lệ parity3 của E040 là confound bậc: twin cùng hyperedge ≈ PQC khớp
+- **Trạng thái 2026-12-10 (tổng hợp chuyển giao):** **hỗ trợ** (twin cùng hyperedge 0.914 vs PQC 0.887, n=200) — bằng chứng: E041, E043.
 1. **ID**: H-P11 (I-15, I-31; phụ thuộc E041).
 2. **RQ**: RQ-13.
 3. **Phát biểu**: Trên parity3 (và mixed_messy với 1 hyperedge), twin Fourier "main effects mọi feature + tensor trên hyperedge" và HGB giới hạn feature hyperedge (E041) tương đương PQC khớp (tam giác) trong ±δ_S.
@@ -294,6 +300,7 @@ Trường: (1) ID · (2) RQ · (3) Phát biểu · (4) Cơ sở lý thuyết · 
 ## M5 — Học cấu trúc không oracle / sample efficiency (RQ-14, RQ-03; tinh chỉnh H-S05)
 
 ### H-P12 — PQC nhạy với lỗi ước lượng đồ thị hơn twin/EBM ("giá của oracle" lớn hơn)
+- **Trạng thái 2026-12-10 (tổng hợp chuyển giao):** **không hỗ trợ**: "giá oracle" (oracle − learned) của twin ≥ của PQC ở phần lớn ô (vd. chain n=400: twin 0.073 vs PQC 0.021; parity3 n=400: 0.427 vs 0.255); ngược lại ở pairwise_sparse_low, star n=400 — bằng chứng: E045.
 1. **ID**: H-P12 (I-16).
 2. **RQ**: RQ-14.
 3. **Phát biểu**: Ở n ≤ 200, Δ_oracle = AUROC(oracle G) − AUROC(G học trong inner CV) của PQC lớn hơn của twin/EBM ít nhất δ_S.
@@ -339,6 +346,7 @@ Trường: (1) ID · (2) RQ · (3) Phát biểu · (4) Cơ sở lý thuyết · 
 20. **Tiếp theo**: nếu đúng: CD-1 viết thành kết quả chính; nếu sai: H-P15–H-P17 trên family thắng.
 
 ### H-P14 — Ở n ≤ 400, hyperedge (bậc 3) không học được trong inner CV với recall ≥ 0.5 bởi bất kỳ estimator nào ⇒ mọi lợi thế bậc 3 thực tế bị chặn
+- **Trạng thái 2026-12-10 (tổng hợp chuyển giao):** **hỗ trợ với FAST** (parity3 recall đồ thị 0.07–0.13); chưa thử estimator khác — bằng chứng: E045.
 1. **ID**: H-P14 (I-16).
 2. **RQ**: RQ-14, RQ-15.
 3. **Phát biểu**: Trên parity3 và mixed_messy, recall@|H| của hyperedge ước lượng trong inner CV (H³ trên HGB, twin bậc 3 group-lasso, EBM residual test) < 0.5 ở n ≤ 400 và ≥ 0.9 ở n = 1600.
@@ -365,6 +373,7 @@ Trường: (1) ID · (2) RQ · (3) Phát biểu · (4) Cơ sở lý thuyết · 
 ## M6 — Scaling dung lượng / entanglement-rank ("Fourier wall"; RQ-15, RQ-17)
 
 ### H-P15 — Khi kích thước hyperedge k tăng, twin Fourier đầy đủ suy giảm nhanh hơn PQC ở n cố định
+- **Trạng thái 2026-12-10 (tổng hợp chuyển giao):** **hỗ trợ một phần**: đúng ở product (k5 n=800: twin 0.715 vs PQC 0.768) và additive_k ≥ 4; **sai** ở highrank (twin ≥ PQC mọi k) — bằng chứng: E047.
 1. **ID**: H-P15 (I-21; đại diện lập luận L-038).
 2. **RQ**: RQ-15, RQ-04.
 3. **Phát biểu**: Với target tích k nhân tử tần số K = 1–2 trên hyperedge kích thước k ∈ {2, 3, 4, 5} (d = 10, n ∈ {200, 800}), PQC (topology phủ hyperedge, audit sạch) vượt twin Fourier đầy đủ (số đặc trưng (2K+1)^k) với ΔAUROC ≥ δ_S tại k ≥ 4.
@@ -387,6 +396,7 @@ Trường: (1) ID · (2) RQ · (3) Phát biểu · (4) Cơ sở lý thuyết · 
 20. **Tiếp theo**: H-P16 (bắt buộc trước bất kỳ claim nào).
 
 ### H-P16 — Twin low-rank (CP rank ≤ 2 trên mỗi ball / TT) tương đương PQC ở mọi k
+- **Trạng thái 2026-12-10 (tổng hợp chuyển giao):** **hỗ trợ (mạnh hơn: CP ≥ PQC)** — vd. product_k5 n=800 cp_r2 0.805 vs 0.768; highrank_k4 n=800 cp_r4 0.827 vs 0.784 — bằng chứng: E047.
 1. **ID**: H-P16 (cạnh tranh H-P15; I-20).
 2. **RQ**: RQ-17.
 3. **Phát biểu**: Trong thiết lập H-P15, twin CP rank R ≤ 2 (tham số O(R·k·K)) đạt AUROC tương đương PQC (TOST ±δ_S) ở mọi k, kể cả khi twin đầy đủ thua.
@@ -461,6 +471,7 @@ Trường: (1) ID · (2) RQ · (3) Phát biểu · (4) Cơ sở lý thuyết · 
 ## M8 — Kiến trúc hybrid (CD-9; chỉ thực thi đầy đủ sau G2)
 
 ### H-P18 — Lợi ích của phân rã "KAN main + residual tương tác trực giao" đến từ phân rã ANOVA, không từ module lượng tử
+- **Trạng thái 2026-12-10 (E050, F-015): không có lợi ích để quy nguyên nhân** — AFLR (phân rã ANOVA cổ điển: additive + cặp Fourier CP hạng thấp) không hơn LR/EBM trên 4 dataset development (Δ AUROC −0.011…+0.001) ⇒ tiền đề "có lợi ích" không thoả; giả thuyết không kiểm được ở dạng gốc.
 1. **ID**: H-P18 (I-03, I-28, I-29).
 2. **RQ**: RQ-08, RQ-21.
 3. **Phát biểu**: Trên synthetic có ground truth (chain, star, mixed_messy, n ≤ 400), hybrid "KAN additive + residual purified" cải thiện interaction recovery AP ≥ 0.10 so với KAN 2 tầng tự do; và residual = twin cùng G cho AP trong ±0.05 (TOST) của residual = PQC cùng G.
@@ -487,6 +498,7 @@ Trường: (1) ID · (2) RQ · (3) Phát biểu · (4) Cơ sở lý thuyết · 
 ## M9 — ⟂ Cấu trúc dữ liệu lâm sàng (divergent; tinh chỉnh H-S06)
 
 ### H-P19 — Target lâm sàng trên dataset uy tín là "additive–đơn điệu–tần số thấp"
+- **Trạng thái 2026-12-10: hỗ trợ gián tiếp (development)** — E044: KAN-only > mọi link; E050: LR class-balanced là baseline mạnh nhất ở 3/4 dataset development (EBM ở DS-08, chênh 0.002), không mô hình có tương tác (EBM, HGB, LCAM, AFLR) hơn LR (F-015). Chưa đo trực tiếp hồ sơ cấu trúc (đơn điệu, tần số) — I-44.
 1. **ID**: H-P19 (I-44).
 2. **RQ**: RQ-22, RQ-07.
 3. **Phát biểu**: Trên DS-01 ILPD drop18 và development datasets, (a) tỉ phần phương sai logit thuộc term bậc ≥ 2 (fANOVA trên mô hình tốt nhất có tương tác, ước lượng trong outer-train) < 10%; (b) ≥ 70% shape function main effect của EBM đơn điệu (sau làm trơn) hoặc đơn mode; (c) ≥ 80% năng lượng phổ của shape function ở 3 tần số Fourier thấp nhất trên miền chuẩn hoá.
@@ -579,6 +591,7 @@ Trường: (1) ID · (2) RQ · (3) Phát biểu · (4) Cơ sở lý thuyết · 
 20. **Tiếp theo**: áp lên claim cụ thể trong literature (I-38): xác suất claim là FP.
 
 ### H-P23 — Loại "ca khó" theo lỗi phân loại test (kiểu F-007) thổi phồng AUROC theo cách phụ thuộc mô hình
+- **Trạng thái 2026-12-10 (tổng hợp chuyển giao):** **hỗ trợ mô tả trên ILPD** (drop18: KQML +0.031/+0.041, LR +0.013); mô phỏng chưa chạy (D-030: ưu tiên thấp, chỉ synthetic) — bằng chứng: E011–E013.
 1. **ID**: H-P23 (I-43).
 2. **RQ**: RQ-25, RQ-06.
 3. **Phát biểu**: Loại k ca có xác suất sai cao theo một mô hình tham chiếu M_ref trước split làm AUROC tăng đơn điệu theo k/n cho mọi mô hình, với mức tăng lớn hơn cho mô hình cùng họ với M_ref (≥ 1.5× mức tăng của LR), nhất quán với drop18 (KQML +0.03/+0.04 vs LR +0.013, F-010).
