@@ -78,5 +78,11 @@ Mỗi finding: ID, nội dung, bối cảnh, Phase/Iteration, bằng chứng, th
 - Giới hạn: K = 6 cấu hình/arm (A4); một kiến trúc KAN; development, không confirmatory.
 - Ý nghĩa: RQ\*-1q đóng về thực chất (đóng hình thức cần power lớn hơn: ≥ 50 outer fold hoặc margin rộng hơn); củng cố F-010 trên 4 dataset ngoài ILPD. Cùng F-011..F-013 ⇒ G2 = β (`reports/G2_GATE_REVIEW.md`, D-034).
 
+### F-015 — (development, dữ liệu thật + synthetic) Phương pháp quantum-inspired cổ điển LCAM/AFLR non-inferior nhưng không có lợi thế; dữ liệu development gần cộng tính (E050)
+- Phát biểu: nested 5×5 n = full trên DS-08/17/18/19: LCAM và AFLR có Δ AUROC so với baseline mạnh nhất trong {LR, EBM, HGB, KAN-only} từ −0.011 đến +0.001; LCAM non-inferior (CI90 > −0.02) 3/4, AFLR 1/4; không lợi thế Brier/ECE có ý nghĩa sau Holm. LR class-balanced là baseline mạnh nhất ở 3/4 dataset (EBM ở DS-08, chênh 0.002) ⇒ tương tác gần như không đóng góp AUROC trên các dataset này. Synthetic (7 family, 10 seed): EBM ≥ LCAM/AFLR, hơn có ý nghĩa ở chain/star/xor n ≥ 400; parity3 chỉ HGB học được; recovery AP AFLR ≈ LCAM.
+- Bằng chứng: E050 (`experiments/E050_p8_screening/summary.md`). Tin cậy: cao cho "không lợi thế AUROC" (5 dataset, 25 fold, 20 cấu hình/mô hình); trung bình cho "non-inferior" (CI90 rộng ~±0.013–0.02).
+- Giới hạn: một vòng thiết kế; LR class-balanced hiệu chuẩn kém nên so sánh Brier/ECE với "baseline mạnh nhất theo AUROC" có thể thiên vị; development, không confirmatory.
+- Ý nghĩa: P8 vòng 1 không cho ứng viên β (D-035) ⇒ vòng 2 hoặc γ. Cùng F-014: trên dữ liệu thật y tế dạng bảng cỡ nhỏ–trung bình, cả lớp link lượng tử lẫn twin cổ điển của nó không thêm giá trị so với mô hình cộng tính.
+
 ### Quan sát (chưa thành finding) — O-001
 Ở tham số ngẫu nhiên, biên độ hệ số Fourier của mạch 1 qubit giảm nhanh theo tần số (E001) → H-S03.

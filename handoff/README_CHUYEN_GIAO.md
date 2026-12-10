@@ -19,7 +19,7 @@ Quy ước mức chứng cứ: **[kiểm chứng]** đã kiểm bằng số/toá
 2. **Câu hỏi trung tâm (RQ\*)**: module lượng tử có đóng góp inductive bias (nhất là cho tương tác giữa thuộc tính) mà thành phần cổ điển cùng ngân sách không tái tạo được không? Tách RQ\*-1q (link 1 qubit của KQML) và RQ\*-mq (PQC nhiều qubit, topology theo đồ thị tương tác).
 3. **Kết quả Stage II**: **không có lợi thế lượng tử nào** sống sót trước surrogate cổ điển cùng cấu trúc — ở mọi bậc tương tác, có/không oracle, cả "Fourier wall". Trên dữ liệu thật, link 1 qubit ≈ FourierLink cổ điển và **kém việc bỏ hẳn link** (KAN-only tốt nhất 20/20 ô).
 4. **Lý thuyết (dương)**: tập term ANOVA biểu diễn được của PQC re-uploading được mô tả chính xác bằng light cone đại số + parity Pauli-path (Thm N, C, T, T\*, tính chặt cone symplectic) — proved (reviewed, giả định tường minh).
-5. **G2 = β**: đóng góp = dequantization/twin certification + lý thuyết reachable-term + audit KQML + phương pháp quantum-inspired cổ điển (P8). P8 vòng 1 (E050): xem §5.
+5. **G2 = β**: đóng góp = dequantization/twin certification + lý thuyết reachable-term + audit KQML + phương pháp quantum-inspired cổ điển (P8). P8 vòng 1 (E050): **không ứng viên nào qua** — LCAM/AFLR non-inferior nhưng không có lợi thế; dữ liệu development gần cộng tính, LR mạnh nhất 3/4 (F-015, D-035) ⇒ chờ quyết định vòng 2 / γ (khuyến nghị γ, §8).
 6. Nếu đến cuối P8 không có phương pháp nào ngang EBM/HGB với lợi thế phụ ⇒ D-034 chuyển **γ** (benchmark + audit + negative results).
 
 ---
@@ -59,7 +59,7 @@ Quy ước mức chứng cứ: **[kiểm chứng]** đã kiểm bằng số/toá
 | H-P03 | Prior phổ PQC ≡ MAP FourierLink: chưa xác nhận; MAP ≈ MAP-Σ xáo trộn (prior không có tác dụng) | [development] | E044 |
 | G2-α | Không đạt (i)(ii)(iii) | — | `reports/G2_GATE_REVIEW.md` |
 | E020 | Chỉ DS-15 có tín hiệu tương tác (nghi artifact; dataset sau đó bị loại vì không đủ uy tín) | [development] | E020, D-028 |
-| P8 vòng 1 | xem §5 | [development + thăm dò] | E050 |
+| P8 vòng 1 | LCAM/AFLR không qua sàng lọc; non-inferior nhưng không lợi thế; LR/EBM mạnh nhất (F-015) | [development + thăm dò] | E050 |
 
 Phương pháp/ý tưởng đã thử và thất bại (không xoá, để tránh lặp): tuning PQC rộng hơn (E042); PQC topology học bằng FAST (E045); prior phổ MAP cho FourierLink (E044); M-α1/M-α2 bị bỏ sau G2; arm H-P02 (Random14/Deg7) không chạy vì không trigger.
 
@@ -83,7 +83,7 @@ Phương pháp/ý tưởng đã thử và thất bại (không xoá, để trán
 | E045 | Topology học, n-sweep | 0/21 α (F-012) | − |
 | E046 | Twin trên light cone | thu hẹp ngoại lệ parity3 | + (β) |
 | E047 | Fourier wall vs CP | CP đóng wall (F-013) | − (cho PQC) / + (β) |
-| E050 | P8 screening LCAM/AFLR | xem §5 | xem §5 |
+| E050 | P8 screening LCAM/AFLR vs LR/EBM/HGB/KAN-only | không ứng viên qua; LCAM non-inferior 3/4, AFLR 1/4; không lợi thế phụ; EBM > cả hai trên synthetic n ≥ 400 (F-015) | − (cho phương pháp mới) / + (non-inferior, minh bạch) |
 | E900/E901 | Orchestrator smoke; chéo backend | OK | + (hạ tầng) |
 
 ## 4. Quyết định quan trọng (đầy đủ: `docs/DECISION_LOG.md`, D-001..D-035)
@@ -93,7 +93,34 @@ Phương pháp/ý tưởng đã thử và thất bại (không xoá, để trán
 - D-034: **G2 = β**. D-035: kết quả sàng lọc P8 vòng 1 (§5).
 
 ## 5. P8 vòng 1 — E050 (sàng lọc khai báo trước, `methods/P8_METHOD_PORTFOLIO.md` §5)
-__E050_RESULTS__
+Hoàn tất 2026-12-10: 1175/1175 unit (thật 125, synthetic 1050), 95 job Kaggle, 0 lỗi cuối. Số liệu: `experiments/E050_p8_screening/summary.md` (tự sinh), `summary.json`.
+
+**Dữ liệu thật (n = full, nested 5×5, AUROC trung bình 25 fold):**
+
+| dataset | LR | EBM | HGB | KAN-only | LCAM | AFLR | PQC (E044) | baseline mạnh nhất |
+|---|---|---|---|---|---|---|---|---|
+| DS-01 (exploratory) | **0.767** | 0.762 | 0.738 | 0.722 | 0.747 | 0.755 | 0.691 | LR |
+| DS-08 Cleveland | 0.906 | **0.908** | 0.894 | 0.851 | 0.908 | 0.908 | 0.829 | EBM |
+| DS-17 Colon | **0.691** | 0.683 | 0.681 | 0.663 | 0.687 | 0.682 | 0.651 | LR |
+| DS-18 FLChain | **0.821** | 0.821 | 0.816 | 0.789 | 0.814 | 0.812 | 0.726 | LR |
+| DS-19 Hungarian | **0.900** | 0.888 | 0.886 | 0.851 | 0.890 | 0.889 | 0.821 | LR |
+
+Δ AUROC (ứng viên − baseline mạnh nhất), CI 90% NB:
+- LCAM: DS-08 −0.000 [−0.013, +0.013]; DS-17 −0.004 [−0.018, +0.010]; DS-18 −0.007 [−0.019, +0.005]; DS-19 −0.010 [−0.023, +0.003]; (DS-01 −0.020 [−0.047, +0.006]).
+- AFLR: DS-08 +0.001 [−0.013, +0.015]; DS-17 −0.009 [−0.028, +0.009]; DS-18 −0.009 [−0.023, +0.005]; DS-19 −0.011 [−0.032, +0.010]; (DS-01 −0.012 [−0.030, +0.007]).
+- Lợi thế phụ (a) Brier/ECE15 (Holm 16 phép): **không** ô nào p_Holm < 0.05. Ô gần nhất: LCAM DS-17 ΔBrier −0.0105, CI95 [−0.019, −0.002] (loại 0 khi chưa hiệu chỉnh), p_Holm 0.31; ΔECE −0.035, p_Holm 0.08. Lưu ý Skeptic: "lợi thế" này là so với LR class-balanced (ECE 0.143, hiệu chuẩn kém do cân bằng lớp); EBM/HGB trên DS-17 có Brier 0.226–0.227 = LCAM ⇒ không phải lợi thế thật của LCAM. Ngược lại LCAM DS-08 Brier **kém** EBM (+0.024, CI95 [+0.002, +0.045], p_Holm 0.47). AFLR hiệu chuẩn ≈ EBM (DS-08 ΔBrier −0.001).
+
+**Synthetic (7 family × n {100, 400, 1600} × 10 seed, exploratory):**
+- (b) ứng viên − EBM: **không** ô nào ứng viên hơn EBM ≥ 0.01 có ý nghĩa. EBM hơn có ý nghĩa (Holm): LCAM ở chain n=400/1600, star n=1600, xor_pairwise n=1600 (−0.023…−0.044); AFLR ở chain n=400/1600, xor_pairwise n=400/1600 (−0.016…−0.033). Ở n=100 LCAM hơi hơn EBM ở xor_pairwise (+0.044, p 0.12) và small_n_pairwise (+0.015) — không ý nghĩa.
+- parity3: chỉ HGB học được (n=400 0.769, n=1600 0.939); LCAM 0.548 ở n=1600 (triangle FAST đôi khi bắt được), AFLR/EBM/LR ≈ 0.50 — đúng kỳ vọng vì AFLR/EBM chỉ có cặp.
+- (c) recovery AP AFLR − LCAM: không ô nào p_Holm < 0.05 (AFLR hơn ở n=1600 pairwise_sparse_low +0.195, mixed_messy +0.180, p_Holm 0.19/0.29; kém ở n=100, ví dụ xor_pairwise −0.283). Cả hai đạt AP = 1.00 ở xor/small_n n ≥ 400.
+
+**Quyết định sàng lọc (§5, khai báo trước):**
+- LCAM: không bị loại (Δ < −0.02 trên 0/4), non-inferior **3/4** (DS-08, DS-17, DS-18), lợi thế phụ (a)(b) **không** ⇒ **không qua**.
+- AFLR: không bị loại, non-inferior **1/4** (DS-08), lợi thế phụ (a)(b)(c) **không** ⇒ **không qua**.
+- ⇒ **Không ứng viên nào qua vòng 1** (D-035). Theo §5.5/D-034: vòng 2 P8 (tối đa một lần, phải có lý do khoa học rõ) hoặc chuyển γ.
+
+**Diễn giải (F-015):** 4 dataset development gần như **cộng tính** — LR class-balanced là baseline mạnh nhất ở 3/4 và ngang EBM ở DS-08; mọi mô hình có tương tác (EBM, HGB, LCAM, AFLR) không hơn LR. Vì vậy ở dữ liệu thật này không có "chỗ" cho một phương pháp tương tác quantum-inspired chứng minh giá trị qua AUROC; phương pháp tương tác chỉ có thể thắng qua hiệu chuẩn/diễn giải/recovery — và vòng 1 không thấy lợi thế có ý nghĩa ở đó. Trên synthetic có tương tác, EBM (FAST + boosting cặp, outer bags) mạnh hơn cả LCAM (logistic trên Fourier) lẫn AFLR (CP hạng thấp + group lasso) ở n ≥ 400. Điểm dương duy nhất: LCAM/AFLR **non-inferior** với baseline mạnh nhất trên dữ liệu thật (Δ ≥ −0.011 mọi dataset development) với mô hình trong suốt (thành phần chính + cặp Fourier bậc ≤ 2) — đủ cho một câu "quantum-inspired twin không mất hiệu năng" trong β/γ, không đủ cho "phương pháp mới tốt hơn".
 
 ## 6. Trạng thái code / dữ liệu / hạ tầng
 - Code gốc chỉ đọc: `original/`; dữ liệu thô `data/raw/` (chỉ đọc); dataset ngoài `data/external/` (+ SOURCE.md, SHA256SUMS), loader `datasets/loaders.py`.
@@ -109,7 +136,17 @@ __E050_RESULTS__
 - Q-02 (merge vào `main`?) chưa trả lời — chưa merge.
 
 ## 8. Việc tiếp theo (khi người dùng cho chạy tiếp)
-__NEXT_ACTIONS__
+Trạng thái khi dừng (2026-12-10): **không còn job nào chạy**; E050 xong và đã tổng hợp; G2 = β (D-034); P8 vòng 1 = không ứng viên nào qua (D-035). Phiên mới làm theo thứ tự:
+
+1. **Quyết định P8 vòng 2 hay γ** (D-035 để mở, khuyến nghị của agent bên dưới). Quy tắc §5.5: vòng 2 tối đa một lần và phải có lý do khoa học rõ, khai báo trước trong `methods/P8_METHOD_PORTFOLIO.md` (§7 mới) **trước khi** chạy.
+   - Khuyến nghị: **chuyển γ, kèm một vòng 2 nhỏ chỉ khi có giả thuyết cụ thể**. Lý do: dữ liệu development gần cộng tính (F-015) nên vòng 2 khó tạo lợi thế AUROC; trên synthetic EBM thắng cả hai ứng viên ở n ≥ 400.
+   - Nếu làm vòng 2, ứng viên hợp lý nhất (đã suy luận, chưa chạy): (i) **LCAM-bag** — LCAM + outer bagging/boosting cặp kiểu EBM (để tách hiệu ứng "Fourier vs bin" khỏi "bagging/boosting"); (ii) **LCAM bậc 3** — triangle bắt buộc từ FAST/H-statistic, nhắm parity3 (chỗ duy nhất LCAM > EBM, 0.548 vs 0.505 ở n=1600) — so với HGB (0.939) để trung thực; (iii) hiệu chuẩn: LCAM không class-balanced (tách lợi thế Brier khỏi hiệu ứng cân bằng lớp). Baseline mạnh nhất phải gồm EBM **và** LR không cân bằng lớp.
+2. **Nếu γ**: viết lại contribution theo γ (benchmark + audit KQML-Liver + negative result + lý thuyết reachable-term). Tài liệu nền: `reports/G2_GATE_REVIEW.md` §γ, F-007, F-009, F-010, F-011..F-015, Thm T/T\*/C (`theory/`). Cập nhật Master Plan P8–P13 cho γ; ghi D-036.
+3. **P9 (cả β/γ)**: (a) TOST δ_S ô parity3 learned n=400 với seed exploratory 10–19 (chứng nhận twin chặt); (b) đóng hình thức RQ\*-1q: thêm outer fold (≥ 50) hoặc khai báo margin rộng hơn — chỉ nếu cần cho paper.
+4. **G3 / confirmatory** (DS-04, DS-14, DS-16, synthetic 1000–1019) vẫn **khoá** — chỉ mở sau khi khoá phương pháp + protocol cuối (P10). Không chạm trước.
+5. Lý thuyết: kiểm novelty mức Pauli-path cho Thm T/T\* trước khi claim (L-035, 2604.04292 — xem §13).
+6. Vận hành: nạp lại token Kaggle (người dùng cung cấp lại; chỉ vào `/root/.config/kqml/kaggle_tokens.env`, chmod 600), `orch.py status` để xác nhận không còn job; giới hạn background ~2h ⇒ chạy orch với `--max-hours 1.9` rồi chạy lại `orch.py run` để thu.
+7. Q-02 (merge vào `main`) vẫn chờ người dùng.
 
 ---
 
@@ -147,8 +184,8 @@ __NEXT_ACTIONS__
 | H-P15 | Khi k tăng, twin Fourier đầy đủ suy giảm nhanh hơn PQC | **hỗ trợ một phần**: đúng ở product (k5 n=800: twin 0.715 vs PQC 0.768) và additive_k ≥ 4; **sai** ở highrank (twin ≥ PQC mọi k) | E047 |
 | H-P16 | Twin low-rank CP/TT ≈ PQC ở mọi k | **hỗ trợ (mạnh hơn: CP ≥ PQC)** — vd. product_k5 n=800 cp_r2 0.805 vs 0.768; highrank_k4 n=800 cp_r4 0.827 vs 0.784 | E047 |
 | H-P17 | Entanglement mạch đã train không giải thích Δ(PQC − twin) sau kiểm soát support | **chưa kiểm** (B12) | — |
-| H-P18 | Lợi ích phân rã "KAN main + residual tương tác trực giao" đến từ phân rã ANOVA, không từ lượng tử | **gián tiếp**: AFLR (E050) là phân rã ANOVA cổ điển — xem §5 | E050 |
-| H-P19 | Target lâm sàng trên dataset uy tín là additive–đơn điệu–tần số thấp | **hỗ trợ gián tiếp** (E020; E044: KAN-only > mọi link; latent z hẹp, tần số cao không dùng) — chưa đo hồ sơ cấu trúc trực tiếp | E020, E044, E050 |
+| H-P18 | Lợi ích phân rã "KAN main + residual tương tác trực giao" đến từ phân rã ANOVA, không từ lượng tử | **không hỗ trợ dạng 'có lợi ích'**: AFLR (phân rã ANOVA cổ điển) không hơn LR/EBM ở E050 — không có lợi ích nào để quy nguyên nhân (§5) | E050 |
+| H-P19 | Target lâm sàng trên dataset uy tín là additive–đơn điệu–tần số thấp | **hỗ trợ gián tiếp, mạnh hơn sau E050** (E020; E044: KAN-only > mọi link; E050: LR class-balanced mạnh nhất 3/4 dataset development, mô hình có tương tác không hơn) — chưa đo hồ sơ cấu trúc trực tiếp | E020, E044, E050 |
 | H-P20 | Trần AUROC ILPD là giới hạn thông tin/nhãn | **chưa kiểm** (gợi ý: mọi lớp mô hình trong ±0.03, E013/E020) | — |
 | H-P21 | Synthetic twin hiệu chỉnh theo hồ sơ cấu trúc tiên đoán xếp hạng mô hình trên dữ liệu thật | **chưa kiểm** | — |
 | H-P22 | Protocol thông dụng sinh "lợi thế lượng tử" dương tính giả ≥ 20% | **chưa kiểm** (ý tưởng I-42) | — |
@@ -164,17 +201,18 @@ __NEXT_ACTIONS__
 5. **Thực nghiệm trả lời "không"** theo từng nấc kiểm soát: EBM cùng cặp (E040) → twin cùng hyperedge (E043) → tuning PQC (E042) → bỏ oracle, đồ thị học (E045) → twin trên light cone (E046) → chế độ mà twin đầy đủ bùng nổ tham số (E047) → twin CP hạng thấp vẫn ≥ PQC. Mỗi "cửa sổ α" được mở ra rồi đóng bởi một surrogate cổ điển đúng cấu trúc. Hiệu ứng "khớp ≫ không khớp" là hiệu ứng **cấu trúc**, có y hệt ở twin.
 6. **Dữ liệu thật**: tín hiệu tương tác yếu (E020) và KAN-only tốt nhất (E044) ⇒ ngay cả một surrogate tương tác hoàn hảo cũng khó có lợi trên các dataset y sinh uy tín này; giá trị thực tế (nếu có) nằm ở diễn giải/calibration/tính đơn giản, không ở AUROC.
 7. **G2**: α thất bại toàn diện; γ không thoả đúng chữ vì twin quantum-inspired vượt EBM khi có tương tác bậc ≥ 3 ⇒ β. Phần β còn phải chứng minh: phương pháp quantum-inspired có giá trị trên dữ liệu thật (P8).
-8. **Bài học tổng quát**: một claim "lượng tử giúp học tương tác" chỉ đáng tin khi đã vượt surrogate cổ điển **cùng support, cùng bậc, cùng ngân sách tuning**, với topology không oracle, nhiều seed, và Holm — "certify before claim" (I-37).
+8. **P8 vòng 1 (E050)**: hai phương pháp cổ điển lấy cảm hứng từ lý thuyết (LCAM = twin trên light cone đồ thị học; AFLR = additive + CP hạng thấp) ngang baseline mạnh nhất nhưng không hơn; LR class-balanced mạnh nhất 3/4 dataset ⇒ dữ liệu development gần cộng tính, không có "chỗ" cho lợi ích tương tác qua AUROC (F-015). Trên synthetic, EBM (bin + boosting + bagging) mạnh hơn Fourier-logistic ⇒ lợi thế của EBM ở n ≥ 400 nhiều khả năng đến từ ensemble/boosting chứ không từ cơ sở hàm — giả thuyết cho vòng 2 (LCAM-bag), chưa kiểm. Hệ quả: phần "phương pháp mới" của β chưa đứng được ⇒ γ là kịch bản trung thực nhất hiện nay.
+9. **Bài học tổng quát**: một claim "lượng tử giúp học tương tác" chỉ đáng tin khi đã vượt surrogate cổ điển **cùng support, cùng bậc, cùng ngân sách tuning**, với topology không oracle, nhiều seed, và Holm — "certify before claim" (I-37).
 
 ## 11. Hướng phát triển (đề xuất của agent, xếp theo giá trị kỳ vọng / chi phí)
 
-### 11.1 Hoàn tất β (nếu P8 cho ứng viên qua)
+### 11.1 Hoàn tất β (chỉ áp dụng nếu vòng 2 P8 cho ứng viên qua — vòng 1 không có, D-035)
 1. P9: cơ chế của phương pháp qua sàng lọc (ablation: bỏ tương tác, đổi K, đổi bộ học đồ thị; ổn định interaction recovery qua fold — I-40); sample-efficiency n ∈ {50, 100, 200, full}.
 2. P10 → G3: khoá spec + code sạch + unit tests + addendum A5 (kiến trúc, siêu tham số, ngân sách, danh sách so sánh confirmatory) **trước** khi mở DS-04/DS-14/DS-16 và synthetic 1000–1019.
 3. P11 confirmatory; P12 claims + adversarial review; keep-all sensitivity (một lần, D-024) trên kết quả chính.
 
-### 11.2 Nếu P8 không có ứng viên qua ⇒ γ (vẫn công bố được, có thể mạnh hơn)
-Paper "certify before claim" cho QML tabular lâm sàng, gồm: (a) audit tái lập KQML-Liver (F-001..F-010, F-007 leakage); (b) dequantization ladder 1 qubit trên 5 dataset (F-014); (c) twin certification RQ\*-mq trên synthetic có ground truth (F-011..F-013); (d) lý thuyết reachable-term (Thm C/T/T\*); (e) bộ công cụ: synthetic suite + reachable-term audit + twin + protocol pre-register (I-33, I-37); (f) tuỳ chọn: mô phỏng tỉ lệ "advantage" dương tính giả (I-42/H-P22) và inflation do loại ca khó (I-43/H-P23) — làm cho phần negative có tính tổng quát.
+### 11.2 γ (kịch bản khuyến nghị sau E050; vẫn công bố được, có thể mạnh hơn)
+Paper "certify before claim" cho QML tabular lâm sàng, gồm: (a) audit tái lập KQML-Liver (F-001..F-010, F-007 leakage); (b) dequantization ladder 1 qubit trên 5 dataset (F-014); (c) twin certification RQ\*-mq trên synthetic có ground truth (F-011..F-013); (d) lý thuyết reachable-term (Thm C/T/T\*); (e) bộ công cụ: synthetic suite + reachable-term audit + twin + protocol pre-register (I-33, I-37); (f) tuỳ chọn: mô phỏng tỉ lệ "advantage" dương tính giả (I-42/H-P22) và inflation do loại ca khó (I-43/H-P23) — làm cho phần negative có tính tổng quát; (g) benchmark E050: twin quantum-inspired non-inferior nhưng không hơn LR/EBM trên 4 dataset development (F-015) — kết quả âm có giá trị cho cộng đồng QML tabular.
 
 ### 11.3 Hướng lý thuyết còn mở (giá trị cao, chi phí thấp — chỉ cần máy CPU)
 - Kiểm novelty mức Pauli-path của Thm T\*/C (L-035, L-036, L-098) trước khi claim; viết chứng minh gọn cho paper.
@@ -201,6 +239,8 @@ Thêm tái lập 18 dòng/keep18 (D-024); dataset không uy tín (D-028); PQC ph
 - **Confound bậc tương tác**: so PQC (bậc cao) với EBM (bậc ≤ 2) là không công bằng — luôn có đối chứng cùng bậc (E040 → E041/E043).
 - **Orchestrator / Kaggle**: một `orch.py run` tại một thời điểm (truyền nhiều `--exp`); regex lỗi tạm thời phải tránh khớp chữ số trong slug; `seed_pattern` + `max_script_mb` (script ~6 MB bị Kaggle từ chối SaveKernel 400 — lỗi thật là bundle quá lớn, không phải tài khoản); commit trước khi submit (bundle sạch); background job bị giới hạn 2 giờ — chạy lại `orch.py run` để thu tiếp (job trên Kaggle không mất).
 - **Import module trùng tên** (`run.py` ở nhiều thí nghiệm): nạp bằng `importlib` với tên riêng.
+- **Baseline mạnh nhất theo AUROC ≠ baseline hiệu chuẩn tốt nhất**: LR class-balanced thắng AUROC nhưng ECE cao (DS-17 0.143, DS-08 0.215) ⇒ lợi thế phụ Brier/ECE "so với baseline mạnh nhất" có thể giả tạo; vòng sau nên so Brier/ECE với baseline hiệu chuẩn tốt nhất (EBM/HGB) hoặc LR không cân bằng lớp — khai báo trước.
+- **EBM rất chậm** (≈ 25 s/cấu hình DS-08, 127 s parity3 n=400): job EBM là đuôi dài của lưới (E050 chờ ~1 giờ cho 3 job EBM cuối) ⇒ chia nhỏ unit EBM (units_per_job nhỏ hơn) hoặc giảm outer_bags khi sàng lọc.
 - **CPU local** 4 lõi: chia worker hợp lý (E046 tuần tự quá chậm → 3 worker).
 
 ## 13. Mốc literature then chốt (đầy đủ: `literature/LITERATURE_REGISTRY.md`, `literature/DEEP_READ_SYNTHESIS.md`, `literature/NOVELTY_CHECK*.md`)
@@ -222,4 +262,4 @@ Thêm tái lập 18 dòng/keep18 (D-024); dataset không uy tín (D-028); PQC ph
 | CD-6 | Lý thuyết support + vật cản, kiểm chứng đối kháng | **xong phần chính** (Thm C/T/T\*/symplectic; review + người đọc thứ hai); còn novelty Pauli-path, I-36 |
 | CD-7 ⟂ | Meta-science claim QML tabular (FP-rate, inflation hard-case, certify-before-claim, meta-audit) | **chưa làm** — ứng viên mạnh cho γ |
 | CD-8 ⟂ | Cấu trúc target lâm sàng + trần nhãn + synthetic twin của dataset | **chưa làm** (gián tiếp: E020, E044, E050) |
-| CD-9 | Phương pháp có điều kiện sau G2 (LCAM, KAN-main + residual, Fourier-KAN cấu trúc) | **P8 vòng 1 = E050** (LCAM, AFLR) — xem §5 |
+| CD-9 | Phương pháp có điều kiện sau G2 (LCAM, KAN-main + residual, Fourier-KAN cấu trúc) | **P8 vòng 1 = E050** (LCAM, AFLR): không qua — §5, D-035 |

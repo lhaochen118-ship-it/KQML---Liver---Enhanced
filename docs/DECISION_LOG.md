@@ -161,3 +161,8 @@ Mỗi quyết định: bối cảnh, phương án cân nhắc, bằng chứng, l
 - P8: bỏ M-α1/M-α2; screening M-β1 (twin trên reachable support / CP low-rank trong KAN), M-β2 (KAN + lớp tương tác ANOVA thưa); baseline bắt buộc EBM/GA2M, HGB, LR, KAN-only.
 - Điều kiện xét lại: nếu cuối P8 không ứng viên nào ngang EBM/HGB (non-inferior δ_R) với lợi thế phụ trên ≥ 1 dataset development ⇒ chuyển γ (benchmark + audit + negative result). RQ\*-1q: đóng về thực chất, không về hình thức (TOST ±0.02 thiếu power).
 - Không đổi mục tiêu cốt lõi (β là một trong ba contribution đã khai báo ở Master Plan §1), nên agent tự tiếp tục; báo cáo người dùng.
+
+### D-035 — P8 vòng 1: không ứng viên nào qua sàng lọc; dừng theo yêu cầu người dùng (2026-12-10)
+- Bằng chứng: E050 (F-015). LCAM: không bị loại, non-inferior 3/4, không lợi thế phụ. AFLR: không bị loại, non-inferior 1/4, không lợi thế phụ. Áp dụng đúng quy tắc khai báo trước `methods/P8_METHOD_PORTFOLIO.md` §5 (kể cả Holm cho lợi thế phụ (a)); không đổi quy tắc sau khi thấy kết quả. Ô sát ngưỡng nhất (LCAM DS-17 Brier, CI95 chưa hiệu chỉnh loại 0, p_Holm 0.31) được ghi nhưng không tính — và so với EBM/HGB thì không có lợi thế.
+- Hệ quả theo §5.5/D-034: vòng 2 P8 (tối đa một lần) hoặc γ. **Chưa thực thi**: người dùng yêu cầu dừng sau khi viết tài liệu chuyển giao. Khuyến nghị của agent: γ, kèm vòng 2 nhỏ chỉ khi khai báo trước giả thuyết cụ thể (LCAM-bag, LCAM bậc 3 cho parity3, LCAM không class-balanced) — chi tiết `handoff/README_CHUYEN_GIAO.md` §8.
+- Phiên tiếp theo quyết định và ghi D-036.

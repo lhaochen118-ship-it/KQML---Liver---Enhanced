@@ -6,11 +6,11 @@
 | Master Prompt | **V3.2** (D-014; V3.1 ở `handoff/history/`) |
 | Research Master Plan | **v0.2** (v0.1 duyệt D-009; v0.2 = overlay V3.2 thực thi tự chủ + song song) |
 | Chiến lược | **S′ = S + parallel portfolio execution** (`docs/strategies/STRATEGY_S_PRIME_PARALLEL.md`) |
-| Phase hiện tại | **G2 đạt — kịch bản β (D-034) → P8 vòng 1: screening LCAM/AFLR (E050, đang chạy)** |
-| Phase status | P0 ✅ · P1 ◐ · P2 ✅ (E010–E013; `reports/BASELINE_VERIFICATION_REPORT.md`; drop18 chính theo D-024) · P3 ✅ phần lõi (P3.1–P3.4, Q-07; 12 deep reads) · T-THEORY ◐ (chứng minh F-009 + Conj-2 nhiều lớp đã viết; review độc lập + novelty L-035/2604.04292 đang chạy, D-022) · P4 ✅ (P4.1–4.3: 14 dataset, E020, phân vùng D-026; P4.4/P4.6: `docs/PREREGISTRATION.md` v1.0 đóng băng; P4.5 E021) · **G1 ✅** (`reports/G1_GATE_REVIEW.md`) · E040/E041/E043 ✅ (F-011) · E042 ✅ · T-THEORY review ✅ · P5 vòng 1 ✅ · P6–P7 ✅ (E040–E047) · **G2 ✅ β** · P8 ▶ · P9–P13 ⏸ |
+| Phase hiện tại | **G2 đạt — β (D-034); P8 vòng 1 xong: không ứng viên qua (E050, F-015, D-035) → chờ quyết định vòng 2 / γ. Phiên DỪNG theo yêu cầu người dùng; chuyển giao: `handoff/README_CHUYEN_GIAO.md`, `handoff/PROMPT_TIEP_TUC.md`** |
+| Phase status | P0 ✅ · P1 ◐ · P2 ✅ (E010–E013; `reports/BASELINE_VERIFICATION_REPORT.md`; drop18 chính theo D-024) · P3 ✅ phần lõi (P3.1–P3.4, Q-07; 12 deep reads) · T-THEORY ◐ (chứng minh F-009 + Conj-2 nhiều lớp đã viết; review độc lập + novelty L-035/2604.04292 đang chạy, D-022) · P4 ✅ (P4.1–4.3: 14 dataset, E020, phân vùng D-026; P4.4/P4.6: `docs/PREREGISTRATION.md` v1.0 đóng băng; P4.5 E021) · **G1 ✅** (`reports/G1_GATE_REVIEW.md`) · E040/E041/E043 ✅ (F-011) · E042 ✅ · T-THEORY review ✅ · P5 vòng 1 ✅ · P6–P7 ✅ (E040–E047) · **G2 ✅ β** · P8 vòng 1 ✅ (không ứng viên qua, D-035) · P8 vòng 2 / γ ⏸ · P9–P13 ⏸ |
 | Branch | `claude/happy-thompson-819fjn` |
 | Repo gốc | `nhatlong113/KQML-Liver` @ `c49b57f15581905b861d783fbd653cd25b57d366` |
-| Compute | local 4 lõi + Kaggle CPU (16 tài khoản, D-023; smoke pool đang chạy); trạng thái job: `orch.py status`; `reports/compute_utilization.md` |
+| Compute | local 4 lõi + Kaggle CPU (16 tài khoản, D-023; không còn job chạy); trạng thái job: `orch.py status`; `reports/compute_utilization.md` |
 
 ## Đã hoàn thành
 - P0, audit sơ bộ (E000, E001), 5 chiến lược + S, Master Plan v0.1 (D-009), quyết định D-010..D-013.
@@ -40,16 +40,24 @@
 | Q-02 | Merge branch vào `main`? | Prompt §1 |
 
 ## Hypotheses đang mở
-H-S01, H-S02 hỗ trợ (F-010, F-014; H-S01 chưa TOST ±0.02 hình thức); H-S06 hỗ trợ sơ bộ (E020); H-S05 dạng mạnh không được hỗ trợ (F-011..F-013); H-P01 không kết luận, H-P02 không kích hoạt, H-P03 chưa xác nhận, H-P13 hỗ trợ; còn lại chưa kiểm chứng (`hypotheses/HYPOTHESIS_REGISTRY.md`).
+H-S01, H-S02 hỗ trợ (F-010, F-014; H-S01 chưa TOST ±0.02 hình thức); H-S06 hỗ trợ sơ bộ (E020); H-S05 dạng mạnh không được hỗ trợ (F-011..F-013); H-P01 không kết luận, H-P02 không kích hoạt, H-P03 chưa xác nhận, H-P13 hỗ trợ; P8 vòng 1: LCAM/AFLR không qua (F-015); còn lại chưa kiểm chứng (`hypotheses/HYPOTHESIS_REGISTRY.md`).
 
 ## Phương pháp tốt nhất hiện tại
 Chưa có phương pháp mới. Baseline tham chiếu: logistic regression (class-balanced) CV AUROC 0.750 (dedup-only); SVM-RBF 0.775 (drop18, partial).
 
 Đã trả lời: Q-10 (→ D-028/D-029: chỉ dataset uy tín; 8 dataset loại; thêm GBSG2 (confirmatory), Colon, FLChain, Heart Hungarian (development)), Q-01 (→ D-010), Q-03..Q-06, Q-07 (→ F-007), Q-08 (→ D-024: drop18 chính, giảm tái lập), Q-09 (→ D-023: 16 tài khoản Kaggle).
 
-## Next actions (Master Plan §P8; G2 review §3)
-1. ◐ P8 vòng 1 (2026-12-10): đặc tả + quy tắc sàng lọc khai báo trước `methods/P8_METHOD_PORTFOLIO.md` — M-β1 **LCAM** (twin Fourier trên light cone của đồ thị FAST học trên train), M-β2 **AFLR** (additive + Fourier ANOVA hạng thấp, group lasso trên mọi cặp); E050 đang chạy trên Kaggle (125 unit thật + 1050 unit synthetic).
-2. Screening trên ILPD drop18 + DS-08/17/18/19 theo PREREG §6 (loại nếu thua baseline mạnh nhất > δ_R trên ≥ 2/3 development mà không có lợi thế phụ); baseline EBM/GA2M, HGB, LR, KAN-only.
-3. ✅ Orchestrator: `seed_pattern` (chỉ gói kết quả của chính unit; script DS-18 6 MB → 0.7 MB), chặn script > `max_script_mb` (mặc định 2) trước khi push, bỏ quy tắc SaveKernel 400 = quota (chẩn đoán sai).
-4. (P9, tuỳ chọn) TOST δ_S ô parity3 learned n=400 với seed 10–19 để chứng nhận twin chặt.
-Không làm lại: E000, E001, E010, E901, E030, E031, E040–E047. Không chạy thêm keep18 (D-024). Vùng confirmatory khoá tới G3.
+## Next actions (chi tiết: `handoff/README_CHUYEN_GIAO.md` §8)
+Trạng thái khi dừng (2026-12-10): **không còn job nào chạy**; E050 xong và đã tổng hợp; G2 = β (D-034); P8 vòng 1 = không ứng viên nào qua (D-035). Phiên mới làm theo thứ tự:
+
+1. **Quyết định P8 vòng 2 hay γ** (D-035 để mở, khuyến nghị của agent bên dưới). Quy tắc §5.5: vòng 2 tối đa một lần và phải có lý do khoa học rõ, khai báo trước trong `methods/P8_METHOD_PORTFOLIO.md` (§7 mới) **trước khi** chạy.
+   - Khuyến nghị: **chuyển γ, kèm một vòng 2 nhỏ chỉ khi có giả thuyết cụ thể**. Lý do: dữ liệu development gần cộng tính (F-015) nên vòng 2 khó tạo lợi thế AUROC; trên synthetic EBM thắng cả hai ứng viên ở n ≥ 400.
+   - Nếu làm vòng 2, ứng viên hợp lý nhất (đã suy luận, chưa chạy): (i) **LCAM-bag** — LCAM + outer bagging/boosting cặp kiểu EBM (để tách hiệu ứng "Fourier vs bin" khỏi "bagging/boosting"); (ii) **LCAM bậc 3** — triangle bắt buộc từ FAST/H-statistic, nhắm parity3 (chỗ duy nhất LCAM > EBM, 0.548 vs 0.505 ở n=1600) — so với HGB (0.939) để trung thực; (iii) hiệu chuẩn: LCAM không class-balanced (tách lợi thế Brier khỏi hiệu ứng cân bằng lớp). Baseline mạnh nhất phải gồm EBM **và** LR không cân bằng lớp.
+2. **Nếu γ**: viết lại contribution theo γ (benchmark + audit KQML-Liver + negative result + lý thuyết reachable-term). Tài liệu nền: `reports/G2_GATE_REVIEW.md` §γ, F-007, F-009, F-010, F-011..F-015, Thm T/T\*/C (`theory/`). Cập nhật Master Plan P8–P13 cho γ; ghi D-036.
+3. **P9 (cả β/γ)**: (a) TOST δ_S ô parity3 learned n=400 với seed exploratory 10–19 (chứng nhận twin chặt); (b) đóng hình thức RQ\*-1q: thêm outer fold (≥ 50) hoặc khai báo margin rộng hơn — chỉ nếu cần cho paper.
+4. **G3 / confirmatory** (DS-04, DS-14, DS-16, synthetic 1000–1019) vẫn **khoá** — chỉ mở sau khi khoá phương pháp + protocol cuối (P10). Không chạm trước.
+5. Lý thuyết: kiểm novelty mức Pauli-path cho Thm T/T\* trước khi claim (L-035, 2604.04292 — xem §13).
+6. Vận hành: nạp lại token Kaggle (người dùng cung cấp lại; chỉ vào `/root/.config/kqml/kaggle_tokens.env`, chmod 600), `orch.py status` để xác nhận không còn job; giới hạn background ~2h ⇒ chạy orch với `--max-hours 1.9` rồi chạy lại `orch.py run` để thu.
+7. Q-02 (merge vào `main`) vẫn chờ người dùng.
+
+Không làm lại: E000, E001, E010, E901, E030, E031, E040–E047, E050. Không chạy thêm keep18 (D-024). Vùng confirmatory khoá tới G3.
