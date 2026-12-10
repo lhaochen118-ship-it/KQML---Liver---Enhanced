@@ -1,0 +1,1 @@
+{"family": "pairwise_sparse_low", "n": 1600, "seed": 7, "model": "hgb", "chosen": 8, "chosen_cfg": {"learning_rate": 0.05, "max_leaf_nodes": 16, "min_samples_leaf": 10, "l2_regularization": 1.0, "max_iter": 300}, "val_auroc": 0.7533399014778325, "test_auroc": 0.7615215061017842, "recovery_ap": null, "info": {}, "wall_seconds": 9.079801559448242, "version": "E050-v1"}
