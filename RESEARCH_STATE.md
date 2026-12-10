@@ -6,7 +6,7 @@
 | Master Prompt | **V3.2** (D-014; V3.1 ở `handoff/history/`) |
 | Research Master Plan | **v0.2** (v0.1 duyệt D-009; v0.2 = overlay V3.2 thực thi tự chủ + song song) |
 | Chiến lược | **S′ = S + parallel portfolio execution** (`docs/strategies/STRATEGY_S_PRIME_PARALLEL.md`) |
-| Phase hiện tại | **G2 đạt — kịch bản β (D-034, `reports/G2_GATE_REVIEW.md`) → P8 Method Design & Screening (M-β1, M-β2)** |
+| Phase hiện tại | **G2 đạt — kịch bản β (D-034) → P8 vòng 1: screening LCAM/AFLR (E050, đang chạy)** |
 | Phase status | P0 ✅ · P1 ◐ · P2 ✅ (E010–E013; `reports/BASELINE_VERIFICATION_REPORT.md`; drop18 chính theo D-024) · P3 ✅ phần lõi (P3.1–P3.4, Q-07; 12 deep reads) · T-THEORY ◐ (chứng minh F-009 + Conj-2 nhiều lớp đã viết; review độc lập + novelty L-035/2604.04292 đang chạy, D-022) · P4 ✅ (P4.1–4.3: 14 dataset, E020, phân vùng D-026; P4.4/P4.6: `docs/PREREGISTRATION.md` v1.0 đóng băng; P4.5 E021) · **G1 ✅** (`reports/G1_GATE_REVIEW.md`) · E040/E041/E043 ✅ (F-011) · E042 ✅ · T-THEORY review ✅ · P5 vòng 1 ✅ · P6–P7 ✅ (E040–E047) · **G2 ✅ β** · P8 ▶ · P9–P13 ⏸ |
 | Branch | `claude/happy-thompson-819fjn` |
 | Repo gốc | `nhatlong113/KQML-Liver` @ `c49b57f15581905b861d783fbd653cd25b57d366` |
@@ -48,7 +48,7 @@ Chưa có phương pháp mới. Baseline tham chiếu: logistic regression (clas
 Đã trả lời: Q-10 (→ D-028/D-029: chỉ dataset uy tín; 8 dataset loại; thêm GBSG2 (confirmatory), Colon, FLChain, Heart Hungarian (development)), Q-01 (→ D-010), Q-03..Q-06, Q-07 (→ F-007), Q-08 (→ D-024: drop18 chính, giảm tái lập), Q-09 (→ D-023: 16 tài khoản Kaggle).
 
 ## Next actions (Master Plan §P8; G2 review §3)
-1. P8 vòng 1: đặc tả toán + prototype M-β1 (twin Fourier trên reachable support / CP low-rank đặt trong KAN) và M-β2 (KAN + lớp tương tác ANOVA thưa); + M-x nếu có cơ sở từ IDEA_BANK.
+1. ◐ P8 vòng 1 (2026-12-10): đặc tả + quy tắc sàng lọc khai báo trước `methods/P8_METHOD_PORTFOLIO.md` — M-β1 **LCAM** (twin Fourier trên light cone của đồ thị FAST học trên train), M-β2 **AFLR** (additive + Fourier ANOVA hạng thấp, group lasso trên mọi cặp); E050 đang chạy trên Kaggle (125 unit thật + 1050 unit synthetic).
 2. Screening trên ILPD drop18 + DS-08/17/18/19 theo PREREG §6 (loại nếu thua baseline mạnh nhất > δ_R trên ≥ 2/3 development mà không có lợi thế phụ); baseline EBM/GA2M, HGB, LR, KAN-only.
 3. ✅ Orchestrator: `seed_pattern` (chỉ gói kết quả của chính unit; script DS-18 6 MB → 0.7 MB), chặn script > `max_script_mb` (mặc định 2) trước khi push, bỏ quy tắc SaveKernel 400 = quota (chẩn đoán sai).
 4. (P9, tuỳ chọn) TOST δ_S ô parity3 learned n=400 với seed 10–19 để chứng nhận twin chặt.
