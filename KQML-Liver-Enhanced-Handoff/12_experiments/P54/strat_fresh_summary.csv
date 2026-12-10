@@ -1,0 +1,13 @@
+task,N,strat_holm,strat_union,fisher_holm,naive_holm,naive_union
+confounded_null,512,0.0,0.0,0.0,0.0,0.0
+confounded_null,2048,0.0,0.0,0.0,0.225,0.475
+confounded_null,8192,0.0,0.0,0.0,1.0,1.0
+rare_cycle,512,0.0,0.0,0.0,0.0,0.0
+rare_cycle,2048,0.0,0.0,0.0,0.0,0.0
+rare_cycle,8192,0.0,0.0,0.0,0.0,0.0
+replicated_cycle,512,0.0,0.0,0.0,0.0,0.0
+replicated_cycle,2048,0.25,0.375,0.2,0.225,0.325
+replicated_cycle,8192,1.0,1.0,1.0,1.0,1.0
+weak_replicated,512,0.0,0.0,0.0,0.0,0.0
+weak_replicated,2048,0.0,0.0,0.0,0.0,0.0
+weak_replicated,8192,0.0,0.0,0.0,0.0,0.0

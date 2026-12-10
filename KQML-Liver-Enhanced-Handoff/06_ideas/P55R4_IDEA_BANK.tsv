@@ -1,0 +1,9 @@
+ID	Idea	Mechanism	Control	Disposition
+RP-44	Moment-matched trainability ambiguity	Residual spectral moments	Exact GD and OR	Supported scoped diagnostic
+RP-45	Finite-horizon frozen NTK forecast	Label-weighted spectral filter	OR, exp1, exp5	Screen passed numeric only; classical
+RP-46	Krylov forecast under matched compute	Matrix-free quadrature	Actual equal-cost rollout	Deferred; prior-art risk
+RP-47	Stochastic covariance alignment	Noise direction and curvature	Exact stochastic quadratic	Deferred; known overlap
+RP-48	Dynamic kernel forecast	NTK drift correction	Short pilot and relinearization	Deferred
+RP-49	Checkpoint ranking robust to loss scale	Task-normalized gain	Fresh reset and absolute loss	Deferred
+RP-50	Trainability/retention Pareto	Separate new-task optimization from forgetting	Replay/LN/weight decay	Deferred
+RP-51	Budgeted adaptation screening	Select continuation versus reset at fixed steps	Actual pilot decision	Deferred

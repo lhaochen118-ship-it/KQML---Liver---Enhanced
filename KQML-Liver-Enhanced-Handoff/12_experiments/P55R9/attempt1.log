@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/mnt/data/r9work/KQML-Liver-Enhanced-Handoff/12_experiments/P55R9/run.py", line 9, in <module>
+    assert all(np.isfinite(y).all() for y in D.values())
+           ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

@@ -1,0 +1,11 @@
+{
+  "seed": 482604,
+  "alias_draws_per_rho": 400000,
+  "algebra_trials": 100,
+  "max_coordinate_invariance_error": 1.197097976302075e-13,
+  "max_witness_error": 4.440892098500626e-16,
+  "max_rank_one_update_error": 1.1478990501190278e-17,
+  "conditional_noise_repetitions": 20000,
+  "scope": "theory/engineering only; no candidate superiority, no historical test or independent test",
+  "numpy": "2.3.5"
+}

@@ -1,0 +1,13 @@
+Work	Status	URL	Coverage	Disposition
+Gibbs & Candes ACI	NeurIPS 2021	https://openreview.net/forum?id=6vaActvpcp3	Indexed abstract	Foundational adaptive calibration
+Zaffran et al AgACI	ICML 2022	https://proceedings.mlr.press/v162/zaffran22a.html	Abstract and indexed excerpts	Learning-rate aggregation overlap, not reproduced
+Barber et al Beyond exchangeability	2023	https://arxiv.org/abs/2202.13415	Abstract	Known temporal shift, candidate uncertainty calibration
+Gibbs & Candes FACI	JMLR 2024	https://www.jmlr.org/papers/v25/22-1218.html	Abstract	Adaptive learning rates, not reproduced
+Hallberg Szabadvary	COPA 2024	https://proceedings.mlr.press/v230/hallberg-szabadvary24a.html	Abstract	Multi-step finite-sample coverage overlap
+El Halabi & Brandt	arXiv preprint 2026-09-07 v1	https://arxiv.org/html/2609.07251v1	Selected HTML sections 3/4 Alg1-2, phase reindex, 5-8 metrics and limitations; no full appendix audit	Phase-wise update independently implemented; local error and delay already known; no official run
+Wang & Hyndman	2026 publication page	https://github.com/xqnwang/cpts/blob/main/paper/cpts.qmd	Unpinned manuscript source lines 2495-2676, 3190-3197; formula, not executable implementation	Shared-state MACP-style two-sided adaptation here, AcMCP not implemented
+conformalForecast	R package documentation	https://xqnwang.github.io/conformalForecast/articles/conformalForecast.html	Indexed documentation	R unavailable locally; official code execution blocked
+Solar irradiance audit	Scientific Reports 2026	https://www.nature.com/articles/s41598-026-81888-x	Indexed excerpt explicitly reports finite fallback coverage cost	Direct overlap with operational invalid interval issue; no novelty clearance
+CopulaCPTS	ICLR 2024	https://proceedings.iclr.cc/paper_files/paper/2024/hash/8707924df5e207fa496f729f49069446-Abstract-Conference.html	Abstract	Joint coverage distinct from per-horizon coverage
+ConForME	COPA 2024	https://proceedings.mlr.press/v230/galvao-lopes24a.html	Abstract	Joint coverage overlap; no reproduction
+statsmodels data	Bundled data documentation	https://www.statsmodels.org/stable/datasets/index.html	Dataset list + local package arrays	Real observations; not official prior-art benchmark

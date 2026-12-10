@@ -1,0 +1,4 @@
+hidden 4800 {'gaussian': {'q': 0.45887102021962056, 'hvar': 0.39429449039784115, 'sup_bound': 2.7634948835988964}, 'uniform': {'q': 0.24985743053603057, 'hvar': 0.23840584404423507, 'sup_bound': 8.393842921674599}}
+truths [('null', np.float64(-1.024548926423853e-17), np.float64(0.20000000000000012)), ('pair', np.float64(0.2888888888888888), np.float64(0.6500000000000004)), ('hidden', np.float64(-0.17640702283775767), np.float64(0.9007123740546054))]
+intervals 7560 fallback 305
+{'hidden_rows': 4800, 'interval_rows': 7560, 'policy_runs': 1080, 'fallback_count': 305, 'normalization': {'gaussian': {'q': 0.45887102021962056, 'hvar': 0.39429449039784115, 'sup_bound': 2.7634948835988964}, 'uniform': {'q': 0.24985743053603057, 'hvar': 0.23840584404423507, 'sup_bound': 8.393842921674599}}, 'wall_seconds': 18.444052934646606, 'numpy': '2.3.5', 'scipy': '1.17.0'}

@@ -1,0 +1,261 @@
+torch.Size([221, 15])
+torch.Size([221, 1])
+torch.Size([222, 15])
+torch.Size([222, 1])
+torch.Size([111, 15])
+torch.Size([111, 1])
+{
+  "id": "P0-DATA-001",
+  "scope": "data intake, legacy preprocessing only; no training or evaluation",
+  "sha256": "087742ae192b7391e194eba5b332cadbc230a7f847289a6a1684539a7905bac3",
+  "bytes": 23811,
+  "shape": [
+    583,
+    11
+  ],
+  "columns": [
+    "Age",
+    "Gender",
+    "TB",
+    "DB",
+    "Alkphos",
+    "Sgpt",
+    "Sgot",
+    "TP",
+    "ALB",
+    "A/G",
+    "Sickness"
+  ],
+  "missing": {
+    "Age": 0,
+    "Gender": 0,
+    "TB": 0,
+    "DB": 0,
+    "Alkphos": 0,
+    "Sgpt": 0,
+    "Sgot": 0,
+    "TP": 0,
+    "ALB": 0,
+    "A/G": 4,
+    "Sickness": 0
+  },
+  "raw_label_counts": {
+    "1": 416,
+    "2": 167
+  },
+  "raw_duplicate_extra": 13,
+  "raw_rows_in_duplicate_groups": 26,
+  "feature_groups_conflicting_labels": 0,
+  "matches": [
+    [
+      0,
+      [
+        134
+      ]
+    ],
+    [
+      1,
+      [
+        102
+      ]
+    ],
+    [
+      2,
+      [
+        496
+      ]
+    ],
+    [
+      3,
+      [
+        367
+      ]
+    ],
+    [
+      4,
+      [
+        69
+      ]
+    ],
+    [
+      5,
+      [
+        33,
+        34
+      ]
+    ],
+    [
+      6,
+      [
+        474
+      ]
+    ],
+    [
+      7,
+      [
+        417
+      ]
+    ],
+    [
+      8,
+      [
+        493
+      ]
+    ],
+    [
+      9,
+      [
+        105,
+        106
+      ]
+    ],
+    [
+      10,
+      [
+        413
+      ]
+    ],
+    [
+      11,
+      [
+        414
+      ]
+    ],
+    [
+      12,
+      [
+        41
+      ]
+    ],
+    [
+      13,
+      [
+        145
+      ]
+    ],
+    [
+      14,
+      [
+        36
+      ]
+    ],
+    [
+      15,
+      [
+        532
+      ]
+    ],
+    [
+      16,
+      [
+        182
+      ]
+    ],
+    [
+      17,
+      [
+        411
+      ]
+    ]
+  ],
+  "drop_idx": [
+    134,
+    102,
+    496,
+    367,
+    33,
+    34,
+    474,
+    417,
+    493,
+    105,
+    106,
+    413,
+    414,
+    145,
+    36,
+    532,
+    182,
+    411
+  ],
+  "matched_not_dropped": [
+    41,
+    69
+  ],
+  "dropped_not_matched": [],
+  "dropped_label_counts": {
+    "0": 15,
+    "1": 3
+  },
+  "post_drop_duplicate_extra": 11,
+  "post_dedup_label_counts": {
+    "1": 403,
+    "0": 151
+  },
+  "post_dedup_rows": 554,
+  "post_dedup_missing": {
+    "Age": 0,
+    "Gender": 0,
+    "TB": 0,
+    "DB": 0,
+    "Alkphos": 0,
+    "Sgpt": 0,
+    "Sgot": 0,
+    "TP": 0,
+    "ALB": 0,
+    "A/G": 4,
+    "Sickness": 0
+  },
+  "python": "3.13.5 (main, Jun 25 2025, 18:55:22) [GCC 14.2.0]",
+  "versions": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.8.0",
+    "torch": "2.10.0+cpu"
+  },
+  "preprocessing": {
+    "status": "PASS",
+    "splits": {
+      "train_split_df": {
+        "rows": 221,
+        "label_counts": {
+          "1": 161,
+          "0": 60
+        },
+        "index_sha256": "7b8b5385435dd35517ab8595f3fa93187398fa9d5dc61690e5a39ae48faa9fc6"
+      },
+      "val_split_df": {
+        "rows": 222,
+        "label_counts": {
+          "1": 161,
+          "0": 61
+        },
+        "index_sha256": "397455dd456736c5cc52949012405c749f7862f9f082654884e1faf185ab582c"
+      },
+      "test_df": {
+        "rows": 111,
+        "label_counts": {
+          "1": 81,
+          "0": 30
+        },
+        "index_sha256": "1420e847c0b9998b762518e25eaad1e1721d5f61de7f50a9542a3f4b0f0a2767"
+      }
+    },
+    "tensor_shapes": {
+      "X_train": [
+        221,
+        15
+      ],
+      "X_val": [
+        222,
+        15
+      ],
+      "X_test": [
+        111,
+        15
+      ]
+    },
+    "all_finite": true,
+    "index_disjoint": true
+  }
+}

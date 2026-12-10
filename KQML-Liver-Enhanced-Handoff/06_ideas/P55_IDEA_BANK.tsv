@@ -1,0 +1,19 @@
+ID	Idea	Mechanism	Strong control	Falsifier	Disposition
+RP-01	Schema clone invariance	Random subspace representation multiplicity	RF full, dedup	Exact and noisy clones	A screen
+RP-02	Group-balanced trees	One representative per cluster	Cluster mean, representative	Correlated contrast signal	A screen
+RP-03	Contrast-preserving compression	Preserve low-variance residual directions	PCA, ridge, supervised reduction	Signal only in discarded residual	defer
+RP-04	Schema perturbation benchmark	Information-equivalent feature edits	Dedup and invariance tests	Real schema changes vs artificial	defer
+RP-05	Minimax multi-target audit	Worst loss-contrast variance	Neyman, proportional	Rare strata and pilot shift	B screen
+RP-06	Joint label re-use	Shared true label across models	Paired active selection	Discordant model pairs	defer
+RP-07	Audit budget accounting	Compare effective vs total labels	All-budget proportional	Homogeneous strata	B countercontrol
+RP-08	Cost-heterogeneous audits	Cost-weighted sampling	Cost Neyman allocation	Cost misspecification	defer
+RP-09	Sequential rank stability	Stop on simultaneous rank uncertainty	Confidence sequences	Near ties	defer
+RP-10	TFM schema multiplicity	Feature-axis attention normalization	TabPFN/TabICL and trees	Duplicates and near copies	defer weights
+RP-11	TFM context conflict	Conflicting demonstrations under shift	Retrieval and context subsampling	Correct rare contexts lost	defer
+RP-12	Domain shift observability	Detect harmful conditional shift	MMD, confidence, labeled audit	Same marginal opposite labels	known limitation
+RP-13	Gradient representation geometry	Equivalent parameterizations change dynamics	Whitening and natural gradient	Well-conditioned settings	overlaps F078; defer
+RP-14	Training-data replication	Repeat rows vs sample weights	Weighted ERM	Optimizer and batch effects	defer
+RP-15	Measurement redundancy versus replication	Noisy independent sensors can add information	Averaging and full model	Common noise vs independent noise	defer
+RP-16	Model-family audit under low prevalence	Rare-target comparison	Stratified PPI and active testing	Rank reversal	defer
+RP-17	Benchmark metamer audit	Equal ID risk different OOD risk	Group robust controls	Latent domain ambiguity	prior art risk
+RP-18	Feature deletion sensitivity	Contrast null vs causal intervention	Conditional permutation	Correlated signal	defer, no causal claims

@@ -1,0 +1,14 @@
+Domain	Source	Year	URL	Access	Overlap	Decision
+Merging	Model Soups	2022	https://arxiv.org/abs/2203.05482	abstract	weight average and ensemble relation	known baseline
+Merging	Git Re-Basin	2023	https://arxiv.org/abs/2209.04836	abstract	permutation matching	canonical matching control not exact reproduction
+Merging	ZipIt!	2024	https://arxiv.org/abs/2305.03053	abstract	within-model partial feature merging	deep method not reproduced
+Merging	ZipIt repo	2024	https://github.com/gstoica27/ZipIt	search README excerpt	feature alignment	no clone
+Merging	PLeaS	2025	https://openaccess.thecvf.com/content/CVPR2025/papers/Nasery_PLeaS_-_Merging_Models_with_Permutations_and_Least_Squares_CVPR_2025_paper.pdf	search excerpt only	permutation and least squares	full text/reproduction pending
+Merging	PLeaS repository	2025	https://github.com/SewoongLab/PLeaS-Merging	README sections viewed	activation/weight match and LS layer fitting	closest strong baseline; not reproduced
+Merging	Boufalis et al.	2026	https://arxiv.org/html/2511.12601v1	HTML opened; selected sections only	permutation and scale symmetry incl generalized Git Re-Basin	novelty not cleared
+Merging	Boufalis repo	2026	https://github.com/odyboufalaki/Symmetry-Aware-Graph-Metanetwork-Autoencoders	README viewed	learned canonicalization INR/CNN	no clone/checkpoints
+Missingness	DAMS	2023	https://proceedings.mlr.press/v206/zhou23b.html	abstract	missingness shift and identifiable target predictor	defer
+Missingness	NeuMiss	2020	https://papers.neurips.cc/paper_files/paper/2020/hash/42ae1544956fbe6e09242e6cd752444c-Abstract.html	abstract	mask-conditioned predictor	defer
+Missingness	StableMiss	2023	https://ijcai.org/proceedings/2023/0525.pdf	search excerpt only	agnostic mask distribution shift	defer
+Evaluation	Bouthillier et al.	2021	https://arxiv.org/abs/2103.03098	full HTML available, intro excerpts read	variance and matched sources of randomness	defer
+Evaluation	Paired Seed Evaluation	2025	https://arxiv.org/abs/2512.24145	abstract	positive covariance reduces paired variance	defer

@@ -1,0 +1,1472 @@
+[
+  {
+    "dataset": "digits",
+    "seed": 310,
+    "model": 0,
+    "message": "Stochastic Optimizer: Maximum iterations (120) reached and the optimization hasn't converged yet."
+  },
+  {
+    "dataset": "digits",
+    "seed": 310,
+    "model": 1,
+    "message": "Stochastic Optimizer: Maximum iterations (120) reached and the optimization hasn't converged yet."
+  },
+  {
+    "dataset": "digits",
+    "seed": 310,
+    "mode": "full",
+    "init": "canonical_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "digits",
+    "seed": 310,
+    "mode": "full",
+    "init": "activation_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "digits",
+    "seed": 310,
+    "mode": "full",
+    "init": "local_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "digits",
+    "seed": 310,
+    "mode": "full",
+    "init": "sourceA_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "digits",
+    "seed": 310,
+    "mode": "full",
+    "init": "random_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "digits",
+    "seed": 310,
+    "mode": "biased",
+    "init": "canonical_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "digits",
+    "seed": 310,
+    "mode": "biased",
+    "init": "activation_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "digits",
+    "seed": 310,
+    "mode": "biased",
+    "init": "local_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "digits",
+    "seed": 310,
+    "mode": "biased",
+    "init": "sourceA_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "digits",
+    "seed": 310,
+    "mode": "biased",
+    "init": "random_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "digits",
+    "seed": 310,
+    "mode": "random_small",
+    "init": "canonical_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "digits",
+    "seed": 310,
+    "mode": "random_small",
+    "init": "activation_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "digits",
+    "seed": 310,
+    "mode": "random_small",
+    "init": "local_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "digits",
+    "seed": 310,
+    "mode": "random_small",
+    "init": "sourceA_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "digits",
+    "seed": 310,
+    "mode": "random_small",
+    "init": "random_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "digits",
+    "seed": 311,
+    "model": 0,
+    "message": "Stochastic Optimizer: Maximum iterations (120) reached and the optimization hasn't converged yet."
+  },
+  {
+    "dataset": "digits",
+    "seed": 311,
+    "model": 1,
+    "message": "Stochastic Optimizer: Maximum iterations (120) reached and the optimization hasn't converged yet."
+  },
+  {
+    "dataset": "digits",
+    "seed": 311,
+    "mode": "full",
+    "init": "canonical_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "digits",
+    "seed": 311,
+    "mode": "full",
+    "init": "activation_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "digits",
+    "seed": 311,
+    "mode": "full",
+    "init": "local_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "digits",
+    "seed": 311,
+    "mode": "full",
+    "init": "sourceA_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "digits",
+    "seed": 311,
+    "mode": "full",
+    "init": "random_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "digits",
+    "seed": 311,
+    "mode": "biased",
+    "init": "canonical_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "digits",
+    "seed": 311,
+    "mode": "biased",
+    "init": "activation_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "digits",
+    "seed": 311,
+    "mode": "biased",
+    "init": "local_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "digits",
+    "seed": 311,
+    "mode": "biased",
+    "init": "sourceA_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "digits",
+    "seed": 311,
+    "mode": "biased",
+    "init": "random_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "digits",
+    "seed": 311,
+    "mode": "random_small",
+    "init": "canonical_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "digits",
+    "seed": 311,
+    "mode": "random_small",
+    "init": "activation_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "digits",
+    "seed": 311,
+    "mode": "random_small",
+    "init": "local_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "digits",
+    "seed": 311,
+    "mode": "random_small",
+    "init": "sourceA_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "digits",
+    "seed": 311,
+    "mode": "random_small",
+    "init": "random_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "digits",
+    "seed": 312,
+    "model": 0,
+    "message": "Stochastic Optimizer: Maximum iterations (120) reached and the optimization hasn't converged yet."
+  },
+  {
+    "dataset": "digits",
+    "seed": 312,
+    "model": 1,
+    "message": "Stochastic Optimizer: Maximum iterations (120) reached and the optimization hasn't converged yet."
+  },
+  {
+    "dataset": "digits",
+    "seed": 312,
+    "mode": "full",
+    "init": "canonical_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "digits",
+    "seed": 312,
+    "mode": "full",
+    "init": "activation_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "digits",
+    "seed": 312,
+    "mode": "full",
+    "init": "local_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "digits",
+    "seed": 312,
+    "mode": "full",
+    "init": "sourceA_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "digits",
+    "seed": 312,
+    "mode": "full",
+    "init": "random_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "digits",
+    "seed": 312,
+    "mode": "biased",
+    "init": "canonical_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "digits",
+    "seed": 312,
+    "mode": "biased",
+    "init": "activation_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "digits",
+    "seed": 312,
+    "mode": "biased",
+    "init": "local_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "digits",
+    "seed": 312,
+    "mode": "biased",
+    "init": "sourceA_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "digits",
+    "seed": 312,
+    "mode": "biased",
+    "init": "random_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "digits",
+    "seed": 312,
+    "mode": "random_small",
+    "init": "canonical_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "digits",
+    "seed": 312,
+    "mode": "random_small",
+    "init": "activation_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "digits",
+    "seed": 312,
+    "mode": "random_small",
+    "init": "local_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "digits",
+    "seed": 312,
+    "mode": "random_small",
+    "init": "sourceA_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "digits",
+    "seed": 312,
+    "mode": "random_small",
+    "init": "random_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "digits",
+    "seed": 313,
+    "model": 0,
+    "message": "Stochastic Optimizer: Maximum iterations (120) reached and the optimization hasn't converged yet."
+  },
+  {
+    "dataset": "digits",
+    "seed": 313,
+    "model": 1,
+    "message": "Stochastic Optimizer: Maximum iterations (120) reached and the optimization hasn't converged yet."
+  },
+  {
+    "dataset": "digits",
+    "seed": 313,
+    "mode": "full",
+    "init": "canonical_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "digits",
+    "seed": 313,
+    "mode": "full",
+    "init": "activation_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "digits",
+    "seed": 313,
+    "mode": "full",
+    "init": "local_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "digits",
+    "seed": 313,
+    "mode": "full",
+    "init": "sourceA_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "digits",
+    "seed": 313,
+    "mode": "full",
+    "init": "random_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "digits",
+    "seed": 313,
+    "mode": "biased",
+    "init": "canonical_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "digits",
+    "seed": 313,
+    "mode": "biased",
+    "init": "activation_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "digits",
+    "seed": 313,
+    "mode": "biased",
+    "init": "local_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "digits",
+    "seed": 313,
+    "mode": "biased",
+    "init": "sourceA_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "digits",
+    "seed": 313,
+    "mode": "biased",
+    "init": "random_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "digits",
+    "seed": 313,
+    "mode": "random_small",
+    "init": "canonical_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "digits",
+    "seed": 313,
+    "mode": "random_small",
+    "init": "activation_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "digits",
+    "seed": 313,
+    "mode": "random_small",
+    "init": "local_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "digits",
+    "seed": 313,
+    "mode": "random_small",
+    "init": "sourceA_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "digits",
+    "seed": 313,
+    "mode": "random_small",
+    "init": "random_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "digits",
+    "seed": 314,
+    "model": 0,
+    "message": "Stochastic Optimizer: Maximum iterations (120) reached and the optimization hasn't converged yet."
+  },
+  {
+    "dataset": "digits",
+    "seed": 314,
+    "model": 1,
+    "message": "Stochastic Optimizer: Maximum iterations (120) reached and the optimization hasn't converged yet."
+  },
+  {
+    "dataset": "digits",
+    "seed": 314,
+    "mode": "full",
+    "init": "canonical_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "digits",
+    "seed": 314,
+    "mode": "full",
+    "init": "activation_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "digits",
+    "seed": 314,
+    "mode": "full",
+    "init": "local_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "digits",
+    "seed": 314,
+    "mode": "full",
+    "init": "sourceA_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "digits",
+    "seed": 314,
+    "mode": "full",
+    "init": "random_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "digits",
+    "seed": 314,
+    "mode": "biased",
+    "init": "canonical_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "digits",
+    "seed": 314,
+    "mode": "biased",
+    "init": "activation_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "digits",
+    "seed": 314,
+    "mode": "biased",
+    "init": "local_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "digits",
+    "seed": 314,
+    "mode": "biased",
+    "init": "sourceA_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "digits",
+    "seed": 314,
+    "mode": "biased",
+    "init": "random_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "digits",
+    "seed": 314,
+    "mode": "random_small",
+    "init": "canonical_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "digits",
+    "seed": 314,
+    "mode": "random_small",
+    "init": "activation_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "digits",
+    "seed": 314,
+    "mode": "random_small",
+    "init": "local_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "digits",
+    "seed": 314,
+    "mode": "random_small",
+    "init": "sourceA_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "digits",
+    "seed": 314,
+    "mode": "random_small",
+    "init": "random_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "synthetic",
+    "seed": 310,
+    "model": 0,
+    "message": "Stochastic Optimizer: Maximum iterations (120) reached and the optimization hasn't converged yet."
+  },
+  {
+    "dataset": "synthetic",
+    "seed": 310,
+    "model": 1,
+    "message": "Stochastic Optimizer: Maximum iterations (120) reached and the optimization hasn't converged yet."
+  },
+  {
+    "dataset": "synthetic",
+    "seed": 310,
+    "mode": "full",
+    "init": "canonical_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "synthetic",
+    "seed": 310,
+    "mode": "full",
+    "init": "activation_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "synthetic",
+    "seed": 310,
+    "mode": "full",
+    "init": "local_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "synthetic",
+    "seed": 310,
+    "mode": "full",
+    "init": "sourceA_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "synthetic",
+    "seed": 310,
+    "mode": "full",
+    "init": "random_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "synthetic",
+    "seed": 310,
+    "mode": "biased",
+    "init": "canonical_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "synthetic",
+    "seed": 310,
+    "mode": "biased",
+    "init": "activation_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "synthetic",
+    "seed": 310,
+    "mode": "biased",
+    "init": "local_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "synthetic",
+    "seed": 310,
+    "mode": "biased",
+    "init": "sourceA_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "synthetic",
+    "seed": 310,
+    "mode": "biased",
+    "init": "random_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "synthetic",
+    "seed": 310,
+    "mode": "random_small",
+    "init": "canonical_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "synthetic",
+    "seed": 310,
+    "mode": "random_small",
+    "init": "activation_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "synthetic",
+    "seed": 310,
+    "mode": "random_small",
+    "init": "local_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "synthetic",
+    "seed": 310,
+    "mode": "random_small",
+    "init": "sourceA_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "synthetic",
+    "seed": 310,
+    "mode": "random_small",
+    "init": "random_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "synthetic",
+    "seed": 311,
+    "model": 0,
+    "message": "Stochastic Optimizer: Maximum iterations (120) reached and the optimization hasn't converged yet."
+  },
+  {
+    "dataset": "synthetic",
+    "seed": 311,
+    "model": 1,
+    "message": "Stochastic Optimizer: Maximum iterations (120) reached and the optimization hasn't converged yet."
+  },
+  {
+    "dataset": "synthetic",
+    "seed": 311,
+    "mode": "full",
+    "init": "canonical_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "synthetic",
+    "seed": 311,
+    "mode": "full",
+    "init": "activation_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "synthetic",
+    "seed": 311,
+    "mode": "full",
+    "init": "local_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "synthetic",
+    "seed": 311,
+    "mode": "full",
+    "init": "sourceA_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "synthetic",
+    "seed": 311,
+    "mode": "full",
+    "init": "random_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "synthetic",
+    "seed": 311,
+    "mode": "biased",
+    "init": "canonical_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "synthetic",
+    "seed": 311,
+    "mode": "biased",
+    "init": "activation_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "synthetic",
+    "seed": 311,
+    "mode": "biased",
+    "init": "local_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "synthetic",
+    "seed": 311,
+    "mode": "biased",
+    "init": "sourceA_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "synthetic",
+    "seed": 311,
+    "mode": "biased",
+    "init": "random_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "synthetic",
+    "seed": 311,
+    "mode": "random_small",
+    "init": "canonical_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "synthetic",
+    "seed": 311,
+    "mode": "random_small",
+    "init": "activation_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "synthetic",
+    "seed": 311,
+    "mode": "random_small",
+    "init": "local_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "synthetic",
+    "seed": 311,
+    "mode": "random_small",
+    "init": "sourceA_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "synthetic",
+    "seed": 311,
+    "mode": "random_small",
+    "init": "random_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "synthetic",
+    "seed": 312,
+    "model": 0,
+    "message": "Stochastic Optimizer: Maximum iterations (120) reached and the optimization hasn't converged yet."
+  },
+  {
+    "dataset": "synthetic",
+    "seed": 312,
+    "model": 1,
+    "message": "Stochastic Optimizer: Maximum iterations (120) reached and the optimization hasn't converged yet."
+  },
+  {
+    "dataset": "synthetic",
+    "seed": 312,
+    "mode": "full",
+    "init": "canonical_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "synthetic",
+    "seed": 312,
+    "mode": "full",
+    "init": "activation_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "synthetic",
+    "seed": 312,
+    "mode": "full",
+    "init": "local_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "synthetic",
+    "seed": 312,
+    "mode": "full",
+    "init": "sourceA_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "synthetic",
+    "seed": 312,
+    "mode": "full",
+    "init": "random_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "synthetic",
+    "seed": 312,
+    "mode": "biased",
+    "init": "canonical_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "synthetic",
+    "seed": 312,
+    "mode": "biased",
+    "init": "activation_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "synthetic",
+    "seed": 312,
+    "mode": "biased",
+    "init": "local_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "synthetic",
+    "seed": 312,
+    "mode": "biased",
+    "init": "sourceA_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "synthetic",
+    "seed": 312,
+    "mode": "biased",
+    "init": "random_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "synthetic",
+    "seed": 312,
+    "mode": "random_small",
+    "init": "canonical_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "synthetic",
+    "seed": 312,
+    "mode": "random_small",
+    "init": "activation_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "synthetic",
+    "seed": 312,
+    "mode": "random_small",
+    "init": "local_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "synthetic",
+    "seed": 312,
+    "mode": "random_small",
+    "init": "sourceA_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "synthetic",
+    "seed": 312,
+    "mode": "random_small",
+    "init": "random_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "synthetic",
+    "seed": 313,
+    "model": 0,
+    "message": "Stochastic Optimizer: Maximum iterations (120) reached and the optimization hasn't converged yet."
+  },
+  {
+    "dataset": "synthetic",
+    "seed": 313,
+    "model": 1,
+    "message": "Stochastic Optimizer: Maximum iterations (120) reached and the optimization hasn't converged yet."
+  },
+  {
+    "dataset": "synthetic",
+    "seed": 313,
+    "mode": "full",
+    "init": "canonical_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "synthetic",
+    "seed": 313,
+    "mode": "full",
+    "init": "activation_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "synthetic",
+    "seed": 313,
+    "mode": "full",
+    "init": "local_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "synthetic",
+    "seed": 313,
+    "mode": "full",
+    "init": "sourceA_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "synthetic",
+    "seed": 313,
+    "mode": "full",
+    "init": "random_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "synthetic",
+    "seed": 313,
+    "mode": "biased",
+    "init": "canonical_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "synthetic",
+    "seed": 313,
+    "mode": "biased",
+    "init": "activation_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "synthetic",
+    "seed": 313,
+    "mode": "biased",
+    "init": "local_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "synthetic",
+    "seed": 313,
+    "mode": "biased",
+    "init": "sourceA_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "synthetic",
+    "seed": 313,
+    "mode": "biased",
+    "init": "random_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "synthetic",
+    "seed": 313,
+    "mode": "random_small",
+    "init": "canonical_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "synthetic",
+    "seed": 313,
+    "mode": "random_small",
+    "init": "activation_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "synthetic",
+    "seed": 313,
+    "mode": "random_small",
+    "init": "local_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "synthetic",
+    "seed": 313,
+    "mode": "random_small",
+    "init": "sourceA_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "synthetic",
+    "seed": 313,
+    "mode": "random_small",
+    "init": "random_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "synthetic",
+    "seed": 314,
+    "model": 0,
+    "message": "Stochastic Optimizer: Maximum iterations (120) reached and the optimization hasn't converged yet."
+  },
+  {
+    "dataset": "synthetic",
+    "seed": 314,
+    "model": 1,
+    "message": "Stochastic Optimizer: Maximum iterations (120) reached and the optimization hasn't converged yet."
+  },
+  {
+    "dataset": "synthetic",
+    "seed": 314,
+    "mode": "full",
+    "init": "canonical_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "synthetic",
+    "seed": 314,
+    "mode": "full",
+    "init": "activation_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "synthetic",
+    "seed": 314,
+    "mode": "full",
+    "init": "local_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "synthetic",
+    "seed": 314,
+    "mode": "full",
+    "init": "sourceA_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "synthetic",
+    "seed": 314,
+    "mode": "full",
+    "init": "random_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "synthetic",
+    "seed": 314,
+    "mode": "biased",
+    "init": "canonical_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "synthetic",
+    "seed": 314,
+    "mode": "biased",
+    "init": "activation_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "synthetic",
+    "seed": 314,
+    "mode": "biased",
+    "init": "local_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "synthetic",
+    "seed": 314,
+    "mode": "biased",
+    "init": "sourceA_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "synthetic",
+    "seed": 314,
+    "mode": "biased",
+    "init": "random_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "synthetic",
+    "seed": 314,
+    "mode": "random_small",
+    "init": "canonical_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "synthetic",
+    "seed": 314,
+    "mode": "random_small",
+    "init": "activation_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "synthetic",
+    "seed": 314,
+    "mode": "random_small",
+    "init": "local_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "synthetic",
+    "seed": 314,
+    "mode": "random_small",
+    "init": "sourceA_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  },
+  {
+    "dataset": "synthetic",
+    "seed": 314,
+    "mode": "random_small",
+    "init": "random_ridge",
+    "optimizer_success": false,
+    "iterations": 100,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+  }
+]

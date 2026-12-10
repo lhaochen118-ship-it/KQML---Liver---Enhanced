@@ -1,0 +1,5 @@
+# Failure mode registry
+FM-R8-01 always-observed synthetic anchor makes redundant-feature case trivial (true Z observed). First screen H71 fails; correct via separately predeclared Figure2a reproduction, keep original results.
+FM-R8-02 estimated cross moments noisy (diabetes n_source=176, n_target=176); source-vs-target Gram variants can disagree. Do not infer causal failure from finite sample metric. Population diagnostic removes sampling noise, shows MAR assumption violation but limited risk effect; no actual harm vs source.
+FM-R8-03 RAND HIE random row splits may share persons across splits (person IDs not included); not subject-level or temporal external validation. Both real label datasets have synthetic missingness policies; no genuine data collection change observed.
+FM-R8-04 no-shift means abs gain <=.01094 pass; Fig2a H75 partial due to small confounded eps=.10 gain. No thresholds revised. Direct literature already describes limitation. Do not invent conditional correction before gap/utility clearance.

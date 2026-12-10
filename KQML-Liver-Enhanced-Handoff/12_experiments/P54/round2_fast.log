@@ -1,0 +1,12 @@
+confounded_null 512
+confounded_null 2048
+confounded_null 8192
+replicated_cycle 512
+replicated_cycle 2048
+replicated_cycle 8192
+weak_replicated 512
+weak_replicated 2048
+weak_replicated 8192
+rare_cycle 512
+rare_cycle 2048
+rare_cycle 8192

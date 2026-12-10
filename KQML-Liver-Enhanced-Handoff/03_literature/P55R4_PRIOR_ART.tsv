@@ -1,0 +1,14 @@
+Work	Date/status	URL	Coverage	Claim/assumptions	Overlap/disposition
+Dohare et al Loss of plasticity	2024 Nature	https://doi.org/10.1038/s41586-024-07711-7	abstract and repo README; not complete paper	continual trainability degradation, unit replacement	background; exact replication blocked
+Dohare repo	main, commit not verified	https://github.com/shibhansh/loss-of-plasticity	README/file listing; lop tree inaccessible; local DNS failure	implementation reportedly exists	not run
+Lyle et al Disentangling causes	2025 CoLLAs	https://proceedings.mlr.press/v274/lyle25a.html	abstract	multiple mechanisms, LN plus decay	strong future mitigation control
+Prakash et al Spectral Collapse	2026 ICML; arxiv v3 May29	https://proceedings.mlr.press/v306/prakash26b.html	abstract and HTML v3 outline	Hessian spectral collapse, tau-trainability, regularizers	nearest curvature mechanism; not reproduced
+Wang et al Predicting Plasticity	2026 May9 v1; Nov27 v2	https://arxiv.org/html/2605.09044v2	v1 sections 4/5/7, proof B.6; v2 intro/theorem/table2 checked	OR one-step bound; empirical ranking at k=1,10,100	primary; exact independent special-case check not original protocol
+Wang repo	main, one commit visible, hash not verified	https://github.com/Sequential-Intelligence-Lab/Predicting_Plasticity	landing listing only README LICENSE gitignore	no executable code visible at retrieval	direct reproduction blocked
+Rosseau et al Dynamical Isometry	2026 ICML	https://proceedings.mlr.press/v306/rosseau26a.html	search abstract	AdamO isometry regularization	potential control; not run
+Tang et al Churn	2025 ICML	https://proceedings.mlr.press/v267/tang25g.html	search abstract	churn and NTK rank collapse	potential control
+Bordelon et al spectral bias/task-model alignment (Canatar et al.)	2021 Nature Communications	https://www.nature.com/articles/s41467-021-23103-1	search snippet	task spectrum alignment for generalization	major novelty overlap for residual spectral approaches
+Spectral filtering discrepancy principle	2021 JMLR	https://jmlr.csail.mit.edu/beta/papers/v22/20-358.html	search snippet	gradient descent spectral filter	classical overlap
+Baveja et al Noise-Curvature	2025 arXiv/workshop	https://arxiv.org/abs/2509.19698	search abstract	noise and curvature in trainability	stochastic extension overlap; not run
+Conformal prediction corrupted labels	2026 ICLR	https://proceedings.iclr.cc/paper_files/paper/2026/hash/3446f5683cee5e6a0484a3bd0706e8f0-Abstract-Conference.html	search abstract	privileged reweighting	deferred cross-domain direction
+Prediction-powered inference conformal	2026 ICML	https://proceedings.mlr.press/v306/csillag26a.html	search abstract	inference with ML imputation	deferred cross-domain direction

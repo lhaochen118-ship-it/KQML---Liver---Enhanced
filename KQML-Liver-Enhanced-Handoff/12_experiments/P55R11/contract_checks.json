@@ -1,0 +1,14 @@
+{
+  "fixture_rank": [
+    "other"
+  ],
+  "perfect_corr": 1.0,
+  "single_loop_error": "IndexError",
+  "random_degree_0.5_p_5": 3,
+  "correct_floor_0.5_p_5": 2,
+  "random_degree_1_p_5": 6,
+  "combinations_at_degree_1": 0,
+  "A_all_datasets_changed": true,
+  "A_train_control": 0,
+  "B": true
+}

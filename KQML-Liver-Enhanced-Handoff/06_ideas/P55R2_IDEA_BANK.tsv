@@ -1,0 +1,16 @@
+ID	Idea	Mechanism	Strong control	Falsifier	Disposition
+RP-19	Function-level local merging	Pair neuron contribution approximation	Canonical/activation alignment + ridge and distillation	Global residual cancellation	M034 screened
+RP-20	Gauge stress benchmark	Permutation and positive scales preserve f	Canonical matching	Canonical controls fully invariant	Diagnostic only
+RP-21	Global covariance merge	Cross-neuron residual covariance objective	Direct logit distillation	No generalization gain under calibration shift	Defer; overlap
+RP-22	Merge calibration coverage	Same calibration budget different support	Random subset and stratified selection	No difference at matched size	Posthoc control
+RP-23	Adaptive merge width	Retain discordant features within budget	ZipIt/PLeaS	No improvement over partial merging	Defer; direct prior art
+RP-24	Ray-splitting gauge	Duplicate hidden rays with divided outgoing weights	Exact duplicate collapse	Near rays encode real differences	Defer; related prior art
+RP-25	Layerwise gauge conditioning	Magnitude scaling changes optimization only	Path normalization and scale-invariant optimizers	No controlled benefit	Defer
+RP-26	Missingness joint-mask shift	Same marginal missing rates different mask dependence	StableMiss/DAMS	Conditional Bayes predictor solves	Defer
+RP-27	Informative mask policy reversal	Label-related observation mechanism changes	Missing-indicator predictor and oracle	Unobserved target nonidentifiable	Defer
+RP-28	Acquisition mask cost	Optimize missing-feature acquisition with policy uncertainty	Value-of-information policies	Cost mismatch	Defer
+RP-29	Mask conditional extrapolation	Rare co-observation geometry	Pattern-specific Gaussian oracle	Oracle matches pooled model	Defer
+RP-30	Seed coupling design	Covariance changes contrast variance	Paired/unpaired designs	Negative covariance defeats pairing	Defer; known math
+RP-31	Benchmark compute allocation	Train seeds vs evaluation items tradeoff	Hierarchical variance decomposition	Dominant variation changes with regime	Defer; direct prior art
+RP-32	Hyperparameter stochasticity	Ranking changes across tuning budgets	Nested equal-budget tuning	Ranking stable across budgets	Defer
+RP-33	Prediction-target mismatch	Logit approximation versus accuracy/ranking	Ensemble and calibrated student	Lower logit error does not improve accuracy	Observed scoped diagnostic

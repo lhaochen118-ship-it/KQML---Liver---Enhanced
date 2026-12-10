@@ -1,0 +1,31 @@
+rows 128 576
+                      source_regret  oracle_regret  ...  risk_diff  dis_mass
+family         world                                ...                     
+digits_teacher C           0.000000       0.024188  ...   0.022931  0.056747
+               L           0.024188       0.000000  ...  -0.020719  0.056747
+gaussian       C           0.000000       0.044426  ...   0.052192  0.175237
+               L           0.044426       0.000000  ...  -0.070488  0.175237
+
+[4 rows x 6 columns]
+                                        rmse  sign_acc  oracle_acc
+family         budget design                                      
+digits_teacher 8      disagreement  0.018368  0.804219    0.821354
+                      uniform       0.079811  0.567422    0.707187
+               32     disagreement  0.009153  0.928281    0.935781
+                      uniform       0.039959  0.661693    0.849687
+               128    disagreement  0.004574  0.981563    0.988333
+                      uniform       0.020007  0.783516    0.955260
+gaussian       8      disagreement  0.057200  0.792917    0.806510
+                      uniform       0.145821  0.634375    0.737708
+               32     disagreement  0.028813  0.920807    0.925990
+                      uniform       0.071383  0.764740    0.877031
+               128    disagreement  0.014140  0.986641    0.986979
+                      uniform       0.036171  0.882135    0.967552
+max midpoint identity error 3.469446951953614e-18
+null max oracle regret 3.0513335421851086e-34
+EM success L/C family          world
+digits_teacher  C        1.0
+                L        1.0
+gaussian        C        1.0
+                L        1.0
+Name: ok, dtype: float64

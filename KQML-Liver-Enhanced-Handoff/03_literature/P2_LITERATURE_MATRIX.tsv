@@ -1,0 +1,28 @@
+ID	Year	Work	URL	Depth	Overlap and consequence
+LIT-001	2024	KAN	https://arxiv.org/abs/2404.19756	abstract	Spline edge functions; not novel
+LIT-002	2024	KAN or MLP: A Fairer Comparison	https://arxiv.org/abs/2407.16674	abstract and secondary summary; HTML unavailable	Match both parameters and FLOPs separately; not a KAN superiority claim
+LIT-003	2021	Effect of data encoding on expressive power of variational QML models	https://doi.org/10.1103/PhysRevA.103.032430	publisher abstract	Encoding frequencies determine partial Fourier series; H001/H006 not novel
+LIT-004	2024	Better than classical? QML benchmarking	https://arxiv.org/abs/2403.07059	abstract; HTML unavailable	12 QML models, 160 datasets; no automatic quantum advantage; code https://github.com/xanaduai/qml-benchmarks
+LIT-005	2020	Purifying Interaction Effects with Functional ANOVA	https://proceedings.mlr.press/v108/lengerich20a.html	PDF pages 1 and 3 visually checked; abstract and section 3	Nonidentifiability and pure effects; H004 direct overlap; compare purified model
+LIT-006	2025	Accurate predictions on small data with a tabular foundation model	https://doi.org/10.1038/s41586-024-08328-6	inherited triage only	TabPFN baseline candidate
+LIT-007	2026	TabPFN-3.5 technical report	https://arxiv.org/abs/2609.17895	abstract; HTML unavailable	Current open-weight candidate; verify license
+LIT-008	2024	TRIPOD+AI	https://doi.org/10.1136/bmj-2023-078378	inherited triage only	Clinical reporting reference; not verified this phase
+LIT-009	2020	Data re-uploading for a universal quantum classifier	https://arxiv.org/abs/1907.02085	abstract and citation in QKAN	Single-qubit classifier is prior art
+LIT-010	2023	Classical Surrogates for Quantum Learning Models	https://doi.org/10.1103/PhysRevLett.131.100803	publisher abstract; HTML unavailable	Classical surrogate concept prior art H001/H006
+LIT-011	2025	Quantum Variational Activation Functions Empower Kolmogorov-Arnold Networks	https://arxiv.org/html/2509.14026v1	HTML sections 1,2.2,2.3,4.3 and appendix A excerpts; version header 2025/2026 rendering inconsistency	DARUAN, trainable frequencies, Fourier approximation and conversion to classical KAN; nearest architecture; code https://github.com/Jim137/qkan
+LIT-012	2026	A practitioner's guide to Kolmogorov-Arnold networks	https://doi.org/10.1016/j.cosrev.2026.100991	indexed text excerpt	Fourier/spline/wavelet and QKAN already covered
+LIT-013	2026	QKAN quantum Kolmogorov-Arnold networks	https://www.nature.com/articles/s41534-026-01202-5	abstract	Different block-encoded quantum architecture; distinguish naming
+LIT-014	2013	Accurate intelligible models with pairwise interactions	https://doi.org/10.1145/2487575.2487579	publisher abstract	GA2M already main plus pair interactions
+LIT-015	2021	GAMI-Net	https://arxiv.org/abs/2003.07132	abstract and publisher excerpt	Sparsity/heredity/marginal clarity; H004 overlap
+LIT-016	2021	Neural Additive Models	https://papers.neurips.cc/paper_files/paper/2021/hash/251bd0442dfcc53b5a761e050f8022b8-Abstract.html	conference abstract	Additive neural baseline
+LIT-017	2007	Generalized Functional ANOVA Diagnostics for High-Dimensional Functions of Dependent Variables	https://doi.org/10.1198/106186007X237892	publisher abstract	Dependence-aware ANOVA prior art; product reference not observational decomposition
+LIT-018	2018	Detecting Statistical Interactions from Neural Network Weights	https://mlanthology.org/iclr/2018/tsang2018iclr-detecting/	conference abstract	Interaction discovery via weights; synthetic benchmark is not new by itself
+LIT-019	2026	SAILS: Surrogate-based Analysis of Interactions via Local Effect Smooths	https://arxiv.org/abs/2606.09404	abstract; HTML unavailable	Functional pair interaction explanation; inspect full text before claims
+LIT-020	2021	On Focal Loss for Class-Posterior Probability Estimation	https://arxiv.org/abs/2011.09172	abstract	Focal loss not strictly proper; posterior transformation prior art
+LIT-021	2022	Calibrating for Class Weights by Modeling Machine Learning	https://arxiv.org/abs/2205.04613	abstract	Weight-induced miscalibration and likelihood recovery prior art
+LIT-022	2023	Classifier calibration: a survey	https://doi.org/10.1007/s10994-023-06336-7	publisher excerpts	Separate probabilities and decisions; calibration baselines
+LIT-023	2025	TabArena: A Living Benchmark for Machine Learning on Tabular Data	https://arxiv.org/abs/2506.16791	abstract and proceedings metadata	Use curated protocols, compare strong classical and foundation models
+LIT-024	2026	Introducing TabPFN-4	https://priorlabs.ai/blog-posts/tabpfn-4	vendor release page Dec 1	API availability, no independent performance reproduction; don't send medical CSV externally
+LIT-025	2026	Effect of Class Weighting on Discrimination, Calibration, and Net Benefit of Machine Learning Models for Predicting ICU Readmission	https://www.mdpi.com/1648-9144/62/12/2422	publisher excerpt	Recent direct applied overlap; separate calibration split
+LIT-026	2026	Strategic Data Re-Uploads	https://www.mdpi.com/1099-4300/28/5/550	publisher excerpt	Layer/sample count interaction already studied; no novelty claim from depth sweeps alone
+LIT-027	2025	KAN Meet Science (2025 PRX publication)	https://doi.org/10.1103/4t7t-v19l	publisher excerpt	Symbolic interpretation, scale caveats, RFF control; correct publication year 2025

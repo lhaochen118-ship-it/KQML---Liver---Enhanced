@@ -1,0 +1,5 @@
+ID	Question	Hypothesis	Falsifier	Disposition
+H-059	RQ-020	Longer streams yield below-fresh gain impairment in both regimes	Mean loss of gain <.05 or fewer than 6/8 worse gain and terminal loss	Rejected on both selected regimes
+H-060	RQ-020	Frozen minibatch NTK meets matched-time ranking and MAE criteria	Either metric fails in either regime	Rejected: ranking and cost fail
+H-061	RQ-020	Matching strength, reliability, expected G1 does not determine expected G100 with additive noise	Fewer than 9/12 gaps >.01 or Monte Carlo discrepancy >4 SE	Supported scoped 9/12, no MC violations
+H-062	RQ-020	Near-inactive units alone indicate below-fresh impairment	High inactive proxy alongside better-than-fresh terminal loss/gain	Counterexample at aggregate level, descriptive only

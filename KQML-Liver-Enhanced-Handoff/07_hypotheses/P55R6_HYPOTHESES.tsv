@@ -1,0 +1,5 @@
+ID	Question	Hypothesis	Falsifier	Disposition
+H-063	RQ-021	Same target marginal permits opposite correction decisions in both families	<90% opposite or mean excess Brier gap <.005	Supported scoped 48/48; known ambiguity
+H-064	RQ-021	EM improves L but harms C	<75% each family/world	Supported 100% each; constructed
+H-065	RQ-021	Disagreement sampling improves sign accuracy >=.05 and RMSE >=15% at 32 labels	Either family fails	Supported vs uniform; known active comparison
+H-066	RQ-021	TENT loses >=.03 balanced accuracy under .95 real-label shift	Mean reduction <.03	Rejected scoped digits control, +.001244

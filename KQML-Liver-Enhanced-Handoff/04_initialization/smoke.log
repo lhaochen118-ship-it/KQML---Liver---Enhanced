@@ -1,0 +1,146 @@
+syntax PASS
+core_imports PASS
+torch.Size([48, 15])
+torch.Size([48, 1])
+torch.Size([48, 15])
+torch.Size([48, 1])
+torch.Size([24, 15])
+torch.Size([24, 1])
+original_preprocessing_synthetic PASS
+original_focal_backward PASS
+import_kan FAIL
+import_pennylane FAIL
+{
+  "id": "P0-SMOKE-001",
+  "scope": "synthetic component checks, not P1 or model validation",
+  "python": "3.13.5 (main, Jun 25 2025, 18:55:22) [GCC 14.2.0]",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "versions": {
+    "torch": "2.10.0+cpu",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "scikit-learn": "1.8.0",
+    "pykan": null,
+    "PennyLane": null,
+    "PennyLane-Lightning": null,
+    "matplotlib": "3.10.8"
+  },
+  "results": {
+    "syntax": {
+      "status": "PASS",
+      "details": {
+        "compiled_cells": [
+          5,
+          6,
+          8,
+          10,
+          11,
+          13,
+          15,
+          17,
+          19,
+          21,
+          22,
+          23,
+          24,
+          28,
+          30,
+          32,
+          33,
+          34,
+          35,
+          36,
+          38,
+          39,
+          41,
+          43,
+          44
+        ],
+        "excluded_shell_cells": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "seconds": 0.003
+    },
+    "core_imports": {
+      "status": "PASS",
+      "details": null,
+      "seconds": 4.485
+    },
+    "original_preprocessing_synthetic": {
+      "status": "PASS",
+      "details": {
+        "shapes": {
+          "X_train": [
+            48,
+            15
+          ],
+          "X_val": [
+            48,
+            15
+          ],
+          "X_test": [
+            24,
+            15
+          ],
+          "y_train": [
+            48,
+            1
+          ],
+          "y_val": [
+            48,
+            1
+          ],
+          "y_test": [
+            24,
+            1
+          ]
+        },
+        "synthetic_rows": 120,
+        "split_index_overlap": false
+      },
+      "seconds": 0.055
+    },
+    "original_focal_backward": {
+      "status": "PASS",
+      "details": {
+        "loss": 0.039069462567567825,
+        "gradient": [
+          [
+            0.03124811500310898
+          ],
+          [
+            -0.025394679978489876
+          ],
+          [
+            -0.0027535988483577967
+          ]
+        ],
+        "scope": "legacy loss only; no ENS correction"
+      },
+      "seconds": 0.019
+    },
+    "import_kan": {
+      "status": "FAIL",
+      "error": "ModuleNotFoundError(\"No module named 'kan'\")",
+      "traceback": "Traceback (most recent call last):\n  File \"/mnt/data/p0_work/KQML-Liver-Enhanced-Handoff/04_initialization/smoke_test.py\", line 9, in check\n    try: results[name]={'status':'PASS','details':f(),'seconds':round(time.perf_counter()-t,3)}\n                                                  ~^^\n  File \"/mnt/data/p0_work/KQML-Liver-Enhanced-Handoff/04_initialization/smoke_test.py\", line 41, in <lambda>\n    for name in ['kan','pennylane']: check('import_'+name,lambda name=name:dep(name))\n                                                                           ~~~^^^^^^\n  File \"/mnt/data/p0_work/KQML-Liver-Enhanced-Handoff/04_initialization/smoke_test.py\", line 39, in dep\n    try: m=importlib.import_module(name); return {'version':getattr(m,'__version__','unknown')}\n           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^\n  File \"/usr/lib/python3.13/importlib/__init__.py\", line 88, in import_module\n    return _bootstrap._gcd_import(name[level:], package, level)\n           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<frozen importlib._bootstrap>\", line 1387, in _gcd_import\n  File \"<frozen importlib._bootstrap>\", line 1360, in _find_and_load\n  File \"<frozen importlib._bootstrap>\", line 1324, in _find_and_load_unlocked\nModuleNotFoundError: No module named 'kan'\n",
+      "seconds": 0.001
+    },
+    "import_pennylane": {
+      "status": "FAIL",
+      "error": "ModuleNotFoundError(\"No module named 'pennylane'\")",
+      "traceback": "Traceback (most recent call last):\n  File \"/mnt/data/p0_work/KQML-Liver-Enhanced-Handoff/04_initialization/smoke_test.py\", line 9, in check\n    try: results[name]={'status':'PASS','details':f(),'seconds':round(time.perf_counter()-t,3)}\n                                                  ~^^\n  File \"/mnt/data/p0_work/KQML-Liver-Enhanced-Handoff/04_initialization/smoke_test.py\", line 41, in <lambda>\n    for name in ['kan','pennylane']: check('import_'+name,lambda name=name:dep(name))\n                                                                           ~~~^^^^^^\n  File \"/mnt/data/p0_work/KQML-Liver-Enhanced-Handoff/04_initialization/smoke_test.py\", line 39, in dep\n    try: m=importlib.import_module(name); return {'version':getattr(m,'__version__','unknown')}\n           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^\n  File \"/usr/lib/python3.13/importlib/__init__.py\", line 88, in import_module\n    return _bootstrap._gcd_import(name[level:], package, level)\n           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<frozen importlib._bootstrap>\", line 1387, in _gcd_import\n  File \"<frozen importlib._bootstrap>\", line 1360, in _find_and_load\n  File \"<frozen importlib._bootstrap>\", line 1324, in _find_and_load_unlocked\nModuleNotFoundError: No module named 'pennylane'\n",
+      "seconds": 0.001
+    },
+    "original_hybrid_forward_backward": {
+      "status": "BLOCKED",
+      "reason": "Missing kan and/or pennylane; no substitute model used"
+    }
+  },
+  "cuda_available": false
+}

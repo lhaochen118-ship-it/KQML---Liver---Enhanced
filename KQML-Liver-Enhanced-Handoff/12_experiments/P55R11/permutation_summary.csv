@@ -1,0 +1,7 @@
+dataset,direction,n,changed,mean_jaccard,train_changed
+breast_cancer,least,620,169,0.9290322580645162,0
+breast_cancer,most,620,58,0.9762992831541218,0
+diabetes,least,620,226,0.7569892473118279,0
+diabetes,most,620,2,0.9978494623655914,0
+wine,least,620,195,0.842741935483871,0
+wine,most,620,63,0.9491935483870968,0

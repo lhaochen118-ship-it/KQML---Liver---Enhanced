@@ -1,0 +1,18 @@
+{
+  "regression_fits": 405,
+  "classification_fits": 54,
+  "classification_metric_rows": 81,
+  "components": 6480,
+  "checks": [
+    "ANOVA reconstruction and zero marginal means",
+    "disjoint train and dev rows",
+    "all classification splits have both classes"
+  ],
+  "protected_test_generated": false,
+  "ilpd_accessed": false,
+  "elapsed_seconds": 5.388695478439331,
+  "python": "3.13.5",
+  "numpy": "2.3.5",
+  "sklearn": "1.8.0",
+  "scipy": "1.17.0"
+}

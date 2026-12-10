@@ -1,0 +1,13 @@
+Domain	Source	Year	URL	Access	Overlap	Decision
+Missing data	Partial identification in statistical matching problem	2016	https://www.sciencedirect.com/science/article/pii/S0167947316301426	abstract	joint association not identified	major novelty threat
+Missing data	Integrating rather than collecting	2023	https://link.springer.com/article/10.1007/s00362-023-01468-3	excerpt	never jointly observed conditional association	major novelty threat
+Missing data	StableMiss	2023	https://arxiv.org/html/2305.11197	HTML introduction/formulation excerpt	mask shift and invariant optimal predictor	direct baseline not reproduced
+Missing data	Robust prediction under missingness shifts	2024	https://arxiv.org/abs/2406.16484	abstract; HTML inaccessible	mechanism shift	not reproduced
+Multimodal	PRIMO	2026	https://proceedings.mlr.press/v306/madaan26a.html	official abstract	partial modalities and XOR	direct novelty threat
+Multimodal	PRIMO preprint	2026	https://arxiv.org/html/2602.16979	HTML method sections 1-2	conditional priors and discriminative ELBO	not reproduced; primarily two modalities
+Multimodal	PRIMO official repository	2026	https://github.com/divyam3897/PRIMO	public repository landing page	implementation access identified	not cloned or executed
+Missing data	Full Law Identification in Graphical Models of Missing Data	2020	https://pmc.ncbi.nlm.nih.gov/articles/PMC7716645/	excerpt	identifiability characterization	major conceptual overlap
+Missing data	Missing data and prediction: pattern submodel	2020	https://pmc.ncbi.nlm.nih.gov/articles/PMC7868046/	excerpt	pattern-level predictors	known baseline
+Benchmark	MissingnessShiftBench	2026	https://github.com/kovariati/MissingnessShiftBench	search excerpt only	rank reversal and reliability	not independently verified/reproduced
+Multimodal	Unpaired Multimodal Learning	2024/2025	https://unpaired-multimodal.github.io/	excerpt	shared representations from unpaired data	novelty threat
+Multimodal	Multi-modal learning with incomplete data	2026	https://www.nature.com/articles/s41467-026-77212-w	search excerpt; full HTML inaccessible	synergy and amputation benchmarks	major novelty threat

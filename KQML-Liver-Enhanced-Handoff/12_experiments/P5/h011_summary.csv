@@ -1,0 +1,17 @@
+dgp,n,diagnostic,auc
+copula,64,condition,0.7770072641724073
+copula,64,contrast_amp,0.9673282294136825
+copula,64,trace_amp,0.9662873910198221
+copula,64,max_marginal_amp,0.9675604389933832
+copula,256,condition,0.838641975308642
+copula,256,contrast_amp,0.974916440831075
+copula,256,trace_amp,0.9749209575429088
+copula,256,max_marginal_amp,0.9749141824751582
+gaussian,64,condition,0.755962183933766
+gaussian,64,contrast_amp,0.9628496307898858
+gaussian,64,trace_amp,0.9615853658536585
+gaussian,64,max_marginal_amp,0.9627399865741777
+gaussian,256,condition,0.8138331157012278
+gaussian,256,contrast_amp,0.9685288260152752
+gaussian,256,trace_amp,0.9685495415439213
+gaussian,256,max_marginal_amp,0.9685302546724232

@@ -1,0 +1,12 @@
+Work	Status	URL	Coverage	Disposition
+TENT	ICLR 2021	https://github.com/DequanWang/tent	README excerpts and complete raw tent.py lines 0–115 at https://raw.githubusercontent.com/DequanWang/tent/master/tent.py; commit not pinned	Independent small CNN control; not official reproduction
+Garg et al MLLS	NeurIPS 2020	https://proceedings.neurips.cc/paper/2020/hash/219e052492f4008818b8adb6366c7ed6-Abstract.html	Abstract and search excerpts	Classical EM baseline
+Alexandari et al	ICML 2020	https://proceedings.mlr.press/v119/alexandari20a.html	Abstract	Calibration important; temperature-only control not full BCTS
+Ben-David et al	AISTATS 2010	https://proceedings.mlr.press/v9/david10a.html	Abstract and search excerpts	General domain adaptation impossibility predates ambiguity
+RLSbench	ICML 2023	https://proceedings.mlr.press/v202/garg23a.html	Abstract/repo search excerpts	Relaxed label shift benchmark, not run
+Monitoring Risks in TTA	NeurIPS 2025	https://proceedings.neurips.cc/paper_files/paper/2025/hash/746960ad49ddb47248970a0e1404230c-Abstract-Conference.html	Abstract and indexed excerpts regarding informative proxy assumption, not full-text proof audit	No claim theorem disproven; proxy separability is material
+Logit-Adjusted TTA	WACV 2026	https://openaccess.thecvf.com/content/WACV2026/papers/Weerasinghe_Logit-Adjusted_Test-Time_Adaptation_under_Partial_Class_Imbalance_WACV_2026_paper.pdf	Indexed search excerpts	Known imbalance failure, no direct reproduction
+Kossen et al Active Testing	ICML 2021	https://proceedings.mlr.press/v139/kossen21a.html	Abstract and indexed excerpts	Label-efficient weighted risk evaluation established
+Sawade et al Active Comparison	NeurIPS 2012	https://proceedings.neurips.cc/paper/2012/hash/92fb0c6d1758261f10d052e6e2c1123c-Abstract.html	Abstract	Direct overlap with fixed-budget comparison
+Discordant pair analysis	Scientific Reports 2023	https://www.nature.com/articles/s41598-023-48017-4	Indexed excerpts	Direct disagreement sampling overlap; reject novelty
+Active model selection	Machine Learning 2024	https://link.springer.com/article/10.1007/s10994-024-06603-1	Indexed excerpts	Direct variance-minimization overlap

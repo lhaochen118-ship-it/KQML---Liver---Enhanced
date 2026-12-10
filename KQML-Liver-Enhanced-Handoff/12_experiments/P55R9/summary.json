@@ -1,0 +1,17 @@
+{
+  "rows": 59160,
+  "candidate_runs": 360,
+  "selected_runs": 72,
+  "identity_max": 2.4147350785597155e-15,
+  "local_cases": 0,
+  "local_datasets": 0,
+  "long_cases": 16,
+  "pooled_local_relative_gain": -0.03103354978354977,
+  "pooled_local_improvement_datasets": 2,
+  "pooled_score_relative_increase": -0.011340689417299502,
+  "pooled_simple_score_relative_gain": 0.00811369197780281,
+  "pooled_simple_gain_datasets": 1,
+  "pooled_simple_coverage_gap_change": -0.05728093933312246,
+  "invalid_cases": 10,
+  "invalid_datasets": 4
+}

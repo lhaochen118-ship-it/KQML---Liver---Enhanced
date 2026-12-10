@@ -1,0 +1,2 @@
+# Context
+User yêu cầu dùng ipynb gửi kèm như code của nghiên cứu này và bắt đầu Master Prompt. Master Prompt V3.1 có 22 mục, 18 Phase tham khảo, cho phép tái tổ chức; mục 19 yêu cầu ít nhất 3 chiến lược, mục 21 yêu cầu cumulative handoff. Mục 22 dừng G0 trước formal phases. Repo gốc https://github.com/nhatlong113/KQML-Liver, main commit c49b57f15581905b861d783fbd653cd25b57d366; repo đích cùng owner 404. Không có quota GPU xác nhận cho riêng dự án. Không tự chuyển dữ liệu/tài nguyên từ các dự án khác.

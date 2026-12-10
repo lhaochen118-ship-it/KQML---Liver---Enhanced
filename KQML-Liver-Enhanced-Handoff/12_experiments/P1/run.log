@@ -1,0 +1,36 @@
+CIRCUIT MAX [1.55431223e-15 4.44089210e-15 6.66133815e-16 2.22044605e-15
+ 2.22044605e-16]
+42 legacy_rows mlp_legacy_weight best epoch 38
+42 legacy_rows mlp_correct_weight best epoch 41
+42 include_excluded mlp_legacy_weight best epoch 74
+42 include_excluded mlp_correct_weight best epoch 91
+43 legacy_rows mlp_legacy_weight best epoch 34
+43 legacy_rows mlp_correct_weight best epoch 37
+43 include_excluded mlp_legacy_weight best epoch 27
+43 include_excluded mlp_correct_weight best epoch 41
+44 legacy_rows mlp_legacy_weight best epoch 77
+44 legacy_rows mlp_correct_weight best epoch 101
+44 include_excluded mlp_legacy_weight best epoch 56
+44 include_excluded mlp_correct_weight best epoch 81
+45 legacy_rows mlp_legacy_weight best epoch 46
+45 legacy_rows mlp_correct_weight best epoch 33
+45 include_excluded mlp_legacy_weight best epoch 64
+45 include_excluded mlp_correct_weight best epoch 64
+46 legacy_rows mlp_legacy_weight best epoch 12
+46 legacy_rows mlp_correct_weight best epoch 14
+46 include_excluded mlp_legacy_weight best epoch 14
+46 include_excluded mlp_correct_weight best epoch 13
+                                                     acc                  ba                 auc                  ap               brier           specificity           sensitivity                  f1                 mcc          
+                                                    mean       std      mean       std      mean       std      mean       std      mean       std        mean       std        mean       std      mean       std      mean       std
+policy           method             checkpoint                                                                                                                                                                                        
+common           always_positive    fixed       0.729730  0.000000  0.500000  0.000000  0.500000  0.000000  0.729730  0.000000  0.270270  0.000000    0.000000  0.000000    1.000000  0.000000  0.843750  0.000000  0.000000  0.000000
+include_excluded logistic_raw       fixed       0.751351  0.032855  0.577778  0.037383  0.757037  0.052794  0.903799  0.024571  0.167730  0.010126    0.200000  0.052705    0.955556  0.030987  0.848577  0.020811  0.251643  0.134319
+                 mlp_correct_weight best        0.419820  0.103623  0.600370  0.070608  0.645021  0.082455  0.847155  0.060529  0.325965  0.033266    0.993333  0.014907    0.207407  0.142752  0.323112  0.208789  0.225374  0.140992
+                                    last        0.581982  0.029607  0.640123  0.039513  0.668724  0.064408  0.855486  0.044642  0.276170  0.029504    0.766667  0.091287    0.513580  0.045024  0.641152  0.034220  0.252194  0.071839
+                 mlp_legacy_weight  best        0.585586  0.121204  0.632099  0.087510  0.685926  0.099195  0.858900  0.064483  0.218126  0.024397    0.733333  0.052705    0.530864  0.163784  0.639167  0.155705  0.234697  0.157101
+                                    last        0.634234  0.044410  0.581481  0.061529  0.687407  0.057598  0.863824  0.041613  0.213389  0.020248    0.466667  0.102740    0.696296  0.029732  0.735402  0.031463  0.151448  0.112851
+                 rf_raw             fixed       0.726126  0.035239  0.575185  0.044237  0.769547  0.044623  0.910926  0.018664  0.165017  0.010293    0.246667  0.069121    0.903704  0.029475  0.827998  0.022608  0.194973  0.112902
+legacy_rows      mlp_correct_weight best        0.372973  0.105755  0.566173  0.066840  0.662881  0.102914  0.855368  0.054544  0.346111  0.040096    0.986667  0.018257    0.145679  0.151555  0.228781  0.222507  0.165394  0.124239
+                                    last        0.607207  0.043951  0.646914  0.075221  0.697531  0.086005  0.859499  0.052228  0.263346  0.036151    0.733333  0.150923    0.560494  0.029732  0.675831  0.030810  0.262504  0.135045
+                 mlp_legacy_weight  best        0.630631  0.124017  0.667160  0.102323  0.703128  0.094867  0.865818  0.062173  0.209211  0.027992    0.746667  0.073030    0.587654  0.152358  0.690064  0.139480  0.298204  0.182846
+                                    last        0.688288  0.051596  0.631111  0.073648  0.707695  0.073830  0.869173  0.042745  0.203070  0.030175    0.506667  0.125610    0.755556  0.031956  0.779787  0.034600  0.249253  0.140097

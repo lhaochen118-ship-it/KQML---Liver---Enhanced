@@ -1,0 +1,23 @@
+{
+  "fits": 2660,
+  "counts": {
+    "corr_metrics.csv": 3600,
+    "corr_components.csv": 28800,
+    "head_metrics.csv": 200,
+    "alias_fit.csv": 150,
+    "width_metrics.csv": 180,
+    "ilpd_metrics.csv": 30,
+    "counter_metrics.csv": 300,
+    "fourier_check.csv": 32,
+    "ilpd_predictions.csv": 3330
+  },
+  "python": "3.13.5",
+  "torch": "2.10.0+cpu",
+  "numpy": "2.3.5",
+  "sklearn": "1.8.0",
+  "scipy": "1.17.0",
+  "pandas": "2.2.3",
+  "historical_holdout_predictions": 0,
+  "wdbc_reserved_predictions": 0,
+  "confirmation_generated": false
+}

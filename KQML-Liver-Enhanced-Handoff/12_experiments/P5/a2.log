@@ -1,0 +1,16 @@
+A2 gaussian 64 0 exact 2.2
+A2 gaussian 64 0.9 exact 4.1
+A2 gaussian 64 0.99 exact 6.1
+A2 gaussian 256 0 exact 11.4
+A2 gaussian 256 0.9 exact 16.1
+A2 gaussian 256 0.9 hetero 21.0
+A2 gaussian 256 0.9 omitted 25.8
+A2 gaussian 256 0.99 exact 3.6
+A2 gaussian 256 0.99 hetero 7.4
+A2 gaussian 256 0.99 omitted 11.3
+A2 copula 64 0 exact 13.7
+A2 copula 64 0.9 exact 16.1
+A2 copula 64 0.99 exact 18.3
+A2 copula 256 0 exact 22.5
+A2 copula 256 0.9 exact 26.4
+A2 copula 256 0.99 exact 30.3

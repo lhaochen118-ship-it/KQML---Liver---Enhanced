@@ -1,0 +1,5 @@
+ID	Question	Hypothesis	Falsifier	Disposition
+H-067	RQ-022	Wide anisotropic scaling alters bottom gradient quintile despite function equivalence	Mean Jaccard >.8 in either family or logit error >=1e-9	Supported scoped .539291/.526831
+H-068	RQ-022	Uniform and orthogonal controls preserve Euclidean ranking	Mean Jaccard <.99 in either family	Supported all 1
+H-069	RQ-022	Covariance quadratic form preserves ranking under affine maps	Jaccard <.99 or max relative error >=1e-8	Supported all 1, max 4.672e-15; classical
+H-070	RQ-022	Covariance pruning improves accuracy vs matched alternatives	Mean gain <.01 or lower CI <=0 in either family	Rejected vs random -0.0075/-0.002546; selection precision near zero

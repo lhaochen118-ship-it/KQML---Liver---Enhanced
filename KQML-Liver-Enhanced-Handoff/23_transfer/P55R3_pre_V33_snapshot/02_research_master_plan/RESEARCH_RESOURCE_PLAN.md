@@ -1,0 +1,2 @@
+# Resource scenarios — proposed, not confirmed
+Minimal 40 CPU-hours 0 GPU, 3 seeds pilot, synthetic and 2 permitted datasets; moderate 200 CPU-hours +20 GPU-hours (if confirmed), 5 seeds, 4–8 datasets; large 600 CPU-hours +100 GPU-hours contingent, ≥10 tasks, 5–10 seeds. Measure per-run cost and RAM before allocation; local previous environment CPU only, pykan/PennyLane missing. Allocation P0–P2 15%, P3 20%, P4–P5 30%, P6 10%, P7 20%, P8/P9 5%. Reserve 10% screening for challenger, reserve confirmatory compute. No fixed delivery time, no assumed Kaggle/GPU quota.

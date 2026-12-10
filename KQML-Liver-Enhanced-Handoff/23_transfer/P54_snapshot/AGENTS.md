@@ -1,0 +1,2 @@
+# Agent rules
+Read state and master prompt before action. G0 explicit approval. Keep source immutable, no unauthorized data or upstream writes; no unsafe bootstrap. Distinguish historical/static/math/empirical evidence. No fake data, results, proofs or citations. Log experiments and failed hypotheses; use independent validation, no test tuning. Researcher/Skeptic/Reviewer at gates. Update all registries and cumulative handoff.

@@ -1,0 +1,2 @@
+# INIT report
+Initial task: notebook audit, GitHub source check, preliminary literature triage, A/B/C/D strategy comparison, review, selection, draft master plan. Formal phases not started. Evidence and documents in corresponding folders. All original raw logs extracted anew from notebook; previous ZIP/PDF not accessible, reconstructed contents here; source paper not attached. Current recheck source main unchanged, target 404. G0 pending. No remote modifications or training. Next P0 after user approval.

@@ -1,0 +1,10 @@
+# Historical direct pins from INIT audit; NOT a resolved lock. Python 3.10.22.
+pykan==0.2.8
+PennyLane==0.42.3
+PennyLane-Lightning==0.42.0
+torch==2.9.1
+scikit-learn==1.7.1
+numpy==2.2.6
+scipy==1.15.3
+pandas==2.3.3
+# matplotlib and transitive deps: exact original requirements pending.

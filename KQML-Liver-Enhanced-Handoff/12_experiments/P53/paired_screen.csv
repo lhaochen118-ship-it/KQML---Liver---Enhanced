@@ -1,0 +1,49 @@
+stage,regime,n,gain,only_split,only_holm,paired_exact_p
+main,"('crossover', np.int64(64))",80,0.0,0,0,1.0
+main,"('crossover', np.int64(256))",80,0.0,0,0,1.0
+main,"('crossover', np.int64(1024))",80,0.0,0,0,1.0
+main,"('crossover', np.int64(4096))",80,0.0,0,0,1.0
+main,"('logit_add', np.int64(64))",80,0.0,0,0,1.0
+main,"('logit_add', np.int64(256))",80,0.0,0,0,1.0
+main,"('logit_add', np.int64(1024))",80,0.0,0,0,1.0
+main,"('logit_add', np.int64(4096))",80,0.0,0,0,1.0
+main,"('monotone_cycle', np.int64(64))",80,0.0,0,0,1.0
+main,"('monotone_cycle', np.int64(256))",80,0.11249999999999993,15,6,0.0783538818359375
+main,"('monotone_cycle', np.int64(1024))",80,0.0,0,0,1.0
+main,"('monotone_cycle', np.int64(4096))",80,0.0,0,0,1.0
+main,"('removable', np.int64(64))",80,0.0,0,0,1.0
+main,"('removable', np.int64(256))",80,0.0,0,0,1.0
+main,"('removable', np.int64(1024))",80,0.0,0,0,1.0
+main,"('removable', np.int64(4096))",80,0.0,0,0,1.0
+main,"('tie_add', np.int64(64))",80,0.0,0,0,1.0
+main,"('tie_add', np.int64(256))",80,0.0,0,0,1.0
+main,"('tie_add', np.int64(1024))",80,0.0,0,0,1.0
+main,"('tie_add', np.int64(4096))",80,0.0,0,0,1.0
+main,"('weak_cycle', np.int64(64))",80,0.0,0,0,1.0
+main,"('weak_cycle', np.int64(256))",80,0.0,0,0,1.0
+main,"('weak_cycle', np.int64(1024))",80,0.075,6,0,0.03125
+main,"('weak_cycle', np.int64(4096))",80,0.28750000000000003,23,0,2.384185791015625e-07
+extended,"(np.int64(3), 'cycle', np.int64(256))",40,0.24999999999999994,12,2,0.012939453125
+extended,"(np.int64(3), 'cycle', np.int64(1024))",40,0.0,0,0,1.0
+extended,"(np.int64(3), 'cycle', np.int64(4096))",40,0.0,0,0,1.0
+extended,"(np.int64(3), 'null_near_tie', np.int64(256))",40,0.0,0,0,1.0
+extended,"(np.int64(3), 'null_near_tie', np.int64(1024))",40,0.0,0,0,1.0
+extended,"(np.int64(3), 'null_near_tie', np.int64(4096))",40,0.0,0,0,1.0
+extended,"(np.int64(3), 'null_nonlinear', np.int64(256))",40,0.0,0,0,1.0
+extended,"(np.int64(3), 'null_nonlinear', np.int64(1024))",40,0.0,0,0,1.0
+extended,"(np.int64(3), 'null_nonlinear', np.int64(4096))",40,0.0,0,0,1.0
+extended,"(np.int64(3), 'weak_cycle', np.int64(256))",40,0.0,0,0,1.0
+extended,"(np.int64(3), 'weak_cycle', np.int64(1024))",40,0.1,4,0,0.125
+extended,"(np.int64(3), 'weak_cycle', np.int64(4096))",40,0.375,15,0,6.103515625e-05
+extended,"(np.int64(5), 'cycle', np.int64(256))",40,0.2,8,0,0.0078125
+extended,"(np.int64(5), 'cycle', np.int64(1024))",40,0.0,0,0,1.0
+extended,"(np.int64(5), 'cycle', np.int64(4096))",40,0.0,0,0,1.0
+extended,"(np.int64(5), 'null_near_tie', np.int64(256))",40,0.0,0,0,1.0
+extended,"(np.int64(5), 'null_near_tie', np.int64(1024))",40,0.0,0,0,1.0
+extended,"(np.int64(5), 'null_near_tie', np.int64(4096))",40,0.0,0,0,1.0
+extended,"(np.int64(5), 'null_nonlinear', np.int64(256))",40,0.0,0,0,1.0
+extended,"(np.int64(5), 'null_nonlinear', np.int64(1024))",40,0.0,0,0,1.0
+extended,"(np.int64(5), 'null_nonlinear', np.int64(4096))",40,0.0,0,0,1.0
+extended,"(np.int64(5), 'weak_cycle', np.int64(256))",40,0.0,0,0,1.0
+extended,"(np.int64(5), 'weak_cycle', np.int64(1024))",40,0.0,0,0,1.0
+extended,"(np.int64(5), 'weak_cycle', np.int64(4096))",40,0.25000000000000006,13,3,0.021270751953125

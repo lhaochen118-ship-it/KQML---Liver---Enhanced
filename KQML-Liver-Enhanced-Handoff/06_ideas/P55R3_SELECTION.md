@@ -1,0 +1,2 @@
+# Selection
+Discovery-first selected RQ019, one track rather than three: low-order-matched mask policies with high-order information mismatch; mathematical identifiability and CPU experiment. RP35 classical available-case estimator is diagnostic; gate fails. Do not claim general missingness or multimodal improvement. Prior art threatens originality. Further work must be justified by direct reproduction and distinct estimand; no endless tuning.

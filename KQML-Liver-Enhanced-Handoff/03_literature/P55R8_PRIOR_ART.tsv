@@ -1,0 +1,12 @@
+Work	Status	URL	Coverage	Disposition
+Zhou et al DAMS	AISTATS 2023	https://proceedings.mlr.press/v206/zhou23b/zhou23b.pdf	Introduction, definitions, Remark5, Thm5.2, Prop1-3, Alg1-2 (page6 screenshot), sec7 Figure2 and generators, discussion selected passages; appendix not audited	UCAR claim and assumption limits already known; bounded independent reproduction
+DAMS public code	main branch unpinned	https://github.com/acmi-lab/Missingness-Shift/blob/main/missingness.py	lines 1345-1632 and 1680-1752 viewed; generator, split, ratio, moments, remask; no clone/run	Independent implementation, DNS blocker; no official run
+Rockenschaub et al	preprint 2024	https://arxiv.org/abs/2406.16484	Abstract/indexed excerpts	Robust prediction under mechanism shift, related work, no novelty clearance
+Shades of Null	PVLDB 2025	https://doi.org/10.14778/3746405.3746416	Abstract	Large benchmark overlap
+Aguas et al	UAI 2025	https://proceedings.mlr.press/v286/aguas25a.html	Abstract	Causal mechanism shift
+Prediction with Missing Data	preprint 2026-03-18	https://arxiv.org/abs/2603.17599	Abstract	Target probability and observation indicator
+Pattern submodel assessment	preprint 2026-11-26	https://arxiv.org/abs/2611.36653	Abstract	Direct overlap on pattern model comparisons
+Selective classification group disparities	ICLR 2021	https://mlanthology.org/iclr/2021/jones2021iclr-selective/	Abstract	Alternative portfolio candidate; established failure mode
+WILDS	ICML 2021	https://proceedings.mlr.press/v139/koh21a.html	Abstract	Realistic deployment shift; data unavailable locally
+TableShift	NeurIPS 2023	https://proceedings.neurips.cc/paper_files/paper/2023/hash/a76a757ed479a1e6a5f8134bea492f83-Abstract-Datasets_and_Benchmarks.html	Abstract	Alternative benchmark data unavailable locally
+Sequential Harmful Shift Detection	NeurIPS 2024	https://proceedings.neurips.cc/paper_files/paper/2024/file/e9721921b799b6ea98d37f9e77f1a7fe-Paper-Conference.pdf	Indexed excerpt	Alternative; overlaps Round6, no new gap established

@@ -1,0 +1,9 @@
+{
+  "python": "3.13.5",
+  "numpy": "2.3.5",
+  "sklearn": "1.8.0",
+  "historical_holdout_predictions": 0,
+  "alias_fit": 150,
+  "width_fit": 180,
+  "ilpd_fit": 30
+}

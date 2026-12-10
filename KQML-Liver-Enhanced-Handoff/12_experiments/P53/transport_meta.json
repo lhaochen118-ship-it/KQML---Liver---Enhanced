@@ -1,0 +1,7 @@
+{
+  "datasets": 360,
+  "fits": 1440,
+  "skip_single_class": 0,
+  "rows": 6480,
+  "seed": 53002
+}

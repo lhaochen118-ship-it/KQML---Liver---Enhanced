@@ -1,0 +1,13 @@
+{
+  "source": "sklearn.datasets.load_breast_cancer bundled WDBC; UCI #17",
+  "rows": 569,
+  "features": 30,
+  "malignant": 212,
+  "dev": 455,
+  "reserved": 114,
+  "exact_duplicate_rows": 0,
+  "sha_x": "6b202a2072f9a0385f405a8f8605b1b06f6f36ae6d23d9cd6cbbc0974a416bc7",
+  "sha_y": "cf3718c3daedd1aa2ed0e61287957d1861f3f3cdc31097111991a7a8b1df32e7",
+  "fits": 15,
+  "reserved_predictions": 0
+}

@@ -1,0 +1,7 @@
+{
+  "grid_extensions": 42,
+  "strict_additive_extensions": 36,
+  "all_orders": 1296,
+  "relaxation": "closed cones, conservative for ties",
+  "seeds": "replay of round1, posthoc"
+}

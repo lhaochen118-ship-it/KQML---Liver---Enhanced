@@ -1,0 +1,50 @@
+synthetic 0
+synthetic 1
+synthetic 2
+synthetic 3
+synthetic 4
+synthetic 5
+synthetic 6
+synthetic 7
+digits 0
+digits 1
+digits 2
+digits 3
+digits 4
+digits 5
+digits 6
+digits 7
+                     ranking       MAE
+regime    method                      
+digits    OR        0.785714       NaN
+          exp1      0.761905  0.343621
+          exp5      0.833333  0.316839
+          gain1     0.761905       NaN
+          kernel50  0.857143  0.061350
+          rank      0.607143       NaN
+synthetic OR        0.750000       NaN
+          exp1      0.761905  0.324732
+          exp5      0.821429  0.301499
+          gain1     0.761905       NaN
+          kernel50  0.875000  0.080407
+          rank      0.607143       NaN
+           OR_seconds  kernel_seconds  pilot5_seconds  rollout50_seconds
+regime                                                                  
+digits       0.000549        0.004863        0.002640           0.021655
+synthetic    0.000439        0.003683        0.002267           0.017040
+regime     checkpoint
+digits     0             0.062866
+           1             0.590051
+           2             0.656694
+           3             0.552889
+           4             0.600378
+           5             0.560156
+           6             0.610363
+synthetic  0             0.229996
+           1             0.681911
+           2             0.611188
+           3             0.643645
+           4             0.626410
+           5             0.624363
+           6             0.633053
+Name: gain50, dtype: float64

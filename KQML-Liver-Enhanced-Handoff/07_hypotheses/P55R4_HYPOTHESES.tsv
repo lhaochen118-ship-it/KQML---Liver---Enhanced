@@ -1,0 +1,9 @@
+ID	Question	Hypothesis	Protocol	Falsifier	Disposition
+H-054	RQ-020	Equal OR, spectrum and one-step gain allow distinct 50-step gain	A: 24 LP pairs, gap>.10 >=18	Fewer than18	24/24 supported scoped
+H-055	RQ-020	Wang one-step bound remains valid in deterministic special case	A: eta .2 .5 .8 per world	Any violation	144 checks pass
+H-056	RQ-020	Frozen NTK predicts 50-step gain better than OR ranking and exp5 MAE	B: +.05 ranking and >=15% MAE reduction both	Either fails	Numeric gate passed; classical and cost unmatched
+H-057	RQ-020	Benefit is not entirely random-init contrast	Posthoc trained-only ranks	Advantage vanishes	Exploratory support only
+H-058	RQ-020	Cheap residual-aware forecast remains useful in actual plasticity loss under matched stochastic compute	Pending new regime and exact prior-art replication	No equal-cost advantage	Untested
+
+
+

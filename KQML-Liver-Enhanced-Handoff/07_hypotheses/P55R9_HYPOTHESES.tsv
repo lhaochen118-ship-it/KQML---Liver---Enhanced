@@ -1,0 +1,9 @@
+ID	Question	Hypothesis	Falsifier	Disposition
+H-077	RQ-024	h=1 identical; telescoping residual <1e-10	Any mismatch	PASS exact arrays; max 2.415e-15
+H-078	RQ-024	>=8/16 phase runs global operational coverage >=.85 and min30 <=.70 across >=2 datasets	Fewer than either threshold	FAIL 0/16
+H-079	RQ-024	Shared state local shortfall improves >=10%, score increase <=2%, >=3 dataset means improve	Any criterion fails	FAIL -3.10% local gain, -1.13% score change, 2 datasets
+H-080	RQ-024	Shared state improves selected simple score >=5%, no coverage gap increase, >=3 datasets	Any criterion fails	FAIL .81% score gain, gap -5.73pp, 1 dataset
+H-081	RQ-024	Raw invalid rate >5% in >=2 selected phase runs on distinct series	Fewer	PASS 10/16, 4 series
+H-082	RQ-024	Projected pooled >=5% score gain vs phase fallback, no gap increase, >=3 datasets	Any criterion fails	FAIL 4.20% gain, gap -.58pp, 4 datasets
+H-083	RQ-024	Output-clipped pooled same thresholds as H82	Any criterion fails	FAIL 3.72% gain, gap -2.49pp, 4 datasets
+H-084	RQ-024	Validation-selected best finite >=5% gain vs simple, no gap increase, >=3 datasets	Any criterion fails	FAIL .63% gain, gap -1.63pp, 2 datasets

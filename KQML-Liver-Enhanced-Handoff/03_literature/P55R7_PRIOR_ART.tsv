@@ -1,0 +1,14 @@
+Work	Status	URL	Coverage	Disposition
+Yuan et al MEE	NeurIPS 2025	https://proceedings.nips.cc/paper_files/paper/2025/hash/3e826f682178d9830a3b704141b4989e-Abstract-Conference.html	Abstract, main PDF pp1–7 selected passages, Fig1 screenshot, Eq1 and Eq3–6/Alg1; not full appendix	Early Cutting uses Euclidean input gradient; scoped mechanism audit
+Official MEE source	Public main branch, unpinned	https://raw.githubusercontent.com/tmllab/2025_NeurIPS_MEE/main/main.py	Lines 37–82, 451–533, 553–682, 689–838 inspected	Rank high-loss candidate then top confidence intersect bottom gradient, best val checkpoint; no official training
+Early Learning Regularization	NeurIPS 2020	https://proceedings.neurips.cc/paper/2020/file/ea89621bee7c88b2c5be6681c8ef4906-Paper.pdf	Indexed excerpts	Early learning prior
+Subclass Dominant Label Noise	NeurIPS 2023	https://proceedings.neurips.cc/paper_files/paper/2023/file/d763b4a2dde0ae7b77498516ce9f439e-Paper-Conference.pdf	Indexed excerpts	Known early memorization failure
+DISC	CVPR 2023	https://openaccess.thecvf.com/content/CVPR2023/papers/Li_DISC_Learning_From_Noisy_Labels_via_Dynamic_Instance-Specific_Selection_and_CVPR_2023_paper.pdf	Indexed excerpts	Known dynamic selection
+Berthon et al	ICML 2021	https://proceedings.mlr.press/v139/berthon21a.html	Abstract	Noise identification additional information
+Instance-level Difficulty Modeling	NeurIPS 2025	https://papers.nips.cc/paper_files/paper/2025/hash/429e7b31625a8b7839f9e4d6e2aa9bb9-Abstract-Conference.html	Abstract	Alternative dynamic weighting, untested
+UNICON	CVPR 2022	https://arxiv.org/abs/2203.14542	Abstract	Selection bias by class known
+Sample Selection with Uncertainty of Losses	2021 preprint	https://arxiv.org/abs/2106.00445	Abstract	Hard clean vs noise ambiguity known
+Natural Input Gradients	ECCV 2024	https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/09738.pdf	Indexed abstract/excerpt only	Related input-metric geometry; full direct comparison needed
+Kindermans et al	2017 preprint	https://arxiv.org/abs/1711.00867	Abstract	Input invariance established desideratum, not same estimand
+Joo et al	AAAI 2023	https://arxiv.org/abs/2211.15900	Abstract	Normalization invariance related; not exact covariance proposal
+Data valuation survey	Machine Learning 2024	https://doi.org/10.1007/s10994-023-06495-7	Abstract/excerpts	Utility dependence and influence controls; not executed

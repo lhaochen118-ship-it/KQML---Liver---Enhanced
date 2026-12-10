@@ -1,0 +1,11 @@
+ID	Idea	Mechanism	Strong control	Falsifier	Disposition
+RP-34	Order-matched mask designs	Same low-order marginals different high-order support	Exact parity and complete data	No identifiability difference	Screened diagnostic
+RP-35	Coverage-aware Fourier estimator	Available-case orthogonal moments	Zero-fill polynomial ridge	No improvement	Rejected standalone
+RP-36	Observation hypergraph rank	Identifiable functional terms in correlated feature basis	Observed likelihood rank	Classical equivalence	Open, not novelty cleared
+RP-37	Budgeted co-observation design	Target term support under additive costs	Classical optimal design	No utility gain	Deferred
+RP-38	Mask shift certificate	Source-target support mismatch	Pattern predictor and partial identification	No information beyond positivity check	Deferred
+RP-39	Unknown synergy order discovery	Sequential acquisition with adaptive order	Random/optimal design	Overhead cancels gain	Deferred
+RP-40	External paired anchors	Few jointly measured bridge samples	Complete-case and pooled training	No benefit at fixed cost	Deferred
+RP-41	Correlated modality adversary	Redundancy invalidates pure parity impossibility	Exact observed law	Correlated counterexample fails	Supported diagnostic
+RP-42	Unpaired benchmark uncertainty	Distinguish parameter from completion uncertainty	PRIMO and partial ID	No distinction under realistic models	Deferred
+RP-43	Mask-order transfer learning	Learn shared terms from patterns then target residual	StableMiss/PRIMO	No stronger fidelity	Deferred

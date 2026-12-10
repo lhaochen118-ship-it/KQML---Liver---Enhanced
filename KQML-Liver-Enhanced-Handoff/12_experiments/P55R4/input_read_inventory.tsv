@@ -1,0 +1,399 @@
+path	bytes	access	detail
+00_project_context/KQML_Liver_Enhanced_Research_Master_Prompt.pdf	1070254	hash only (binary)	
+00_project_context/KQML_Liver_Enhanced_Research_Master_Prompt_V3.2.pdf	215143	hash only (binary)	
+00_project_context/KQML_Liver_Enhanced_Research_Master_Prompt_V3.3.pdf	1070254	hash only (binary)	
+00_project_context/PROJECT_CONTEXT.md	1234	text decoded	6 lines
+00_project_context/V3.3_NEW_SECTION_23.md	7581	text decoded	31 lines
+01_original_research/INITIAL_AUDIT.md	2078	text decoded	4 lines
+02_research_master_plan/RESEARCH_DECISION_GATES.md	2422	text decoded	39 lines
+02_research_master_plan/RESEARCH_HANDOFF_PROTOCOL.md	465	text decoded	2 lines
+02_research_master_plan/RESEARCH_KNOWLEDGE_MANAGEMENT.md	766	text decoded	2 lines
+02_research_master_plan/RESEARCH_MASTER_PLAN.md	8983	text decoded	79 lines
+02_research_master_plan/RESEARCH_QUALITY_CRITERIA.md	1298	text decoded	2 lines
+02_research_master_plan/RESEARCH_RESOURCE_PLAN.md	1221	text decoded	6 lines
+02_research_master_plan/RESEARCH_RISK_REGISTER.md	1127	text decoded	4 lines
+02_research_master_plan/RESEARCH_ROADMAP.md	1386	text decoded	15 lines
+02_research_master_plan/RESEARCH_STRATEGY_COMPARISON.md	1461	text decoded	29 lines
+02_research_master_plan/RESEARCH_STRATEGY_EVOLUTION.md	908	text decoded	6 lines
+02_research_master_plan/RESEARCH_STRATEGY_REVIEW.md	638	text decoded	2 lines
+02_research_master_plan/RESEARCH_STRATEGY_SELECTION.md	658	text decoded	2 lines
+02_research_master_plan/RESEARCH_WORKFLOW.md	541	text decoded	18 lines
+02_research_master_plan/strategies/STRATEGY_A_METHOD_DRIVEN.md	715	text decoded	5 lines
+02_research_master_plan/strategies/STRATEGY_B_DISCOVERY_DRIVEN.md	781	text decoded	5 lines
+02_research_master_plan/strategies/STRATEGY_C_HYBRID_ADAPTIVE.md	746	text decoded	5 lines
+02_research_master_plan/strategies/STRATEGY_D_VALIDITY_FIRST.md	753	text decoded	5 lines
+02_research_master_plan/strategies/STRATEGY_E_PRIOR_ART_DRIVEN.md	10178	text decoded	44 lines
+03_literature/INITIAL_TRIAGE.md	1227	text decoded	11 lines
+03_literature/P2_LITERATURE_MATRIX.tsv	5345	text decoded	28 lines; 28 records
+03_literature/P2_NOVELTY_REVIEW.md	3897	text decoded	10 lines
+03_literature/P3_PRIOR_ART.md	2574	text decoded	15 lines
+03_literature/P4_PRIOR_ART.tsv	4670	text decoded	24 lines; 24 records
+03_literature/P52_PRIOR_ART.md	3034	text decoded	12 lines
+03_literature/P53_PRIOR_ART.md	3798	text decoded	18 lines
+03_literature/P54_PRIOR_ART.md	2919	text decoded	9 lines
+03_literature/P55R2_PRIOR_ART.tsv	2041	text decoded	14 lines; 14 records
+03_literature/P55R3_PRIOR_ART.tsv	2136	text decoded	13 lines; 13 records
+03_literature/P55_PRIOR_ART.tsv	2586	text decoded	15 lines; 15 records
+03_literature/P5_PRIOR_ART.md	2462	text decoded	13 lines
+04_initialization/DATA_AND_SPLIT_POLICY.md	2654	text decoded	11 lines
+04_initialization/PROVENANCE.md	1450	text decoded	9 lines
+04_initialization/REPRODUCE_SMOKE.md	953	text decoded	2 lines
+04_initialization/dataset_check.log	3591	text decoded	261 lines
+04_initialization/dataset_check.py	2794	text decoded	25 lines
+04_initialization/dataset_check_results.json	3461	text decoded; JSON parsed	255 lines
+04_initialization/environment_attempt1.txt	578	text decoded	34 lines
+04_initialization/environment_observed.txt	10728	text decoded	524 lines
+04_initialization/manuscript_download.log	57	text decoded	2 lines
+04_initialization/pip_check.txt	341	text decoded	2 lines
+04_initialization/requirements_historical_candidate.txt	283	text decoded	10 lines
+04_initialization/smoke.log	5585	text decoded	146 lines
+04_initialization/smoke_attempt1.json	6554	text decoded; JSON parsed	94 lines
+04_initialization/smoke_attempt1.log	6690	text decoded	100 lines
+04_initialization/smoke_results.json	5326	text decoded; JSON parsed	134 lines
+04_initialization/smoke_test.py	3929	text decoded	52 lines
+04_initialization/source_manifest.json	5836	text decoded; JSON parsed	64 lines
+05_research_questions/REGISTRY.md	2657	text decoded	18 lines
+06_ideas/P4_IDEA_BANK.tsv	8628	text decoded	37 lines; 37 records
+06_ideas/P4_SELECTION.md	1487	text decoded	10 lines
+06_ideas/P53_REASSESSMENT.md	1998	text decoded	3 lines
+06_ideas/P55R2_IDEA_BANK.tsv	2363	text decoded	16 lines; 16 records
+06_ideas/P55R2_SELECTION.md	505	text decoded	1 lines
+06_ideas/P55R3_IDEA_BANK.tsv	1520	text decoded	11 lines; 11 records
+06_ideas/P55R3_SELECTION.md	448	text decoded	2 lines
+06_ideas/P55_IDEA_BANK.tsv	2402	text decoded	19 lines; 19 records
+06_ideas/P55_SELECTION.md	674	text decoded	2 lines
+07_hypotheses/P4_HYPOTHESES.tsv	10861	text decoded	13 lines; 13 records
+07_hypotheses/P52_HYPOTHESES.tsv	1791	text decoded	4 lines; 4 records
+07_hypotheses/P53_HYPOTHESES.tsv	3028	text decoded	6 lines; 6 records
+07_hypotheses/P54_HYPOTHESES.tsv	2115	text decoded	6 lines; 6 records
+07_hypotheses/P55R2_HYPOTHESES.tsv	2183	text decoded	6 lines; 6 records
+07_hypotheses/P55R3_HYPOTHESES.tsv	1871	text decoded	6 lines; 6 records
+07_hypotheses/P55_HYPOTHESES.tsv	1982	text decoded	6 lines; 6 records
+07_hypotheses/P5_PIVOT_HYPOTHESES.tsv	3023	text decoded	4 lines; 4 records
+07_hypotheses/SEED_HYPOTHESES.md	4686	text decoded	18 lines
+08_theory/MATHEMATICAL_INSIGHTS.md	4140	text decoded	22 lines
+08_theory/P4_THEORY.md	5866	text decoded	11 lines
+08_theory/P52_THEORY.md	4338	text decoded	6 lines
+08_theory/P53_THEORY.md	5870	text decoded	12 lines
+08_theory/P54_THEORY.md	4990	text decoded	11 lines
+08_theory/P55R2_THEORY.md	1377	text decoded	2 lines
+08_theory/P55R3_THEORY.md	2521	text decoded	3 lines
+08_theory/P55_THEORY.md	1912	text decoded	3 lines
+08_theory/P5_THEORY.md	2976	text decoded	6 lines
+09_datasets/REGISTRY.md	3814	text decoded	22 lines
+09_datasets/raw/IndianLiverPatientDataset(ILPD).csv	23811	text decoded	584 lines; 584 records
+09_datasets/synthetic/BENCHMARK_SPEC_V1.md	3480	text decoded	8 lines
+11_methods/P4_METHOD_PORTFOLIO.md	7638	text decoded	18 lines
+11_methods/REGISTRY.md	3777	text decoded	26 lines
+12_experiments/NEXT_EXPERIMENTS.md	4062	text decoded	29 lines
+12_experiments/P1/audit.json	1401	text decoded; JSON parsed	147 lines
+12_experiments/P1/circuit_errors.csv	3236	text decoded	33 lines; 33 records
+12_experiments/P1/epochs.csv	354018	text decoded	4461 lines; 4461 records
+12_experiments/P1/install_attempt.log	417	text decoded	4 lines
+12_experiments/P1/loss_check.json	309	text decoded; JSON parsed	15 lines
+12_experiments/P1/metrics.csv	10997	text decoded	56 lines; 56 records
+12_experiments/P1/predictions.csv	402003	text decoded	6106 lines; 6106 records
+12_experiments/P1/protocol.md	705	text decoded	1 lines
+12_experiments/P1/run.log	4325	text decoded	36 lines
+12_experiments/P1/run_p1.py	7571	text decoded	71 lines
+12_experiments/P1/splits.csv	121136	text decoded	4511 lines; 4511 records
+12_experiments/P1/summary.csv	4268	text decoded	14 lines; 14 records
+12_experiments/P2/classification_metrics.csv	10192	text decoded	82 lines; 82 records
+12_experiments/P2/classification_summary.csv	4123	text decoded	28 lines; 28 records
+12_experiments/P2/component_metrics.csv	640879	text decoded	6481 lines; 6481 records
+12_experiments/P2/ground_truth_components.csv	5548	text decoded	145 lines; 145 records
+12_experiments/P2/regression_metrics.csv	130066	text decoded	406 lines; 406 records
+12_experiments/P2/regression_summary.csv	44932	text decoded	136 lines; 136 records
+12_experiments/P2/run.log	1269	text decoded	81 lines
+12_experiments/P2/run_meta.json	459	text decoded; JSON parsed	18 lines
+12_experiments/P2/run_p2.py	7248	text decoded	82 lines
+12_experiments/P2/run_wdbc.py	2344	text decoded	20 lines
+12_experiments/P2/split_hashes.csv	22385	text decoded	82 lines; 82 records
+12_experiments/P2/wdbc.log	0	text decoded	0 lines
+12_experiments/P2/wdbc_dev_predictions.csv	44526	text decoded	1366 lines; 1366 records
+12_experiments/P2/wdbc_dev_splits.csv	30959	text decoded	2276 lines; 2276 records
+12_experiments/P2/wdbc_meta.json	391	text decoded; JSON parsed	13 lines
+12_experiments/P2/wdbc_metrics.csv	1432	text decoded	16 lines; 16 records
+12_experiments/P2/wdbc_reserved_ids.csv	440	text decoded	115 lines; 115 records
+12_experiments/P3/PROTOCOL.md	1472	text decoded	3 lines
+12_experiments/P3/RUN_META.json	547	text decoded; JSON parsed	23 lines
+12_experiments/P3/alias_bounds.csv	1383	text decoded	22 lines; 22 records
+12_experiments/P3/alias_fit.csv	19451	text decoded	151 lines; 151 records
+12_experiments/P3/conditional_bayes.csv	4265	text decoded	151 lines; 151 records
+12_experiments/P3/corr.log	622	text decoded	61 lines
+12_experiments/P3/corr_components.csv	2946701	text decoded	28801 lines; 28801 records
+12_experiments/P3/corr_metrics.csv	829285	text decoded	3601 lines; 3601 records
+12_experiments/P3/corr_splits.csv	12354	text decoded	61 lines; 61 records
+12_experiments/P3/corr_summary.csv	171489	text decoded	721 lines; 721 records
+12_experiments/P3/counter.log	18	text decoded	1 lines
+12_experiments/P3/counter_metrics.csv	24187	text decoded	301 lines; 301 records
+12_experiments/P3/fourier_check.csv	1555	text decoded	33 lines; 33 records
+12_experiments/P3/head.log	606	text decoded	41 lines
+12_experiments/P3/head_metrics.csv	16961	text decoded	201 lines; 201 records
+12_experiments/P3/head_summary.csv	3603	text decoded	41 lines; 41 records
+12_experiments/P3/ilpd_metrics.csv	2820	text decoded	31 lines; 31 records
+12_experiments/P3/ilpd_predictions.csv	118434	text decoded	3331 lines; 3331 records
+12_experiments/P3/input_manifest_check.json	46	text decoded; JSON parsed	4 lines
+12_experiments/P3/other.log	62	text decoded	1 lines
+12_experiments/P3/other_meta.json	163	text decoded; JSON parsed	9 lines
+12_experiments/P3/run_alias_width_ilpd.py	5320	text decoded	48 lines
+12_experiments/P3/run_corr.py	4921	text decoded	61 lines
+12_experiments/P3/run_counter.py	1546	text decoded	17 lines
+12_experiments/P3/run_head.py	3434	text decoded	47 lines
+12_experiments/P3/width_metrics.csv	7707	text decoded	181 lines; 181 records
+12_experiments/P4/P5_SCREENING_PROTOCOL.md	4666	text decoded	10 lines
+12_experiments/P4/alias_optimized.csv	780	text decoded	8 lines; 8 records
+12_experiments/P4/certificate_sanity.csv	347	text decoded	5 lines; 5 records
+12_experiments/P4/check_theory.py	3711	text decoded	47 lines
+12_experiments/P4/theory_check.json	405	text decoded; JSON parsed	11 lines
+12_experiments/P4/theory_check.log	2984	text decoded	13 lines
+12_experiments/P5/PROTOCOL_ADDENDUM.md	3923	text decoded	7 lines
+12_experiments/P5/a.log	359	text decoded	12 lines
+12_experiments/P5/a2.log	477	text decoded	16 lines
+12_experiments/P5/a2_binomial_ci.csv	9385	text decoded	81 lines; 81 records
+12_experiments/P5/a2_intervals.csv	8532342	text decoded	80001 lines; 80001 records
+12_experiments/P5/a2_meta.json	78	text decoded; JSON parsed	1 lines
+12_experiments/P5/a2_summary.csv	5877	text decoded	81 lines; 81 records
+12_experiments/P5/a_binomial_ci.csv	7498	text decoded	73 lines; 73 records
+12_experiments/P5/a_design.csv	240963	text decoded	6001 lines; 6001 records
+12_experiments/P5/a_intervals.csv	7268124	text decoded	72001 lines; 72001 records
+12_experiments/P5/a_meta.json	150	text decoded; JSON parsed	8 lines
+12_experiments/P5/a_summary.csv	4783	text decoded	73 lines; 73 records
+12_experiments/P5/b.log	30	text decoded	1 lines
+12_experiments/P5/b2.log	29	text decoded	1 lines
+12_experiments/P5/b2_meta.json	43	text decoded; JSON parsed	1 lines
+12_experiments/P5/b2_metrics.csv	146101	text decoded	961 lines; 961 records
+12_experiments/P5/b2_selections.json	199570	text decoded; JSON parsed	1 lines
+12_experiments/P5/b2_summary.csv	14364	text decoded	97 lines; 97 records
+12_experiments/P5/b3_conditional.csv	490511	text decoded	8001 lines; 8001 records
+12_experiments/P5/b3_summary.csv	1113	text decoded	17 lines; 17 records
+12_experiments/P5/b_meta.json	44	text decoded; JSON parsed	1 lines
+12_experiments/P5/b_metrics.csv	107570	text decoded	721 lines; 721 records
+12_experiments/P5/b_selections.json	147872	text decoded; JSON parsed	1 lines
+12_experiments/P5/b_summary.csv	10622	text decoded	73 lines; 73 records
+12_experiments/P5/boundary.log	322	text decoded	7 lines
+12_experiments/P5/boundary_meta.json	66	text decoded; JSON parsed	1 lines
+12_experiments/P5/boundary_metrics.csv	4939042	text decoded	60001 lines; 60001 records
+12_experiments/P5/boundary_summary.csv	2859	text decoded	61 lines; 61 records
+12_experiments/P5/c.log	362	text decoded	17 lines
+12_experiments/P5/c2.log	30	text decoded	1 lines
+12_experiments/P5/c2_arrays.npz	3240050	hash only (binary)	
+12_experiments/P5/c2_meta.json	101	text decoded; JSON parsed	1 lines
+12_experiments/P5/c2_metrics.csv	100614	text decoded	401 lines; 401 records
+12_experiments/P5/c2_summary.csv	9638	text decoded	81 lines; 81 records
+12_experiments/P5/c3_fixed_penalty.csv	16659	text decoded	161 lines; 161 records
+12_experiments/P5/c3_summary.csv	1221	text decoded	17 lines; 17 records
+12_experiments/P5/c_arrays.npz	2575556	hash only (binary)	
+12_experiments/P5/c_meta.json	101	text decoded; JSON parsed	1 lines
+12_experiments/P5/c_metrics.csv	80685	text decoded	321 lines; 321 records
+12_experiments/P5/c_summary.csv	7669	text decoded	65 lines; 65 records
+12_experiments/P5/common.py	1512	text decoded	29 lines
+12_experiments/P5/diagnostics.log	24	text decoded	1 lines
+12_experiments/P5/diagnostics_meta.json	108	text decoded; JSON parsed	1 lines
+12_experiments/P5/environment.txt	226	text decoded	8 lines
+12_experiments/P5/h011_diagnostic.csv	1450395	text decoded	12001 lines; 12001 records
+12_experiments/P5/h011_summary.csv	706	text decoded	17 lines; 17 records
+12_experiments/P5/hidden.log	1862	text decoded	19 lines
+12_experiments/P5/hidden_meta.json	100	text decoded; JSON parsed	1 lines
+12_experiments/P5/hidden_metrics.csv	490558	text decoded	9001 lines; 9001 records
+12_experiments/P5/hidden_summary.csv	1690	text decoded	19 lines; 19 records
+12_experiments/P5/run_a.py	3166	text decoded	25 lines
+12_experiments/P5/run_a2.py	3376	text decoded	31 lines
+12_experiments/P5/run_b.py	3384	text decoded	35 lines
+12_experiments/P5/run_b2.py	4471	text decoded	45 lines
+12_experiments/P5/run_boundary.py	2162	text decoded	11 lines
+12_experiments/P5/run_c.py	5981	text decoded	77 lines
+12_experiments/P5/run_c2.py	6261	text decoded	80 lines
+12_experiments/P5/run_diagnostics.py	4072	text decoded	33 lines
+12_experiments/P5/run_hidden.py	1401	text decoded	10 lines
+12_experiments/P52/PROTOCOL.md	1793	text decoded	3 lines
+12_experiments/P52/acquisition.csv	180239	text decoded	3241 lines; 3241 records
+12_experiments/P52/audit.log	1068	text decoded	24 lines
+12_experiments/P52/audit.py	1649	text decoded	19 lines
+12_experiments/P52/guarded.csv	88441	text decoded	577 lines; 577 records
+12_experiments/P52/hidden.csv	454879	text decoded	4801 lines; 4801 records
+12_experiments/P52/intervals.csv	869216	text decoded	7561 lines; 7561 records
+12_experiments/P52/meta.json	460	text decoded; JSON parsed	21 lines
+12_experiments/P52/oracle_knapsack.csv	21894	text decoded	541 lines; 541 records
+12_experiments/P52/round2.csv	279095	text decoded	2305 lines; 2305 records
+12_experiments/P52/round2.log	48	text decoded	1 lines
+12_experiments/P52/round2_solver.csv	19758	text decoded	193 lines; 193 records
+12_experiments/P52/round2_weights.csv	244251	text decoded	6157 lines; 6157 records
+12_experiments/P52/run.log	865	text decoded	4 lines
+12_experiments/P52/run.py	7664	text decoded	88 lines
+12_experiments/P52/run_round2.py	4386	text decoded	49 lines
+12_experiments/P52/selected.csv	69221	text decoded	1081 lines; 1081 records
+12_experiments/P52/weights.csv	60617	text decoded	721 lines; 721 records
+12_experiments/P53/PROTOCOL.md	2612	text decoded	7 lines
+12_experiments/P53/environment.json	113	text decoded; JSON parsed	7 lines
+12_experiments/P53/geometry.log	1700	text decoded	5 lines
+12_experiments/P53/geometry_checks.csv	1533	text decoded	11 lines; 11 records
+12_experiments/P53/geometry_metrics.csv	3123	text decoded	41 lines; 41 records
+12_experiments/P53/geometry_predictions.csv	196976	text decoded	4441 lines; 4441 records
+12_experiments/P53/geometry_singular_values.csv	3492	text decoded	101 lines; 101 records
+12_experiments/P53/geometry_summary.csv	1166	text decoded	11 lines; 11 records
+12_experiments/P53/ordinal.log	358	text decoded	24 lines
+12_experiments/P53/ordinal_extended.csv	234826	text decoded	961 lines; 961 records
+12_experiments/P53/ordinal_extended.log	436	text decoded	24 lines
+12_experiments/P53/ordinal_extended_summary.csv	909	text decoded	25 lines; 25 records
+12_experiments/P53/ordinal_metrics.csv	314270	text decoded	1921 lines; 1921 records
+12_experiments/P53/ordinal_summary.csv	1078	text decoded	25 lines; 25 records
+12_experiments/P53/ordinal_truth.json	3831	text decoded; JSON parsed	196 lines
+12_experiments/P53/ordinal_universal.csv	129876	text decoded	1921 lines; 1921 records
+12_experiments/P53/ordinal_universal.log	31	text decoded	1 lines
+12_experiments/P53/ordinal_universal_meta.json	180	text decoded; JSON parsed	7 lines
+12_experiments/P53/ordinal_universal_summary.csv	598	text decoded	25 lines; 25 records
+12_experiments/P53/paired_screen.csv	3141	text decoded	49 lines; 49 records
+12_experiments/P53/run_geometry.py	3839	text decoded	31 lines
+12_experiments/P53/run_ordinal.py	4526	text decoded	63 lines
+12_experiments/P53/run_ordinal_control.py	2759	text decoded	38 lines
+12_experiments/P53/run_ordinal_extended.py	2623	text decoded	33 lines
+12_experiments/P53/run_transport.py	2941	text decoded	33 lines
+12_experiments/P53/transport.log	27	text decoded	1 lines
+12_experiments/P53/transport_meta.json	96	text decoded; JSON parsed	7 lines
+12_experiments/P53/transport_metrics.csv	1201509	text decoded	6481 lines; 6481 records
+12_experiments/P53/transport_population.csv	7641	text decoded	55 lines; 55 records
+12_experiments/P53/transport_summary.csv	29337	text decoded	217 lines; 217 records
+12_experiments/P54/PROTOCOL.md	1931	text decoded	2 lines
+12_experiments/P54/audit_results.py	1102	text decoded	10 lines
+12_experiments/P54/grid.csv	447872	text decoded	1441 lines; 1441 records
+12_experiments/P54/grid.log	1344	text decoded	48 lines
+12_experiments/P54/grid_meta.json	49	text decoded; JSON parsed	1 lines
+12_experiments/P54/grid_summary.csv	4933	text decoded	49 lines; 49 records
+12_experiments/P54/high.csv	325890	text decoded	217 lines; 217 records
+12_experiments/P54/high.log	375	text decoded	18 lines
+12_experiments/P54/high_summary.csv	1109	text decoded	19 lines; 19 records
+12_experiments/P54/model_audit.csv	59105	text decoded	226 lines; 226 records
+12_experiments/P54/model_audit_summary.csv	192	text decoded	4 lines; 4 records
+12_experiments/P54/model_metrics.csv	726	text decoded	16 lines; 16 records
+12_experiments/P54/paired.csv	19697	text decoded	217 lines; 217 records
+12_experiments/P54/round2.log	168	text decoded	8 lines
+12_experiments/P54/round2.py	5928	text decoded	60 lines
+12_experiments/P54/round2_fast.log	236	text decoded	12 lines
+12_experiments/P54/run.py	6407	text decoded	92 lines
+12_experiments/P54/strat_fresh.csv	80467	text decoded	481 lines; 481 records
+12_experiments/P54/strat_fresh_summary.csv	552	text decoded	13 lines; 13 records
+12_experiments/P54/strat_replay.csv	10284	text decoded	217 lines; 217 records
+12_experiments/P54/strat_replay_summary.csv	945	text decoded	19 lines; 19 records
+12_experiments/P55/PROTOCOL.md	1515	text decoded	2 lines
+12_experiments/P55/a.log	1321	text decoded	23 lines
+12_experiments/P55/a_attempt1.log	60	text decoded	5 lines
+12_experiments/P55/a_metrics.csv	63356	text decoded	505 lines; 505 records
+12_experiments/P55/a_paired.csv	967	text decoded	15 lines; 15 records
+12_experiments/P55/a_predictions.npz	37259	hash only (binary)	
+12_experiments/P55/a_summary.csv	6355	text decoded	92 lines; 92 records
+12_experiments/P55/audit_and_budget_control.py	3226	text decoded	38 lines
+12_experiments/P55/b.log	124	text decoded	8 lines
+12_experiments/P55/b_all_budget.csv	1431380	text decoded	12801 lines; 12801 records
+12_experiments/P55/b_all_budget_summary.csv	1280	text decoded	17 lines; 17 records
+12_experiments/P55/b_allocations.csv	434057	text decoded	8001 lines; 8001 records
+12_experiments/P55/b_metrics.csv	4167098	text decoded	32001 lines; 32001 records
+12_experiments/P55/b_summary.csv	3721	text decoded	41 lines; 41 records
+12_experiments/P55/b_target_summary.csv	18654	text decoded	161 lines; 161 records
+12_experiments/P55/environment.txt	161417	text decoded	3199 lines
+12_experiments/P55/input_inventory.csv	39614	text decoded	319 lines; 319 records
+12_experiments/P55/master_pdf_extraction_check.txt	113	text decoded	1 lines
+12_experiments/P55/run_a.py	3871	text decoded	49 lines
+12_experiments/P55/run_a_full.py	3740	text decoded	49 lines
+12_experiments/P55/run_b.py	2525	text decoded	31 lines
+12_experiments/P55R2/PROTOCOL.md	2582	text decoded	3 lines
+12_experiments/P55R2/environment.json	157	text decoded; JSON parsed	13 lines
+12_experiments/P55R2/followup/PROTOCOL.md	705	text decoded	1 lines
+12_experiments/P55R2/followup/environment.json	157	text decoded; JSON parsed	13 lines
+12_experiments/P55R2/followup/gauge_checks.csv	544	text decoded	11 lines; 11 records
+12_experiments/P55R2/followup/metrics.csv	61515	text decoded	481 lines; 481 records
+12_experiments/P55R2/followup/predictions.npz	12910917	hash only (binary)	
+12_experiments/P55R2/followup/run.log	213	text decoded	10 lines
+12_experiments/P55R2/followup/run.py	7215	text decoded	79 lines
+12_experiments/P55R2/followup/splits.csv	3648	text decoded	11 lines; 11 records
+12_experiments/P55R2/followup/summary.csv	9770	text decoded	97 lines; 97 records
+12_experiments/P55R2/followup/warnings.json	36857	text decoded; JSON parsed	1472 lines
+12_experiments/P55R2/gauge_checks.csv	2793	text decoded	61 lines; 61 records
+12_experiments/P55R2/metrics.csv	106934	text decoded	881 lines; 881 records
+12_experiments/P55R2/predictions.npz	23681570	hash only (binary)	
+12_experiments/P55R2/run.log	214	text decoded	10 lines
+12_experiments/P55R2/run.py	6227	text decoded	69 lines
+12_experiments/P55R2/splits.csv	3566	text decoded	11 lines; 11 records
+12_experiments/P55R2/summary.csv	16744	text decoded	177 lines; 177 records
+12_experiments/P55R2/warnings.json	3672	text decoded; JSON parsed	122 lines
+12_experiments/P55R3/FOLLOWUP_PROTOCOL.md	726	text decoded	2 lines
+12_experiments/P55R3/PROTOCOL.md	2315	text decoded	2 lines
+12_experiments/P55R3/balanced.log	44	text decoded	3 lines
+12_experiments/P55R3/balanced.py	3236	text decoded	34 lines
+12_experiments/P55R3/exact.json	708	text decoded; JSON parsed	58 lines
+12_experiments/P55R3/mask_counts.csv	16344	text decoded	193 lines; 193 records
+12_experiments/P55R3/meta.json	144	text decoded; JSON parsed	8 lines
+12_experiments/P55R3/real.csv	12364	text decoded	161 lines; 161 records
+12_experiments/P55R3/real_balanced.csv	9981	text decoded	161 lines; 161 records
+12_experiments/P55R3/real_balanced_summary.csv	2410	text decoded	23 lines; 23 records
+12_experiments/P55R3/real_summary.csv	3239	text decoded	23 lines; 23 records
+12_experiments/P55R3/run.log	66	text decoded	5 lines
+12_experiments/P55R3/run.py	5851	text decoded	65 lines
+12_experiments/P55R3/sign_test.csv	954	text decoded	16 lines; 16 records
+12_experiments/P55R3/sign_test.py	592	text decoded	10 lines
+12_experiments/P55R3/splits.json	9354	text decoded; JSON parsed	746 lines
+12_experiments/P55R3/splits_balanced.json	9354	text decoded; JSON parsed	746 lines
+12_experiments/P55R3/synthetic.csv	110250	text decoded	1153 lines; 1153 records
+12_experiments/P55R3/synthetic_summary.csv	7731	text decoded	51 lines; 51 records
+13_results/test_metrics.json	368	text decoded; JSON parsed	17 lines
+13_results/training_log.csv	4108	text decoded	224 lines; 224 records
+14_findings/REGISTRY.md	18882	text decoded	140 lines
+15_negative_results/STATUS.md	4901	text decoded	27 lines
+16_contributions/STATUS.md	3336	text decoded	27 lines
+17_claim_evidence/CLAIM_EVIDENCE.md	5827	text decoded	37 lines
+18_decision_history/DECISION_LOG.md	6481	text decoded	37 lines
+19_phase_reports/INIT_REPORT.md	509	text decoded	2 lines
+19_phase_reports/P0_REPORT.md	3355	text decoded	15 lines
+19_phase_reports/P1_REPORT.md	8293	text decoded	39 lines
+19_phase_reports/P2_REPORT.md	4071	text decoded	10 lines
+19_phase_reports/P3_REPORT.md	6229	text decoded	20 lines
+19_phase_reports/P4_REPORT.md	3463	text decoded	8 lines
+19_phase_reports/P52_REPORT.md	5549	text decoded	15 lines
+19_phase_reports/P53_REPORT.md	6090	text decoded	15 lines
+19_phase_reports/P54_REPORT.md	3869	text decoded	11 lines
+19_phase_reports/P55R2_REPORT.md	3440	text decoded	6 lines
+19_phase_reports/P55R3_REPORT.md	3077	text decoded	6 lines
+19_phase_reports/P55_REPORT.md	3150	text decoded	5 lines
+19_phase_reports/P5_REPORT.md	11685	text decoded	27 lines
+20_source_code/kqml-liver(1).ipynb	68088	text decoded; JSON parsed	1 lines
+22_next_actions/NEXT_ACTIONS.md	2596	text decoded	12 lines
+23_transfer/ALL_PHASE_REPORTS.md	63322	text decoded	215 lines
+23_transfer/ALL_REGISTRIES.md	105390	text decoded	572 lines
+23_transfer/EXPERIMENT_FILE_INDEX.tsv	10244	text decoded	251 lines; 251 records
+23_transfer/HO_SO_CHUYEN_GIAO.md	12485	text decoded	57 lines
+23_transfer/P54_snapshot/12_experiments/NEXT_EXPERIMENTS.md	3266	text decoded	21 lines
+23_transfer/P54_snapshot/16_contributions/STATUS.md	2747	text decoded	19 lines
+23_transfer/P54_snapshot/18_decision_history/DECISION_LOG.md	4750	text decoded	23 lines
+23_transfer/P54_snapshot/22_next_actions/NEXT_ACTIONS.md	719	text decoded	2 lines
+23_transfer/P54_snapshot/AGENTS.md	431	text decoded	2 lines
+23_transfer/P54_snapshot/CHANGELOG.md	2201	text decoded	23 lines
+23_transfer/P54_snapshot/EXECUTIVE_SUMMARY.md	723	text decoded	1 lines
+23_transfer/P54_snapshot/HANDOFF_MANIFEST.json	34384	text decoded; JSON parsed	398 lines
+23_transfer/P54_snapshot/PROMPT_TIEP_TUC.md	768	text decoded	1 lines
+23_transfer/P54_snapshot/README_CHUYEN_GIAO.md	397	text decoded	2 lines
+23_transfer/P54_snapshot/RESEARCH_STATE.md	856	text decoded	2 lines
+23_transfer/P55R3_pre_V33_snapshot/00_project_context/KQML_Liver_Enhanced_Research_Master_Prompt.pdf	211514	hash only (binary)	
+23_transfer/P55R3_pre_V33_snapshot/00_project_context/PROJECT_CONTEXT.md	595	text decoded	2 lines
+23_transfer/P55R3_pre_V33_snapshot/02_research_master_plan/RESEARCH_MASTER_PLAN.md	8190	text decoded	72 lines
+23_transfer/P55R3_pre_V33_snapshot/02_research_master_plan/RESEARCH_RESOURCE_PLAN.md	582	text decoded	2 lines
+23_transfer/P55R3_pre_V33_snapshot/02_research_master_plan/RESEARCH_STRATEGY_EVOLUTION.md	269	text decoded	2 lines
+23_transfer/P55R3_pre_V33_snapshot/18_decision_history/DECISION_LOG.md	5842	text decoded	33 lines
+23_transfer/P55R3_pre_V33_snapshot/22_next_actions/NEXT_ACTIONS.md	510	text decoded	2 lines
+23_transfer/P55R3_pre_V33_snapshot/23_transfer/HO_SO_CHUYEN_GIAO.md	11846	text decoded	53 lines
+23_transfer/P55R3_pre_V33_snapshot/CHANGELOG.md	2819	text decoded	33 lines
+23_transfer/P55R3_pre_V33_snapshot/EXECUTIVE_SUMMARY.md	1493	text decoded	10 lines
+23_transfer/P55R3_pre_V33_snapshot/HANDOFF_MANIFEST.json	45559	text decoded; JSON parsed	510 lines
+23_transfer/P55R3_pre_V33_snapshot/ORIGINAL_MASTER_PROMPT.md	110803	text decoded	1919 lines
+23_transfer/P55R3_pre_V33_snapshot/PROMPT_TIEP_TUC.md	2815	text decoded	10 lines
+23_transfer/P55R3_pre_V33_snapshot/README_CHUYEN_GIAO.md	1762	text decoded	14 lines
+23_transfer/P55R3_pre_V33_snapshot/RESEARCH_STATE.md	2544	text decoded	14 lines
+23_transfer/P55_RADICAL_PIVOT_PLAN.md	4668	text decoded	19 lines
+23_transfer/verify_handoff.py	666	text decoded	11 lines
+AGENTS.md	792	text decoded	10 lines
+CHANGELOG.md	3458	text decoded	37 lines
+EXECUTIVE_SUMMARY.md	2132	text decoded	14 lines
+HANDOFF_MANIFEST.json	48367	text decoded; JSON parsed	527 lines
+ORIGINAL_MASTER_PROMPT.md	124463	text decoded	1810 lines
+PROMPT_TIEP_TUC.md	2197	text decoded	6 lines
+README_CHUYEN_GIAO.md	1632	text decoded	11 lines
+RESEARCH_STATE.md	3528	text decoded	21 lines

@@ -1,0 +1,28 @@
+{
+  "project_pooled": {
+    "relative_score_gain": 0.0420300513735713,
+    "gap_change": -0.005806756660036126,
+    "datasets_positive": 4,
+    "coverage": 0.8145158280007663,
+    "mincov": 0.6375
+  },
+  "output_pooled": {
+    "relative_score_gain": 0.037180990158903804,
+    "gap_change": -0.02485495058322771,
+    "datasets_positive": 4,
+    "coverage": 0.8355891615887625,
+    "mincov": 0.64375
+  },
+  "best_finite": {
+    "relative_score_gain": 0.006279657304166304,
+    "gap_change": -0.016280094997746145,
+    "datasets_positive": 2,
+    "coverage": 0.7725909139804874,
+    "mincov": 0.6104166666666666
+  }
+}
+           n  full  empty  lost  gained
+family                                 
+phase   1572   315      0    76       0
+pooled  1572   498      0    98       0
+raw rows 141984 candidate runs 864 selected 72

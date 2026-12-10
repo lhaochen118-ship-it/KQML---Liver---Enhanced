@@ -1,0 +1,11 @@
+dataset,seed,scenario,envelope,source_max_abs
+digits,310,independent,64,5.773159728050814e-15
+digits,311,independent,64,7.105427357601002e-15
+digits,312,independent,64,7.993605777301127e-15
+digits,313,independent,64,8.881784197001252e-15
+digits,314,independent,64,8.881784197001252e-15
+synthetic,310,independent,64,1.9984014443252818e-15
+synthetic,311,independent,64,3.552713678800501e-15
+synthetic,312,independent,64,2.6645352591003757e-15
+synthetic,313,independent,64,2.6645352591003757e-15
+synthetic,314,independent,64,3.552713678800501e-15

@@ -1,0 +1,15 @@
+Domain	Source	Year	URL	Access	Overlap	Open question / blocker
+Optimization	Sagawa et al.	2020	https://proceedings.mlr.press/v119/sagawa20a	abstract/search excerpt	Overparameterization and spurious correlations	Feature schema replication intervention is narrower; no novelty clearance
+Optimization	Yang et al.	2024	https://proceedings.mlr.press/v238/yang24c.html	abstract	Simplicity bias and shortcut learning	Direct comparison needed
+Optimization	Peleg et al.	2024	https://proceedings.mlr.press/v235/peleg24a.html	abstract	Architecture versus SGD bias	Does not establish schema robustness novelty
+Evaluation	Kossen et al.	2021	https://proceedings.mlr.press/v139/kossen21a.html	abstract and search excerpts	Active risk estimation LURE	No exact reproduction
+Evaluation	Active model selection: variance minimization	2024	https://link.springer.com/article/10.1007/s10994-024-06603-1	article search excerpts	Loss difference and pairwise variance	Multi-target minimax allocation classical; overlap
+Evaluation	Stratified PPI	2024	https://proceedings.neurips.cc/paper_files/paper/2024/hash/c9fcd02e6445c7dfbad6986abee53d0d-Abstract.html	abstract	Stratified correction and allocation	No direct reproduction
+Evaluation	Active testing with actively improved estimators	2024	https://pmc.ncbi.nlm.nih.gov/articles/PMC11082224/	article excerpts	Updating proposals and estimator	Adaptive comparator unresolved
+Evaluation	Select Label Evaluate	2026	https://aclanthology.org/2026.emnlp-main.1160/	abstract; code link surfaced	Active evaluation and stopping	Repo not cloned
+Evaluation	Demystifying PPI	2026	https://pmc.ncbi.nlm.nih.gov/articles/PMC13693978/	article excerpts	Control variates, finite sample and survey sampling	Reject naive PPI novelty
+Tabular	Hollmann et al. TabPFN	2025	https://www.nature.com/articles/s41586-024-08328-6	article excerpts	Feature-axis attention and permutation	Duplicate-feature invariance not established
+Tabular	TabPFN-3.5	2026	https://arxiv.org/abs/2609.17895	abstract	Large/wide tables and non-IID benchmarks	Weights and exact reproduction not available here
+Tabular	OOD evaluation TFMs	2026	https://arxiv.org/abs/2607.26000	abstract	Nine foundation models under shift	Generic OOD benchmark overlaps
+Tabular	DistPFN	2026	https://proceedings.mlr.press/v306/lee26aw.html	abstract	Posterior adjustment label shift	Reject generic prior adjustment
+Tabular	Replication reproducibility/nonredundancy	2024	https://academic.oup.com/bioinformatics/article/40/9/btae548/7754483	article snippets	Correlation redundancy selection	Direct overlap with preprocessing

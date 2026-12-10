@@ -1,0 +1,5 @@
+Work	Status	URL	Coverage	Disposition
+Wang et al	NeurIPS 2026 per official README	https://github.com/Sequential-Intelligence-Lab/Predicting_Plasticity	README and main file listing (2 commits), raw metrics.py lines 40-380 relevant, slow_data_generation.py lines 10-170; exact commit unverified	OR product and repeated rollout; local clone failed DNS, not run
+Dohare et al	Nature 2024	https://doi.org/10.1038/s41586-024-07711-7	Search excerpts and official repository README, source subtree failed	Known plasticity loss; no official reproduction
+Prakash et al	ICML 2026	https://proceedings.mlr.press/v306/prakash26b.html	Abstract only	Spectral collapse prior art; novelty risk
+Nearly Optimal Approximation of Matrix Functions by the Lanczos Method	NeurIPS 2024	https://proceedings.nips.cc/paper_files/paper/2024/hash/fcc3dc27672a12510babe448d665e152-Abstract-Conference.html	Abstract only	Classical Krylov overlap; no new algorithm proposed

@@ -1,0 +1,8 @@
+{
+  "seconds": 25.65720772743225,
+  "python": "3.13.5",
+  "sklearn": "1.8.0",
+  "numpy": "2.3.5",
+  "synthetic_rows": 1152,
+  "real_rows": 160
+}

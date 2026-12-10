@@ -1,0 +1,37 @@
+CO2 longest complete segment 1964-05-01 00:00:00 2001-12-01 00:00:00 452 of 526
+{
+  "rows": 59160,
+  "candidate_runs": 360,
+  "selected_runs": 72,
+  "identity_max": 2.4147350785597155e-15,
+  "local_cases": 0,
+  "local_datasets": 0,
+  "long_cases": 16,
+  "pooled_local_relative_gain": -0.03103354978354977,
+  "pooled_local_improvement_datasets": 2,
+  "pooled_score_relative_increase": -0.011340689417299502,
+  "pooled_simple_score_relative_gain": 0.00811369197780281,
+  "pooled_simple_gain_datasets": 1,
+  "pooled_simple_coverage_gap_change": -0.05728093933312246,
+  "invalid_cases": 10,
+  "invalid_datasets": 4
+}
+        coverage    mincov      score   invalid    rawcov
+family                                                   
+phase   0.825144  0.683333  10.073244  0.175625  0.874644
+pooled  0.828399  0.680556   9.936436  0.207574  0.880728
+simple  0.783032  0.630556  10.265757  0.000000  0.783032
+                 coverage    mincov      score   invalid
+dataset  family                                         
+co2      phase   0.840630  0.666667   5.608572  0.425833
+         pooled  0.809179  0.625000   5.757647  0.339109
+         simple  0.754610  0.525000   5.886529  0.000000
+elnino   phase   0.839198  0.525000   9.368880  0.054094
+         pooled  0.845242  0.541667   9.200185  0.417328
+         simple  0.830622  0.491667   9.118686  0.000000
+gdp      phase   0.793235  0.750000  17.119067  0.127660
+         pooled  0.798554  0.750000  17.254683  0.186170
+         simple  0.682215  0.683333  19.670107  0.000000
+sunspots phase   0.761773  0.575000  18.993409  0.273751
+         pooled  0.801392  0.583333  18.056563  0.130426
+         simple  0.763104  0.600000  17.283033  0.000000

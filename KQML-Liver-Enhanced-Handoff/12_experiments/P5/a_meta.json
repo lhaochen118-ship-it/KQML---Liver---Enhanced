@@ -1,0 +1,8 @@
+{
+  "seconds": 54.11040566700012,
+  "datasets": 6000,
+  "rows": 72000,
+  "enclosure_failures": 0,
+  "rank_guard": true,
+  "bootstrap_replicates": 99
+}

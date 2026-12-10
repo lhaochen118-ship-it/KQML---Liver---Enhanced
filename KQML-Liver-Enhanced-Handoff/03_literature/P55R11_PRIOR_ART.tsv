@@ -1,0 +1,6 @@
+Work	Venue	URL	Scope	Disposition
+DomainBed	ICLR 2021	https://github.com/facebookresearch/DomainBed/blob/main/domainbed/model_selection.py	Source file blob b83d0fbbe94f823fe32ed10fb311c637404b4cb9	Source validation and LODO already implemented
+TableShift	NeurIPS 2023	https://github.com/mlfoundations/tableshift	Benchmark guide blob 9036d88b001fc867694db230c3c2e75f15c8e011, reproduction guide blob 6434bb9b06f9d7ee00f32e897ad0e067a56c51bd, run example blob ab789f15fe93342a029fb17c1e6d7d04c7dc245c	Dataset access blocked
+TabReD	ICLR 2025 Spotlight	https://github.com/yandex-research/tabred	README, official abstract	Kaggle authentication required; not acquired
+TabFSBench	ICML 2025	https://proceedings.mlr.press/v267/cheng25e.html	Abstract, README, run_experiment.py blob 3956b08d16c72a0af83aa27f134518d9f6c33fa2	Prospective vs retrospective mask contract audit; no novelty cleared
+Leakage review	2025	https://doi.org/10.1186/s40537-025-01193-8	Search excerpt	Known general leakage mechanisms; not proof of training leakage here

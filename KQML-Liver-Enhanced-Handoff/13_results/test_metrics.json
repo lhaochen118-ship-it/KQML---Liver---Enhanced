@@ -1,0 +1,17 @@
+{
+  "status": "historical saved notebook output; not reproduced",
+  "cell": 43,
+  "metrics": {
+    "Accuracy": 0.8198,
+    "Precision": 0.802,
+    "Recall": 1.0,
+    "Specificity": 0.3333,
+    "F1-score": 0.8901,
+    "Balanced Accuracy": 0.6667,
+    "ROC AUC": 0.6996,
+    "PR AUC": 0.8409,
+    "MCC": 0.517,
+    "Cohen Kappa": 0.4219,
+    "Brier Score": 0.1534
+  }
+}

@@ -1,0 +1,7 @@
+ID	Question	Hypothesis	Falsifier	Disposition
+H-071	RQ-023	UCAR combined adjustment improves normalized MSE by >=.01 both synthetic regimes	Either mean gain <.01	FAIL -.000362/.004706; always observed anchor trivializes bern1
+H-072	RQ-023	UCAR combined adjustment improves nMSE >=.01 both real label datasets	Either mean gain <.01	FAIL .000762/.005649
+H-073	RQ-023	At least one MAR direction per real dataset cross-error >UCAR+.05 and gain lower	Any dataset fails joint criterion	FAIL cross error increases max .0186/.0268
+H-074	RQ-023	At least one MAR direction in each real dataset gain <=-.01	Any dataset fails	FAIL; no average practical harm at threshold
+H-075	RQ-023	Fig2a reproduction at eps .10/.90 each gain >=.05, gap to oracle <=.03, eps .5 difference <=.01	Any of six conditions fail	PARTIAL/FAIL joint; bern2 .10 gain .0195, all other criteria pass
+H-076	RQ-023	Population exact UCAR/same moment residual <=1e-10, each real dataset has MAR cross residual >.02 and excess >.001	Any dataset fails joint criterion	PARTIAL/FAIL; exact control and cross residual pass, RAND excess <.001 in both directions

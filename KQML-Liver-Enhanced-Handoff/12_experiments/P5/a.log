@@ -1,0 +1,12 @@
+A gaussian 64 0 elapsed 3.1
+A gaussian 64 0.9 elapsed 6.0
+A gaussian 64 0.99 elapsed 8.9
+A gaussian 256 0 elapsed 14.3
+A gaussian 256 0.9 elapsed 20.1
+A gaussian 256 0.99 elapsed 25.9
+A copula 64 0 elapsed 29.5
+A copula 64 0.9 elapsed 32.6
+A copula 64 0.99 elapsed 35.7
+A copula 256 0 elapsed 41.7
+A copula 256 0.9 elapsed 47.5
+A copula 256 0.99 elapsed 53.5

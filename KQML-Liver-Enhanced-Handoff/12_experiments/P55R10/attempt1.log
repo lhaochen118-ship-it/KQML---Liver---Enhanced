@@ -1,0 +1,4 @@
+  File "/mnt/data/r10work/KQML-Liver-Enhanced-Handoff/12_experiments/P55R10/audit.py", line 9
+    ci=np.quantile(a[rng.integers(len(a),size=(20000,len(a)))].mean(1),[.025,.975]); results.append(dict(round=r,metric=metric,family=family,n_clusters=len(a),mean=a.mean(),lower=ci[0],upper=ci[1],positive=int((a>0).sum()))
+                                                                                                   ^
+SyntaxError: '(' was never closed

@@ -1,0 +1,2 @@
+# Cumulative handoff
+Follow Master Prompt section21. Update state and registries after every important step. On request only: verify repo, gather all prior output, reconcile, manifest/checksums, README, continuation prompt, summary, changelog, missing artifacts, ZIP and test extract. Include allowed evidence, never secrets/restricted data. Handoff independent of old ZIP; keep historical and current states distinct. No phase advancement on handoff-only request.

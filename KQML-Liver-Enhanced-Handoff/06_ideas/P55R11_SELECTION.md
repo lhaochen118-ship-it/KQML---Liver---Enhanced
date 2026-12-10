@@ -1,0 +1,1 @@
+Four routes reviewed: DomainBed LODO overlaps prior art; TableShift has public/credentialized datasets but no local bytes; TabReD needs Kaggle; TabFSBench source accessible and permits bounded contract diagnostic. No new vetted idea or method. Prioritize exact source and benchmark acquisition before research on prospective scenario design. No G6.

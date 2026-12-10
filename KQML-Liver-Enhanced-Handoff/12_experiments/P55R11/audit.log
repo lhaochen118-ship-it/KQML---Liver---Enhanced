@@ -1,0 +1,15 @@
+      dataset direction   n  changed  mean_jaccard  train_changed
+breast_cancer     least 620      169      0.929032              0
+breast_cancer      most 620       58      0.976299              0
+     diabetes     least 620      226      0.756989              0
+     diabetes      most 620        2      0.997849              0
+         wine     least 620      195      0.842742              0
+         wine      most 620       63      0.949194              0
+      dataset direction  n  different_masks  mean_jaccard  mean_signed_diff  mean_abs_diff  max_abs_diff
+breast_cancer     least 31                5      0.959677         -0.001698       0.001698      0.017544
+breast_cancer      most 31                0      1.000000          0.000000       0.000000      0.000000
+     diabetes     least 31                9      0.806452          0.006229       0.010625      0.080946
+     diabetes      most 31                0      1.000000          0.000000       0.000000      0.000000
+         wine     least 31                7      0.887097          0.004480       0.004480      0.083333
+         wine      most 31                0      1.000000          0.000000       0.000000      0.000000
+{'fixture_rank': ['other'], 'perfect_corr': 1.0, 'single_loop_error': 'IndexError', 'random_degree_0.5_p_5': 3, 'correct_floor_0.5_p_5': 2, 'random_degree_1_p_5': 6, 'combinations_at_degree_1': 0, 'A_all_datasets_changed': True, 'A_train_control': 0, 'B': True}

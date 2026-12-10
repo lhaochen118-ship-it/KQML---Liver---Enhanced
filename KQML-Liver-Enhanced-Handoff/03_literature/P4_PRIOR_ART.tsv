@@ -1,0 +1,24 @@
+ID	Work	URL	Access depth	Overlap and decision
+A01	Li et al. FISC ICLR 2024	https://proceedings.iclr.cc/paper_files/paper/2024/file/73b038fffc99ae11056e936f9a299508-Paper-Conference.pdf	PDF sections 1–3 extracted; printed pp3–4 screenshot inspected	Loss change under joint vs single permutations; empirical mask search. High overlap with ambiguity, not same as fixed-reference ANOVA target. Reproduce score and compare same estimand separately; code not fetched.
+A02	Moon et al. Biometrika 113 2026	https://doi.org/10.1093/biomet/asaf074	abstract; full page inaccessible	Separates effects not attributable to individual main effects; exact constraints pending. Do not claim dependent ANOVA novelty.
+A03	Fisher Rudin Dominici JMLR 2019 MCR	https://www.jmlr.org/beta/papers/v20/18-760.html	abstract and summary	Class reliance range and probabilistic bounds already exist.
+A04	Laberge et al. JMLR 2023 Partial Order in Chaos	https://jmlr.org/papers/v24/23-0149.html	publisher abstract	Consensus and incomparable features already studied; abstention alone not novel.
+A05	Lee et al. JMVA 2026 functional lasso kernel smoothing	https://doi.org/10.1016/j.jmva.2026.105636	publisher snippets	High-dimensional sparse component estimation already exists.
+A06	Donoho Statistical Estimation and Optimal Recovery 1994	https://doi.org/10.1214/aos/1176325367	abstract index and scanned text snippet	Modulus of continuity/minimax geometry known; contrast-specific bounds not independently new.
+A07	Optimal experimental design: Formulations and computations 2024	https://www.cambridge.org/core/journals/acta-numerica/article/optimal-experimental-design-formulations-and-computations/38BBD0DC1A0386FDF306B6C0167DF7D9	publisher summary	c-, A-, D-optimal design and goal-oriented criteria; acquisition update classical.
+A08	Selective inference for group-sparse linear models NeurIPS 2016	https://papers.neurips.cc/paper_files/paper/2016/hash/7c82fab8c8f89124e2ce92984e04fb40-Abstract.html	abstract	Group inference and post-selection; split or simultaneous validity required.
+A09	Li et al. Practical and Efficient Rashomon Set Sampling AISTATS 2026	https://proceedings.mlr.press/v300/li26a.html	abstract	Attribution-diverse sampling; compare uncertainty sets in matched class.
+A10	Lengerich et al. purification AISTATS 2020	https://proceedings.mlr.press/v108/lengerich20a.html	P2 inspected sections; inherited	Unique decomposition conditional on chosen reference does not ensure learned truth.
+A11	Hooker 2007 dependent functional ANOVA	https://doi.org/10.1198/106186007X237892	P2/P3 inherited	Dependent measure decomposition known; product reference is distinct.
+A12	Apley Zhu ALE 2020	https://doi.org/10.1111/rssb.12377	P3 inherited	Avoid unrealistic extrapolation; different target, compare only where aligned.
+A13	Cai Low adaptive confidence intervals 2004	https://doi.org/10.1214/009053604000000049	abstract snippet	Between-class modulus, honesty/adaptivity tradeoff already known.
+A14	Identifiability constraints in GAMs	https://doi.org/10.1002/cjs.11786	P3 inherited	Concurvity and penalty analysis; diagnostic baseline.
+A15	Optimal Experimental Design for Model Discrimination	https://pmc.ncbi.nlm.nih.gov/articles/PMC2743521/	article snippets	Distinguishing alternatives by acquisition is not new.
+A16	Quantum Spectral Model 2026	https://arxiv.org/abs/2607.22516	abstract preprint	Input-conditioned frequency support; high overlap spectral adaptive ideas.
+A17	Quantum spectral homotopy 2026	https://arxiv.org/abs/2607.11013	abstract preprint	Frequency curricula and locking already proposed.
+A18	Practitioner's guide to KAN 2026	https://doi.org/10.1016/j.cosrev.2026.100991	publisher snippets	Fourier and adaptive KAF, QKAN bases already present.
+A19	Schuld et al. encoding and expressivity 2021	https://doi.org/10.1103/PhysRevA.103.032430	P2 inherited	Fourier support already known.
+A20	Classical Surrogates for Quantum Learning Models	https://doi.org/10.1103/PhysRevLett.131.100803	P2 inherited publisher abstract	Classical emulation not novelty.
+A21	Cai/Low and group inference supplementary	 https://doi.org/10.1093/biomet/asad078	abstract snippet	FCR vs simultaneous error distinctions.
+A22	Estimation of Sobol sensitivity indices under GLMs	https://pmc.ncbi.nlm.nih.gov/articles/PMC6141050/	abstract snippets	Sensitivity inference already known; no claim first uncertainty on interactions.
+A23	Focal loss posterior estimation CVPR 2021	https://openaccess.thecvf.com/content/CVPR2021/html/Charoenphakdee_On_Focal_Loss_for_Class-Posterior_Probability_Estimation_A_Theoretical_Perspective_CVPR_2021_paper.html	P2 inherited	Calibration validity control, not candidate novelty.

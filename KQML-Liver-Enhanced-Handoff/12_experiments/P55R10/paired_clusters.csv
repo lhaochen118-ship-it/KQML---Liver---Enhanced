@@ -1,0 +1,407 @@
+round,metric,family,cluster,value
+4,MAE improvement vs exp5,digits,0,0.25235921840708764
+4,MAE improvement vs exp5,digits,1,0.3335238714301229
+4,MAE improvement vs exp5,digits,2,0.25612568564796145
+4,MAE improvement vs exp5,digits,3,0.1985989072310576
+4,MAE improvement vs exp5,digits,4,0.297083889392841
+4,MAE improvement vs exp5,digits,5,0.23048302184546646
+4,MAE improvement vs exp5,digits,6,0.19938957149552536
+4,MAE improvement vs exp5,digits,7,0.27635225758140197
+4,rank delta vs gain5,digits,0,0.0
+4,rank delta vs gain5,digits,1,0.04761904761904767
+4,rank delta vs gain5,digits,2,0.0
+4,rank delta vs gain5,digits,3,0.09523809523809523
+4,rank delta vs gain5,digits,4,0.23809523809523814
+4,rank delta vs gain5,digits,5,-0.09523809523809523
+4,rank delta vs gain5,digits,6,-0.1428571428571428
+4,rank delta vs gain5,digits,7,0.04761904761904756
+4,rank delta vs OR surrogate,digits,0,0.04761904761904756
+4,rank delta vs OR surrogate,digits,1,0.04761904761904767
+4,rank delta vs OR surrogate,digits,2,0.0
+4,rank delta vs OR surrogate,digits,3,0.1428571428571428
+4,rank delta vs OR surrogate,digits,4,0.2857142857142857
+4,rank delta vs OR surrogate,digits,5,0.0
+4,rank delta vs OR surrogate,digits,6,-0.04761904761904756
+4,rank delta vs OR surrogate,digits,7,0.09523809523809523
+4,MAE improvement vs exp5,synthetic,0,0.26726297284269157
+4,MAE improvement vs exp5,synthetic,1,0.20745790749792883
+4,MAE improvement vs exp5,synthetic,2,0.23230637832206427
+4,MAE improvement vs exp5,synthetic,3,0.2333145067731704
+4,MAE improvement vs exp5,synthetic,4,0.20511032255806352
+4,MAE improvement vs exp5,synthetic,5,0.25829403018748726
+4,MAE improvement vs exp5,synthetic,6,0.1808459930464797
+4,MAE improvement vs exp5,synthetic,7,0.1841415715199042
+4,rank delta vs gain5,synthetic,0,0.23809523809523803
+4,rank delta vs gain5,synthetic,1,-0.04761904761904756
+4,rank delta vs gain5,synthetic,2,0.04761904761904767
+4,rank delta vs gain5,synthetic,3,0.04761904761904756
+4,rank delta vs gain5,synthetic,4,0.04761904761904756
+4,rank delta vs gain5,synthetic,5,-0.1428571428571429
+4,rank delta vs gain5,synthetic,6,0.04761904761904756
+4,rank delta vs gain5,synthetic,7,0.19047619047619047
+4,rank delta vs OR surrogate,synthetic,0,0.38095238095238093
+4,rank delta vs OR surrogate,synthetic,1,0.0
+4,rank delta vs OR surrogate,synthetic,2,0.1428571428571429
+4,rank delta vs OR surrogate,synthetic,3,0.1428571428571428
+4,rank delta vs OR surrogate,synthetic,4,0.0
+4,rank delta vs OR surrogate,synthetic,5,0.09523809523809523
+4,rank delta vs OR surrogate,synthetic,6,0.1428571428571428
+4,rank delta vs OR surrogate,synthetic,7,0.09523809523809523
+5,MAE improvement vs exp20,digits,0,0.04051723880244538
+5,MAE improvement vs exp20,digits,1,0.10545290842464278
+5,MAE improvement vs exp20,digits,2,0.06276481030513686
+5,MAE improvement vs exp20,digits,3,0.09154600213009839
+5,MAE improvement vs exp20,digits,4,0.08597050091899246
+5,MAE improvement vs exp20,digits,5,0.07540546155181552
+5,MAE improvement vs exp20,digits,6,0.0631489825637059
+5,MAE improvement vs exp20,digits,7,0.10979479488505435
+5,rank delta vs gain20,digits,0,0.0
+5,rank delta vs gain20,digits,1,0.0
+5,rank delta vs gain20,digits,2,0.0
+5,rank delta vs gain20,digits,3,0.0
+5,rank delta vs gain20,digits,4,-0.16666666666666663
+5,rank delta vs gain20,digits,5,0.16666666666666663
+5,rank delta vs gain20,digits,6,-0.33333333333333337
+5,rank delta vs gain20,digits,7,-0.16666666666666663
+5,rank delta vs OR surrogate,digits,0,0.33333333333333337
+5,rank delta vs OR surrogate,digits,1,0.0
+5,rank delta vs OR surrogate,digits,2,0.0
+5,rank delta vs OR surrogate,digits,3,0.16666666666666663
+5,rank delta vs OR surrogate,digits,4,0.0
+5,rank delta vs OR surrogate,digits,5,0.0
+5,rank delta vs OR surrogate,digits,6,-0.16666666666666674
+5,rank delta vs OR surrogate,digits,7,-0.16666666666666663
+5,final minus fresh gain,digits,0,0.4141997751533679
+5,final minus fresh gain,digits,1,0.25939209245125017
+5,final minus fresh gain,digits,2,0.349051253821038
+5,final minus fresh gain,digits,3,0.4863536352535839
+5,final minus fresh gain,digits,4,0.1422534602071501
+5,final minus fresh gain,digits,5,0.6352122333785374
+5,final minus fresh gain,digits,6,0.3208214657346779
+5,final minus fresh gain,digits,7,0.3505969676777982
+5,runtime ratio stoch/full rollout,digits,0,0.8820006017944522
+5,runtime ratio stoch/full rollout,digits,1,0.8685821143966129
+5,runtime ratio stoch/full rollout,digits,2,1.3661230570356684
+5,runtime ratio stoch/full rollout,digits,3,1.0157193966809617
+5,runtime ratio stoch/full rollout,digits,4,0.935069476517764
+5,runtime ratio stoch/full rollout,digits,5,1.0993845248223302
+5,runtime ratio stoch/full rollout,digits,6,1.8937446159858415
+5,runtime ratio stoch/full rollout,digits,7,0.9619652103245572
+5,MAE improvement vs exp20,teacher,0,0.13440287455420172
+5,MAE improvement vs exp20,teacher,1,0.13657388886169863
+5,MAE improvement vs exp20,teacher,2,0.05743948555478639
+5,MAE improvement vs exp20,teacher,3,0.14365857786479913
+5,MAE improvement vs exp20,teacher,4,0.13997882854851956
+5,MAE improvement vs exp20,teacher,5,0.10693997711290781
+5,MAE improvement vs exp20,teacher,6,0.12420162375661734
+5,MAE improvement vs exp20,teacher,7,0.13039478402997623
+5,rank delta vs gain20,teacher,0,0.0
+5,rank delta vs gain20,teacher,1,0.0
+5,rank delta vs gain20,teacher,2,0.0
+5,rank delta vs gain20,teacher,3,-0.33333333333333337
+5,rank delta vs gain20,teacher,4,0.0
+5,rank delta vs gain20,teacher,5,0.0
+5,rank delta vs gain20,teacher,6,-0.16666666666666663
+5,rank delta vs gain20,teacher,7,-0.16666666666666663
+5,rank delta vs OR surrogate,teacher,0,0.0
+5,rank delta vs OR surrogate,teacher,1,0.16666666666666663
+5,rank delta vs OR surrogate,teacher,2,0.0
+5,rank delta vs OR surrogate,teacher,3,-0.16666666666666674
+5,rank delta vs OR surrogate,teacher,4,0.0
+5,rank delta vs OR surrogate,teacher,5,0.0
+5,rank delta vs OR surrogate,teacher,6,0.0
+5,rank delta vs OR surrogate,teacher,7,0.0
+5,final minus fresh gain,teacher,0,-0.00017722993682769972
+5,final minus fresh gain,teacher,1,0.49456533534383706
+5,final minus fresh gain,teacher,2,0.058626868145150196
+5,final minus fresh gain,teacher,3,-0.02197804111899901
+5,final minus fresh gain,teacher,4,0.0856714935759714
+5,final minus fresh gain,teacher,5,0.08437076660992561
+5,final minus fresh gain,teacher,6,0.259192548618482
+5,final minus fresh gain,teacher,7,0.36495260264100776
+5,runtime ratio stoch/full rollout,teacher,0,0.9756048676401269
+5,runtime ratio stoch/full rollout,teacher,1,1.2372710194516021
+5,runtime ratio stoch/full rollout,teacher,2,0.9854080269565195
+5,runtime ratio stoch/full rollout,teacher,3,0.9688047918402645
+5,runtime ratio stoch/full rollout,teacher,4,1.325856647241588
+5,runtime ratio stoch/full rollout,teacher,5,1.1472198509446092
+5,runtime ratio stoch/full rollout,teacher,6,0.8724441808855584
+5,runtime ratio stoch/full rollout,teacher,7,1.1955836746123139
+6,TENT minus source BA,digits,0,0.0
+6,TENT minus source BA,digits,1,0.007462686567164423
+6,TENT minus source BA,digits,2,0.0
+6,TENT minus source BA,digits,3,0.0
+6,TENT minus source BA,digits,4,0.0
+6,TENT minus source BA,digits,5,0.0
+7,covariance minus random accuracy,digits,0,-0.014814814814814836
+7,covariance minus random accuracy,digits,1,-0.0092592592592593
+7,covariance minus random accuracy,digits,2,0.022222222222222254
+7,covariance minus random accuracy,digits,3,-0.005555555555555536
+7,covariance minus random accuracy,digits,4,0.0
+7,covariance minus random accuracy,digits,5,0.020370370370370372
+7,covariance minus random accuracy,digits,6,-0.0092592592592593
+7,covariance minus random accuracy,digits,7,-0.024074074074074026
+7,covariance minus no deletion accuracy,digits,0,-0.02777777777777779
+7,covariance minus no deletion accuracy,digits,1,-0.01666666666666672
+7,covariance minus no deletion accuracy,digits,2,-0.012962962962962954
+7,covariance minus no deletion accuracy,digits,3,0.0092592592592593
+7,covariance minus no deletion accuracy,digits,4,-0.005555555555555536
+7,covariance minus no deletion accuracy,digits,5,0.02777777777777779
+7,covariance minus no deletion accuracy,digits,6,-0.005555555555555536
+7,covariance minus no deletion accuracy,digits,7,-0.00925925925925919
+7,covariance minus random accuracy,gaussian,0,-0.008749999999999925
+7,covariance minus random accuracy,gaussian,1,0.011249999999999982
+7,covariance minus random accuracy,gaussian,2,-0.011250000000000093
+7,covariance minus random accuracy,gaussian,3,-0.01375000000000004
+7,covariance minus random accuracy,gaussian,4,-0.006250000000000089
+7,covariance minus random accuracy,gaussian,5,-0.025000000000000022
+7,covariance minus random accuracy,gaussian,6,0.0024999999999999467
+7,covariance minus random accuracy,gaussian,7,-0.008749999999999925
+7,covariance minus no deletion accuracy,gaussian,0,0.006249999999999978
+7,covariance minus no deletion accuracy,gaussian,1,-0.0012499999999999734
+7,covariance minus no deletion accuracy,gaussian,2,-0.022500000000000075
+7,covariance minus no deletion accuracy,gaussian,3,-0.03374999999999995
+7,covariance minus no deletion accuracy,gaussian,4,0.013749999999999929
+7,covariance minus no deletion accuracy,gaussian,5,-0.02375000000000005
+7,covariance minus no deletion accuracy,gaussian,6,0.0
+7,covariance minus no deletion accuracy,gaussian,7,-0.022499999999999964
+8,source minus adjusted nMSE ucar,bern1,0,0.00012675005295348374
+8,source minus adjusted nMSE ucar,bern1,1,-0.00037239213325079845
+8,source minus adjusted nMSE ucar,bern1,2,-0.0011414632275161818
+8,source minus adjusted nMSE ucar,bern1,3,-0.000527129369680357
+8,source minus adjusted nMSE ucar,bern1,4,0.000984883472848086
+8,source minus adjusted nMSE ucar,bern1,5,-0.001775937100694458
+8,source minus adjusted nMSE ucar,bern1,6,-0.005584818297232008
+8,source minus adjusted nMSE ucar,bern1,7,0.0005258222315270844
+8,source minus adjusted nMSE ucar,bern1,8,-0.00011519623635081189
+8,source minus adjusted nMSE ucar,bern1,9,5.741642169554417e-05
+8,source minus adjusted nMSE ucar,bern1,10,0.00221812656715481
+8,source minus adjusted nMSE ucar,bern1,11,0.002801458842224158
+8,source minus adjusted nMSE ucar,bern1,12,-0.001348344305801663
+8,source minus adjusted nMSE ucar,bern1,13,0.003601248687515768
+8,source minus adjusted nMSE ucar,bern1,14,0.0012823656816169926
+8,source minus adjusted nMSE ucar,bern1,15,0.0009467287043877226
+8,source minus adjusted nMSE ucar,bern1,16,0.00047299821412882803
+8,source minus adjusted nMSE ucar,bern1,17,-0.007423757289693023
+8,source minus adjusted nMSE ucar,bern1,18,-0.00013965477469379817
+8,source minus adjusted nMSE ucar,bern1,19,-0.0006493263364412138
+8,source minus adjusted nMSE ucar,bern1,20,-0.0010585213862921439
+8,source minus adjusted nMSE ucar,bern1,21,-0.0015465918330355155
+8,source minus adjusted nMSE ucar,bern1,22,-0.0036774996321143893
+8,source minus adjusted nMSE ucar,bern1,23,0.0019262865658629114
+8,source minus adjusted nMSE ucar,bern1,24,0.0006459815971746607
+8,source minus adjusted nMSE ucar,bern1,25,-0.0002190193159397058
+8,source minus adjusted nMSE ucar,bern1,26,-0.00036411356838583764
+8,source minus adjusted nMSE ucar,bern1,27,-0.0017230301146321514
+8,source minus adjusted nMSE ucar,bern1,28,0.0010694102409729567
+8,source minus adjusted nMSE ucar,bern1,29,0.0001618053208332082
+8,source minus adjusted nMSE ucar,bern2,0,0.012320637637180054
+8,source minus adjusted nMSE ucar,bern2,1,0.008875796541029102
+8,source minus adjusted nMSE ucar,bern2,2,0.00582561075791399
+8,source minus adjusted nMSE ucar,bern2,3,0.0026466366453210544
+8,source minus adjusted nMSE ucar,bern2,4,0.013169194002155216
+8,source minus adjusted nMSE ucar,bern2,5,0.013437787719994598
+8,source minus adjusted nMSE ucar,bern2,6,0.0033713276361367894
+8,source minus adjusted nMSE ucar,bern2,7,0.004265898566408244
+8,source minus adjusted nMSE ucar,bern2,8,0.0007082841515410054
+8,source minus adjusted nMSE ucar,bern2,9,0.02244615702684205
+8,source minus adjusted nMSE ucar,bern2,10,0.0010622902774111154
+8,source minus adjusted nMSE ucar,bern2,11,0.0028291937006791334
+8,source minus adjusted nMSE ucar,bern2,12,0.003410197192895592
+8,source minus adjusted nMSE ucar,bern2,13,-0.0008423425366645976
+8,source minus adjusted nMSE ucar,bern2,14,0.0038732880284388926
+8,source minus adjusted nMSE ucar,bern2,15,0.00020051078878180473
+8,source minus adjusted nMSE ucar,bern2,16,-0.0007420275943732513
+8,source minus adjusted nMSE ucar,bern2,17,-0.0010963716335947726
+8,source minus adjusted nMSE ucar,bern2,18,0.006373731560597062
+8,source minus adjusted nMSE ucar,bern2,19,0.006335762363541386
+8,source minus adjusted nMSE ucar,bern2,20,-0.0010626003700949793
+8,source minus adjusted nMSE ucar,bern2,21,-0.0026346699789804306
+8,source minus adjusted nMSE ucar,bern2,22,-0.0018361431846117826
+8,source minus adjusted nMSE ucar,bern2,23,0.009008630578217991
+8,source minus adjusted nMSE ucar,bern2,24,0.009988853549527277
+8,source minus adjusted nMSE ucar,bern2,25,0.000253224024417964
+8,source minus adjusted nMSE ucar,bern2,26,0.005422301292081766
+8,source minus adjusted nMSE ucar,bern2,27,0.0003014666780101205
+8,source minus adjusted nMSE ucar,bern2,28,0.01081702957070041
+8,source minus adjusted nMSE ucar,bern2,29,0.002451661779309
+8,source minus adjusted nMSE mar_minus,diabetes,0,-0.129135050755545
+8,source minus adjusted nMSE mar_minus,diabetes,1,-0.10765291467710991
+8,source minus adjusted nMSE mar_minus,diabetes,2,-0.05789242678459683
+8,source minus adjusted nMSE mar_minus,diabetes,3,0.0077080138094614
+8,source minus adjusted nMSE mar_minus,diabetes,4,-0.018736732882944085
+8,source minus adjusted nMSE mar_minus,diabetes,5,-0.08187602933428184
+8,source minus adjusted nMSE mar_minus,diabetes,6,0.009791758984595389
+8,source minus adjusted nMSE mar_minus,diabetes,7,-0.003565835650320648
+8,source minus adjusted nMSE mar_minus,diabetes,8,0.08104864415896385
+8,source minus adjusted nMSE mar_minus,diabetes,9,0.013163623148734427
+8,source minus adjusted nMSE mar_minus,diabetes,10,0.014169539101997919
+8,source minus adjusted nMSE mar_minus,diabetes,11,-0.044237401005243704
+8,source minus adjusted nMSE mar_minus,diabetes,12,-0.017274979955410275
+8,source minus adjusted nMSE mar_minus,diabetes,13,0.04887185107055303
+8,source minus adjusted nMSE mar_minus,diabetes,14,-0.027812450637833885
+8,source minus adjusted nMSE mar_minus,diabetes,15,0.04870549552731651
+8,source minus adjusted nMSE mar_minus,diabetes,16,0.06427889003741921
+8,source minus adjusted nMSE mar_minus,diabetes,17,0.01587775685293702
+8,source minus adjusted nMSE mar_minus,diabetes,18,0.0529431306294349
+8,source minus adjusted nMSE mar_minus,diabetes,19,-0.022959889982182013
+8,source minus adjusted nMSE mar_minus,diabetes,20,0.013200818545053172
+8,source minus adjusted nMSE mar_minus,diabetes,21,0.04092650029005529
+8,source minus adjusted nMSE mar_minus,diabetes,22,0.025724784063659634
+8,source minus adjusted nMSE mar_minus,diabetes,23,0.0009333962073724278
+8,source minus adjusted nMSE mar_minus,diabetes,24,0.06761006434258632
+8,source minus adjusted nMSE mar_minus,diabetes,25,0.02401263831591882
+8,source minus adjusted nMSE mar_minus,diabetes,26,0.016706440216046337
+8,source minus adjusted nMSE mar_minus,diabetes,27,-0.055963563253974
+8,source minus adjusted nMSE mar_minus,diabetes,28,-0.003932578360847816
+8,source minus adjusted nMSE mar_minus,diabetes,29,0.007078912758310074
+8,source minus adjusted nMSE mar_plus,diabetes,0,-0.08523436650626426
+8,source minus adjusted nMSE mar_plus,diabetes,1,-0.04990147018085134
+8,source minus adjusted nMSE mar_plus,diabetes,2,-0.08530075602308385
+8,source minus adjusted nMSE mar_plus,diabetes,3,0.06260376779181698
+8,source minus adjusted nMSE mar_plus,diabetes,4,0.004351606002124253
+8,source minus adjusted nMSE mar_plus,diabetes,5,-0.08024516252002523
+8,source minus adjusted nMSE mar_plus,diabetes,6,-0.003254688023133445
+8,source minus adjusted nMSE mar_plus,diabetes,7,-0.052658121374031586
+8,source minus adjusted nMSE mar_plus,diabetes,8,0.06705205329546982
+8,source minus adjusted nMSE mar_plus,diabetes,9,0.008777245665504085
+8,source minus adjusted nMSE mar_plus,diabetes,10,0.07439855392647987
+8,source minus adjusted nMSE mar_plus,diabetes,11,-0.03554498871948203
+8,source minus adjusted nMSE mar_plus,diabetes,12,-0.07855828333301185
+8,source minus adjusted nMSE mar_plus,diabetes,13,0.014825014582533491
+8,source minus adjusted nMSE mar_plus,diabetes,14,-0.09399827087728668
+8,source minus adjusted nMSE mar_plus,diabetes,15,0.05474331479075911
+8,source minus adjusted nMSE mar_plus,diabetes,16,0.053193919110563925
+8,source minus adjusted nMSE mar_plus,diabetes,17,0.0875833553615275
+8,source minus adjusted nMSE mar_plus,diabetes,18,0.03693063160205168
+8,source minus adjusted nMSE mar_plus,diabetes,19,-0.03001816158911985
+8,source minus adjusted nMSE mar_plus,diabetes,20,0.028417673061360227
+8,source minus adjusted nMSE mar_plus,diabetes,21,0.013785398671075422
+8,source minus adjusted nMSE mar_plus,diabetes,22,0.0773387701101742
+8,source minus adjusted nMSE mar_plus,diabetes,23,-0.0459895196388489
+8,source minus adjusted nMSE mar_plus,diabetes,24,0.07651534762125012
+8,source minus adjusted nMSE mar_plus,diabetes,25,0.029992214203958256
+8,source minus adjusted nMSE mar_plus,diabetes,26,-0.009788513539543242
+8,source minus adjusted nMSE mar_plus,diabetes,27,-0.010188209632943646
+8,source minus adjusted nMSE mar_plus,diabetes,28,0.029631172087632107
+8,source minus adjusted nMSE mar_plus,diabetes,29,-0.03436602790484111
+8,source minus adjusted nMSE ucar,diabetes,0,-0.14897632456978394
+8,source minus adjusted nMSE ucar,diabetes,1,-0.08576567392398438
+8,source minus adjusted nMSE ucar,diabetes,2,-0.11483933019576142
+8,source minus adjusted nMSE ucar,diabetes,3,0.002460662817618142
+8,source minus adjusted nMSE ucar,diabetes,4,0.013052908479197933
+8,source minus adjusted nMSE ucar,diabetes,5,-0.08149775123004965
+8,source minus adjusted nMSE ucar,diabetes,6,0.09581465822199431
+8,source minus adjusted nMSE ucar,diabetes,7,-0.026702659476627866
+8,source minus adjusted nMSE ucar,diabetes,8,0.0867401624624703
+8,source minus adjusted nMSE ucar,diabetes,9,0.051969779987685816
+8,source minus adjusted nMSE ucar,diabetes,10,0.033615851749082326
+8,source minus adjusted nMSE ucar,diabetes,11,-0.037244597048149364
+8,source minus adjusted nMSE ucar,diabetes,12,-0.0574511708975356
+8,source minus adjusted nMSE ucar,diabetes,13,0.04296992621017737
+8,source minus adjusted nMSE ucar,diabetes,14,-0.03890211262974169
+8,source minus adjusted nMSE ucar,diabetes,15,0.007291315325836489
+8,source minus adjusted nMSE ucar,diabetes,16,0.08304130766908013
+8,source minus adjusted nMSE ucar,diabetes,17,0.07270489784269463
+8,source minus adjusted nMSE ucar,diabetes,18,0.0734531014618669
+8,source minus adjusted nMSE ucar,diabetes,19,-0.04430563124126474
+8,source minus adjusted nMSE ucar,diabetes,20,-0.03179057295543075
+8,source minus adjusted nMSE ucar,diabetes,21,0.04469672805097802
+8,source minus adjusted nMSE ucar,diabetes,22,0.07883447026285939
+8,source minus adjusted nMSE ucar,diabetes,23,-0.04914793883389568
+8,source minus adjusted nMSE ucar,diabetes,24,0.1016227019429704
+8,source minus adjusted nMSE ucar,diabetes,25,-0.02223350885477815
+8,source minus adjusted nMSE ucar,diabetes,26,-0.0029532657334354617
+8,source minus adjusted nMSE ucar,diabetes,27,-0.030729203486133172
+8,source minus adjusted nMSE ucar,diabetes,28,0.011915547741537025
+8,source minus adjusted nMSE ucar,diabetes,29,-0.004798002835699977
+8,source minus adjusted nMSE mar_minus,randhie,0,0.002689737302072226
+8,source minus adjusted nMSE mar_minus,randhie,1,0.005268020351978375
+8,source minus adjusted nMSE mar_minus,randhie,2,0.005312032644974374
+8,source minus adjusted nMSE mar_minus,randhie,3,0.007255325646566169
+8,source minus adjusted nMSE mar_minus,randhie,4,0.0024808988623346018
+8,source minus adjusted nMSE mar_minus,randhie,5,0.00491387948493216
+8,source minus adjusted nMSE mar_minus,randhie,6,0.0010214579557187298
+8,source minus adjusted nMSE mar_minus,randhie,7,0.0031646502851794267
+8,source minus adjusted nMSE mar_minus,randhie,8,0.0059779320696004
+8,source minus adjusted nMSE mar_minus,randhie,9,-0.0009919261007095281
+8,source minus adjusted nMSE mar_minus,randhie,10,0.00369170952975284
+8,source minus adjusted nMSE mar_minus,randhie,11,0.0021542832379317645
+8,source minus adjusted nMSE mar_minus,randhie,12,0.0005113991249110494
+8,source minus adjusted nMSE mar_minus,randhie,13,0.004244880331891632
+8,source minus adjusted nMSE mar_minus,randhie,14,0.0020253962879006604
+8,source minus adjusted nMSE mar_minus,randhie,15,-0.0003779590901528129
+8,source minus adjusted nMSE mar_minus,randhie,16,0.002259215614062615
+8,source minus adjusted nMSE mar_minus,randhie,17,-0.0005302047245463459
+8,source minus adjusted nMSE mar_minus,randhie,18,0.006660162817205162
+8,source minus adjusted nMSE mar_minus,randhie,19,-0.002260990894058401
+8,source minus adjusted nMSE mar_minus,randhie,20,0.004981309726617811
+8,source minus adjusted nMSE mar_minus,randhie,21,0.004042083184411904
+8,source minus adjusted nMSE mar_minus,randhie,22,0.003996421497543867
+8,source minus adjusted nMSE mar_minus,randhie,23,0.004469899454341397
+8,source minus adjusted nMSE mar_minus,randhie,24,0.0036499796284679142
+8,source minus adjusted nMSE mar_minus,randhie,25,0.003726234587983157
+8,source minus adjusted nMSE mar_minus,randhie,26,0.0011374723379860008
+8,source minus adjusted nMSE mar_minus,randhie,27,0.003010143181345626
+8,source minus adjusted nMSE mar_minus,randhie,28,0.005531074899067345
+8,source minus adjusted nMSE mar_minus,randhie,29,-8.404325144462099e-05
+8,source minus adjusted nMSE mar_plus,randhie,0,0.002772871596537385
+8,source minus adjusted nMSE mar_plus,randhie,1,0.007547511696389675
+8,source minus adjusted nMSE mar_plus,randhie,2,0.007994615483780998
+8,source minus adjusted nMSE mar_plus,randhie,3,-0.001054437738422731
+8,source minus adjusted nMSE mar_plus,randhie,4,0.005393034982423828
+8,source minus adjusted nMSE mar_plus,randhie,5,-0.0007703087808191844
+8,source minus adjusted nMSE mar_plus,randhie,6,0.006207003021594049
+8,source minus adjusted nMSE mar_plus,randhie,7,0.0006021899738095637
+8,source minus adjusted nMSE mar_plus,randhie,8,0.005980068579950593
+8,source minus adjusted nMSE mar_plus,randhie,9,0.00301063719063166
+8,source minus adjusted nMSE mar_plus,randhie,10,-0.0005560279011429525
+8,source minus adjusted nMSE mar_plus,randhie,11,0.00268404350984075
+8,source minus adjusted nMSE mar_plus,randhie,12,0.0015331108129380544
+8,source minus adjusted nMSE mar_plus,randhie,13,0.00023582213957662468
+8,source minus adjusted nMSE mar_plus,randhie,14,0.012512932822137834
+8,source minus adjusted nMSE mar_plus,randhie,15,0.001543595326908842
+8,source minus adjusted nMSE mar_plus,randhie,16,0.013286404260272944
+8,source minus adjusted nMSE mar_plus,randhie,17,-2.4285974625781748e-05
+8,source minus adjusted nMSE mar_plus,randhie,18,0.000243281104500781
+8,source minus adjusted nMSE mar_plus,randhie,19,-0.0024017076646776214
+8,source minus adjusted nMSE mar_plus,randhie,20,0.006918780367895061
+8,source minus adjusted nMSE mar_plus,randhie,21,0.003553852819897063
+8,source minus adjusted nMSE mar_plus,randhie,22,0.002183469627607626
+8,source minus adjusted nMSE mar_plus,randhie,23,0.0041177082973054
+8,source minus adjusted nMSE mar_plus,randhie,24,0.010068163893186988
+8,source minus adjusted nMSE mar_plus,randhie,25,0.003984813705445456
+8,source minus adjusted nMSE mar_plus,randhie,26,0.001987187677233715
+8,source minus adjusted nMSE mar_plus,randhie,27,0.007846502642031128
+8,source minus adjusted nMSE mar_plus,randhie,28,0.0005531191279704029
+8,source minus adjusted nMSE mar_plus,randhie,29,0.0069045973785952786
+8,source minus adjusted nMSE ucar,randhie,0,0.0073991303799030295
+8,source minus adjusted nMSE ucar,randhie,1,0.013049869137763959
+8,source minus adjusted nMSE ucar,randhie,2,0.008736100735099561
+8,source minus adjusted nMSE ucar,randhie,3,0.0077751128399180525
+8,source minus adjusted nMSE ucar,randhie,4,0.006541233881819153
+8,source minus adjusted nMSE ucar,randhie,5,0.00728598213741205
+8,source minus adjusted nMSE ucar,randhie,6,0.009329390775889568
+8,source minus adjusted nMSE ucar,randhie,7,0.0013511035472719701
+8,source minus adjusted nMSE ucar,randhie,8,0.006660522204789632
+8,source minus adjusted nMSE ucar,randhie,9,0.004955424732738023
+8,source minus adjusted nMSE ucar,randhie,10,0.0008603400175961617
+8,source minus adjusted nMSE ucar,randhie,11,0.0033380955158301973
+8,source minus adjusted nMSE ucar,randhie,12,-6.2057897703970966e-06
+8,source minus adjusted nMSE ucar,randhie,13,0.005871125609599237
+8,source minus adjusted nMSE ucar,randhie,14,0.004402895926463701
+8,source minus adjusted nMSE ucar,randhie,15,0.004792425456167204
+8,source minus adjusted nMSE ucar,randhie,16,0.006662463516029171
+8,source minus adjusted nMSE ucar,randhie,17,-0.0007886611057450477
+8,source minus adjusted nMSE ucar,randhie,18,0.008092247457439639
+8,source minus adjusted nMSE ucar,randhie,19,-0.00040367498925542034
+8,source minus adjusted nMSE ucar,randhie,20,0.016404251466268338
+8,source minus adjusted nMSE ucar,randhie,21,0.0030792418800813515
+8,source minus adjusted nMSE ucar,randhie,22,0.0019910053063657562
+8,source minus adjusted nMSE ucar,randhie,23,0.004171130138344359
+8,source minus adjusted nMSE ucar,randhie,24,0.012849201155508805
+8,source minus adjusted nMSE ucar,randhie,25,0.0035202978672419505
+8,source minus adjusted nMSE ucar,randhie,26,0.0033227382602718514
+8,source minus adjusted nMSE ucar,randhie,27,0.006589281948951142
+8,source minus adjusted nMSE ucar,randhie,28,0.0066900674917456104
+8,source minus adjusted nMSE ucar,randhie,29,0.0049510738337597004

@@ -1,0 +1,7 @@
+Work	Status	URL	Coverage	Disposition
+Cawley & Talbot	JMLR 2010	https://jmlr.csail.mit.edu/papers/v11/cawley10a.html	Abstract lines 29–34	Model selection uncertainty known; no novelty from oracle gap
+Bouthillier et al	MLSys 2021	https://proceedings.mlsys.org/paper/2021/hash/0184b0cd3cfb185989f858a1d9f5c1eb-Abstract.html	Abstract	Multiple sources of benchmark variation known
+Dwork et al	NeurIPS 2015	https://papers.neurips.cc/paper_files/paper/2015/hash/bad5f33780c42f2588878a9d07405083-Abstract.html	Abstract	Adaptive holdout reuse known; no proposed method
+Gardner et al	NeurIPS 2023	https://tableshift.org/	Official docs and paper abstract	15 real-world domain splits; acquisition blocked
+DomainBed	ICLR 2021 benchmark	https://github.com/facebookresearch/DomainBed	Indexed README	Model selection protocols; acquisition blocked
+Measuring deep learning performance	Scientific Reports 2026	https://www.nature.com/articles/s41598-026-49656-z	Indexed excerpt; full page inaccessible	Ranking instability known; no direct replication

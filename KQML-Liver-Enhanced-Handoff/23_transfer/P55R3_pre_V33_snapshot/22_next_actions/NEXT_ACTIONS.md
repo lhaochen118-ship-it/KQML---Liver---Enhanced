@@ -1,0 +1,2 @@
+# Next: P55-RP Round 4
+G6 not passed, no P6/P7. Reassess all 109 findings/53 hypotheses/79 ideas. M037 failed gate and mathematical novelty unresolved. Do not repeat parity or ridge tuning without new scientific basis. Prefer direct reproduction of PRIMO/StableMiss on documented benchmarks if resources permit, with precise different estimand and pre-specified comparison, or radical pivot into optimization/representation learning with direct strong baselines. Protect existing holdouts. No upstream writes.
