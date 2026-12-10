@@ -2,7 +2,7 @@
 
 Bổ sung cho `handoff/README_CHUYEN_GIAO.md` (đọc README trước). Mục tiêu: **không sót nội dung hữu ích** — mọi quyết định, câu hỏi, thí nghiệm, ý tưởng, RQ, mệnh đề lý thuyết, literature, audit, dataset, protocol, rủi ro, và các mâu thuẫn tài liệu. Nội dung được rút từ file trong repo (nguồn ghi ở cuối từng phần); trạng thái suy ra từ findings mới hơn ghi "cập nhật". Không chứa token/credential.
 
-Mục lục: L. Chỉ thị người dùng · I. Quyết định D-001..D-035 · J. Câu hỏi Q-01..Q-10 · K. Số liệu từng thí nghiệm · A. Ý tưởng I-01..I-53 · B. RQ + GAP · C. Novelty/CD/rủi ro direction · D. Lý thuyết · E. Literature · F. Audit & báo cáo · G. Dataset · H. Protocol, chiến lược, rủi ro, Master Plan · M. Mâu thuẫn tài liệu · N. Giới hạn từng thí nghiệm · O. Nhánh song song trên `main` · P. Tài khoản Kaggle (alias) · Q. Ghi chú repo khác · R. Negative results NR-001..NR-019 · S. Claim–Evidence Matrix (OC-01..OC-09, C-01..C-06).
+Mục lục: L. Chỉ thị người dùng · I. Quyết định D-001..D-035 · J. Câu hỏi Q-01..Q-10 · K. Số liệu từng thí nghiệm · A. Ý tưởng I-01..I-53 · B. RQ + GAP · C. Novelty/CD/rủi ro direction · D. Lý thuyết · E. Literature · F. Audit & báo cáo · G. Dataset · H. Protocol, chiến lược, rủi ro, Master Plan · M. Mâu thuẫn tài liệu · N. Giới hạn từng thí nghiệm · O. Nhánh song song trên `main` · P. Tài khoản Kaggle (alias) · Q. Ghi chú repo khác · R. Negative results NR-001..NR-019 · S. Claim–Evidence Matrix (OC-01..OC-09, C-01..C-06) · T. Dữ kiện vận hành.
 
 ## L. Chỉ thị của người dùng (toàn bộ, theo thứ tự — phiên sau phải giữ)
 1. Thực thi Master Prompt (V3.1 → V3.2) tự chủ; notebook = code paper, CSV = dữ liệu ILPD; mục tiêu bài báo Q1 (D-012: không ước lượng được xác suất accept).
@@ -918,6 +918,7 @@ Nguồn đã đọc: `handoff/README_CHUYEN_GIAO.md`; `findings/FINDINGS_REGISTR
 
 ## O. Nhánh song song trên `main` (phát hiện khi rà soát lần 2) — **quan trọng cho Q-02**
 
+- Nhánh remote hiện có: `claude/happy-thompson-819fjn` (nhánh này), `claude/stoic-thompson-a47ovf` (nhánh cũ — tổ tiên của nhánh này), `claude/jolly-franklin-3h0uyo` (nhánh của phiên song song — **trùng đúng `main`**, tip `980bbc5`), `main`.
 - Lịch sử: nhánh nghiên cứu cũ `claude/stoic-thompson-a47ovf` đã được merge vào `main` lúc 2026-12-09 10:21 (commit `94e3b5b`). Sau đó **một phiên khác làm tiếp trên `main`** (2026-12-09 10:45–11:41, 16 commit, tới `980bbc5`), còn nhánh này (`claude/happy-thompson-819fjn`) đi tiếp từ `94e3b5b`. Hai nhánh **phân kỳ**: `main` có 16 commit không có ở đây; nhánh này có ~89 commit không có ở `main`. ⇒ Q-02 không phải "chưa merge gì": đã có merge sớm; phần sau phân kỳ.
 - Nội dung chỉ có trên `main` (xem bằng `git show origin/main:<path>` hoặc `git log 94e3b5b..origin/main`):
   - **E014 link-degree ladder** (`experiments/E014_link_degree_ladder/`, `reports/p2/e014_tables.md`): kết quả đã đưa vào nhánh này thành **F-016** (bảng trong FINDINGS_REGISTRY).
@@ -999,3 +1000,12 @@ Nguồn đã đọc: `handoff/README_CHUYEN_GIAO.md`; `findings/FINDINGS_REGISTR
 | C-04 | Lợi ích topology khớp của PQC nhiều qubit là lợi ích cấu trúc: twin cổ điển cùng support/bậc (Fourier, CP hạng thấp) tái tạo mọi lợi ích (twin certification) | F-011, F-012, F-013 | exploratory (synthetic, 10 seed) | chạy lại trên synthetic confirmatory 1000–1019 ở P11 |
 | C-05 | Phương pháp quantum-inspired cổ điển (LCAM/AFLR) non-inferior với baseline mạnh nhất nhưng không vượt trội trên dữ liệu lâm sàng uy tín | F-015 | development | chỉ dùng như negative/benchmark result (γ) trừ khi vòng 2 thay đổi |
 | C-06 | Tín hiệu tương tác trong dữ liệu y sinh dạng bảng uy tín yếu; mô hình cộng tính (LR) mạnh nhất | E020, F-014, F-015, H-S06 | development | đo hồ sơ cấu trúc trực tiếp (I-44) nếu dùng làm claim chính |
+
+## T. Dữ kiện vận hành đo được (để ước lượng thời gian cho phiên sau)
+- Pool Kaggle: 16 tài khoản × 5 slot ⇒ tối đa ~80 job đồng thời (E050: 80 active ngay sau submit lúc 02:15 UTC).
+- Tốc độ submit: ~30 s mỗi lần push kernel (một lưới 210 job ≈ 1 giờ 45 phút chỉ để submit) ⇒ gộp unit (`units_per_job`) để giảm số job.
+- E050 (95 job, 1175 unit): submit 02:15 → synthetic 70/70 xong lúc 03:03 → thật 22/25 xong sớm, 3 job EBM cuối (DS-01, DS-08, DS-18) thu xong lúc 05:17 ⇒ tổng ≈ 3 giờ; job EBM thật (5 rep × 20 cấu hình × CV lồng) mất ≈ 1–3 giờ, DS-18 (n lớn) chậm nhất.
+- EBM `outer_bags` 8 vs 14 (đo trong scratch, ILPD DS-01): thời gian fit ~1/2 (8.1 s vs 16.7 s có tương tác), AUROC chênh ≤ 0.002 (0.7315 vs 0.7331); DS-10 với 14 bags + tương tác 300 s ⇒ dùng outer_bags 8 cho sàng lọc là hợp lý (đã dùng ở E020/E021/E050).
+- E050 smoke (chỉ đo thời gian, không dùng để chọn): DS-08 rep0, 2 cấu hình: LCAM 3 s, AFLR 8 s, LR < 1 s, HGB 2 s, EBM 25 s; parity3 n=400: EBM 127 s.
+- Giới hạn background shell của phiên ≈ 2 giờ ⇒ `orch.py run --max-hours 1.9`, chạy lại `orch.py run` để thu (job Kaggle không mất). Chỉ một instance `orch.py run` tại một thời điểm.
+- `.orch/` (≈ 530 MB, gitignored) chứa log/kernel cục bộ của orchestrator — **không** được đẩy lên repo và sẽ mất khi container bị thu hồi; trạng thái job chính thức nằm ở `experiments/job_registry.jsonl` (đã commit). `catboost_info/` là rác của E013 (gitignored).

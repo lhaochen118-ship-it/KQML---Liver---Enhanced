@@ -13,6 +13,20 @@ Quy ước mức chứng cứ: **[kiểm chứng]** đã kiểm bằng số/toá
 
 ---
 
+> **Tra cứu nhanh theo nội dung:**
+> | Nội dung | Ở đâu |
+> |---|---|
+> | Findings **dương** | §1 (+ F-001..F-016 đầy đủ: `findings/FINDINGS_REGISTRY.md`) |
+> | Findings **âm** / phương pháp thất bại | §2; phụ lục R (NR-001..NR-019) |
+> | Thí nghiệm (mọi E-ID, số liệu, giới hạn) | §3, §5 (E050); phụ lục K (số liệu), N (giới hạn/lệch protocol), O (E014 trên nhánh `main`) |
+> | Hypotheses (H-S01..08, H-P01..24) + trạng thái | §9 (cũng đã ghi vào `hypotheses/*.md`) |
+> | Suy luận (chuỗi lập luận) | §10; G2 review `reports/G2_GATE_REVIEW.md` |
+> | Hướng phát triển | §8 (việc tiếp theo), §11 (β/γ, lý thuyết, thực nghiệm phụ, không nên làm); phụ lục A (53 ý tưởng + trạng thái), B (RQ), C (CD-1..CD-9) |
+> | Quyết định / câu hỏi người dùng | §4; phụ lục I (D-001..D-035), J (Q-01..Q-10), L (chỉ thị người dùng) |
+> | Lý thuyết / literature | phụ lục D, E; §13 |
+> | Claim của paper gốc và của dự án | phụ lục S |
+> | Mâu thuẫn tài liệu đã phát hiện | phụ lục M |
+
 > **Tóm tắt điều hành:** `handoff/EXECUTIVE_SUMMARY.md` · **Lịch sử:** `handoff/CHANGELOG.md`.
 > **Phụ lục đầy đủ:** `handoff/PHU_LUC_DAY_DU.md` — nhánh song song trên `main` (mục O), tài khoản Kaggle alias (mục P), giới hạn từng thí nghiệm (mục N), toàn bộ D-001..D-035, Q-01..Q-10, số liệu từng thí nghiệm, 53 ý tưởng, 25 RQ + 8 GAP, CD-1..CD-9, mọi mệnh đề lý thuyết, literature (deep reads, B1–B12, novelty), audit PF-01..PF-09, 20 dataset + ứng viên bị loại, protocol/prereg A1–A4, chiến lược + trigger, rủi ro R-01..R-16, và 28 mâu thuẫn tài liệu đã phát hiện/xử lý (mục M).
 
@@ -124,6 +138,7 @@ Hoàn tất 2026-12-10: 1175/1175 unit (thật 125, synthetic 1050), 95 job Kagg
 - LCAM: không bị loại (Δ < −0.02 trên 0/4), non-inferior **3/4** (DS-08, DS-17, DS-18), lợi thế phụ (a)(b) **không** ⇒ **không qua**.
 - AFLR: không bị loại, non-inferior **1/4** (DS-08), lợi thế phụ (a)(b)(c) **không** ⇒ **không qua**.
 - ⇒ **Không ứng viên nào qua vòng 1** (D-035). Theo §5.5/D-034: vòng 2 P8 (tối đa một lần, phải có lý do khoa học rõ) hoặc chuyển γ.
+- **Sensitivity hậu nghiệm (không đổi quy tắc, không đổi kết luận):** DS-18 là gần hoà giữa LR (0.8214) và EBM (0.8206) khi chọn "baseline mạnh nhất" (DS-08: EBM 0.9076 vs LR 0.9059). So với EBM trên DS-18: LCAM Δ −0.006, CI90 [−0.014, +0.002]; AFLR Δ −0.008, CI90 [−0.021, +0.004] ⇒ phân loại non-inferior giữ nguyên (LCAM có, AFLR không); verdict E050 không đổi.
 
 **Diễn giải (F-015):** 4 dataset development gần như **cộng tính** — LR class-balanced là baseline mạnh nhất ở 3/4 và ngang EBM ở DS-08; mọi mô hình có tương tác (EBM, HGB, LCAM, AFLR) không hơn LR. Vì vậy ở dữ liệu thật này không có "chỗ" cho một phương pháp tương tác quantum-inspired chứng minh giá trị qua AUROC; phương pháp tương tác chỉ có thể thắng qua hiệu chuẩn/diễn giải/recovery — và vòng 1 không thấy lợi thế có ý nghĩa ở đó. Trên synthetic có tương tác, EBM (FAST + boosting cặp, outer bags) mạnh hơn cả LCAM (logistic trên Fourier) lẫn AFLR (CP hạng thấp + group lasso) ở n ≥ 400. Điểm dương duy nhất: LCAM/AFLR **non-inferior** với baseline mạnh nhất trên dữ liệu thật (Δ ≥ −0.011 mọi dataset development) với mô hình trong suốt (thành phần chính + cặp Fourier bậc ≤ 2) — đủ cho một câu "quantum-inspired twin không mất hiệu năng" trong β/γ, không đủ cho "phương pháp mới tốt hơn".
 
