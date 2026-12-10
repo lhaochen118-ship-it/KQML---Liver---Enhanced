@@ -7,6 +7,8 @@
 | Script (không dùng dữ liệu) | `theory/scripts/conj2_pauli_path.py` (+`.log`), `conj2_out_of_sample.py` (+`.log`, `.json`), `conj2_witness_and_parity.py` (+`.log`) |
 | Phạm vi áp dụng | PQC mỗi feature một qubit (pre-layer tách theo feature). **Không** áp dụng cho KQML bản chạy (KAN trộn feature trước PQC; xem DEEP_READ_SYNTHESIS C4) |
 
+> **Cập nhật trạng thái 2026-12-10 (sau review + người đọc thứ hai; bảng §0 bên dưới giữ nguyên bản gốc để truy vết):** Thm N, Cor N1, Thm C, Lem P, Thm T: proved (reviewed). **Conj T\* → Thm T\*: proved dưới giả định A1–A6** (`theory/review/SECOND_READER_2026-12-09.md`; 1073/1073 kiểm số). **Tính chặt cone symplectic (Prop S): proved.** **Hệ quả (i) — P2 "⇔" / Cor P2′ "⇔": proved khi có W₀ (102/102; 72/72), refuted khi không có W₀** (709/1378 cặp vét cạn giải được nhưng ≡ 0). Mọi claim phải nêu rõ "độ đo đều [0,2π)" và "có W₀". Các con số "401/401", "183/183" trong file này là đối chiếu giữa hai tiêu chuẩn tổ hợp, không phải mô phỏng mạch (review D-031). Trạng thái chính thức: `theory/THEORY_NOTES.md`.
+
 ## 0. Bảng trạng thái
 
 | ID | Phát biểu (rút gọn) | Trạng thái |

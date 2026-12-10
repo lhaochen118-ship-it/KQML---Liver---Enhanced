@@ -267,7 +267,25 @@ Chạy đúng protocol đã khoá trên confirmatory datasets + development: str
 - **Resource tracking** CPU-giờ per experiment (`RESEARCH_RESOURCE_PLAN.md`); job-level qua `experiments/job_registry.jsonl` → `reports/compute_utilization.md` (`orch.py report`).
 - **Thực thi tự chủ (V3.2 §2.1)**: Agent tự chạy Phase/Step tiếp theo khi điều kiện vào thoả; chỉ hỏi người dùng khi thiếu quyền/token/dữ liệu/tài nguyên hoặc đổi mục tiêu cốt lõi. Job ID, trạng thái, checkpoint lưu trong repo để resume.
 
-## 5. Trạng thái & việc tiếp theo (v0.2, 2026-12-09)
+## 5. Trạng thái & việc tiếp theo
+
+### 5.0 Cập nhật 2026-12-10 (trạng thái chính thức: `RESEARCH_STATE.md`; bảng v0.2 bên dưới giữ để truy vết)
+| Phase | Trạng thái | Ghi chú |
+|---|---|---|
+| P1 | ◐ | audit sơ bộ + PF-01..PF-09 (đủ cho kết luận; chưa đóng hình thức) |
+| P2 (P2.1–P2.5) | ✅ | E010–E013; `reports/BASELINE_VERIFICATION_REPORT.md` |
+| P3 | ✅ phần lõi | 12 deep reads + novelty lý thuyết (L-035/L-036/L-097/L-098) |
+| P4 | ✅ | 20 dataset audit, phân vùng cuối D-029 (A2), prereg v1.0 + A1–A4, synthetic suite |
+| T-THEORY | ✅ phần chính | review + người đọc thứ hai (D-031, D-033) |
+| G1 | ✅ | D-027 |
+| P5 vòng 1 | ✅ | D-030 |
+| P6–P7 | ✅ | E040–E047 |
+| G2 | ✅ β | D-034 |
+| P8 vòng 1 | ✅ không ứng viên qua | E050, F-015, D-035 |
+| P8 vòng 2 / γ | ⏸ chờ quyết định | `handoff/README_CHUYEN_GIAO.md` §8 |
+| P9–P13, G3–G4 | ⏸ | confirmatory khoá tới G3 |
+
+### 5.1′ Bảng v0.2 (2026-12-09, lịch sử)
 | Phase | Trạng thái | Ghi chú |
 |---|---|---|
 | P0 | ✅ | + V3.2 adoption (D-014) |

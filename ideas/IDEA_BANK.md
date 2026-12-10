@@ -1,5 +1,7 @@
 # Idea Bank — P5 vòng 1 (P5.2)
 
+> **Cập nhật 2026-12-10:** file này viết ngày 2026-12-09 (trước E041–E050, review lý thuyết, D-028/D-029); trạng thái trong file có thể lỗi thời (vd. RQ-13..RQ-17 đã được E043/E045–E047 trả lời; Conj T\* đã proved dưới A1–A6; development = DS-08/17/18/19). Trạng thái cập nhật từng RQ/I-xx/CD: `handoff/PHU_LUC_DAY_DU.md` mục A–C; findings mới nhất: `findings/FINDINGS_REGISTRY.md` (tới F-015).
+
 | | |
 |---|---|
 | Ngày | 2026-12-09 |

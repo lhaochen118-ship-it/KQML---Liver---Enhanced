@@ -2,6 +2,8 @@
 
 Cập nhật: 2026-12-09T12:23:11Z · nguồn: `experiments/job_registry.jsonl`
 
+> **Lỗi thời:** bảng dưới chỉ phản ánh P2. Tổng tới 2026-12-10 (đếm lại từ `job_registry.jsonl`, phụ lục chuyển giao mục F.6): Kaggle 748 run (746 OK), 2468 unit, ≈ 124 unit-giờ, 16 tài khoản; local 21 run. Chạy lại `orch.py report` để sinh bảng mới.
+
 | Backend | Account (alias) | Runs | OK | Failed | Units | Unit CPU-h* | Mean queue wait (s) | Failure classes |
 |---|---|---|---|---|---|---|---|---|
 | kaggle | nhatlong | 39 | 36 | 3 | 38 | 1.63 | 39 | {'code': 3} |

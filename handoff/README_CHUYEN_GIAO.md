@@ -13,6 +13,8 @@ Quy ước mức chứng cứ: **[kiểm chứng]** đã kiểm bằng số/toá
 
 ---
 
+> **Phụ lục đầy đủ:** `handoff/PHU_LUC_DAY_DU.md` — toàn bộ D-001..D-035, Q-01..Q-10, số liệu từng thí nghiệm, 53 ý tưởng, 25 RQ + 8 GAP, CD-1..CD-9, mọi mệnh đề lý thuyết, literature (deep reads, B1–B12, novelty), audit PF-01..PF-09, 20 dataset + ứng viên bị loại, protocol/prereg A1–A4, chiến lược + trigger, rủi ro R-01..R-16, và 28 mâu thuẫn tài liệu đã phát hiện/xử lý (mục M).
+
 ## 0. Tóm tắt một trang
 
 1. **Công trình gốc (KQML-Liver)**: hybrid KAN + PQC cho ILPD. Tái lập **chính xác** (confusion matrix TP81/FN0/TN10/FP20). Nhưng: (i) PQC thực thi chỉ 1 qubit, không entanglement ⇒ là đa thức lượng giác 1 biến bậc ≤ 14, và cụ thể là họ con parity ~14 chiều của FourierLink 29 hệ số; (ii) dưới CV 5×5, KQML kém LR/SVM/EBM (−0.06…−0.17 AUROC); (iii) 18 dòng bị loại trước split xuất phát từ việc loại dòng dựa trên lỗi phân loại trên test set của một paper khác ⇒ lạc quan hoá metric; (iv) accuracy/recall ở ngưỡng 0.5 không phân biệt được KQML với bộ phân loại hằng.
@@ -83,7 +85,7 @@ Phương pháp/ý tưởng đã thử và thất bại (không xoá, để trán
 | E045 | Topology học, n-sweep | 0/21 α (F-012) | − |
 | E046 | Twin trên light cone | thu hẹp ngoại lệ parity3 | + (β) |
 | E047 | Fourier wall vs CP | CP đóng wall (F-013) | − (cho PQC) / + (β) |
-| E050 | P8 screening LCAM/AFLR vs LR/EBM/HGB/KAN-only | không ứng viên qua; LCAM non-inferior 3/4, AFLR 1/4; không lợi thế phụ; EBM > cả hai trên synthetic n ≥ 400 (F-015) | − (cho phương pháp mới) / + (non-inferior, minh bạch) |
+| E050 | P8 screening LCAM/AFLR vs LR/EBM/HGB/KAN-only | không ứng viên qua; LCAM non-inferior 3/4, AFLR 1/4; không lợi thế phụ; trên synthetic không ô nào ứng viên > EBM, EBM hơn có ý nghĩa ở chain/star/xor n ≥ 400; parity3 chỉ HGB học được (F-015) | − (cho phương pháp mới) / + (non-inferior, minh bạch) |
 | E900/E901 | Orchestrator smoke; chéo backend | OK | + (hạ tầng) |
 
 ## 4. Quyết định quan trọng (đầy đủ: `docs/DECISION_LOG.md`, D-001..D-035)
@@ -144,7 +146,7 @@ Trạng thái khi dừng (2026-12-10): **không còn job nào chạy**; E050 xon
 2. **Nếu γ**: viết lại contribution theo γ (benchmark + audit KQML-Liver + negative result + lý thuyết reachable-term). Tài liệu nền: `reports/G2_GATE_REVIEW.md` §γ, F-007, F-009, F-010, F-011..F-015, Thm T/T\*/C (`theory/`). Cập nhật Master Plan P8–P13 cho γ; ghi D-036.
 3. **P9 (cả β/γ)**: (a) TOST δ_S ô parity3 learned n=400 với seed exploratory 10–19 (chứng nhận twin chặt); (b) đóng hình thức RQ\*-1q: thêm outer fold (≥ 50) hoặc khai báo margin rộng hơn — chỉ nếu cần cho paper.
 4. **G3 / confirmatory** (DS-04, DS-14, DS-16, synthetic 1000–1019) vẫn **khoá** — chỉ mở sau khi khoá phương pháp + protocol cuối (P10). Không chạm trước.
-5. Lý thuyết: kiểm novelty mức Pauli-path cho Thm T/T\* trước khi claim (L-035, 2604.04292 — xem §13).
+5. Lý thuyết: novelty mức Pauli-path đã kiểm một phần (`literature/NOVELTY_CHECK_THEORY_2026-12-09.md`: L-035, L-036, L-097, L-098); còn mở: companion paper của L-036, các bài trích dẫn L-036, Strobl et al., Angrisani/Rudolph `[UNVERIFIED]`; kiểm mạch ngoại lệ reflection c₀ ≡ 0 của L-036 có vi phạm A1–A6 không (§13, phụ lục D.3).
 6. Vận hành: nạp lại token Kaggle (người dùng cung cấp lại; chỉ vào `/root/.config/kqml/kaggle_tokens.env`, chmod 600), `orch.py status` để xác nhận không còn job; giới hạn background ~2h ⇒ chạy orch với `--max-hours 1.9` rồi chạy lại `orch.py run` để thu.
 7. Q-02 (merge vào `main`) vẫn chờ người dùng.
 
@@ -215,7 +217,7 @@ Trạng thái khi dừng (2026-12-10): **không còn job nào chạy**; E050 xon
 Paper "certify before claim" cho QML tabular lâm sàng, gồm: (a) audit tái lập KQML-Liver (F-001..F-010, F-007 leakage); (b) dequantization ladder 1 qubit trên 5 dataset (F-014); (c) twin certification RQ\*-mq trên synthetic có ground truth (F-011..F-013); (d) lý thuyết reachable-term (Thm C/T/T\*); (e) bộ công cụ: synthetic suite + reachable-term audit + twin + protocol pre-register (I-33, I-37); (f) tuỳ chọn: mô phỏng tỉ lệ "advantage" dương tính giả (I-42/H-P22) và inflation do loại ca khó (I-43/H-P23) — làm cho phần negative có tính tổng quát; (g) benchmark E050: twin quantum-inspired non-inferior nhưng không hơn LR/EBM trên 4 dataset development (F-015) — kết quả âm có giá trị cho cộng đồng QML tabular.
 
 ### 11.3 Hướng lý thuyết còn mở (giá trị cao, chi phí thấp — chỉ cần máy CPU)
-- Kiểm novelty mức Pauli-path của Thm T\*/C (L-035, L-036, L-098) trước khi claim; viết chứng minh gọn cho paper.
+- Hoàn tất novelty mức Pauli-path của Thm T\*/C (đã kiểm L-035, L-036, L-097, L-098 trong `literature/NOVELTY_CHECK_THEORY_2026-12-09.md`; còn: companion paper L-036, bài trích dẫn L-036, Strobl et al., Angrisani/Rudolph) trước khi claim; viết chứng minh gọn cho paper.
 - I-34: hạng Jacobian (θ → hệ số Fourier) vs chiều twin — "bậc tự do hiệu dụng" của PQC nhiều qubit; tổng quát hoá F-009 (độ đo 0) sang m qubit.
 - I-36: cận generalization qua trần biên độ hệ số (L-036) so với ridge norm của twin — có thể giải thích vì sao twin ≥ PQC.
 - H-P06/I-18: zero cấu trúc (GF(2)) có quan trọng khi học không — thí nghiệm nhỏ, kết nối lý thuyết với hiệu năng.

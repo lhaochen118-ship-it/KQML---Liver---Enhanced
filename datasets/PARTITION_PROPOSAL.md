@@ -1,5 +1,7 @@
 # Đề xuất phân vùng dataset — P4.3 (ĐỀ XUẤT, CHƯA QUYẾT ĐỊNH)
 
+> **Lỗi thời (2026-12-10):** đề xuất này được chấp nhận ở D-026 rồi bị thay bởi D-028/D-029 (addendum A2 của `docs/PREREGISTRATION.md`). Phân vùng có hiệu lực: exploratory = synthetic 0–9 + DS-01 ILPD drop18; development = DS-08, DS-17, DS-18, DS-19; confirmatory = DS-04, DS-14, DS-16 + synthetic 1000–1019; sanity = DS-02, DS-10; dự trữ = DS-20.
+
 | | |
 |---|---|
 | Ngày | 2026-12-09 |

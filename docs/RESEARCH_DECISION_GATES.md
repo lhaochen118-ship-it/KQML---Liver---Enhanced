@@ -33,5 +33,5 @@ Checklist `RESEARCH_QUALITY_CRITERIA.md` §7. Thiếu mục critical → quay Ph
 | Vị trí | Điều kiện |
 |---|---|
 | Kết thúc mỗi iteration P7 | Decision per track; track không có finding mới sau 2 iteration → Pause/Reject |
-| Screening P8 | Ứng viên thua baseline mạnh nhất > 0.02 AUROC trên ≥ 2/3 exploratory datasets và không có lợi thế phụ → loại (có thể cứu nếu có lý do khoa học rõ, tối đa 1 lần) |
+| Screening P8 | **(Đã thay bởi PREREG §6 + `methods/P8_METHOD_PORTFOLIO.md` §5: dataset development, δ_R = 0.02, ≥ 3/4 dataset; quy tắc đó đã dùng ở E050.)** Đề xuất ban đầu: ứng viên thua baseline mạnh nhất > 0.02 AUROC trên ≥ 2/3 exploratory datasets và không có lợi thế phụ → loại (có thể cứu nếu có lý do khoa học rõ, tối đa 1 lần) |
 | Theory | Proposition bị counterexample → refuted, ghi negative result; không "vá" để giữ claim |

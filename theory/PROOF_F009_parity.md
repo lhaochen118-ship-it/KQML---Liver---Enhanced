@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| Trạng thái | **Prop F9.1–F9.3: proved** (giải tích). **Prop F9.4 (chiều = 14 chính xác): computer-assisted** (Jacobian số học 60 chữ số, chưa interval-verified) |
+| Trạng thái | **Prop F9.1–F9.3: proved** (giải tích). **Prop F9.4 (chiều = 14 chính xác): computer-assisted** (Jacobian số học 60 chữ số, chưa interval-verified). **Cập nhật 2026-12-10: F9.4 proved, computer-assisted bằng số học hữu tỉ chính xác** (`theory/review/r_f009.py`, review §1.4); F9.1–F9.3 reviewed |
 | Phạm vi | Mạch link đã chạy của KQML: `QAOAEmbedding(1 wire, 13 layers, local_field='Y')` + `BasicEntanglerLayers(2×1, RX)`, đo Z (PennyLane 0.42.3 trong `.venv`) |
 | Script | `theory/scripts/f009_parity_check.py` (+ `.log`), `theory/scripts/f009_rank_mp.py` (+ `.log`); không dùng dữ liệu |
 | Liên quan | F-001, F-009 (E031), Prop-1 trong `THEORY_NOTES.md`, L-004, L-030, L-053 |

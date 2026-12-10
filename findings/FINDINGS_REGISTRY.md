@@ -29,7 +29,7 @@ Mỗi finding: ID, nội dung, bối cảnh, Phase/Iteration, bằng chứng, th
 - Chế độ tăng tốc (KAN `symbolic_enabled=False` + PQC simulator thuần torch `PQCSim`) cho **cùng** confusion matrix, AUROC, Brier và loss 5 epoch đầu trên split gốc; `PQCSim` khớp PennyLane (1–4 qubit) tới ≤1.4e-6 output, ≤9e-6 gradient, cùng khởi tạo (`E010/check_pqc_sim.json`). Dùng cho E011/E012.
 
 ### F-006 — Class weighting ENS của bản gốc gần như không hoạt động (PF-09)
-- Bằng chứng: đọc code cell 38/41 (kiểm chứng); ảnh hưởng thực nghiệm chờ E012 C03/C04. Tin cậy: **cao** về cơ chế; **chưa đo** về hiệu ứng.
+- Bằng chứng: đọc code cell 38/41 (kiểm chứng); ảnh hưởng thực nghiệm chờ E012 C03/C04. Tin cậy: **cao** về cơ chế; **chưa đo** về hiệu ứng. **Cập nhật 2026-12-10:** đã đo — E012 C03 (bỏ class weighting) ΔAUROC +0.001 [−0.004, +0.006], TOST ±0.05 đạt ⇒ weighting gốc gần như không hoạt động (`reports/BASELINE_VERIFICATION_REPORT.md`); C04 (per-sample weights) không khác biệt có ý nghĩa.
 - Ý nghĩa: mô tả "ENS weighting + focal" trong paper không phản ánh tối ưu hoá thực tế.
 
 ### F-007 — Tiêu chí loại 18 dòng ILPD bắt nguồn từ loại dòng dựa trên kết quả trên test set (Q-07)
@@ -46,7 +46,7 @@ Mỗi finding: ID, nội dung, bối cảnh, Phase/Iteration, bằng chứng, th
 
 ### F-009 — Link 1 qubit thực thi = cos(φ)·E(z) + sin(φ)·O(z) (E chẵn, O lẻ): ~14 bậc tự do hiệu dụng thay vì 29
 - Phát biểu: với QAOAEmbedding (1 qubit, 13 lớp, local_field Y) + 2 RX trainable, mọi bộ trọng số cho g(z) = cos(φ)E(z) + sin(φ)O(z), φ = tổng 2 góc RX; E (φ=0) là chuỗi cosin, O (φ=π/2) là chuỗi sin, đều bậc ≤ 14 và cùng do 13 góc RY quyết định.
-- Bằng chứng: P3.3 agent phát hiện (5 lần rút); phiên chính tái kiểm trên mạch PennyLane thật, 20 lần rút: phần lẻ của E = 0, phần chẵn của O ≤ 3e-16, sai số phân tích ≤ 1.1e-15 (E031). Tin cậy: **cao** (numerically verified; chứng minh giải tích chưa viết).
+- Bằng chứng: P3.3 agent phát hiện (5 lần rút); phiên chính tái kiểm trên mạch PennyLane thật, 20 lần rút: phần lẻ của E = 0, phần chẵn của O ≤ 3e-16, sai số phân tích ≤ 1.1e-15 (E031). Tin cậy: **cao** (numerically verified; chứng minh giải tích chưa viết). **Cập nhật 2026-12-10:** đã chứng minh — F9.1–F9.3 proved (giải tích, reviewed), F9.4 (chiều đúng 14) proved computer-assisted bằng số học hữu tỉ chính xác (`theory/PROOF_F009_parity.md`, `theory/review/REVIEW_2026-12-09.md` §1.4, `theory/review/r_f009.py`).
 - Ý nghĩa: link lượng tử là họ con bị ràng buộc của FourierLink bậc 14 (29 hệ số) ⇒ C01 là dequantization *bao trùm*; cần thêm baseline FourierLink có ràng buộc parity/regularization (B1 trong `literature/DEEP_READ_SYNTHESIS.md`) để tách "biểu diễn" khỏi "regularization ngầm" (L-058).
 
 ### F-010 — Dưới CV 5×5, mọi thành phần "lượng tử" của KQML-Liver có thể bỏ/thay cổ điển mà không mất AUROC; mô hình kém LR/SVM/EBM

@@ -6,6 +6,9 @@ Nhật ký tiến hoá chiến lược. Mỗi mục: phiên bản, ngày, thay �
 |---|---|---|---|---|---|
 | v0.1 | 2026-12-09 | Thiết kế 5 chiến lược A–E; so sánh 24 tiêu chí + sensitivity; tổng hợp Strategy S | Audit sơ bộ PF-01..PF-08; `strategy_scores_results.json` | D-006, D-007, D-009 | Đã duyệt (D-009) |
 | v0.2 | 2026-12-09 | Master Prompt V3.2: thêm 5 tiêu chí song song (V1–V5), so sánh lại; **S′ = S + parallel portfolio execution** (thăm dò Stage II sớm trên dữ liệu exploratory, multi-fidelity, ≤ 3 agent song song) | Orchestrator smoke local + Kaggle; E901 tương đương backend; `strategy_scores_v32_results.json` | D-014, D-016, D-018 | Áp dụng (V3.2 §19.6: Agent tự quyết trong phạm vi) |
+| review G1 | 2026-12-09 | Không đổi S′; trigger T2 (tương tác yếu trên dữ liệu thật) ⇒ T-INT chủ yếu synthetic, gan là case study; T1 (literature) thu hẹp RQ\* (D-020) | `reports/G1_GATE_REVIEW.md`, E020, F-008 | D-020, D-027 | ghi bổ sung 2026-12-10 |
+| review G2 | 2026-12-10 | Kịch bản β (α thất bại toàn diện; γ chưa thoả đúng chữ); P8 giới hạn ở phương pháp quantum-inspired cổ điển | `reports/G2_GATE_REVIEW.md`, F-011..F-014 | D-034 | ghi bổ sung 2026-12-10 |
+| sau P8 vòng 1 | 2026-12-10 | Không ứng viên qua ⇒ khuyến nghị γ (hoặc một vòng 2 khai báo trước) — chờ phiên sau | E050, F-015 | D-035 | mở |
 
 ## Quy tắc đánh giá định kỳ
 - Bắt buộc xem lại chiến lược tại: G1, G2, G3; mỗi 3 iteration của P7; khi xảy ra trigger T1–T4 (`RESEARCH_STRATEGY_SELECTION.md` §4).
