@@ -1,0 +1,1 @@
+{"family": "chain", "n": 1600, "seed": 2, "model": "hgb", "chosen": 7, "chosen_cfg": {"learning_rate": 0.05, "max_leaf_nodes": 8, "min_samples_leaf": 40, "l2_regularization": 0.0, "max_iter": 300}, "val_auroc": 0.7979507389162561, "test_auroc": 0.7918717611813444, "recovery_ap": null, "info": {}, "wall_seconds": 10.284073829650879, "version": "E050-v1"}

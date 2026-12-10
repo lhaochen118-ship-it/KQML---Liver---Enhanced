@@ -1,0 +1,1 @@
+{"family": "mixed_messy", "n": 1600, "seed": 1, "model": "ebm", "chosen": 6, "chosen_cfg": {"interactions": 5, "learning_rate": 0.01, "max_leaves": 3, "min_samples_leaf": 4}, "val_auroc": 0.7452497934692813, "test_auroc": 0.7380828733576925, "recovery_ap": null, "info": {}, "wall_seconds": 524.7855160236359, "version": "E050-v1"}

@@ -1,0 +1,1 @@
+{"family": "small_n_pairwise", "n": 1600, "seed": 2, "model": "ebm", "chosen": 8, "chosen_cfg": {"interactions": 5, "learning_rate": 0.03, "max_leaves": 3, "min_samples_leaf": 4}, "val_auroc": 0.8449773118447816, "test_auroc": 0.8267296763271663, "recovery_ap": null, "info": {}, "wall_seconds": 372.4368393421173, "version": "E050-v1"}

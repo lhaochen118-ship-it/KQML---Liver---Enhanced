@@ -1,0 +1,1 @@
+{"family": "mixed_messy", "n": 1600, "seed": 8, "model": "lcam", "chosen": 1, "chosen_cfg": {"k": 0, "K": 1, "C": 0.01}, "val_auroc": 0.6854021324206924, "test_auroc": 0.6717876560492103, "recovery_ap": 0.47339914986973813, "info": {"edges": [], "n_triangles": 0, "n_features": 20}, "wall_seconds": 1.926551342010498, "version": "E050-v1"}

@@ -1,0 +1,1 @@
+{"family": "xor_pairwise", "n": 1600, "seed": 6, "model": "lcam", "chosen": 6, "chosen_cfg": {"k": 2, "K": 2, "C": 0.1}, "val_auroc": 0.8416891706782513, "test_auroc": 0.8394116110087891, "recovery_ap": 1.0, "info": {"edges": [[0, 3], [2, 6]], "n_triangles": 0, "n_features": 64}, "wall_seconds": 1.4416813850402832, "version": "E050-v1"}

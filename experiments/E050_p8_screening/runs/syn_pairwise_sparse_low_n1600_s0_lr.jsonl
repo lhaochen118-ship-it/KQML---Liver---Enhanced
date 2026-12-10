@@ -1,0 +1,1 @@
+{"family": "pairwise_sparse_low", "n": 1600, "seed": 0, "model": "lr", "chosen": 13, "chosen_cfg": {"C": 2.636650898730358}, "val_auroc": 0.6009609750380874, "test_auroc": 0.5541054430277836, "recovery_ap": null, "info": {}, "wall_seconds": 0.5175178050994873, "version": "E050-v1"}

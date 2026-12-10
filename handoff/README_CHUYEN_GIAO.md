@@ -110,3 +110,116 @@ __E050_RESULTS__
 
 ## 8. Việc tiếp theo (khi người dùng cho chạy tiếp)
 __NEXT_ACTIONS__
+
+---
+
+## 9. Toàn bộ hypotheses và trạng thái (chi tiết 20 trường: `hypotheses/HYPOTHESIS_REGISTRY.md`, `hypotheses/HYPOTHESES_P5_ROUND1.md`)
+
+### 9.1 Seed hypotheses (P1)
+| ID | Phát biểu | Trạng thái | Căn cứ |
+|---|---|---|---|
+| H-S01 | PQC 1 qubit thay được bằng Fourier link cổ điển cùng bậc không mất hiệu năng | **hỗ trợ** (ILPD TOST ±0.05; 5 dataset dev: 0/60 khác biệt) — TOST ±0.02 hình thức chưa đạt | E012, E044, F-010, F-014 |
+| H-S02 | Hiệu năng gốc chủ yếu do protocol (ngưỡng/split/18 dòng) | **hỗ trợ** | E000, E010–E013 |
+| H-S03 | PQC re-uploading có spectral bias về tần số thấp mạnh hơn Fourier layer cổ điển | **chưa kiểm trực tiếp**; quan sát O-001 (biên độ hệ số ở init giảm từ 1.5e-1 (k=1) xuống 2.6e-6 (k=14)); prior phổ đưa vào MAP **không có tác dụng** trên dữ liệu thật (E044) ⇒ nếu có bias thì không quan trọng cho hiệu năng | E001, E044 |
+| H-S04 | Term ANOVA biểu diễn được ⊆ light cone (encoding + entangler) | **proved** (Thm N/C/T/T\*); 0/2280 vi phạm | E030, E032, theory/ |
+| H-S05 | Topology khớp đồ thị tương tác cải thiện sample efficiency vs không khớp/all-to-all | dạng yếu (trong họ PQC) **hỗ trợ**; dạng mạnh (vượt surrogate cổ điển cùng cấu trúc) **không hỗ trợ** ở bậc 2, 3, k ≤ 5, oracle và không oracle | E040–E047 |
+| H-S06 | Tín hiệu tương tác trong dữ liệu y sinh công khai yếu | **hỗ trợ sơ bộ** | E020 (+ E044: KAN-only/additive mạnh) |
+| H-S07 | Diễn giải trên feature gốc của bản gốc không trung thực (projection + x·cos x) | **chưa kiểm** (lập luận: PCA/FA/LDA trộn mọi feature ⇒ shape function của KAN không thuộc về feature gốc nào) | — |
+| H-S08 | Class weights 13:1 + focal α=0.3 + không early stopping ⇒ xác suất lệch, ngưỡng 0.5 thiên lệch | **một phần**: weighting thực ra gần như không hoạt động (F-006); ngưỡng 0.5 cho spec 0.335; calibration chưa đo riêng | E011, E012 |
+
+### 9.2 P5 round 1 (H-P01..H-P24)
+| ID | Phát biểu (rút gọn) | Trạng thái | Căn cứ |
+|---|---|---|---|
+| H-P01 | Link 1 qubit không mang lợi ích ở bất kỳ n | **không kết luận hình thức** (không bác bỏ; thiếu power TOST) | E044 |
+| H-P02 | Nếu PQC lợi ở n nhỏ thì do số bậc tự do ~14 | **không kích hoạt** (không có lợi ích để giải thích) | E044 |
+| H-P03 | Prior phổ PQC ≡ FourierLink MAP với prior khớp phổ | **chưa xác nhận**; phần "MAP − Σ xáo trộn > 0" không được hỗ trợ | E044 |
+| H-P04 | Support mức feature = graph ball (Thm C) ngoài lưới E030 | **xác nhận** (600/600 cấu hình mới, m ≤ 10, L ≤ 4) | X-2, theory/ |
+| H-P05 | Conj T\* (chiều ngược mức term) | **proved dưới A1–A6** (1073/1073 kiểm số) | X-2 |
+| H-P06 | Zero cấu trúc dự đoán trần học (topology bị cản mất đúng phần phương sai của term bị triệt tiêu) | **chưa kiểm** | — |
+| H-P07 | Thâm hụt PQC all-to-all vs khớp là do phương sai | **chưa kiểm trực tiếp** (E040: all2all −0.08…−0.25 so với khớp) | E040 |
+| H-P08 | … do tối ưu hoá (landscape) | **chưa kiểm** | — |
+| H-P09 | Twin cổ điển cùng support non-inferior với PQC khớp (bậc 2) | **hỗ trợ** (twin ≥ PQC; EBM cùng cặp ≥ PQC) | E040, E043, E045 |
+| H-P10 | (α) Tồn tại family mà PQC khớp vượt twin tốt nhất cùng support & bậc | **không hỗ trợ** (0 ô sau Holm, kể cả Fourier wall khi có CP) | E043, E045–E047 |
+| H-P11 | Ngoại lệ parity3 của E040 là confound bậc | **hỗ trợ** (twin cùng hyperedge 0.914 vs PQC 0.887, n=200) | E041, E043 |
+| H-P12 | PQC nhạy với lỗi ước lượng đồ thị hơn twin/EBM | **không hỗ trợ**: "giá oracle" (oracle − learned) của twin ≥ của PQC ở phần lớn ô (vd. chain n=400: twin 0.073 vs PQC 0.021; parity3 n=400: 0.427 vs 0.255); ngược lại ở pairwise_sparse_low, star n=400 | E045 |
+| H-P13 | Không có lợi thế sample efficiency của PQC (G học) | **hỗ trợ** (0/21 ô) | E045, E046 |
+| H-P14 | Ở n ≤ 400 hyperedge bậc 3 không học được với recall ≥ 0.5 | **hỗ trợ với FAST** (parity3 recall đồ thị 0.07–0.13); chưa thử estimator khác | E045 |
+| H-P15 | Khi k tăng, twin Fourier đầy đủ suy giảm nhanh hơn PQC | **hỗ trợ một phần**: đúng ở product (k5 n=800: twin 0.715 vs PQC 0.768) và additive_k ≥ 4; **sai** ở highrank (twin ≥ PQC mọi k) | E047 |
+| H-P16 | Twin low-rank CP/TT ≈ PQC ở mọi k | **hỗ trợ (mạnh hơn: CP ≥ PQC)** — vd. product_k5 n=800 cp_r2 0.805 vs 0.768; highrank_k4 n=800 cp_r4 0.827 vs 0.784 | E047 |
+| H-P17 | Entanglement mạch đã train không giải thích Δ(PQC − twin) sau kiểm soát support | **chưa kiểm** (B12) | — |
+| H-P18 | Lợi ích phân rã "KAN main + residual tương tác trực giao" đến từ phân rã ANOVA, không từ lượng tử | **gián tiếp**: AFLR (E050) là phân rã ANOVA cổ điển — xem §5 | E050 |
+| H-P19 | Target lâm sàng trên dataset uy tín là additive–đơn điệu–tần số thấp | **hỗ trợ gián tiếp** (E020; E044: KAN-only > mọi link; latent z hẹp, tần số cao không dùng) — chưa đo hồ sơ cấu trúc trực tiếp | E020, E044, E050 |
+| H-P20 | Trần AUROC ILPD là giới hạn thông tin/nhãn | **chưa kiểm** (gợi ý: mọi lớp mô hình trong ±0.03, E013/E020) | — |
+| H-P21 | Synthetic twin hiệu chỉnh theo hồ sơ cấu trúc tiên đoán xếp hạng mô hình trên dữ liệu thật | **chưa kiểm** | — |
+| H-P22 | Protocol thông dụng sinh "lợi thế lượng tử" dương tính giả ≥ 20% | **chưa kiểm** (ý tưởng I-42) | — |
+| H-P23 | Loại "ca khó" theo lỗi test thổi phồng AUROC phụ thuộc mô hình | **hỗ trợ mô tả trên ILPD** (drop18: KQML +0.031/+0.041, LR +0.013); mô phỏng chưa chạy (D-030: ưu tiên thấp, chỉ synthetic) | E011–E013 |
+| H-P24 | Thâm hụt PQC trên tương tác tần số cao là do ngân sách tần số, không do spectral bias riêng | **chưa kiểm** | — |
+
+## 10. Chuỗi suy luận (vì sao đi tới kết luận hiện tại)
+
+1. **Từ code tới toán**: notebook chạy 1 qubit, encoding góc z (output KAN) lặp 13 lần + 2 RX ⇒ ⟨Z⟩ là trig poly bậc ≤ 14 của một biến (F-001). Phân tích sâu hơn: g = cos φ·E + sin φ·O (F-009) — tập link đạt được có độ đo 0 trong lớp Fourier 29 hệ số. ⇒ "Quantum models higher-order interactions" (claim của paper) không thể đúng với cấu hình đã chạy: mọi tương tác do KAN tạo, PQC chỉ là phi tuyến 1-D sau cùng.
+2. **Từ toán tới dự đoán**: nếu PQC là họ con của FourierLink, thay PQC bằng FourierLink (dequantization) không được làm giảm hiệu năng, trừ khi tham số hoá tạo regularization ngầm có ích (alternative (a) của H-S01). ⇒ Kiểm: C01/C02 (E012) tương đương; n-sweep + parity + MAP (E044) không tìm thấy regularization có ích ở n nhỏ.
+3. **Từ audit tới protocol**: các con số của paper dựa trên một split, ngưỡng 0.5, 223 epoch không early stopping, và 18 dòng bị loại dựa trên lỗi test của paper khác ⇒ mọi so sánh phải dùng CV lặp, AUROC, nested tuning, và nhánh dữ liệu được quyết định trước (drop18 theo người dùng, công bố F-007).
+4. **Từ 1 qubit tới câu hỏi thật sự (RQ\*-mq)**: chỗ duy nhất một PQC có thể đóng góp *tương tác* là khi mỗi feature vào một qubit và entangler nối các qubit. Lý thuyết (Thm C/T) nói support tương tác của mạch = graph ball của entangler ⇒ ý tưởng "topology theo đồ thị tương tác của target". Nhưng cùng lý thuyết đó cho ngay một **twin cổ điển**: logistic trên tích Fourier của đúng các tập feature trong support. Câu hỏi quyết định: PQC có làm được gì mà twin cùng support không làm được?
+5. **Thực nghiệm trả lời "không"** theo từng nấc kiểm soát: EBM cùng cặp (E040) → twin cùng hyperedge (E043) → tuning PQC (E042) → bỏ oracle, đồ thị học (E045) → twin trên light cone (E046) → chế độ mà twin đầy đủ bùng nổ tham số (E047) → twin CP hạng thấp vẫn ≥ PQC. Mỗi "cửa sổ α" được mở ra rồi đóng bởi một surrogate cổ điển đúng cấu trúc. Hiệu ứng "khớp ≫ không khớp" là hiệu ứng **cấu trúc**, có y hệt ở twin.
+6. **Dữ liệu thật**: tín hiệu tương tác yếu (E020) và KAN-only tốt nhất (E044) ⇒ ngay cả một surrogate tương tác hoàn hảo cũng khó có lợi trên các dataset y sinh uy tín này; giá trị thực tế (nếu có) nằm ở diễn giải/calibration/tính đơn giản, không ở AUROC.
+7. **G2**: α thất bại toàn diện; γ không thoả đúng chữ vì twin quantum-inspired vượt EBM khi có tương tác bậc ≥ 3 ⇒ β. Phần β còn phải chứng minh: phương pháp quantum-inspired có giá trị trên dữ liệu thật (P8).
+8. **Bài học tổng quát**: một claim "lượng tử giúp học tương tác" chỉ đáng tin khi đã vượt surrogate cổ điển **cùng support, cùng bậc, cùng ngân sách tuning**, với topology không oracle, nhiều seed, và Holm — "certify before claim" (I-37).
+
+## 11. Hướng phát triển (đề xuất của agent, xếp theo giá trị kỳ vọng / chi phí)
+
+### 11.1 Hoàn tất β (nếu P8 cho ứng viên qua)
+1. P9: cơ chế của phương pháp qua sàng lọc (ablation: bỏ tương tác, đổi K, đổi bộ học đồ thị; ổn định interaction recovery qua fold — I-40); sample-efficiency n ∈ {50, 100, 200, full}.
+2. P10 → G3: khoá spec + code sạch + unit tests + addendum A5 (kiến trúc, siêu tham số, ngân sách, danh sách so sánh confirmatory) **trước** khi mở DS-04/DS-14/DS-16 và synthetic 1000–1019.
+3. P11 confirmatory; P12 claims + adversarial review; keep-all sensitivity (một lần, D-024) trên kết quả chính.
+
+### 11.2 Nếu P8 không có ứng viên qua ⇒ γ (vẫn công bố được, có thể mạnh hơn)
+Paper "certify before claim" cho QML tabular lâm sàng, gồm: (a) audit tái lập KQML-Liver (F-001..F-010, F-007 leakage); (b) dequantization ladder 1 qubit trên 5 dataset (F-014); (c) twin certification RQ\*-mq trên synthetic có ground truth (F-011..F-013); (d) lý thuyết reachable-term (Thm C/T/T\*); (e) bộ công cụ: synthetic suite + reachable-term audit + twin + protocol pre-register (I-33, I-37); (f) tuỳ chọn: mô phỏng tỉ lệ "advantage" dương tính giả (I-42/H-P22) và inflation do loại ca khó (I-43/H-P23) — làm cho phần negative có tính tổng quát.
+
+### 11.3 Hướng lý thuyết còn mở (giá trị cao, chi phí thấp — chỉ cần máy CPU)
+- Kiểm novelty mức Pauli-path của Thm T\*/C (L-035, L-036, L-098) trước khi claim; viết chứng minh gọn cho paper.
+- I-34: hạng Jacobian (θ → hệ số Fourier) vs chiều twin — "bậc tự do hiệu dụng" của PQC nhiều qubit; tổng quát hoá F-009 (độ đo 0) sang m qubit.
+- I-36: cận generalization qua trần biên độ hệ số (L-036) so với ridge norm của twin — có thể giải thích vì sao twin ≥ PQC.
+- H-P06/I-18: zero cấu trúc (GF(2)) có quan trọng khi học không — thí nghiệm nhỏ, kết nối lý thuyết với hiệu năng.
+- I-50: định lý support tương tự cho mô hình message-passing cổ điển trên đồ thị (bán-divergent; tách insight khỏi lượng tử).
+
+### 11.4 Hướng thực nghiệm phụ (nếu còn ngân sách)
+- H-P07/H-P08/I-19: vì sao all-to-all kém khớp (phương sai vs tối ưu hoá) — cơ chế "topology matters".
+- H-P17/I-23: entanglement mạch đã train có giải thích gì sau khi kiểm soát support (B12).
+- H-P14/I-16: bộ học hyperedge tốt hơn FAST ở n nhỏ (bottleneck của mọi mô hình có cấu trúc khi không oracle).
+- I-46: ràng buộc đơn điệu lâm sàng cho KAN/additive ở n nhỏ; I-48: decision curve/net benefit; I-51: TabPFN như cận trên small-n (chỉ để định vị, không phải đối thủ phải thắng).
+- H-P20/I-45: trần nhãn ILPD (giới hạn thông tin) — giải thích vì sao mọi mô hình kẹt 0.75–0.77.
+- Đóng RQ\*-1q **hình thức**: tăng outer repeats (10×5) chỉ cho PQC vs FourierLink full tại n = full (rẻ: không cần n-sweep).
+
+### 11.5 Không nên làm (đã chứng minh vô ích hoặc người dùng đã quyết)
+Thêm tái lập 18 dòng/keep18 (D-024); dataset không uy tín (D-028); PQC phần cứng thật (D-011: chỉ simulator); tiếp tục tìm α trên synthetic bậc 2–5 với surrogate đã có (F-011..F-013); arm H-P02 (không trigger).
+
+## 12. Bài học phương pháp và vận hành (đừng lặp lỗi)
+- **Thống kê**: Nadeau–Bengio với n_train = n subsample rất bảo thủ ở n nhỏ ⇒ TOST ±0.02 gần như không thể đạt với 25 fold; muốn claim tương đương phải thiết kế power từ đầu. Báo cáo kèm sensitivity n_pool.
+- **Ngân sách tuning bằng nhau** giữa các arm (A3/A4); KAN-only 1 cấu hình vẫn thắng ⇒ kết luận bảo thủ.
+- **Mọi lựa chọn trong inner CV** (đồ thị, k, siêu tham số, ngưỡng, early stopping); smoke test không dùng để chọn; hiệu chỉnh dải siêu tham số chỉ trên inner-val của repeat 0 / fold 0 và phải khai báo (A4).
+- **Confound bậc tương tác**: so PQC (bậc cao) với EBM (bậc ≤ 2) là không công bằng — luôn có đối chứng cùng bậc (E040 → E041/E043).
+- **Orchestrator / Kaggle**: một `orch.py run` tại một thời điểm (truyền nhiều `--exp`); regex lỗi tạm thời phải tránh khớp chữ số trong slug; `seed_pattern` + `max_script_mb` (script ~6 MB bị Kaggle từ chối SaveKernel 400 — lỗi thật là bundle quá lớn, không phải tài khoản); commit trước khi submit (bundle sạch); background job bị giới hạn 2 giờ — chạy lại `orch.py run` để thu tiếp (job trên Kaggle không mất).
+- **Import module trùng tên** (`run.py` ở nhiều thí nghiệm): nạp bằng `importlib` với tên riêng.
+- **CPU local** 4 lõi: chia worker hợp lý (E046 tuần tự quá chậm → 3 worker).
+
+## 13. Mốc literature then chốt (đầy đủ: `literature/LITERATURE_REGISTRY.md`, `literature/DEEP_READ_SYNTHESIS.md`, `literature/NOVELTY_CHECK*.md`)
+- Prop-1 (1 qubit re-uploading = trig poly) đã biết: L-004, L-030, L-053.
+- Fourier wall / dequantization: L-038; QKAN tái tạo cổ điển, lợi ích = regularization ngầm: L-058, L-059.
+- Topology theo tương quan feature (không phải đồ thị tương tác của target), không thắng nhất quán: L-050, L-051.
+- Light cone / Pauli-path / selection rules: L-035, L-036, L-037, L-098; mạch không entangle ⇒ tensor hệ số rank-một: L-099.
+- fANOVA purification: L-084. Nguồn 18 dòng: Donaire et al. 2026 (F-007, `literature/Q07_18ROWS.md`).
+- Citation chưa xác minh đầy đủ được đánh `[UNVERIFIED]` trong registry.
+
+## 14. Các hướng nghiên cứu ứng viên (CD, P5) — trạng thái (`ideas/NOVELTY_MATRIX_AND_RANKING.md`; 53 ý tưởng đủ 12 trường ở `ideas/IDEA_BANK.md`; 25 RQ ở `ideas/RQ_REGISTRY.md`)
+| CD | Hướng | Trạng thái |
+|---|---|---|
+| CD-1 | Twin certification trên reachable support | **xong ở mức thăm dò** (E043, E046, E047) — kết quả trung tâm của β/γ; còn: TOST δ_S hình thức, seed 10–19 |
+| CD-2 | Topology không oracle + n-sweep (H-S05 pre-register) | **xong** (E045): âm |
+| CD-3 | Fourier wall + twin low-rank + đếm bậc tự do | **xong phần thực nghiệm** (E047): CP đóng wall; phần đếm bậc tự do (I-34) chưa làm |
+| CD-4 | Cơ chế "topology matters" (phương sai/tối ưu hoá/vật cản; entanglement) | **chưa làm** (H-P06..H-P08, H-P17) |
+| CD-5 | Đóng RQ\*-1q có kiểm soát | **xong** (E044): đóng thực chất, chưa đóng hình thức |
+| CD-6 | Lý thuyết support + vật cản, kiểm chứng đối kháng | **xong phần chính** (Thm C/T/T\*/symplectic; review + người đọc thứ hai); còn novelty Pauli-path, I-36 |
+| CD-7 ⟂ | Meta-science claim QML tabular (FP-rate, inflation hard-case, certify-before-claim, meta-audit) | **chưa làm** — ứng viên mạnh cho γ |
+| CD-8 ⟂ | Cấu trúc target lâm sàng + trần nhãn + synthetic twin của dataset | **chưa làm** (gián tiếp: E020, E044, E050) |
+| CD-9 | Phương pháp có điều kiện sau G2 (LCAM, KAN-main + residual, Fourier-KAN cấu trúc) | **P8 vòng 1 = E050** (LCAM, AFLR) — xem §5 |
