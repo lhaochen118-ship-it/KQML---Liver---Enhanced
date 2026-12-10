@@ -1,0 +1,1 @@
+{"family": "mixed_messy", "n": 100, "seed": 2, "model": "lr", "chosen": 0, "chosen_cfg": {"C": 0.001}, "val_auroc": 0.53125, "test_auroc": 0.6401121323529412, "recovery_ap": null, "info": {}, "wall_seconds": 0.3453795909881592, "version": "E050-v1"}

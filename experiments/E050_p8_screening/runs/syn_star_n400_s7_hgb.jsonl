@@ -1,0 +1,1 @@
+{"family": "star", "n": 400, "seed": 7, "model": "hgb", "chosen": 1, "chosen_cfg": {"learning_rate": 0.02, "max_leaf_nodes": 4, "min_samples_leaf": 10, "l2_regularization": 1.0, "max_iter": 300}, "val_auroc": 0.6975, "test_auroc": 0.678329164583892, "recovery_ap": null, "info": {}, "wall_seconds": 6.7245378494262695, "version": "E050-v1"}

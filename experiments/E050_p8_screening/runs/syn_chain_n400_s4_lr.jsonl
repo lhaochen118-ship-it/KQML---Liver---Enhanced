@@ -1,0 +1,1 @@
+{"family": "chain", "n": 400, "seed": 4, "model": "lr", "chosen": 5, "chosen_cfg": {"C": 0.02069138081114789}, "val_auroc": 0.6783854166666666, "test_auroc": 0.5869016084579045, "recovery_ap": null, "info": {}, "wall_seconds": 0.8397855758666992, "version": "E050-v1"}

@@ -1,0 +1,1 @@
+{"family": "small_n_pairwise", "n": 100, "seed": 4, "model": "lr", "chosen": 0, "chosen_cfg": {"C": 0.001}, "val_auroc": 0.8080808080808081, "test_auroc": 0.5849303263439635, "recovery_ap": null, "info": {}, "wall_seconds": 0.3107304573059082, "version": "E050-v1"}

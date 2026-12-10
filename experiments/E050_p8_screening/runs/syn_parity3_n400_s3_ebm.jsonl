@@ -1,0 +1,1 @@
+{"family": "parity3", "n": 400, "seed": 3, "model": "ebm", "chosen": 9, "chosen_cfg": {"interactions": 10, "learning_rate": 0.005, "max_leaves": 2, "min_samples_leaf": 10}, "val_auroc": 0.634469696969697, "test_auroc": 0.4918261482296534, "recovery_ap": null, "info": {}, "wall_seconds": 188.48391556739807, "version": "E050-v1"}

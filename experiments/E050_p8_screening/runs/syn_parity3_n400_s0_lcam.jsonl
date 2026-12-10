@@ -1,0 +1,1 @@
+{"family": "parity3", "n": 400, "seed": 0, "model": "lcam", "chosen": 2, "chosen_cfg": {"k": 0, "K": 1, "C": 0.1}, "val_auroc": 0.5939849624060151, "test_auroc": 0.4990997883314194, "recovery_ap": 0.1486291486291486, "info": {"edges": [], "n_triangles": 0, "n_features": 16}, "wall_seconds": 0.6324529647827148, "version": "E050-v1"}

@@ -1,0 +1,1 @@
+{"family": "xor_pairwise", "n": 100, "seed": 1, "model": "lr", "chosen": 15, "chosen_cfg": {"C": 8.858667904100823}, "val_auroc": 0.6770833333333334, "test_auroc": 0.4949928727897368, "recovery_ap": null, "info": {}, "wall_seconds": 0.32022714614868164, "version": "E050-v1"}

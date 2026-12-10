@@ -1,0 +1,1 @@
+{"family": "mixed_messy", "n": 100, "seed": 5, "model": "hgb", "chosen": 9, "chosen_cfg": {"learning_rate": 0.05, "max_leaf_nodes": 16, "min_samples_leaf": 20, "l2_regularization": 1.0, "max_iter": 100}, "val_auroc": 0.8484848484848484, "test_auroc": 0.5802543290682463, "recovery_ap": null, "info": {}, "wall_seconds": 1.9721121788024902, "version": "E050-v1"}

@@ -1,0 +1,1 @@
+{"family": "parity3", "n": 400, "seed": 3, "model": "hgb", "chosen": 8, "chosen_cfg": {"learning_rate": 0.05, "max_leaf_nodes": 16, "min_samples_leaf": 10, "l2_regularization": 1.0, "max_iter": 300}, "val_auroc": 0.7796717171717171, "test_auroc": 0.7700793489142624, "recovery_ap": null, "info": {}, "wall_seconds": 6.1422119140625, "version": "E050-v1"}

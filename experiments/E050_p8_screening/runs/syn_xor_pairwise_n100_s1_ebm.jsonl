@@ -1,0 +1,1 @@
+{"family": "xor_pairwise", "n": 100, "seed": 1, "model": "ebm", "chosen": 17, "chosen_cfg": {"interactions": 20, "learning_rate": 0.01, "max_leaves": 3, "min_samples_leaf": 10}, "val_auroc": 0.6875000000000001, "test_auroc": 0.6219407355946593, "recovery_ap": null, "info": {}, "wall_seconds": 224.96541476249695, "version": "E050-v1"}

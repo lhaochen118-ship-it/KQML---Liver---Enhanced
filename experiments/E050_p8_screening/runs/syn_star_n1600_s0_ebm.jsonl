@@ -1,0 +1,1 @@
+{"family": "star", "n": 1600, "seed": 0, "model": "ebm", "chosen": 15, "chosen_cfg": {"interactions": 10, "learning_rate": 0.03, "max_leaves": 2, "min_samples_leaf": 10}, "val_auroc": 0.8262432126254932, "test_auroc": 0.7943026562152695, "recovery_ap": null, "info": {}, "wall_seconds": 605.4794883728027, "version": "E050-v1"}

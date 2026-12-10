@@ -1,0 +1,1 @@
+{"family": "star", "n": 100, "seed": 0, "model": "lr", "chosen": 8, "chosen_cfg": {"C": 0.12742749857031335}, "val_auroc": 0.5208333333333334, "test_auroc": 0.4923882108548226, "recovery_ap": null, "info": {}, "wall_seconds": 0.7042191028594971, "version": "E050-v1"}

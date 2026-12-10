@@ -1,0 +1,1 @@
+{"family": "xor_pairwise", "n": 400, "seed": 8, "model": "hgb", "chosen": 1, "chosen_cfg": {"learning_rate": 0.02, "max_leaf_nodes": 4, "min_samples_leaf": 10, "l2_regularization": 1.0, "max_iter": 300}, "val_auroc": 0.782989368355222, "test_auroc": 0.7811819958493615, "recovery_ap": null, "info": {}, "wall_seconds": 5.763094902038574, "version": "E050-v1"}

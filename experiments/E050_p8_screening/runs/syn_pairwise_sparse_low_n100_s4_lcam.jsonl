@@ -1,0 +1,1 @@
+{"family": "pairwise_sparse_low", "n": 100, "seed": 4, "model": "lcam", "chosen": 5, "chosen_cfg": {"k": 2, "K": 1, "C": 0.01}, "val_auroc": 0.84375, "test_auroc": 0.6732140534882276, "recovery_ap": 0.4767025089605734, "info": {"edges": [[4, 8], [3, 9]], "n_triangles": 0, "n_features": 28}, "wall_seconds": 0.6883647441864014, "version": "E050-v1"}

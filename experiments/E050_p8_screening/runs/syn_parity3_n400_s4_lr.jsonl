@@ -1,0 +1,1 @@
+{"family": "parity3", "n": 400, "seed": 4, "model": "lr", "chosen": 10, "chosen_cfg": {"C": 0.42813323987193913}, "val_auroc": 0.65125, "test_auroc": 0.5157209306195676, "recovery_ap": null, "info": {}, "wall_seconds": 0.30339646339416504, "version": "E050-v1"}

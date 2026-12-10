@@ -1,0 +1,1 @@
+{"family": "chain", "n": 400, "seed": 7, "model": "lcam", "chosen": 7, "chosen_cfg": {"k": 4, "K": 1, "C": 0.03}, "val_auroc": 0.6338383838383839, "test_auroc": 0.6962722350972927, "recovery_ap": 0.5828373015873016, "info": {"edges": [[3, 4], [4, 5], [0, 2], [4, 9]], "n_triangles": 0, "n_features": 36}, "wall_seconds": 1.0857036113739014, "version": "E050-v1"}

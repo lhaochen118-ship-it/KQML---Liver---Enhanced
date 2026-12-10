@@ -1,0 +1,1 @@
+{"family": "star", "n": 100, "seed": 1, "model": "lcam", "chosen": 6, "chosen_cfg": {"k": 2, "K": 2, "C": 0.1}, "val_auroc": 0.7916666666666666, "test_auroc": 0.5684494170745694, "recovery_ap": 0.34558757442983934, "info": {"edges": [[3, 5], [0, 1]], "n_triangles": 0, "n_features": 72}, "wall_seconds": 0.9382138252258301, "version": "E050-v1"}

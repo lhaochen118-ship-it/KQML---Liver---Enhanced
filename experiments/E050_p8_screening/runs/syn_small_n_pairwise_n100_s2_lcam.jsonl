@@ -1,0 +1,1 @@
+{"family": "small_n_pairwise", "n": 100, "seed": 2, "model": "lcam", "chosen": 13, "chosen_cfg": {"k": 8, "K": 1, "C": 0.3}, "val_auroc": 0.77, "test_auroc": 0.6694089730981212, "recovery_ap": 0.75, "info": {"edges": [[1, 4], [1, 3], [3, 4], [0, 3], [4, 5], [0, 4], [0, 1], [3, 5]], "n_triangles": 5, "n_features": 84}, "wall_seconds": 0.6178529262542725, "version": "E050-v1"}

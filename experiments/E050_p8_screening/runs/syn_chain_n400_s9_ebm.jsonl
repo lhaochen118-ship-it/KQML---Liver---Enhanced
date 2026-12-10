@@ -1,0 +1,1 @@
+{"family": "chain", "n": 400, "seed": 9, "model": "ebm", "chosen": 14, "chosen_cfg": {"interactions": 10, "learning_rate": 0.03, "max_leaves": 2, "min_samples_leaf": 4}, "val_auroc": 0.7575187969924811, "test_auroc": 0.727610557325167, "recovery_ap": null, "info": {}, "wall_seconds": 334.2345280647278, "version": "E050-v1"}
